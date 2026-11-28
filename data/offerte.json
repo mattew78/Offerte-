@@ -1,6 +1,65 @@
 {
-  "aggiornato": "2026-11-29T00:13:42+01:00",
+  "aggiornato": "2026-11-29T00:35:22+01:00",
   "offerte": [
+    {
+      "id": "B07XLML2YS",
+      "titolo": "Tapo C200 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
+      "url": "https://www.amazon.it/dp/B07XLML2YS",
+      "immagine": "https://m.media-amazon.com/images/I/51WzGloMN3L._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 17.09,
+      "prezzo_abituale": 23.99,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: sotto il precedente 17,99€ (giugno 2026, CamelCamelCamel); -29% sul minimo 30 giorni (23,99€).",
+      "trovata_il": "2026-11-29T00:35:22+01:00"
+    },
+    {
+      "id": "B09W1B5S5W",
+      "titolo": "SteelSeries Aerox 5 Wireless - Mouse Gaming Wireless ultra leggero 74g, 18k CPI",
+      "url": "https://www.amazon.it/dp/B09W1B5S5W",
+      "immagine": "https://m.media-amazon.com/images/I/61po1Z8pmvL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 63.99,
+      "prezzo_abituale": 94.03,
+      "minimo_storico": 63.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (63,99€, CamelCamelCamel); -32% sul prezzo medio storico di 94,03€.",
+      "trovata_il": "2026-11-29T00:35:22+01:00"
+    },
+    {
+      "id": "B0F6CXDXG1",
+      "titolo": "Hoover HW3 2in1 Aspirapolvere e Lavapavimenti Senza Fili",
+      "url": "https://www.amazon.it/dp/B0F6CXDXG1",
+      "immagine": "https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 127.49,
+      "prezzo_abituale": 202.13,
+      "minimo_storico": 135.35,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto il minimo storico Amazon registrato (135,35€ a marzo 2026, CamelCamelCamel); -37% sul prezzo medio di 202,13€.",
+      "trovata_il": "2026-11-29T00:35:22+01:00"
+    },
+    {
+      "id": "B09HGSN3L9",
+      "titolo": "Govee Glide Hexagon LED Panel, 10 Pannelli Esagonali RGBIC Smart",
+      "url": "https://www.amazon.it/dp/B09HGSN3L9",
+      "immagine": "https://m.media-amazon.com/images/I/61GD-YagmVL._AC_SL1441_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 169.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni indicato da Amazon (169,99€); venduto dallo store ufficiale Govee.",
+      "trovata_il": "2026-11-29T00:35:22+01:00"
+    },
     {
       "id": "B09BZWZS6S",
       "titolo": "Amazon Fire TV Cube (Ultimo modello) | Lettore multimediale per lo streaming 4K con Alexa e Wi-Fi 6E",
@@ -865,21 +924,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico: il precedente era 27,49 € (camelcamelcamel), media 36,45 €.",
-      "trovata_il": "2026-11-28T18:15:49+01:00"
-    },
-    {
-      "id": "B07XLML2YS",
-      "titolo": "Tapo C200 FHD Telecamera WiFi Interno 360° PTZ",
-      "url": "https://www.amazon.it/dp/B07XLML2YS",
-      "immagine": "https://m.media-amazon.com/images/I/51WzGloMN3L._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 18.99,
-      "prezzo_abituale": 22.23,
-      "minimo_storico": 17.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon di 17,99 € (giu 2026); media 22,23 €.",
       "trovata_il": "2026-11-28T18:15:49+01:00"
     },
     {
@@ -2922,48 +2966,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta lampo: -44% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 30 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0CHMPJB3Y",
-      "titolo": "Philips Rasoio elettrico Serie 3000 Wet & Dry con SkinProtect",
-      "url": "https://www.amazon.it/dp/B0CHMPJB3Y",
-      "immagine": "https://m.media-amazon.com/images/I/71vaXZwTQIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.99,
-      "prezzo_abituale": 85.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -42% sul prezzo più basso degli ultimi 30 giorni. Keepa: in linea col minimo storico (circa 49 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B08DPPY1SC",
-      "titolo": "Philips Avent Sterilizzatore e asciugatore per biberon SCF293/00",
-      "url": "https://www.amazon.it/dp/B08DPPY1SC",
-      "immagine": "https://m.media-amazon.com/images/I/716yOSNBjcL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 118.08,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -49% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima mai sotto circa 75 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0F9PPN7JF",
-      "titolo": "PELONIS Mini termoventilatore in ceramica 2000 W con telecomando",
-      "url": "https://www.amazon.it/dp/B0F9PPN7JF",
-      "immagine": "https://m.media-amazon.com/images/I/91fHqK6IpZL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 28.99,
-      "prezzo_abituale": 59.99,
-      "sconto_percentuale": 52,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-52% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (stabile intorno a 60 € da febbraio). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
