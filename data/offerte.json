@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T16:33:54+01:00",
+  "aggiornato": "2026-11-28T17:36:42+01:00",
   "offerte": [
+    {
+      "id": "B0F2WGBZZL",
+      "titolo": "LG CI5Z3025BN Piano Cottura a Induzione 75 cm, 4 Zone, 7,4 kW, Wi-Fi",
+      "url": "https://www.amazon.it/dp/B0F2WGBZZL",
+      "immagine": "https://m.media-amazon.com/images/I/5138MfoxUQL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 404.99,
+      "prezzo_abituale": 535.88,
+      "minimo_storico": 404.99,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 498,50 €); prezzo medio 535,88 €, listino 649 €.",
+      "trovata_il": "2026-11-28T17:36:42+01:00"
+    },
     {
       "id": "B0FK587ZZ6",
       "titolo": "Belkin BoostCharge Pro Caricatore GaN USB-C 3 porte 70W con adattatori da viaggio",
@@ -2941,21 +2956,6 @@
       "tipo": "offerta",
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Minimo storico Keepa.",
-      "trovata_il": "2026-11-28T05:15:57+01:00"
-    },
-    {
-      "id": "B0B1H78LML",
-      "titolo": "Reolink 12MP Kit Videosorveglianza PoE, NVR, 8 telecamere, RLK16-1200B8-A",
-      "url": "https://www.amazon.it/dp/B0B1H78LML",
-      "immagine": "https://m.media-amazon.com/images/I/61lAXrxFoJL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 979.99,
-      "prezzo_abituale": 1399.99,
-      "minimo_storico": 979.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "ReolinkEU (spedito da Amazon)",
-      "nota": "Minimo storico Keepa nell'ultimo anno; minimo 30 gg era 1.399,99 €.",
       "trovata_il": "2026-11-28T05:15:57+01:00"
     }
   ]
