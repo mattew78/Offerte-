@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-11-28T11:22:14+01:00",
+  "aggiornato": "2026-11-28T13:57:27+01:00",
   "offerte": [
+    {
+      "id": "B07G2ZKK65",
+      "titolo": "Gabel Parure Copripiumino, Bianco, Singolo",
+      "url": "https://www.amazon.it/dp/B07G2ZKK65",
+      "immagine": "https://m.media-amazon.com/images/I/816+8qO3kVL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 28.15,
+      "prezzo_abituale": 47.77,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (47,77 €), venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T13:57:27+01:00"
+    },
     {
       "id": "B0HFJGHJ49",
       "titolo": "OPPO Find X10 Pro Max 5G Smartphone 12GB+512GB, tripla 200MP",
@@ -2943,21 +2957,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico dal lancio (Keepa): di solito 350-400 €. Prezzo più basso 30 gg 379,01 €, listino 449 € (-33%). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T04:27:56+01:00"
-    },
-    {
-      "id": "B0DZ778QG8",
-      "titolo": "Apple Magic Keyboard per iPad Air 11\" (M3/M2), Italiano - Bianco",
-      "url": "https://www.amazon.it/dp/B0DZ778QG8",
-      "immagine": "https://m.media-amazon.com/images/I/71cAfmVyOaL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 262.0,
-      "prezzo_abituale": 291.49,
-      "minimo_storico": 262.0,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Keepa): da settembre stabile a 291,49 €, in precedenza 285-329 €. Listino 329 €. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-28T04:27:56+01:00"
     }
   ]
