@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-28T15:48:22+01:00",
+  "aggiornato": "2026-11-28T16:08:14+01:00",
   "offerte": [
+    {
+      "id": "B0FM3PGT5T",
+      "titolo": "Epson EF-61W videoproiettore laser Smart Full HD 1080p portatile, 700 lumen, Sound by Bose, Google TV",
+      "url": "https://www.amazon.it/dp/B0FM3PGT5T",
+      "immagine": "https://m.media-amazon.com/images/I/21tcNcJeKgL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 454.99,
+      "prezzo_abituale": 762.49,
+      "minimo_storico": 454.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo consigliato, segnalato come minimo storico (Amazon era a 746 € a novembre 2025).",
+      "trovata_il": "2026-11-28T16:08:14+01:00"
+    },
+    {
+      "id": "B0CRTF579W",
+      "titolo": "Soundcore Anker P30i Auricolari Bluetooth con cancellazione attiva del rumore",
+      "url": "https://www.amazon.it/dp/B0CRTF579W",
+      "immagine": "https://m.media-amazon.com/images/I/21wh+IYhrXL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.99,
+      "prezzo_abituale": 35.61,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT",
+      "nota": "Nuovo minimo storico (prima 25,64 €); prezzo medio 35,61 €.",
+      "trovata_il": "2026-11-28T16:08:14+01:00"
+    },
     {
       "id": "B06WLNJ2WV",
       "titolo": "Colombo Tower 40 Stendibiancheria verticale 40 m di stenditura + 10 mollette",
@@ -2926,36 +2956,6 @@
       "tipo": "offerta",
       "venditore": "Roborock Official EU (spedito da Amazon)",
       "nota": "Minimo storico Keepa (799 € da metà novembre); prima 1.000-1.500 €. Venditore ufficiale, spedizione Amazon.",
-      "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0DP5FBV4P",
-      "titolo": "ASUS ROG STRIX B850-A GAMING WIFI, Scheda Madre AMD ATX, DDR5, Bianca",
-      "url": "https://www.amazon.it/dp/B0DP5FBV4P",
-      "immagine": "https://m.media-amazon.com/images/I/81ZJGsaELhL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.99,
-      "prezzo_abituale": 244.31,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa a 12 mesi (di solito 270-290 €); listino 309 €. Prezzo più basso 30 gg: 244,31 €.",
-      "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0CZY23DYB",
-      "titolo": "Ninja Double Stack XL, Friggitrice ad Aria Verticale 9,5L, Nero/Rame",
-      "url": "https://www.amazon.it/dp/B0CZY23DYB",
-      "immagine": "https://m.media-amazon.com/images/I/71qc7hj-ZIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 169.99,
-      "prezzo_abituale": 254.8,
-      "minimo_storico": 169.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa a 12 mesi; listino 269,99 €. Prezzo più basso 30 gg indicato da Amazon: 254,80 €.",
       "trovata_il": "2026-11-28T04:53:06+01:00"
     }
   ]
