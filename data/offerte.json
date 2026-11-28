@@ -1,6 +1,50 @@
 {
-  "aggiornato": "2026-11-29T00:02:51+01:00",
+  "aggiornato": "2026-11-29T00:13:42+01:00",
   "offerte": [
+    {
+      "id": "B09BZWZS6S",
+      "titolo": "Amazon Fire TV Cube (Ultimo modello) | Lettore multimediale per lo streaming 4K con Alexa e Wi-Fi 6E",
+      "url": "https://www.amazon.it/dp/B09BZWZS6S",
+      "immagine": "https://m.media-amazon.com/images/I/71ogus6vzKL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 129.99,
+      "prezzo_abituale": 229.99,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-43% sul prezzo più basso degli ultimi 30 giorni (229,99€, prezzo alzato da settembre 2026); minimo storico Amazon 109,99€ a ottobre 2025 (CamelCamelCamel).",
+      "trovata_il": "2026-11-29T00:13:42+01:00"
+    },
+    {
+      "id": "B0FJGHVKLW",
+      "titolo": "Russell Hobbs Tostapane Brontë Stone 2 Fette, Fessure Larghe, 26761-56",
+      "url": "https://www.amazon.it/dp/B0FJGHVKLW",
+      "immagine": "https://m.media-amazon.com/images/I/51Oc8eJXF1L._AC_SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 25.9,
+      "prezzo_abituale": 42.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (42,99€); Amazon lo vendeva a 42,30€ ad aprile 2026 (CamelCamelCamel).",
+      "trovata_il": "2026-11-29T00:13:42+01:00"
+    },
+    {
+      "id": "B0HJB44KZS",
+      "titolo": "Apple Watch SE 3 GPS 40 mm Smartwatch",
+      "url": "https://www.amazon.it/dp/B0HJB44KZS",
+      "immagine": "https://m.media-amazon.com/images/I/614grzzErXL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 208.0,
+      "prezzo_abituale": 279.0,
+      "minimo_storico": 208.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (Telefonino.net, @erroreofferte): sotto il minimo degli ultimi 30 giorni (219€), -25% sul listino 279€.",
+      "trovata_il": "2026-11-29T00:13:42+01:00"
+    },
     {
       "id": "B0FB3S33F2",
       "titolo": "Moto Buds Loop con cristalli by Swarovski, auricolari open-ear Bluetooth",
@@ -2920,48 +2964,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-52% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (stabile intorno a 60 € da febbraio). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0F9PRSRVS",
-      "titolo": "PELONIS Mini termoventilatore in ceramica 2000 W, 3 livelli + ventola",
-      "url": "https://www.amazon.it/dp/B0F9PRSRVS",
-      "immagine": "https://m.media-amazon.com/images/I/81UOdejEZAL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 25.99,
-      "prezzo_abituale": 45.04,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-42% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (di solito 45-60 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B09NNLRZWY",
-      "titolo": "Cecotec Ferro da stiro a vapore Fast&Furious 5020 Force, 2600 W",
-      "url": "https://www.amazon.it/dp/B09NNLRZWY",
-      "immagine": "https://m.media-amazon.com/images/I/518Ld66imFL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 14.99,
-      "prezzo_abituale": 26.9,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-44% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 16 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0C8YSXTT3",
-      "titolo": "Severin Bollitore da viaggio 0,5 L, 115/230 V",
-      "url": "https://www.amazon.it/dp/B0C8YSXTT3",
-      "immagine": "https://m.media-amazon.com/images/I/51Pjs7r3J+L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 10.99,
-      "prezzo_abituale": 19.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-45% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 13 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
