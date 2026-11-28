@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-28T18:15:49+01:00",
+  "aggiornato": "2026-11-28T18:16:34+01:00",
   "offerte": [
+    {
+      "id": "B0DPB81CW4",
+      "titolo": "DREAME X50 Master Robot Aspirapolvere con Stazione Base Compatta da 24,9 cm",
+      "url": "https://www.amazon.it/dp/B0DPB81CW4",
+      "immagine": "https://m.media-amazon.com/images/I/71J6WTO7S7L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 698.99,
+      "prezzo_abituale": 1218.25,
+      "minimo_storico": 698.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (camelcamelcamel): -43% sulla media Amazon di 1.218 €; Offerta Black Friday.",
+      "trovata_il": "2026-11-28T18:16:34+01:00"
+    },
+    {
+      "id": "B0CKML3W6R",
+      "titolo": "Insta360 Ace Pro - Action cam 4K co-progettata con Leica",
+      "url": "https://www.amazon.it/dp/B0CKML3W6R",
+      "immagine": "https://m.media-amazon.com/images/I/61Urtezh3AL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.0,
+      "prezzo_abituale": 323.22,
+      "minimo_storico": 199.0,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Insta360 Direct Store (spedito da Amazon)",
+      "nota": "Pari al minimo storico (199 €, camelcamelcamel); media storica 323 €, listino 329,99 €.",
+      "trovata_il": "2026-11-28T18:16:34+01:00"
+    },
     {
       "id": "B0CJXSF9WT",
       "titolo": "DJI Mic 2 (1 TX + 1 RX) microfono wireless",
@@ -2926,36 +2956,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa; minimo 30 gg era 544 €.",
-      "trovata_il": "2026-11-28T05:15:57+01:00"
-    },
-    {
-      "id": "B0FRMV3487",
-      "titolo": "Mova Mobius 60 Robot Aspirapolvere, Nero, Powered by Dreame",
-      "url": "https://www.amazon.it/dp/B0FRMV3487",
-      "immagine": "https://m.media-amazon.com/images/I/61mhUL1XUwL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 649.0,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa.",
-      "trovata_il": "2026-11-28T05:15:57+01:00"
-    },
-    {
-      "id": "B0F3J9CHNC",
-      "titolo": "EUREKA J15 Max Ultra Robot Aspirapolvere Lavapavimenti",
-      "url": "https://www.amazon.it/dp/B0F3J9CHNC",
-      "immagine": "https://m.media-amazon.com/images/I/71xOEXub+zL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 649.99,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa; a inizio anno sopra i 900 €.",
       "trovata_il": "2026-11-28T05:15:57+01:00"
     }
   ]
