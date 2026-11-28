@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-11-29T00:01:03+01:00",
+  "aggiornato": "2026-11-29T00:02:51+01:00",
   "offerte": [
+    {
+      "id": "B0FB3S33F2",
+      "titolo": "Moto Buds Loop con cristalli by Swarovski, auricolari open-ear Bluetooth",
+      "url": "https://www.amazon.it/dp/B0FB3S33F2",
+      "immagine": "https://m.media-amazon.com/images/I/71TmvzR9ywL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.9,
+      "prezzo_abituale": 169.9,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (169,90€); Amazon lo vendeva a 263,81€ a dicembre 2025 (CamelCamelCamel).",
+      "trovata_il": "2026-11-29T00:02:51+01:00"
+    },
     {
       "id": "B0F44DF53Q",
       "titolo": "Philips HomeRun 2000 Robot Aspirapolvere e Lavapavimenti con stazione di svuotamento, radar LDS (XU2100/25)",
@@ -2948,20 +2962,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-45% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 13 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B00J943ITS",
-      "titolo": "Dometic Waeco PerfectCoffee MC 01, macchina caffè 12 V",
-      "url": "https://www.amazon.it/dp/B00J943ITS",
-      "immagine": "https://m.media-amazon.com/images/I/5145BskuUZL._AC_SL1200_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 27.87,
-      "prezzo_abituale": 49.53,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-44% sul prezzo più basso degli ultimi 30 giorni. Keepa: vicino al minimo storico (circa 24 € ad agosto). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
