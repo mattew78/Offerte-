@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-11-28T14:46:56+01:00",
+  "aggiornato": "2026-11-28T14:56:03+01:00",
   "offerte": [
+    {
+      "id": "B0GZZM4CXF",
+      "titolo": "roborock Qrevo 2 Pro Robot Aspirapolvere Lavapavimenti 25.000Pa, Nero",
+      "url": "https://www.amazon.it/dp/B0GZZM4CXF",
+      "immagine": "https://m.media-amazon.com/images/I/61aS8Bvz7GL._AC_SL1272_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 379.99,
+      "prezzo_abituale": 689.99,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "Black Friday: -45% sul prezzo mediano indicato da Amazon (689,99 €).",
+      "trovata_il": "2026-11-28T14:56:03+01:00"
+    },
     {
       "id": "B01EJYFQV0",
       "titolo": "Gabel Jersey Coprimaterasso, Cotone, Bianco, 90 x 200 cm",
@@ -2943,21 +2957,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa; listino 259,99 €, a ottobre-novembre ~230 €. Più basso 30 gg 171,19 €.",
       "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0F8HSTM5N",
-      "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry&Grill Duoheat 10000, 2800W, 3in1 friggitrice/grill/piastra",
-      "url": "https://www.amazon.it/dp/B0F8HSTM5N",
-      "immagine": "https://m.media-amazon.com/images/I/71zZxcjZifL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 63.99,
-      "prezzo_abituale": 89.9,
-      "minimo_storico": 63.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (pari al calo di inizio novembre); abituale 89,90 €, listino 99,90 €. Offerta a tempo.",
-      "trovata_il": "2026-11-28T04:37:46+01:00"
     }
   ]
 }
