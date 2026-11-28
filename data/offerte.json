@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-28T19:21:33+01:00",
+  "aggiornato": "2026-11-28T19:23:51+01:00",
   "offerte": [
+    {
+      "id": "B0DPL3CXZ4",
+      "titolo": "Samsung Galaxy S25 Smartphone AI (Galaxy AI, display 6,2\" FHD+)",
+      "url": "https://www.amazon.it/dp/B0DPL3CXZ4",
+      "immagine": "https://m.media-amazon.com/images/I/61CriTUTAfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 549.0,
+      "prezzo_abituale": 829.0,
+      "minimo_storico": 549.0,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (TracciaPrezzo) per il Galaxy S25: 549€ contro 829€ abituali. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:23:51+01:00"
+    },
+    {
+      "id": "B0CDC6LH5W",
+      "titolo": "Garmin Venu 3 45mm Smartwatch GPS AMOLED, Whitestone",
+      "url": "https://www.amazon.it/dp/B0CDC6LH5W",
+      "immagine": "https://m.media-amazon.com/images/I/61MA-+jZ-bL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 269.0,
+      "prezzo_abituale": 402.99,
+      "minimo_storico": 269.0,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Garmin Venu 3 al minimo storico (TracciaPrezzo): 269€ contro circa 403€ abituali. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:23:51+01:00"
+    },
+    {
+      "id": "B0FTFSW3MF",
+      "titolo": "Hisense RB440N4AFD Frigorifero Combinato Total No Frost 336L, Black",
+      "url": "https://www.amazon.it/dp/B0FTFSW3MF",
+      "immagine": "https://m.media-amazon.com/images/I/51dm7VmjrpL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 423.27,
+      "prezzo_abituale": 549.0,
+      "minimo_storico": 423.27,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Frigorifero combinato No Frost 336L al minimo storico (TracciaPrezzo): 423,27€ contro 549€ abituali. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:23:51+01:00"
+    },
     {
       "id": "B0GPY51G5D",
       "titolo": "Ring Videocitofono 2K a batteria + Videocamera interna inclusa (kit)",
@@ -2913,51 +2958,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa (di solito 540-600 €). Offerta Black Friday.",
       "trovata_il": "2026-11-28T06:41:59+01:00"
-    },
-    {
-      "id": "B0GXL1V692",
-      "titolo": "COMFEE' Lavatrice Slim 9 kg Classe A 1400 Giri Motore BLDC",
-      "url": "https://www.amazon.it/dp/B0GXL1V692",
-      "immagine": "https://m.media-amazon.com/images/I/71FYr6hBNtL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 259.9,
-      "prezzo_abituale": 339.9,
-      "minimo_storico": 259.9,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (di solito 300-340 €; minimo 30 gg 289,90 €). Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:41:59+01:00"
-    },
-    {
-      "id": "B0H7Y57WVQ",
-      "titolo": "Lenovo Legion Tab Tablet - Display 8.8\" 3K 165Hz, Snapdragon 8 Elite Gen 5, RAM 12GB",
-      "url": "https://www.amazon.it/dp/B0H7Y57WVQ",
-      "immagine": "https://m.media-amazon.com/images/I/71k95BtnbcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 629.0,
-      "prezzo_abituale": 749.0,
-      "minimo_storico": 629.0,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (di solito 749-849 €); minimo 30 gg 749 €. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:26:02+01:00"
-    },
-    {
-      "id": "B0FW4ZR3G5",
-      "titolo": "Haier X Serie 5 Asciugatrice a Pompa di Calore 8 Kg, Classe D, Bianca",
-      "url": "https://www.amazon.it/dp/B0FW4ZR3G5",
-      "immagine": "https://m.media-amazon.com/images/I/712XimRsGCL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 399.99,
-      "prezzo_abituale": 449.99,
-      "minimo_storico": 399.99,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo Keepa 12 mesi (~400 €, di solito 450-500 €); minimo 30 gg 449,99 €. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:26:02+01:00"
     }
   ]
 }
