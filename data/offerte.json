@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T22:53:00+01:00",
+  "aggiornato": "2026-11-28T23:38:22+01:00",
   "offerte": [
+    {
+      "id": "B0GWN2ZF85",
+      "titolo": "LG QNED evo AI MiniLED 55 Pollici, QNED86B 2026 Smart TV 4K - 55QNED86B6B",
+      "url": "https://www.amazon.it/dp/B0GWN2ZF85",
+      "immagine": "https://m.media-amazon.com/images/I/81IjA2jEMhL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 566.39,
+      "prezzo_abituale": 633.98,
+      "minimo_storico": 566.39,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (CamelCamelCamel: minimo precedente 606,61€, media 682€); più basso 30gg 633,98€, listino 999€.",
+      "trovata_il": "2026-11-28T23:38:22+01:00"
+    },
     {
       "id": "B0GZNWVSYF",
       "titolo": "Samsung Galaxy Book6 (16\", Ultra 5 325, 16GB), Copilot+PC [ver. Italiana]",
@@ -2947,20 +2962,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta lampo: -43% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 45 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B00MMBTCHW",
-      "titolo": "Remington Piastra capelli Pro Sleek & Curl S6505, 150-230 °C",
-      "url": "https://www.amazon.it/dp/B00MMBTCHW",
-      "immagine": "https://m.media-amazon.com/images/I/51vhzpoNE5L._AC_SL1200_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 17.99,
-      "prezzo_abituale": 29.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -40% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 20 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
