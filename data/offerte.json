@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T17:36:42+01:00",
+  "aggiornato": "2026-11-28T17:48:08+01:00",
   "offerte": [
+    {
+      "id": "B0GXWJM7QQ",
+      "titolo": "Samsung 55\" MRE55R85HATXZT Micro RGB 4K Glare Free Smart TV Vision AI 2026",
+      "url": "https://www.amazon.it/dp/B0GXWJM7QQ",
+      "immagine": "https://m.media-amazon.com/images/I/71KRy97rRmL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 769.0,
+      "prezzo_abituale": 1099.0,
+      "minimo_storico": 769.0,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: sotto il minimo Amazon degli ultimi 30 giorni (813 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T17:48:08+01:00"
+    },
     {
       "id": "B0F2WGBZZL",
       "titolo": "LG CI5Z3025BN Piano Cottura a Induzione 75 cm, 4 Zone, 7,4 kW, Wi-Fi",
@@ -2937,21 +2952,6 @@
       "prezzo": 525.0,
       "prezzo_abituale": 699.99,
       "minimo_storico": 525.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico Keepa.",
-      "trovata_il": "2026-11-28T05:15:57+01:00"
-    },
-    {
-      "id": "B0FB8RPP88",
-      "titolo": "Insta360 X5 Pack Starter - Videocamera 8K 360, sensori da 1/1.28\"",
-      "url": "https://www.amazon.it/dp/B0FB8RPP88",
-      "immagine": "https://m.media-amazon.com/images/I/61RN691ukQL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 485.0,
-      "prezzo_abituale": 649.99,
-      "minimo_storico": 485.0,
       "sconto_percentuale": 25,
       "tipo": "offerta",
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
