@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T21:38:54+01:00",
+  "aggiornato": "2026-11-28T21:59:00+01:00",
   "offerte": [
+    {
+      "id": "B0BWKBKD9S",
+      "titolo": "Philips Serie 7000 Wet & Dry Rasoio elettrico uomo - tecnologia SkinIQ, lame autoaffilanti",
+      "url": "https://www.amazon.it/dp/B0BWKBKD9S",
+      "immagine": "https://m.media-amazon.com/images/I/81fWoYe6wAL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 98.0,
+      "prezzo_abituale": 109.99,
+      "minimo_storico": 93.99,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (93,99€, TracciaPrezzo); -51% solo sul consigliato 199,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T21:59:00+01:00"
+    },
     {
       "id": "B0GD79DTS7",
       "titolo": "DREAME L50s Pro Ultra Robot Aspirapolvere Lavapavimenti, aspirazione 30.000 Pa",
@@ -2944,21 +2959,6 @@
       "tipo": "offerta",
       "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
       "nota": "Nuovo minimo storico (Keepa): di solito 340-440 €; prezzo più basso degli ultimi 30 giorni 339,99 €. Venduto dal marchio, spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:16:01+01:00"
-    },
-    {
-      "id": "B0GK9CDSVX",
-      "titolo": "Epson EcoTank ET-4955 Stampante multifunzione A4 Wi-Fi con serbatoi, ADF, fronte/retro",
-      "url": "https://www.amazon.it/dp/B0GK9CDSVX",
-      "immagine": "https://m.media-amazon.com/images/I/710peBLBrKL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 386.99,
-      "prezzo_abituale": 430.0,
-      "minimo_storico": 386.99,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Keepa): da maggio 460-540 €, da ottobre 429,99 € (prezzo più basso degli ultimi 30 giorni). Listino 539,99 €. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-28T07:16:01+01:00"
     }
   ]
