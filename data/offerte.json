@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-11-28T23:38:22+01:00",
+  "aggiornato": "2026-11-28T23:59:48+01:00",
   "offerte": [
+    {
+      "id": "B0HH7S4HR6",
+      "titolo": "Lenovo IdeaPad Slim 3 Notebook 15.3\" Snapdragon X X1-26-100, 8GB RAM, 256GB SSD, Windows 11",
+      "url": "https://www.amazon.it/dp/B0HH7S4HR6",
+      "immagine": "https://m.media-amazon.com/images/I/71HMd2qCK2L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399.0,
+      "prezzo_abituale": 699.0,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-43% sul prezzo più basso degli ultimi 30 giorni secondo Amazon (699€); offerta Black Friday, modello recente senza storico su Camel.",
+      "trovata_il": "2026-11-28T23:59:48+01:00"
+    },
     {
       "id": "B0GWN2ZF85",
       "titolo": "LG QNED evo AI MiniLED 55 Pollici, QNED86B 2026 Smart TV 4K - 55QNED86B6B",
@@ -2948,20 +2962,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-41% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (fermo a 169,90 € da giugno). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0F7LN1GJK",
-      "titolo": "Remington AS9880 PROluxe You Hot Air Styler adattivo",
-      "url": "https://www.amazon.it/dp/B0F7LN1GJK",
-      "immagine": "https://m.media-amazon.com/images/I/71kLW3dB2IL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.99,
-      "prezzo_abituale": 69.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -43% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 45 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
