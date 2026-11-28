@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-28T22:24:51+01:00",
+  "aggiornato": "2026-11-28T22:26:23+01:00",
   "offerte": [
+    {
+      "id": "B0DDCJMDJC",
+      "titolo": "Marshall Emberton III Altoparlante Bluetooth portatile",
+      "url": "https://www.amazon.it/dp/B0DDCJMDJC",
+      "immagine": "https://m.media-amazon.com/images/I/81A1OIQUTHL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.99,
+      "prezzo_abituale": 179.0,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (99,99€, TracciaPrezzo dal 03/2025); -44% sul consigliato.",
+      "trovata_il": "2026-11-28T22:26:23+01:00"
+    },
+    {
+      "id": "B0D793B2WV",
+      "titolo": "dreame H12 Pro Ultra Aspirapolvere Lavapavimenti senza fili",
+      "url": "https://www.amazon.it/dp/B0D793B2WV",
+      "immagine": "https://m.media-amazon.com/images/I/619ZoDxYGOL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 159.0,
+      "prezzo_abituale": 299.0,
+      "minimo_storico": 158.0,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A 1€ dal minimo storico (158€, TracciaPrezzo dal 12/2024); -47% sul consigliato.",
+      "trovata_il": "2026-11-28T22:26:23+01:00"
+    },
+    {
+      "id": "B0B1QPMNYR",
+      "titolo": "Marshall Acton III Altoparlante Bluetooth, Nero",
+      "url": "https://www.amazon.it/dp/B0B1QPMNYR",
+      "immagine": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 169.0,
+      "prezzo_abituale": 299.0,
+      "minimo_storico": 167.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (167,99€, TracciaPrezzo dal 11/2023); -43% sul consigliato.",
+      "trovata_il": "2026-11-28T22:26:23+01:00"
+    },
     {
       "id": "B0G2KBTGQ3",
       "titolo": "Ring Intercom Video + Ring Indoor Camera (2ª gen.)",
@@ -2915,51 +2960,6 @@
       "venditore": "Amazon",
       "nota": "Offerta lampo: -50% sul prezzo più basso degli ultimi 30 giorni. Keepa: in linea col minimo storico (circa 25 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0C7CS6V61",
-      "titolo": "Oral-B iO 6 Spazzolino Elettrico, Nero, Testina, Custodia, Dentifricio",
-      "url": "https://www.amazon.it/dp/B0C7CS6V61",
-      "immagine": "https://m.media-amazon.com/images/I/81W9hyVXHsL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 130.0,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo. Nuovo minimo storico (Keepa): prima del rialzo di settembre di solito 105-150 €. Il -60% indicato da Amazon è calcolato su 249,99 €, prezzo gonfiato da settembre. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:16:01+01:00"
-    },
-    {
-      "id": "B0GR6XCQMY",
-      "titolo": "Hisense 65E7S PRO Smart TV 65\" QLED Ultra HD 4K 144Hz HDR Dolby Vision IQ",
-      "url": "https://www.amazon.it/dp/B0GR6XCQMY",
-      "immagine": "https://m.media-amazon.com/images/I/81Uz1R6BnIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 449.93,
-      "prezzo_abituale": 650.0,
-      "minimo_storico": 449.93,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Keepa): da maggio a ottobre 600-730 €, a novembre circa 525 €; prezzo più basso degli ultimi 30 giorni 599 €. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:16:01+01:00"
-    },
-    {
-      "id": "B0GFGLZ3FR",
-      "titolo": "Sony PS-LX5BT giradischi premium wireless Bluetooth, riproduzione automatica, trasmissione a cinghia",
-      "url": "https://www.amazon.it/dp/B0GFGLZ3FR",
-      "immagine": "https://m.media-amazon.com/images/I/51Zl7wVlC6L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 224.93,
-      "prezzo_abituale": 300.0,
-      "minimo_storico": 224.93,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Keepa): stabile sui 300 € da settembre (prima 345-400 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:16:01+01:00"
     }
   ]
 }
