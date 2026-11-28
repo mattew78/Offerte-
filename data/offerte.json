@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T22:26:23+01:00",
+  "aggiornato": "2026-11-28T22:51:31+01:00",
   "offerte": [
+    {
+      "id": "B0CX1WXP8M",
+      "titolo": "Sony ULT FIELD 1 Speaker Bluetooth portatile wireless",
+      "url": "https://www.amazon.it/dp/B0CX1WXP8M",
+      "immagine": "https://m.media-amazon.com/images/I/61CM0wLzvGL._AC_SL1087_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.9,
+      "prezzo_abituale": 69.49,
+      "minimo_storico": 59.9,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (59,90€ secondo TracciaPrezzo); prezzo più basso 30gg 69,49€, listino 139€.",
+      "trovata_il": "2026-11-28T22:51:31+01:00"
+    },
     {
       "id": "B0DDCJMDJC",
       "titolo": "Marshall Emberton III Altoparlante Bluetooth portatile",
@@ -2945,20 +2960,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-42% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (di solito 45-60 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0D3LB7MVC",
-      "titolo": "MarieB Lampada LED wireless ricaricabile e dimmerabile, per interno/esterno",
-      "url": "https://www.amazon.it/dp/B0D3LB7MVC",
-      "immagine": "https://m.media-amazon.com/images/I/71jkMqkiR2L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 24.99,
-      "prezzo_abituale": 49.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -50% sul prezzo più basso degli ultimi 30 giorni. Keepa: in linea col minimo storico (circa 25 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
