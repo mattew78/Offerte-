@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T19:23:51+01:00",
+  "aggiornato": "2026-11-28T19:40:49+01:00",
   "offerte": [
+    {
+      "id": "B0GWN4SNXP",
+      "titolo": "LG OLED evo AI 77 Pollici, Serie G6 2026 Smart TV 4K - OLED77G64LW",
+      "url": "https://www.amazon.it/dp/B0GWN4SNXP",
+      "immagine": "https://m.media-amazon.com/images/I/81SzZb7YgUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 3299.0,
+      "prezzo_abituale": 3657.09,
+      "minimo_storico": 3236.0,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (TracciaPrezzo: 3.236€, +2%); media 30gg 3.657€, massimo 4.999€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:40:49+01:00"
+    },
     {
       "id": "B0DPL3CXZ4",
       "titolo": "Samsung Galaxy S25 Smartphone AI (Galaxy AI, display 6,2\" FHD+)",
@@ -2942,21 +2957,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Prezzo Amazon più basso dell'ultimo anno su Keepa (di solito 1.299-1.349 €); garanzia Nital 4 anni.",
-      "trovata_il": "2026-11-28T06:41:59+01:00"
-    },
-    {
-      "id": "B0FB92QYSK",
-      "titolo": "Electrolux Serie 600 Asciugatrice GentleCare 9 kg, EW6HCH19G",
-      "url": "https://www.amazon.it/dp/B0FB92QYSK",
-      "immagine": "https://m.media-amazon.com/images/I/71UkXJzek3L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 512.0,
-      "prezzo_abituale": 539.0,
-      "minimo_storico": 512.0,
-      "sconto_percentuale": 5,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (di solito 540-600 €). Offerta Black Friday.",
       "trovata_il": "2026-11-28T06:41:59+01:00"
     }
   ]
