@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-11-28T23:59:48+01:00",
+  "aggiornato": "2026-11-29T00:01:03+01:00",
   "offerte": [
+    {
+      "id": "B0F44DF53Q",
+      "titolo": "Philips HomeRun 2000 Robot Aspirapolvere e Lavapavimenti con stazione di svuotamento, radar LDS (XU2100/25)",
+      "url": "https://www.amazon.it/dp/B0F44DF53Q",
+      "immagine": "https://m.media-amazon.com/images/I/41n7gDwai+L._AC_SL1080_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 358.44,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-44% sul prezzo più basso degli ultimi 30 giorni secondo Amazon (358,44€); offerta Black Friday venduta da Amazon.",
+      "trovata_il": "2026-11-29T00:01:03+01:00"
+    },
     {
       "id": "B0HH7S4HR6",
       "titolo": "Lenovo IdeaPad Slim 3 Notebook 15.3\" Snapdragon X X1-26-100, 8GB RAM, 256GB SSD, Windows 11",
@@ -2948,20 +2962,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-44% sul prezzo più basso degli ultimi 30 giorni. Keepa: vicino al minimo storico (circa 24 € ad agosto). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0FR4C8BS8",
-      "titolo": "nutribullet Ultra X McLaren F1 Team - Frullatore personale 900 ml e 700 ml",
-      "url": "https://www.amazon.it/dp/B0FR4C8BS8",
-      "immagine": "https://m.media-amazon.com/images/I/71mbZ2R9aaL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.9,
-      "prezzo_abituale": 169.72,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (fermo a 169,90 € da giugno). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
