@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T21:59:00+01:00",
+  "aggiornato": "2026-11-28T22:06:26+01:00",
   "offerte": [
+    {
+      "id": "B0FNDHWN9Y",
+      "titolo": "Netatmo Misuratore Qualità Aria Intelligente (CO2, temperatura, umidità, rumore) - Edizione limitata",
+      "url": "https://www.amazon.it/dp/B0FNDHWN9Y",
+      "immagine": "https://m.media-amazon.com/images/I/618fYsvAx+L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.99,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (119,99€) indicato da Amazon; venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T22:06:26+01:00"
+    },
     {
       "id": "B0BWKBKD9S",
       "titolo": "Philips Serie 7000 Wet & Dry Rasoio elettrico uomo - tecnologia SkinIQ, lame autoaffilanti",
@@ -2944,21 +2959,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Keepa): di solito 140-190 €, minimo precedente circa 130 €; prezzo più basso degli ultimi 30 giorni 129,90 €. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:16:01+01:00"
-    },
-    {
-      "id": "B0F6CR39WR",
-      "titolo": "UGREEN NASync DH4300 Plus NAS 4 vani (senza HDD), RK3588C 8-core, 2,5GbE, 8GB",
-      "url": "https://www.amazon.it/dp/B0F6CR39WR",
-      "immagine": "https://m.media-amazon.com/images/I/617BtCatuBL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 309.99,
-      "prezzo_abituale": 370.0,
-      "minimo_storico": 309.99,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (Keepa): di solito 340-440 €; prezzo più basso degli ultimi 30 giorni 339,99 €. Venduto dal marchio, spedito da Amazon.",
       "trovata_il": "2026-11-28T07:16:01+01:00"
     }
   ]
