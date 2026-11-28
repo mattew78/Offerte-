@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-28T19:11:53+01:00",
+  "aggiornato": "2026-11-28T19:21:33+01:00",
   "offerte": [
+    {
+      "id": "B0GPY51G5D",
+      "titolo": "Ring Videocitofono 2K a batteria + Videocamera interna inclusa (kit)",
+      "url": "https://www.amazon.it/dp/B0GPY51G5D",
+      "immagine": "https://m.media-amazon.com/images/I/51uPbfaDdrL._SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.99,
+      "prezzo_abituale": 144.98,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 66,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Kit videocitofono Ring 2K + videocamera interna a 49,99€: -66% sul prezzo più basso degli ultimi 30 giorni (144,98€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:21:33+01:00"
+    },
+    {
+      "id": "B0CJG3TYMZ",
+      "titolo": "Shadow of the Tomb Raider Definitive Edition (PS4)",
+      "url": "https://www.amazon.it/dp/B0CJG3TYMZ",
+      "immagine": "https://m.media-amazon.com/images/I/71sDDTqggIL._AC_SL1176_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 10.97,
+      "prezzo_abituale": 20.16,
+      "minimo_storico": 10.97,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per la Definitive Edition PS4 (giocabile su PS5): 10,97€ contro una media di circa 20€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:21:33+01:00"
+    },
     {
       "id": "B0CKTYX6RG",
       "titolo": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore",
@@ -2927,36 +2957,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Pari al minimo Keepa 12 mesi (~400 €, di solito 450-500 €); minimo 30 gg 449,99 €. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:26:02+01:00"
-    },
-    {
-      "id": "B0CK2PVJSR",
-      "titolo": "Brother MFCL2800DW, Multifunzione Laser Monocromatica (B/N), 32 ppm",
-      "url": "https://www.amazon.it/dp/B0CK2PVJSR",
-      "immagine": "https://m.media-amazon.com/images/I/61ki4lrzAQL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 179.92,
-      "prezzo_abituale": 198.0,
-      "minimo_storico": 179.92,
-      "sconto_percentuale": 9,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo Keepa 12 mesi venduto da Amazon (di solito 200-220 €); minimo 30 gg 198 €. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:26:02+01:00"
-    },
-    {
-      "id": "B0DM67XBD3",
-      "titolo": "Acer EK271Gbif Monitor PC 27\", Display IPS Full HD, 120 Hz, 1ms (VRB), AdaptiveSync",
-      "url": "https://www.amazon.it/dp/B0DM67XBD3",
-      "immagine": "https://m.media-amazon.com/images/I/71ZbOtqLveL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 84.9,
-      "prezzo_abituale": 89.9,
-      "minimo_storico": 84.9,
-      "sconto_percentuale": 6,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo Keepa 12 mesi (~85 €, di solito 90-100 €); minimo 30 gg 89,90 €. Offerta Black Friday.",
       "trovata_il": "2026-11-28T06:26:02+01:00"
     }
   ]
