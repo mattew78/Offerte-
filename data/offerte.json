@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-28T13:57:27+01:00",
+  "aggiornato": "2026-11-28T14:46:56+01:00",
   "offerte": [
+    {
+      "id": "B01EJYFQV0",
+      "titolo": "Gabel Jersey Coprimaterasso, Cotone, Bianco, 90 x 200 cm",
+      "url": "https://www.amazon.it/dp/B01EJYFQV0",
+      "immagine": "https://m.media-amazon.com/images/I/61GH6yJ0mCL._AC_SX300_SY300_QL70_ML2_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 13.6,
+      "prezzo_abituale": 22.78,
+      "minimo_storico": 12.15,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo medio Amazon (22,78 €), vicino al minimo storico di 12,15 €.",
+      "trovata_il": "2026-11-28T14:46:56+01:00"
+    },
+    {
+      "id": "B003V5UV1Y",
+      "titolo": "Yankee Candle Candela profumata in giara grande, Spiced Orange (fino a 150 ore)",
+      "url": "https://www.amazon.it/dp/B003V5UV1Y",
+      "immagine": "https://m.media-amazon.com/images/I/81wHH42csFL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.94,
+      "prezzo_abituale": 34.99,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Black Friday: -43% sul prezzo consigliato, vicino al minimo storico Amazon (17,99 €); prezzo medio 31,44 €.",
+      "trovata_il": "2026-11-28T14:46:56+01:00"
+    },
+    {
+      "id": "B07ST25JBW",
+      "titolo": "WoodWick Candela profumata Mini Hourglass, White Honey",
+      "url": "https://www.amazon.it/dp/B07ST25JBW",
+      "immagine": "https://m.media-amazon.com/images/I/51uMK+R069L._AC_SY300_SX300_QL70_ML2_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 7.6,
+      "prezzo_abituale": 12.99,
+      "minimo_storico": 7.6,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-41% sul prezzo consigliato, segnalata come minimo storico.",
+      "trovata_il": "2026-11-28T14:46:56+01:00"
+    },
     {
       "id": "B07G2ZKK65",
       "titolo": "Gabel Parure Copripiumino, Bianco, Singolo",
@@ -2913,51 +2958,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa (pari al calo di inizio novembre); abituale 89,90 €, listino 99,90 €. Offerta a tempo.",
       "trovata_il": "2026-11-28T04:37:46+01:00"
-    },
-    {
-      "id": "B0FQFJJ5PB",
-      "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm in titanio ardesia, cinturino Sport nero M/L",
-      "url": "https://www.amazon.it/dp/B0FQFJJ5PB",
-      "immagine": "https://m.media-amazon.com/images/I/41Y9DSNVI3L._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 609.0,
-      "prezzo_abituale": 709.0,
-      "minimo_storico": 609.0,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Keepa, storico da ottobre): -100 € sul prezzo più basso degli ultimi 30 giorni (709 €). Fino a esaurimento scorte promo.",
-      "trovata_il": "2026-11-28T04:37:46+01:00"
-    },
-    {
-      "id": "B0CCZ26B5V",
-      "titolo": "Bose QuietComfort Headphones, cuffie over-ear wireless con cancellazione del rumore, Nero",
-      "url": "https://www.amazon.it/dp/B0CCZ26B5V",
-      "immagine": "https://m.media-amazon.com/images/I/61windvlNZL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 189.0,
-      "prezzo_abituale": 224.0,
-      "minimo_storico": 189.0,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico a 12 mesi (Keepa): prima 199-224 €. Prezzo più basso 30 gg 224 €, listino 249,95 €. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T04:27:56+01:00"
-    },
-    {
-      "id": "B0GZL265JZ",
-      "titolo": "Motorola moto g87 8/256GB, fotocamera 200MP, AMOLED 6,78\" 120Hz, PANTONE Overture",
-      "url": "https://www.amazon.it/dp/B0GZL265JZ",
-      "immagine": "https://m.media-amazon.com/images/I/71ZjoNeDCyL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.0,
-      "prezzo_abituale": 379.01,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico dal lancio (Keepa): di solito 350-400 €. Prezzo più basso 30 gg 379,01 €, listino 449 € (-33%). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T04:27:56+01:00"
     }
   ]
 }
