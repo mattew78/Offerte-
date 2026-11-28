@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T15:33:45+01:00",
+  "aggiornato": "2026-11-28T15:48:22+01:00",
   "offerte": [
+    {
+      "id": "B06WLNJ2WV",
+      "titolo": "Colombo Tower 40 Stendibiancheria verticale 40 m di stenditura + 10 mollette",
+      "url": "https://www.amazon.it/dp/B06WLNJ2WV",
+      "immagine": "https://m.media-amazon.com/images/I/41VkZmVlmfL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 37.11,
+      "prezzo_abituale": 46.67,
+      "minimo_storico": 37.11,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 37,89 €); prezzo medio Amazon 46,67 €.",
+      "trovata_il": "2026-11-28T15:48:22+01:00"
+    },
     {
       "id": "B0DQDXG99C",
       "titolo": "Girmi SC03 Scaldavivande elettrico Vivandiere Big, 3 scomparti in acciaio inox",
@@ -2941,21 +2956,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa a 12 mesi; listino 269,99 €. Prezzo più basso 30 gg indicato da Amazon: 254,80 €.",
-      "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0BJQQ78BY",
-      "titolo": "Cecotec Robot da Cucina Multifunzione Mambo 11090, 1600W, 37 funzioni, app, bilancia, brocca 3,3 L inox",
-      "url": "https://www.amazon.it/dp/B0BJQQ78BY",
-      "immagine": "https://m.media-amazon.com/images/I/51sB4hpk8OL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 177.99,
-      "prezzo_abituale": 239.0,
-      "minimo_storico": 177.99,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa (prima 185 €); listino 299,99 €, più basso 30 gg 239 €.",
       "trovata_il": "2026-11-28T04:53:06+01:00"
     }
   ]
