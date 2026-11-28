@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T22:51:31+01:00",
+  "aggiornato": "2026-11-28T22:53:00+01:00",
   "offerte": [
+    {
+      "id": "B0GZNWVSYF",
+      "titolo": "Samsung Galaxy Book6 (16\", Ultra 5 325, 16GB), Copilot+PC [ver. Italiana]",
+      "url": "https://www.amazon.it/dp/B0GZNWVSYF",
+      "immagine": "https://m.media-amazon.com/images/I/71SPqAxTsJL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 829.0,
+      "prezzo_abituale": 899.0,
+      "minimo_storico": 829.0,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (TracciaPrezzo: 829€, media 30gg ~1.022€); più basso 30gg Amazon 899€, listino 999€.",
+      "trovata_il": "2026-11-28T22:53:00+01:00"
+    },
     {
       "id": "B0CX1WXP8M",
       "titolo": "Sony ULT FIELD 1 Speaker Bluetooth portatile wireless",
@@ -2946,20 +2961,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta lampo: -40% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 20 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B00NVMIO02",
-      "titolo": "Braun ThermoScan 7 IRT6520 Termometro auricolare a infrarossi Age Precision",
-      "url": "https://www.amazon.it/dp/B00NVMIO02",
-      "immagine": "https://m.media-amazon.com/images/I/51DSRkDUyUL._SL1001_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.89,
-      "prezzo_abituale": 51.37,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-42% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (di solito 45-60 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
