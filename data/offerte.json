@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T19:40:49+01:00",
+  "aggiornato": "2026-11-28T19:53:08+01:00",
   "offerte": [
+    {
+      "id": "B08VKV55G8",
+      "titolo": "Avidsen Telecamera esterna IP WiFi 1080P HomeCam WR 127052 - Videosorveglianza",
+      "url": "https://www.amazon.it/dp/B08VKV55G8",
+      "immagine": "https://m.media-amazon.com/images/I/51a+Y2IlUGL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18.22,
+      "prezzo_abituale": 43.7,
+      "minimo_storico": 18.22,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-58% sul prezzo mediano Amazon (43,70€); segnalato come prezzo più basso di sempre. Venduto da Amazon.",
+      "trovata_il": "2026-11-28T19:53:08+01:00"
+    },
     {
       "id": "B0GWN4SNXP",
       "titolo": "LG OLED evo AI 77 Pollici, Serie G6 2026 Smart TV 4K - OLED77G64LW",
@@ -2942,21 +2957,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa (prima 599-649 €). Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:41:59+01:00"
-    },
-    {
-      "id": "B072XPQ9PQ",
-      "titolo": "Nikon D7500 + AF-S DX 18-140 f/3.5-5.6G Fotocamera Reflex, Nital",
-      "url": "https://www.amazon.it/dp/B072XPQ9PQ",
-      "immagine": "https://m.media-amazon.com/images/I/81nLHohX5aL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 989.0,
-      "prezzo_abituale": 1298.99,
-      "minimo_storico": 989.0,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo Amazon più basso dell'ultimo anno su Keepa (di solito 1.299-1.349 €); garanzia Nital 4 anni.",
       "trovata_il": "2026-11-28T06:41:59+01:00"
     }
   ]
