@@ -1,6 +1,50 @@
 {
-  "aggiornato": "2026-11-28T14:56:03+01:00",
+  "aggiornato": "2026-11-28T15:22:58+01:00",
   "offerte": [
+    {
+      "id": "B0DJ32ZTLT",
+      "titolo": "Cecotec Coperta Elettrica Termica HeatConfort ThermalBlanket Frannel (180 x 130), 9 livelli, spegnimento automatico",
+      "url": "https://www.amazon.it/dp/B0DJ32ZTLT",
+      "immagine": "https://m.media-amazon.com/images/I/41M4NNXHDLL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.9,
+      "prezzo_abituale": 44.9,
+      "sconto_percentuale": 65,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Possibile errore di prezzo: -65% sul prezzo più basso degli ultimi 30 giorni (44,90 €). Potrebbe sparire presto.",
+      "trovata_il": "2026-11-28T15:22:58+01:00"
+    },
+    {
+      "id": "B0D362TD16",
+      "titolo": "Assassin's Creed Shadows Limited Edition (Esclusiva Amazon.it) (PS5)",
+      "url": "https://www.amazon.it/dp/B0D362TD16",
+      "immagine": "https://m.media-amazon.com/images/I/814yN553fRL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.99,
+      "prezzo_abituale": 47.94,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (29,99 €); prezzo medio 47,94 €.",
+      "trovata_il": "2026-11-28T15:22:58+01:00"
+    },
+    {
+      "id": "B0F66MS88R",
+      "titolo": "CMF Watch 3 Pro Smartwatch AMOLED 1,43\", GPS dual-band, chiamate Bluetooth, Grigio scuro",
+      "url": "https://www.amazon.it/dp/B0F66MS88R",
+      "immagine": "https://m.media-amazon.com/images/I/51RyMor1wiL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.0,
+      "prezzo_abituale": 86.79,
+      "minimo_storico": 59.0,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 65,55 €); prezzo medio Amazon 86,79 €, consigliato 99 €.",
+      "trovata_il": "2026-11-28T15:22:58+01:00"
+    },
     {
       "id": "B0GZZM4CXF",
       "titolo": "roborock Qrevo 2 Pro Robot Aspirapolvere Lavapavimenti 25.000Pa, Nero",
@@ -2912,50 +2956,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa (prima ~1.110 €); listino 1.499 €, più basso 30 gg 1.199 €.",
-      "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0H98Y7FCY",
-      "titolo": "ECOVACS X12S OMNICYCLONE Care kit Robot Aspirapolvere Lavapavimenti",
-      "url": "https://www.amazon.it/dp/B0H98Y7FCY",
-      "immagine": "https://m.media-amazon.com/images/I/81dH4mtp11L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 799.0,
-      "prezzo_abituale": 999.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo: Keepa mostra solo un brevissimo calo verso 750 € a ottobre; listino 1.299 €, più basso 30 gg 999 €.",
-      "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0GSW9LKH9",
-      "titolo": "DREAME T16 Pro Heat-A Aspirapolvere Lavapavimenti, Tre Lati",
-      "url": "https://www.amazon.it/dp/B0GSW9LKH9",
-      "immagine": "https://m.media-amazon.com/images/I/71xVZARDOUL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 479.0,
-      "prezzo_abituale": 549.0,
-      "minimo_storico": 479.0,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (prima 549-550 €); listino 629 €.",
-      "trovata_il": "2026-11-28T04:53:06+01:00"
-    },
-    {
-      "id": "B0GY4M2J1T",
-      "titolo": "Smartphone realme P4 Lite 4G, 4GB+256GB, display 6,8\" 120Hz, batteria 6600mAh",
-      "url": "https://www.amazon.it/dp/B0GY4M2J1T",
-      "immagine": "https://m.media-amazon.com/images/I/71YkndkUSiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 159.99,
-      "prezzo_abituale": 171.19,
-      "minimo_storico": 159.99,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa; listino 259,99 €, a ottobre-novembre ~230 €. Più basso 30 gg 171,19 €.",
       "trovata_il": "2026-11-28T04:53:06+01:00"
     }
   ]
