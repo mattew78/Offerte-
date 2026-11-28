@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T18:51:01+01:00",
+  "aggiornato": "2026-11-28T19:11:53+01:00",
   "offerte": [
+    {
+      "id": "B0CKTYX6RG",
+      "titolo": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore",
+      "url": "https://www.amazon.it/dp/B0CKTYX6RG",
+      "immagine": "https://m.media-amazon.com/images/I/61Kn0llwKHL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.99,
+      "prezzo_abituale": 249.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Black Friday: -40% sul listino ufficiale, ai minimi del periodo. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-28T19:11:53+01:00"
+    },
     {
       "id": "B0D6BQ2KHJ",
       "titolo": "Caleffi Telo Copridivano 2 Posti Braccioli Trapuntato Microfibra Grigio",
@@ -2943,21 +2958,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo Keepa 12 mesi (~85 €, di solito 90-100 €); minimo 30 gg 89,90 €. Offerta Black Friday.",
       "trovata_il": "2026-11-28T06:26:02+01:00"
-    },
-    {
-      "id": "B0BSH3JKQB",
-      "titolo": "ASUS ROG STRIX OLED XG32UCWMG, Monitor Gaming da 31,5\" 4K UHD OLED, Nero",
-      "url": "https://www.amazon.it/dp/B0BSH3JKQB",
-      "immagine": "https://m.media-amazon.com/images/I/91Uv2AzDhGL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 701.94,
-      "prezzo_abituale": 832.3,
-      "minimo_storico": 701.94,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (12 mesi, di solito ~850-950 €); minimo 30 gg 832,30 €. Offerta a tempo, listino 1.099 € gonfiato.",
-      "trovata_il": "2026-11-28T06:09:23+01:00"
     }
   ]
 }
