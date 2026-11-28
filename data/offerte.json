@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T00:35:22+01:00",
+  "aggiornato": "2026-11-29T00:55:20+01:00",
   "offerte": [
+    {
+      "id": "B0FLB2LRM3",
+      "titolo": "Nuovo Amazon Alexa Tablet 8, 4 GB RAM, 64 GB, schermo 8,7\" – Rosa Antico",
+      "url": "https://www.amazon.it/dp/B0FLB2LRM3",
+      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 114.99,
+      "prezzo_abituale": 229.99,
+      "minimo_storico": 114.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Black Friday: -50% sul prezzo più basso degli ultimi 30 giorni (229,99€), venduto da Amazon; pari al minimo già visto per il 64 GB.",
+      "trovata_il": "2026-11-29T00:55:20+01:00"
+    },
     {
       "id": "B07XLML2YS",
       "titolo": "Tapo C200 FHD Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
@@ -2952,20 +2967,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta lampo: -43% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 60 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0DQWHNRH6",
-      "titolo": "Braun Rifinitore barba e capelli All-in-One Serie 3, AIO3545",
-      "url": "https://www.amazon.it/dp/B0DQWHNRH6",
-      "immagine": "https://m.media-amazon.com/images/I/81xDSUxzZzL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 24.99,
-      "prezzo_abituale": 44.54,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -44% sul prezzo più basso degli ultimi 30 giorni. Keepa: nuovo minimo storico (prima circa 30 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
