@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-28T17:48:08+01:00",
+  "aggiornato": "2026-11-28T18:10:29+01:00",
   "offerte": [
+    {
+      "id": "B0F8QSQR7V",
+      "titolo": "Edifier G1000 II Casse per Computer Gaming, RGB Dinamiche, Nero",
+      "url": "https://www.amazon.it/dp/B0F8QSQR7V",
+      "immagine": "https://m.media-amazon.com/images/I/61Hd69Rp50L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 32.99,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 32.99,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "EdifierDirect IT (spedito da Amazon)",
+      "nota": "Offerta Black Friday: -53% sul prezzo mediano Amazon di 69,99 €, segnalato come minimo storico.",
+      "trovata_il": "2026-11-28T18:10:29+01:00"
+    },
     {
       "id": "B0GXWJM7QQ",
       "titolo": "Samsung 55\" MRE55R85HATXZT Micro RGB 4K Glare Free Smart TV Vision AI 2026",
@@ -2941,21 +2956,6 @@
       "tipo": "offerta",
       "venditore": "JMGO Black Direct (spedito da Amazon)",
       "nota": "Minimo storico Keepa (prezzo in calo graduale).",
-      "trovata_il": "2026-11-28T05:15:57+01:00"
-    },
-    {
-      "id": "B0DZCC9383",
-      "titolo": "Insta360 X5 Pack Essential - Videocamera 8K 360, sensori da 1/1.28\"",
-      "url": "https://www.amazon.it/dp/B0DZCC9383",
-      "immagine": "https://m.media-amazon.com/images/I/71F44eOCUML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 525.0,
-      "prezzo_abituale": 699.99,
-      "minimo_storico": 525.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico Keepa.",
       "trovata_il": "2026-11-28T05:15:57+01:00"
     }
   ]
