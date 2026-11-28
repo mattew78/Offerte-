@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-28T21:26:14+01:00",
+  "aggiornato": "2026-11-28T21:38:54+01:00",
   "offerte": [
+    {
+      "id": "B0GD79DTS7",
+      "titolo": "DREAME L50s Pro Ultra Robot Aspirapolvere Lavapavimenti, aspirazione 30.000 Pa",
+      "url": "https://www.amazon.it/dp/B0GD79DTS7",
+      "immagine": "https://m.media-amazon.com/images/I/71j4ammqiSL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 499.0,
+      "prezzo_abituale": 599.0,
+      "minimo_storico": 499.0,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (499€, TracciaPrezzo dal 03/2026); minimo 30gg Amazon 599€, consigliato 749€.",
+      "trovata_il": "2026-11-28T21:38:54+01:00"
+    },
+    {
+      "id": "B0DPB897LV",
+      "titolo": "DREAME X50 Ultra Complete Robot Aspirapolvere Lavapavimenti",
+      "url": "https://www.amazon.it/dp/B0DPB897LV",
+      "immagine": "https://m.media-amazon.com/images/I/61uWlbuhgQL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 599.0,
+      "prezzo_abituale": 749.0,
+      "minimo_storico": 599.0,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Dreame Official Store IT",
+      "nota": "Minimo storico (599€ su 303 rilevazioni dal 04/2025, max 1.626€); prezzo mediano Amazon 749€.",
+      "trovata_il": "2026-11-28T21:38:54+01:00"
+    },
+    {
+      "id": "B0DZCC95KN",
+      "titolo": "Insta360 X5 Pack Get Set - Action cam 360° 8K impermeabile",
+      "url": "https://www.amazon.it/dp/B0DZCC95KN",
+      "immagine": "https://m.media-amazon.com/images/I/61uMRHwepfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 474.0,
+      "prezzo_abituale": 628.0,
+      "minimo_storico": 474.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU",
+      "nota": "Minimo storico (474€, TracciaPrezzo dal 05/2025); minimo 30gg Amazon 628€.",
+      "trovata_il": "2026-11-28T21:38:54+01:00"
+    },
     {
       "id": "B0DWN22427",
       "titolo": "Echo Dot (modello 2022) con Alexa+, Antracite + Philips Hue White Lampadina LED Smart (E27)",
@@ -2915,51 +2960,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Keepa): da maggio 460-540 €, da ottobre 429,99 € (prezzo più basso degli ultimi 30 giorni). Listino 539,99 €. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-28T07:16:01+01:00"
-    },
-    {
-      "id": "B0H2JP5WVY",
-      "titolo": "MOVA E50 Pro Ultra Robot Aspirapolvere",
-      "url": "https://www.amazon.it/dp/B0H2JP5WVY",
-      "immagine": "https://m.media-amazon.com/images/I/618W-jJQ4kL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 305.0,
-      "prezzo_abituale": 399.0,
-      "minimo_storico": 305.0,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa (prima mai sotto 360 €); 399 € era il più basso dei 30 giorni. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:54:37+01:00"
-    },
-    {
-      "id": "B0FN847V6W",
-      "titolo": "DREAME Aqua10 Roller Robot Aspirapolvere, Aspirazione 30.000 Pa",
-      "url": "https://www.amazon.it/dp/B0FN847V6W",
-      "immagine": "https://m.media-amazon.com/images/I/71mO57hVT2L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 479.0,
-      "prezzo_abituale": 599.0,
-      "minimo_storico": 479.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa; 599 € era il più basso dei 30 giorni (listino in passato fino a 1.099 €). Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:54:37+01:00"
-    },
-    {
-      "id": "B0FHHYQ58Q",
-      "titolo": "DREAME Aqua10 Ultra Roller Complete Robot Aspirapolvere, Aspir. 30.000 Pa",
-      "url": "https://www.amazon.it/dp/B0FHHYQ58Q",
-      "immagine": "https://m.media-amazon.com/images/I/719E8Elku9L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 649.0,
-      "prezzo_abituale": 749.0,
-      "minimo_storico": 649.0,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa; 749 € era il più basso dei 30 giorni. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T06:54:37+01:00"
     }
   ]
 }
