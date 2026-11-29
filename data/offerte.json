@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T18:42:35+01:00",
+  "aggiornato": "2026-11-29T18:58:53+01:00",
   "offerte": [
+    {
+      "id": "B0CRTYZG5C",
+      "titolo": "Soundcore di Anker P30i, Cuffie Bluetooth In Ear con Cancellazione Rumore",
+      "url": "https://www.amazon.it/dp/B0CRTYZG5C",
+      "immagine": "https://m.media-amazon.com/images/I/51Rk2W1V1IL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 33.3,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: 23,99€ (Camel: minimo precedente 24,99€, media 33,30€; barrato 39,99€ = -40%). Min30 Amazon 25,49€. Venduto da AnkerDirect, spedito da Amazon.",
+      "trovata_il": "2026-11-29T18:58:53+01:00"
+    },
+    {
+      "id": "B0BNSXBQTL",
+      "titolo": "ASUS ROG GLADIUS III, Mouse da Gaming Senza Fili, Nero",
+      "url": "https://www.amazon.it/dp/B0BNSXBQTL",
+      "immagine": "https://m.media-amazon.com/images/I/31YCDlVgbHL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 100.36,
+      "minimo_storico": 75.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (Camel: minimo Amazon 75,99€ a ott 2023, media 100,36€; listino 129,90€ = -38%). Min30 89,99€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:58:53+01:00"
+    },
     {
       "id": "B0CDC6LH5W",
       "titolo": "Garmin Venu 3 45mm Smartwatch GPS AMOLED, Whitestone",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (59,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0CHGBC1BH",
-      "titolo": "Ring Videocamera interna (Indoor Cam 2a gen.) + Cavo di alimentazione USB-A verso Micro-US",
-      "url": "https://www.amazon.it/dp/B0CHGBC1BH",
-      "immagine": "https://m.media-amazon.com/images/I/61TL25xi1zL._SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 54.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-45% sul prezzo più basso degli ultimi 30 giorni (54,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0FZPNJQVY",
-      "titolo": "Ring Videocamera 2K con proiettori (Floodlight Camera 2K), alimentazione via cavo(ultimo m",
-      "url": "https://www.amazon.it/dp/B0FZPNJQVY",
-      "immagine": "https://m.media-amazon.com/images/I/71A8arOKcVL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 199.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-45% sul prezzo più basso degli ultimi 30 giorni (199,99€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
