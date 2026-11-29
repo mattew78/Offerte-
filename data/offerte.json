@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T07:10:56+01:00",
+  "aggiornato": "2026-11-29T07:13:38+01:00",
   "offerte": [
+    {
+      "id": "B0BVBCKDT3",
+      "titolo": "Hisense H20MOBS4HG Forno Microonde 20 L, 700 W, Grill 800 W, Nero",
+      "url": "https://www.amazon.it/dp/B0BVBCKDT3",
+      "immagine": "https://images-na.ssl-images-amazon.com/images/P/B0BVBCKDT3.01.LZZZZZZZ.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 89.0,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Keepa, 12 mesi): 79,99€; minimo 30gg 89€, di solito 100-130€ (listino 129€). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T07:13:38+01:00"
+    },
     {
       "id": "B0946QFJWM",
       "titolo": "HP Custodia Protettiva Reversibile per Laptop Portatili fino a 15,6 Pollici",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-52% sulla media 12 mesi (315,59 €), minimo degli ultimi 90 giorni (TracciaPrezzo).",
-      "trovata_il": "2026-11-28T18:38:04+01:00"
-    },
-    {
-      "id": "B07NLKYQSP",
-      "titolo": "Adobe Creative Cloud Photography plan Standard 1TB | 1 anno | PC/Mac | Download",
-      "url": "https://www.amazon.it/dp/B07NLKYQSP",
-      "immagine": "https://m.media-amazon.com/images/I/81ZrCGeECHL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 108.95,
-      "prezzo_abituale": 209.26,
-      "minimo_storico": 105.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "Lightroom+Photoshop 1TB per un anno: -48% sulla media 12 mesi, a 3 € dal minimo storico.",
       "trovata_il": "2026-11-28T18:38:04+01:00"
     }
   ]
