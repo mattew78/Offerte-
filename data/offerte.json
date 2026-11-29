@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T16:59:28+01:00",
+  "aggiornato": "2026-11-29T17:11:11+01:00",
   "offerte": [
+    {
+      "id": "B0HC6DZMHN",
+      "titolo": "Braun Regolabarba Uomo Serie 9 BT9525 Titanio, +7 Accessori, Custodia",
+      "url": "https://www.amazon.it/dp/B0HC6DZMHN",
+      "immagine": "https://m.media-amazon.com/images/I/81l-UyksdeL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 69.99,
+      "prezzo_abituale": 179.99,
+      "minimo_storico": 69.99,
+      "sconto_percentuale": 61,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: 69,99€ contro un minimo 30gg di 179,99€, venduto da Amazon. Potrebbe sparire presto.",
+      "trovata_il": "2026-11-29T17:11:11+01:00"
+    },
     {
       "id": "B0D5QX3LVV",
       "titolo": "BenQ ZOWIE XL2566X+ Monitor Gaming eSports 24\", 400Hz, TN, DyAc 2, 1080p",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (985,49€ a giugno, CamelCamelCamel); media 1.320,88€, listino 1.399€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T04:59:32+01:00"
-    },
-    {
-      "id": "B09GKR56PD",
-      "titolo": "Kenwood Titanium Chef Baker KVC85.004SI impastatrice con bilancia, ciotole 5L + 3,5L",
-      "url": "https://www.amazon.it/dp/B09GKR56PD",
-      "immagine": "https://m.media-amazon.com/images/I/81jSNG17n0L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 397.99,
-      "prezzo_abituale": 433.65,
-      "minimo_storico": 395.29,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (395,29€, CamelCamelCamel); min. 30gg Amazon 433,65€, listino 629€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T04:59:32+01:00"
     }
   ]
