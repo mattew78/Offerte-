@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T19:47:59+01:00",
+  "aggiornato": "2026-11-29T20:06:25+01:00",
   "offerte": [
+    {
+      "id": "B0F2HLJCDR",
+      "titolo": "SwitchBot Smart Lock Ultra con tastierino touchscreen e impronte digitali (Matter/Alexa/Google)",
+      "url": "https://www.amazon.it/dp/B0F2HLJCDR",
+      "immagine": "https://m.media-amazon.com/images/I/41ryrNt1LlL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 179.99,
+      "prezzo_abituale": 228.14,
+      "minimo_storico": 179.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "SwitchBot (spedito da Amazon)",
+      "nota": "Pari al minimo storico (CamelCamelCamel: 179,99€, media 228,14€, listino 249,99€). Venduto da SwitchBot, spedito da Amazon.",
+      "trovata_il": "2026-11-29T20:06:25+01:00"
+    },
     {
       "id": "B092R71V77",
       "titolo": "Razer DeathAdder Essential (2021) mouse gaming cablato 6400 DPI, bianco",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-71% sul prezzo più basso degli ultimi 30 giorni (294,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GZQS8P6D",
-      "titolo": "Videocamera esterna 2K+ Blink con modulo di sincronizzazione, Videocitofono 2K+ a pile (ul",
-      "url": "https://www.amazon.it/dp/B0GZQS8P6D",
-      "immagine": "https://m.media-amazon.com/images/I/41DnXgCRC9L._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 107.99,
-      "prezzo_abituale": 379.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 72,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (379,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
