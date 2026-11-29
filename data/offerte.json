@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T10:24:07+01:00",
+  "aggiornato": "2026-11-29T10:56:56+01:00",
   "offerte": [
+    {
+      "id": "B0FCSSNXT4",
+      "titolo": "HP DeskJet 2920 Stampante Multifunzione A4 a Colori, Wi-Fi, 3 mesi Instant Ink",
+      "url": "https://www.amazon.it/dp/B0FCSSNXT4",
+      "immagine": "https://m.media-amazon.com/images/I/315G1uXUFiL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 35.14,
+      "prezzo_abituale": 45.78,
+      "minimo_storico": 35.14,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico CamelCamelCamel (35,14€, media 45,78€, listino 58€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T10:56:56+01:00"
+    },
+    {
+      "id": "B0FVFNGXSM",
+      "titolo": "Dyson Clean+Wash Hygiene Lavapavimenti Elettrico, Senza Filtri",
+      "url": "https://www.amazon.it/dp/B0FVFNGXSM",
+      "immagine": "https://m.media-amazon.com/images/I/61dbc0AJbgL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.0,
+      "prezzo_abituale": 407.3,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico CamelCamelCamel (299€, media 407€, massimo 499€). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T10:56:56+01:00"
+    },
+    {
+      "id": "B0F93T1XLC",
+      "titolo": "Electrolux Serie 700 Lavatrice 9 kg 1400 giri SteamCare EW7F39",
+      "url": "https://www.amazon.it/dp/B0F93T1XLC",
+      "immagine": "https://m.media-amazon.com/images/I/415EVzA9GqL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 452.27,
+      "prezzo_abituale": 561.76,
+      "minimo_storico": 447.15,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico CamelCamelCamel (447,15€ ad agosto), media 561,76€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T10:56:56+01:00"
+    },
     {
       "id": "B0CYSYYWW8",
       "titolo": "COMFEE' Forno a Microonde Nero, 20 Litri, 700 W",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Kit allarme Ring a -59% rispetto al minimo degli ultimi 30 giorni (295,97€).",
       "trovata_il": "2026-11-28T22:24:51+01:00"
-    },
-    {
-      "id": "B0FZPNZ95K",
-      "titolo": "Ring Videocamera esterna 2K (Outdoor Camera 2K, ultimo modello)",
-      "url": "https://www.amazon.it/dp/B0FZPNZ95K",
-      "immagine": "https://m.media-amazon.com/images/I/719Xn7DiDxL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Metà prezzo: minimo 30 giorni 99,99€.",
-      "trovata_il": "2026-11-28T22:24:51+01:00"
-    },
-    {
-      "id": "B0FL9Z8WLN",
-      "titolo": "Nuovo Amazon Alexa Tablet 8, 4 GB RAM, 128 GB",
-      "url": "https://www.amazon.it/dp/B0FL9Z8WLN",
-      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 139.99,
-      "prezzo_abituale": 279.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo tablet Amazon a -50% sul minimo 30 giorni (279,99€).",
-      "trovata_il": "2026-11-28T22:24:51+01:00"
-    },
-    {
-      "id": "B0FNDHWN9Y",
-      "titolo": "Netatmo Misuratore Qualità Aria Intelligente (CO2, temperatura, umidità, rumore) - Edizione limitata",
-      "url": "https://www.amazon.it/dp/B0FNDHWN9Y",
-      "immagine": "https://m.media-amazon.com/images/I/618fYsvAx+L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (119,99€) indicato da Amazon; venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T22:06:26+01:00"
     }
   ]
 }
