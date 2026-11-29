@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T09:25:47+01:00",
+  "aggiornato": "2026-11-29T09:46:27+01:00",
   "offerte": [
+    {
+      "id": "B0BRL8B5L5",
+      "titolo": "Samsung Odyssey G5 (C34G55) Monitor Gaming Curvo 34\" Ultra WQHD 165 Hz",
+      "url": "https://www.amazon.it/dp/B0BRL8B5L5",
+      "immagine": "https://m.media-amazon.com/images/I/71j7quVjlJL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.0,
+      "prezzo_abituale": 228.99,
+      "minimo_storico": 199.0,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "199€ venduto da Amazon: prezzo più basso tra i negozi (altri 228-264€), ad aprile era in promo a 237€. Probabile minimo storico.",
+      "trovata_il": "2026-11-29T09:46:27+01:00"
+    },
     {
       "id": "B0GM1S9LV7",
       "titolo": "Hisense 75E7DS Smart TV 75\" QLED 4K HDR Dolby Vision IQ",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (499€, TracciaPrezzo dal 03/2026); minimo 30gg Amazon 599€, consigliato 749€.",
-      "trovata_il": "2026-11-28T21:38:54+01:00"
-    },
-    {
-      "id": "B0DPB897LV",
-      "titolo": "DREAME X50 Ultra Complete Robot Aspirapolvere Lavapavimenti",
-      "url": "https://www.amazon.it/dp/B0DPB897LV",
-      "immagine": "https://m.media-amazon.com/images/I/61uWlbuhgQL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 599.0,
-      "prezzo_abituale": 749.0,
-      "minimo_storico": 599.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Dreame Official Store IT",
-      "nota": "Minimo storico (599€ su 303 rilevazioni dal 04/2025, max 1.626€); prezzo mediano Amazon 749€.",
       "trovata_il": "2026-11-28T21:38:54+01:00"
     }
   ]
