@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T05:19:44+01:00",
+  "aggiornato": "2026-11-29T05:21:53+01:00",
   "offerte": [
+    {
+      "id": "B0BQRWZQRF",
+      "titolo": "Street Fighter 6 PS4",
+      "url": "https://www.amazon.it/dp/B0BQRWZQRF",
+      "immagine": "https://m.media-amazon.com/images/I/81CA-O-UxBL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 17.97,
+      "prezzo_abituale": 35.86,
+      "minimo_storico": 17.97,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 17,97€ venduto da Amazon; CamelCamelCamel: minimo Amazon precedente 24,58€, media 35,86€ (-50%).",
+      "trovata_il": "2026-11-29T05:21:53+01:00"
+    },
     {
       "id": "B0GLNQSF9C",
       "titolo": "ECOVACS X12 PRO OMNI Robot Aspirapolvere Lavapavimenti 22000 Pa",
@@ -2974,21 +2989,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Abituale = livello tipico Keepa 180gg (approssimato). Keepa 180gg: minimo del periodo, abitualmente 39-52 € (consigliato 99 € non realistico).",
-      "trovata_il": "2026-11-28T09:18:57+01:00"
-    },
-    {
-      "id": "B0BPYQ51KL",
-      "titolo": "Cecotec Forno Convezione da tavolo da 60 litri Bake&Toast 6090 White Gyro. 2200 W, luce interna, 12 funzioni, temperatura fino a 230°, porta a doppio vetro, include Rustitore girevole",
-      "url": "https://www.amazon.it/dp/B0BPYQ51KL",
-      "immagine": "https://m.media-amazon.com/images/I/51PSHagUY7L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 68.99,
-      "prezzo_abituale": 101.5,
-      "minimo_storico": 68.99,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "offerteshockitalia 90gg: minimo eguagliato (02/11), media 101,50 € (poche rilevazioni).",
       "trovata_il": "2026-11-28T09:18:57+01:00"
     }
   ]
