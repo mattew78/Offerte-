@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T09:46:27+01:00",
+  "aggiornato": "2026-11-29T10:02:26+01:00",
   "offerte": [
+    {
+      "id": "B0F5FXBZLC",
+      "titolo": "Amazon Kids Tablet 11 (ultimo modello), schermo 2,5K da 11\"",
+      "url": "https://www.amazon.it/dp/B0F5FXBZLC",
+      "immagine": "https://m.media-amazon.com/images/I/71CZbjm8hML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.99,
+      "prezzo_abituale": 329.99,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "199,99€ contro un minimo 30gg di 329,99€ indicato da Amazon (-39%).",
+      "trovata_il": "2026-11-29T10:02:26+01:00"
+    },
     {
       "id": "B0BRL8B5L5",
       "titolo": "Samsung Odyssey G5 (C34G55) Monitor Gaming Curvo 34\" Ultra WQHD 165 Hz",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (93,99€, TracciaPrezzo); -51% solo sul consigliato 199,99€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-28T21:59:00+01:00"
-    },
-    {
-      "id": "B0GD79DTS7",
-      "titolo": "DREAME L50s Pro Ultra Robot Aspirapolvere Lavapavimenti, aspirazione 30.000 Pa",
-      "url": "https://www.amazon.it/dp/B0GD79DTS7",
-      "immagine": "https://m.media-amazon.com/images/I/71j4ammqiSL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 599.0,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (499€, TracciaPrezzo dal 03/2026); minimo 30gg Amazon 599€, consigliato 749€.",
-      "trovata_il": "2026-11-28T21:38:54+01:00"
     }
   ]
 }
