@@ -1,6 +1,66 @@
 {
-  "aggiornato": "2026-11-29T11:10:01+01:00",
+  "aggiornato": "2026-11-29T11:20:19+01:00",
   "offerte": [
+    {
+      "id": "B0D2BJQFRW",
+      "titolo": "HyperX Pulsefire Haste 2 Core Mouse Gaming Wireless 12000 DPI, Bianco",
+      "url": "https://www.amazon.it/dp/B0D2BJQFRW",
+      "immagine": "https://m.media-amazon.com/images/I/21xKmXVB2JL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 48.84,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 29,99€ contro minimo CamelCamelCamel precedente 39,90€ (media Amazon 48,84€). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T11:20:19+01:00"
+    },
+    {
+      "id": "B091TV6LWN",
+      "titolo": "UGREEN Nexode 100W Caricatore USB-C GaN Ricarica Rapida",
+      "url": "https://www.amazon.it/dp/B091TV6LWN",
+      "immagine": "https://m.media-amazon.com/images/I/31xfhqfpgML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 49.99,
+      "minimo_storico": 27.49,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "29,99€: sotto il minimo Amazon diretto (39,99€), vicino al minimo assoluto terzi 27,49€; listino 49,99€, min30 35,99€. Venditore ufficiale UGREEN, spedito da Amazon.",
+      "trovata_il": "2026-11-29T11:20:19+01:00"
+    },
+    {
+      "id": "B07VC68RW1",
+      "titolo": "TP-Link LS1005G Switch 5 Porte Gigabit",
+      "url": "https://www.amazon.it/dp/B07VC68RW1",
+      "immagine": "https://m.media-amazon.com/images/I/41qL23HyLNL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.99,
+      "prezzo_abituale": 13.46,
+      "minimo_storico": 9.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico CamelCamelCamel (9,99€); media 13,46€, listino 14,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T11:20:19+01:00"
+    },
+    {
+      "id": "B0CTCXKL52",
+      "titolo": "Xiaomi Robot Vacuum X20+ aspirapolvere lavapavimenti con stazione, 6000 Pa",
+      "url": "https://www.amazon.it/dp/B0CTCXKL52",
+      "immagine": "https://m.media-amazon.com/images/I/31zo2efhUwL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 279.0,
+      "prezzo_abituale": 327.12,
+      "minimo_storico": 265.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico CamelCamelCamel 265,99€ (media Amazon 327€, massimo 607,99€, listino 399,99€). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T11:20:19+01:00"
+    },
     {
       "id": "B0C7KWGSKM",
       "titolo": "Garmin Edge 540 Ciclocomputer GPS",
@@ -374,21 +434,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Keepa 6 mesi): di solito 150-160€ (listino 199,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T07:22:45+01:00"
-    },
-    {
-      "id": "B0D2BJQFRW",
-      "titolo": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Senza Filo, 2,4 GHz, RGB",
-      "url": "https://www.amazon.it/dp/B0D2BJQFRW",
-      "immagine": "https://m.media-amazon.com/images/I/51VcpeUZjVL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Keepa 6 mesi): di solito 48-50€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T07:22:45+01:00"
     },
     {
@@ -2952,49 +2997,6 @@
       "venditore": "Amazon",
       "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (169,90€); Amazon lo vendeva a 263,81€ a dicembre 2025 (CamelCamelCamel).",
       "trovata_il": "2026-11-29T00:02:51+01:00"
-    },
-    {
-      "id": "B0F44DF53Q",
-      "titolo": "Philips HomeRun 2000 Robot Aspirapolvere e Lavapavimenti con stazione di svuotamento, radar LDS (XU2100/25)",
-      "url": "https://www.amazon.it/dp/B0F44DF53Q",
-      "immagine": "https://m.media-amazon.com/images/I/41n7gDwai+L._AC_SL1080_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199.99,
-      "prezzo_abituale": 358.44,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-44% sul prezzo più basso degli ultimi 30 giorni secondo Amazon (358,44€); offerta Black Friday venduta da Amazon.",
-      "trovata_il": "2026-11-29T00:01:03+01:00"
-    },
-    {
-      "id": "B0HH7S4HR6",
-      "titolo": "Lenovo IdeaPad Slim 3 Notebook 15.3\" Snapdragon X X1-26-100, 8GB RAM, 256GB SSD, Windows 11",
-      "url": "https://www.amazon.it/dp/B0HH7S4HR6",
-      "immagine": "https://m.media-amazon.com/images/I/71HMd2qCK2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399.0,
-      "prezzo_abituale": 699.0,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-43% sul prezzo più basso degli ultimi 30 giorni secondo Amazon (699€); offerta Black Friday, modello recente senza storico su Camel.",
-      "trovata_il": "2026-11-28T23:59:48+01:00"
-    },
-    {
-      "id": "B0GWN2ZF85",
-      "titolo": "LG QNED evo AI MiniLED 55 Pollici, QNED86B 2026 Smart TV 4K - 55QNED86B6B",
-      "url": "https://www.amazon.it/dp/B0GWN2ZF85",
-      "immagine": "https://m.media-amazon.com/images/I/81IjA2jEMhL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 566.39,
-      "prezzo_abituale": 633.98,
-      "minimo_storico": 566.39,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (CamelCamelCamel: minimo precedente 606,61€, media 682€); più basso 30gg 633,98€, listino 999€.",
-      "trovata_il": "2026-11-28T23:38:22+01:00"
     }
   ]
 }
