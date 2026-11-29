@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T23:32:49+01:00",
+  "aggiornato": "2026-11-29T23:49:35+01:00",
   "offerte": [
+    {
+      "id": "B0DX284QY3",
+      "titolo": "Girmi SR05 Spremiagrumi 25W, 500cc, doppia coppa, Bianco/Rosso",
+      "url": "https://www.amazon.it/dp/B0DX284QY3",
+      "immagine": "https://m.media-amazon.com/images/I/31PQH+Ez7xL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 9.49,
+      "prezzo_abituale": 14.9,
+      "minimo_storico": 9.49,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (segnalato su Telegram), sotto il minimo 30gg Amazon di 10,99€; prezzo abituale 14,90€.",
+      "trovata_il": "2026-11-29T23:49:35+01:00"
+    },
+    {
+      "id": "B0DQ8QPG2Z",
+      "titolo": "ECOVACS WINBOT MINI Robot Lavavetri, Design Compatto",
+      "url": "https://www.amazon.it/dp/B0DQ8QPG2Z",
+      "immagine": "https://m.media-amazon.com/images/I/31K1Qg55cgL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 149.0,
+      "prezzo_abituale": 212.17,
+      "minimo_storico": 144.4,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Camel (144,40€, ago 2026); -30% sulla media Camel 212€, sotto il minimo 30gg Amazon di 159€.",
+      "trovata_il": "2026-11-29T23:49:35+01:00"
+    },
     {
       "id": "B0FVXWPDD2",
       "titolo": "Lefant M330 Pro Robot Aspirapolvere Lavapavimenti con Mappatura, 5000Pa, navigazione dToF",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (140,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0DDZJWCPK",
-      "titolo": "Echo Show 5 (3ª generazione) | Antracite + TP-Link Tapo Presa intelligente, compatibile co",
-      "url": "https://www.amazon.it/dp/B0DDZJWCPK",
-      "immagine": "https://m.media-amazon.com/images/I/61xfgaAJrBL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.99,
-      "prezzo_abituale": 140.48,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (140,48€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0DDZNXLLZ",
-      "titolo": "Echo Show 5 (3ª generazione) | Bianco + TP-Link Tapo Presa intelligente, compatibile con A",
-      "url": "https://www.amazon.it/dp/B0DDZNXLLZ",
-      "immagine": "https://m.media-amazon.com/images/I/51hJKk7-v4L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.99,
-      "prezzo_abituale": 140.48,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (140,48€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:36:30+01:00"
     }
   ]
