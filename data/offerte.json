@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T05:09:52+01:00",
+  "aggiornato": "2026-11-29T05:19:44+01:00",
   "offerte": [
+    {
+      "id": "B0GLNQSF9C",
+      "titolo": "ECOVACS X12 PRO OMNI Robot Aspirapolvere Lavapavimenti 22000 Pa",
+      "url": "https://www.amazon.it/dp/B0GLNQSF9C",
+      "immagine": "https://m.media-amazon.com/images/I/41IT9jyvrwL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 699.0,
+      "prezzo_abituale": 967.75,
+      "minimo_storico": 699.0,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: 699€ (min. 30gg 799€); CamelCamelCamel: minimo precedente 799€, media 967,75€ (-28%).",
+      "trovata_il": "2026-11-29T05:19:44+01:00"
+    },
+    {
+      "id": "B09B2TH45G",
+      "titolo": "Echo Show 5 (Ultimo modello) | Schermo touch intelligente e compatto, Bianco",
+      "url": "https://www.amazon.it/dp/B09B2TH45G",
+      "immagine": "https://m.media-amazon.com/images/I/51FshMUohqL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 64.99,
+      "prezzo_abituale": 119.49,
+      "minimo_storico": 54.0,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-46% vs prezzo più basso ultimi 30gg (119,49€); media Camel 97,07€, minimo storico 54€ (nov 2023). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T05:19:44+01:00"
+    },
+    {
+      "id": "B0FX4MR7BK",
+      "titolo": "Anker caricatore USB C 50W 4 porte con 2 USB C e 2 USB A",
+      "url": "https://www.amazon.it/dp/B0FX4MR7BK",
+      "immagine": "https://m.media-amazon.com/images/I/31-x1edKUUL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 15.99,
+      "prezzo_abituale": 21.19,
+      "minimo_storico": 15.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: 15,99€ (min. 30gg 18,38€); CamelCamelCamel: minimo precedente 16,49€, media 21,19€ (-25%).",
+      "trovata_il": "2026-11-29T05:19:44+01:00"
+    },
     {
       "id": "B0CKLCWWT1",
       "titolo": "LG AI DD D4R3009NSWB Lavasciuga 9/6 kg Serie R3, 1400 giri, Vapore, Direct Drive",
@@ -2945,51 +2990,6 @@
       "venditore": "Amazon",
       "nota": "offerteshockitalia 90gg: minimo eguagliato (02/11), media 101,50 € (poche rilevazioni).",
       "trovata_il": "2026-11-28T09:18:57+01:00"
-    },
-    {
-      "id": "B0GR7DTKP8",
-      "titolo": "Hisense 55E7S PRO Smart TV 55\" QLED Ultra HD 4K 144Hz HDR Dolby Vision IQ",
-      "url": "https://www.amazon.it/dp/B0GR7DTKP8",
-      "immagine": "https://m.media-amazon.com/images/I/81Uz1R6BnIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 352.41,
-      "prezzo_abituale": 492.0,
-      "minimo_storico": 352.41,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "offerteshockitalia 90gg: nuovo minimo (mai registrato più basso), media 492 €; più basso 30gg Amazon 449 €. Offerta Black Friday.",
-      "trovata_il": "2026-11-28T09:01:49+01:00"
-    },
-    {
-      "id": "B0GWN113GF",
-      "titolo": "LG OLED evo AI 55 Pollici, Serie G6 2026 Smart TV 4K - OLED55G64LW",
-      "url": "https://www.amazon.it/dp/B0GWN113GF",
-      "immagine": "https://m.media-amazon.com/images/I/81gaUBpZ2AL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1296.75,
-      "prezzo_abituale": 1442.0,
-      "minimo_storico": null,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Abituale = prezzo più basso 30 giorni indicato da Amazon (1.442 €). Keepa 180gg: minimo dal lancio (2.499 €), abitualmente 1.450-1.600 €.",
-      "trovata_il": "2026-11-28T09:01:49+01:00"
-    },
-    {
-      "id": "B0D8BSWNBD",
-      "titolo": "Bose Smart Soundbar Dolby Atmos, il Diffusore soundbar Bluetooth con controllo vocale e Amazon Alexa integrati, compatibile con Assistente Google, Nero",
-      "url": "https://www.amazon.it/dp/B0D8BSWNBD",
-      "immagine": "https://m.media-amazon.com/images/I/71vjvsZCiNL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 329.49,
-      "prezzo_abituale": null,
-      "minimo_storico": null,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto calcolato sul prezzo consigliato (549,95 €). Keepa 180gg: minimo del periodo, abitualmente 380-500 €.",
-      "trovata_il": "2026-11-28T09:01:49+01:00"
     }
   ]
 }
