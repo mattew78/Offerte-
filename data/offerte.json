@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T18:10:51+01:00",
+  "aggiornato": "2026-11-29T18:14:11+01:00",
   "offerte": [
+    {
+      "id": "B0BYPFBY7L",
+      "titolo": "Garmin Forerunner 265 smartwatch corsa 46mm AMOLED, GPS multi-band (Whitestone)",
+      "url": "https://www.amazon.it/dp/B0BYPFBY7L",
+      "immagine": "https://m.media-amazon.com/images/I/41fKT+BrFVL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 276.0,
+      "prezzo_abituale": 363.22,
+      "minimo_storico": 276.0,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (Camel: minimo precedente 299,99€, media 363,22€, listino 425,79€); minimo 30gg 299€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:14:11+01:00"
+    },
     {
       "id": "B08CHH2N9D",
       "titolo": "SEVERIN Set Fonduta Elettrico 1,4L 1500W, pentola inox - FO 2470",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Govee EU",
       "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (66,25€). Venduto da Govee EU, spedito da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0DH8G6XTC",
-      "titolo": "Moulinex PREP MIX Sbattitore Elettrico, Mixer 450W, 5 Velocità, Impostazione Turbo, 2 Frus",
-      "url": "https://www.amazon.it/dp/B0DH8G6XTC",
-      "immagine": "https://m.media-amazon.com/images/I/71mrqBtznvL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (49,99€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
