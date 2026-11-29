@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T16:57:56+01:00",
+  "aggiornato": "2026-11-29T16:59:28+01:00",
   "offerte": [
+    {
+      "id": "B0D5QX3LVV",
+      "titolo": "BenQ ZOWIE XL2566X+ Monitor Gaming eSports 24\", 400Hz, TN, DyAc 2, 1080p",
+      "url": "https://www.amazon.it/dp/B0D5QX3LVV",
+      "immagine": "https://m.media-amazon.com/images/I/41JpyjhS%2BML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 487.49,
+      "prezzo_abituale": 642.42,
+      "minimo_storico": 487.49,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: secondo CamelCamelCamel il minimo su Amazon era 599,99 € (media 642,42 €); il minimo degli ultimi 30 giorni era 613 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:59:28+01:00"
+    },
     {
       "id": "B0F6Y4TKLH",
       "titolo": "Belkin BoostCharge Caricatore USB C 45W, Ricarica Rapida da Parete",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (395,29€, CamelCamelCamel); min. 30gg Amazon 433,65€, listino 629€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T04:59:32+01:00"
-    },
-    {
-      "id": "B0CRTR3PMF",
-      "titolo": "Soundcore di Anker P30i, auricolari Bluetooth con cancellazione rumore",
-      "url": "https://www.amazon.it/dp/B0CRTR3PMF",
-      "immagine": "https://m.media-amazon.com/images/I/51JcQTJxJ2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 35.32,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico 24,99€ (CamelCamelCamel: precedente 25,64€, media 35,32€; min. 30gg 26,49€). Venduto da AnkerDirect, spedito da Amazon.",
       "trovata_il": "2026-11-29T04:59:32+01:00"
     }
   ]
