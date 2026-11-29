@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T19:04:53+01:00",
+  "aggiornato": "2026-11-29T19:39:21+01:00",
   "offerte": [
+    {
+      "id": "B0GTNPSJ5Q",
+      "titolo": "GL.iNet Mudi 7 (GL-E5800) router da viaggio 5G Wi-Fi 7 tri-band con eSIM e doppia SIM",
+      "url": "https://www.amazon.it/dp/B0GTNPSJ5Q",
+      "immagine": "https://m.media-amazon.com/images/I/31L1XUqMy5L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 361.24,
+      "prezzo_abituale": 424.99,
+      "minimo_storico": 361.24,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "GL.iNet Technologie (spedito da Amazon)",
+      "nota": "Pari al minimo storico (CamelCamelCamel: 361,24€ ad agosto 2026, media 400,70€, prezzo pieno 424,99€). Venduto dal negozio ufficiale GL.iNet, spedito da Amazon.",
+      "trovata_il": "2026-11-29T19:39:21+01:00"
+    },
     {
       "id": "B0CR16VXGT",
       "titolo": "EZVIZ T55 Kit: 2 termostati WiFi intelligenti per termosifoni + gateway A3",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-56% sul prezzo più basso degli ultimi 30 giorni (79,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GP7BKQDW",
-      "titolo": "Ring Wired Video Doorbell (ultimo modello) | Con alimentatore plug-in | Retinal 2K, zoom a",
-      "url": "https://www.amazon.it/dp/B0GP7BKQDW",
-      "immagine": "https://m.media-amazon.com/images/I/514dfZLf2ZL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 105.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-53% sul prezzo più basso degli ultimi 30 giorni (105,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
