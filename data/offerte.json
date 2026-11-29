@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T18:35:14+01:00",
+  "aggiornato": "2026-11-29T18:42:35+01:00",
   "offerte": [
+    {
+      "id": "B0CDC6LH5W",
+      "titolo": "Garmin Venu 3 45mm Smartwatch GPS AMOLED, Whitestone",
+      "url": "https://www.amazon.it/dp/B0CDC6LH5W",
+      "immagine": "https://m.media-amazon.com/images/I/41DOYAA+WpL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 261.0,
+      "prezzo_abituale": 347.92,
+      "minimo_storico": 261.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: 261€ (Camel: minimo precedente 301€, media 347,92€, listino 499,99€ = -48%). Scende ancora rispetto ai 269€ di ieri. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:42:35+01:00"
+    },
     {
       "id": "B08KHNDPJ3",
       "titolo": "Girmi PS84 bilancia da cucina 5 kg con ciotola inox 1 L",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-45% sul prezzo più basso degli ultimi 30 giorni (199,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0FZPRBQ6R",
-      "titolo": "Ring Videocamera 2K con faretti (Spotlight Camera 2K, ultimo modello), a batteria, Retinal",
-      "url": "https://www.amazon.it/dp/B0FZPRBQ6R",
-      "immagine": "https://m.media-amazon.com/images/I/61Q57+XOVEL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.99,
-      "prezzo_abituale": 169.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (169,99€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
