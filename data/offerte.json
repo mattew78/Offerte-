@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T20:18:18+01:00",
+  "aggiornato": "2026-11-29T20:35:13+01:00",
   "offerte": [
+    {
+      "id": "B0FKSY35WJ",
+      "titolo": "Soundcore di Anker C50i, cuffie Bluetooth open-ear clip-on, Bluetooth 6.0, IP55, 28 ore",
+      "url": "https://www.amazon.it/dp/B0FKSY35WJ",
+      "immagine": "https://m.media-amazon.com/images/I/21MoINoCDKL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.99,
+      "prezzo_abituale": 46.15,
+      "minimo_storico": 36.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: CamelCamelCamel registra minimo 38,99€ e media 46,15€ (listino 69,99€, -47%). Venduto da AnkerDirect IT, spedito da Amazon.",
+      "trovata_il": "2026-11-29T20:35:13+01:00"
+    },
     {
       "id": "B0CWS2STNG",
       "titolo": "Braun MultiMix 1 HM 1110 WH sbattitore elettrico 450W, 4 velocità + turbo",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (304,97€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GM11RDRN",
-      "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
-      "url": "https://www.amazon.it/dp/B0GM11RDRN",
-      "immagine": "https://m.media-amazon.com/images/I/510QOIzYvbL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 62.99,
-      "prezzo_abituale": 224.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 72,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (224,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
