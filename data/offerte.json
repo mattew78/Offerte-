@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T19:39:21+01:00",
+  "aggiornato": "2026-11-29T19:47:59+01:00",
   "offerte": [
+    {
+      "id": "B092R71V77",
+      "titolo": "Razer DeathAdder Essential (2021) mouse gaming cablato 6400 DPI, bianco",
+      "url": "https://www.amazon.it/dp/B092R71V77",
+      "immagine": "https://m.media-amazon.com/images/I/31-KN6O7kWL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18.99,
+      "prezzo_abituale": 27.1,
+      "minimo_storico": 18.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (CamelCamelCamel: 18,99€, media 27,10€, listino 39,99€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T19:47:59+01:00"
+    },
     {
       "id": "B0GTNPSJ5Q",
       "titolo": "GL.iNet Mudi 7 (GL-E5800) router da viaggio 5G Wi-Fi 7 tri-band con eSIM e doppia SIM",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (379,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0G62VRGL3",
-      "titolo": "Blink Videocitofono 2K+ a pile (ultimo modello), Vista a figura intera, 2K, IP65, Pile di ",
-      "url": "https://www.amazon.it/dp/B0G62VRGL3",
-      "immagine": "https://m.media-amazon.com/images/I/713hSnJFT1L._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-56% sul prezzo più basso degli ultimi 30 giorni (79,99€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
