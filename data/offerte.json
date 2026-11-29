@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T02:24:07+01:00",
+  "aggiornato": "2026-11-29T02:25:12+01:00",
   "offerte": [
+    {
+      "id": "B0BS37MJQY",
+      "titolo": "Ring videocamera Plus con faretti a batteria (Spotlight Cam Plus)",
+      "url": "https://www.amazon.it/dp/B0BS37MJQY",
+      "immagine": "https://m.media-amazon.com/images/I/51HEllormuL._SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.99,
+      "prezzo_abituale": 300.97,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-67% sul prezzo più basso degli ultimi 30 giorni (300,97€); pari al minimo storico Keepa. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T02:25:12+01:00"
+    },
+    {
+      "id": "B0FDWRGMM5",
+      "titolo": "Mova S2 Aspirapolvere Senza Fili, Powered by dreame",
+      "url": "https://www.amazon.it/dp/B0FDWRGMM5",
+      "immagine": "https://m.media-amazon.com/images/I/61XRv52rZ9L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.0,
+      "prezzo_abituale": 149.0,
+      "minimo_storico": 99.0,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Keepa (abituale 150-200€, min 30gg 129€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T02:25:12+01:00"
+    },
+    {
+      "id": "B0GT5KVWRG",
+      "titolo": "DREAME FP10 Purificatore d'aria, Massima Efficacia, Aria Pulita Più a Lungo",
+      "url": "https://www.amazon.it/dp/B0GT5KVWRG",
+      "immagine": "https://m.media-amazon.com/images/I/61dI6yhVL6L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.0,
+      "prezzo_abituale": 449.0,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Keepa (abituale 400-550€, min 30gg 390,92€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T02:25:12+01:00"
+    },
     {
       "id": "B0FZLNNQ5P",
       "titolo": "Amazfit T-Rex 3 Pro Smartwatch Outdoor 44mm, Torcia Built-in, Mappe Offline",
@@ -2945,46 +2990,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico su Keepa (all'uscita costava 3.599 €, poi in genere 2.000 €). -8% sul minimo a 30 giorni (1.949 €).",
       "trovata_il": "2026-11-28T08:03:16+01:00"
-    },
-    {
-      "id": "B08MMJ83SD",
-      "titolo": "Need for Speed Hot Pursuit Remastered | Xbox One/Series X|S - Codice download",
-      "url": "https://www.amazon.it/dp/B08MMJ83SD",
-      "categoria": "Videogiochi e console",
-      "prezzo": 8.04,
-      "prezzo_abituale": 39.99,
-      "sconto_percentuale": 80,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "Offerta lampo Black Friday: -80% sul prezzo più basso degli ultimi 30 giorni (39,99 €). Keepa: già sceso a circa 6-8 € a inizio anno, quindi vicino ai minimi. Codice digitale venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B08T6FMCWC",
-      "titolo": "It Takes Two | Codice EA App per PC | Italiano",
-      "url": "https://www.amazon.it/dp/B08T6FMCWC",
-      "categoria": "Videogiochi e console",
-      "prezzo": 8.4,
-      "prezzo_abituale": 29.99,
-      "sconto_percentuale": 72,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "Offerta lampo Black Friday: -72% sul prezzo più basso degli ultimi 30 giorni (29,99 €; di solito 36,99 €). Keepa: minimi precedenti intorno a 8 €. Codice digitale venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0F37WFJZ8",
-      "titolo": "Dysmantle - PS5",
-      "url": "https://www.amazon.it/dp/B0F37WFJZ8",
-      "immagine": "https://m.media-amazon.com/images/I/61Tp5aFoy4L._AC_SL1350_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.46,
-      "prezzo_abituale": 29.39,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta Black Friday: -44% sul prezzo più basso degli ultimi 30 giorni. Keepa: in linea col minimo storico (circa 16,5 € a luglio). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
 }
