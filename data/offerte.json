@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T20:06:25+01:00",
+  "aggiornato": "2026-11-29T20:07:46+01:00",
   "offerte": [
+    {
+      "id": "B0H34B1JH9",
+      "titolo": "Philips 50PUS7061/12 Smart TV LED 4K 50\" (Titan OS, Dolby Atmos)",
+      "url": "https://www.amazon.it/dp/B0H34B1JH9",
+      "immagine": "https://m.media-amazon.com/images/I/91SiQ7yq9CL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 269.99,
+      "prezzo_abituale": 335.62,
+      "minimo_storico": 269.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: Amazon indica prezzo più basso degli ultimi 30 giorni 339€; CamelCamelCamel min precedente 299€, media 335,62€. Pochi pezzi disponibili.",
+      "trovata_il": "2026-11-29T20:07:46+01:00"
+    },
     {
       "id": "B0F2HLJCDR",
       "titolo": "SwitchBot Smart Lock Ultra con tastierino touchscreen e impronte digitali (Matter/Alexa/Google)",
@@ -2976,21 +2991,6 @@
       "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
       "url": "https://www.amazon.it/dp/B0GM11625Z",
       "immagine": "https://m.media-amazon.com/images/I/51HFm6oKWdL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 86.99,
-      "prezzo_abituale": 294.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 71,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-71% sul prezzo più basso degli ultimi 30 giorni (294,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GLZXQFXK",
-      "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
-      "url": "https://www.amazon.it/dp/B0GLZXQFXK",
-      "immagine": "https://m.media-amazon.com/images/I/414AKpsWpML._SL1500_.jpg",
       "categoria": "Elettronica e informatica",
       "prezzo": 86.99,
       "prezzo_abituale": 294.98,
