@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T18:33:12+01:00",
+  "aggiornato": "2026-11-29T18:35:14+01:00",
   "offerte": [
+    {
+      "id": "B08KHNDPJ3",
+      "titolo": "Girmi PS84 bilancia da cucina 5 kg con ciotola inox 1 L",
+      "url": "https://www.amazon.it/dp/B08KHNDPJ3",
+      "immagine": "https://m.media-amazon.com/images/I/41cdmyB+-kL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 16.43,
+      "prezzo_abituale": 19.03,
+      "minimo_storico": 16.43,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (Camel: media 19,03€, listino 24,99€); minimo 30gg 19€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:35:14+01:00"
+    },
     {
       "id": "B0DLP34ZJX",
       "titolo": "MSI MAG CORELIQUID A13 240 dissipatore a liquido AIO per CPU",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (169,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0HHS769YQ",
-      "titolo": "Ring Indoor Camera 4K (ultimo modello), Power-over-Ethernet, Retinal 4K, HDR automatico, v",
-      "url": "https://www.amazon.it/dp/B0HHS769YQ",
-      "immagine": "https://m.media-amazon.com/images/I/710znLZJDXL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 149.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (149,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
