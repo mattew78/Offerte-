@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T11:51:53+01:00",
+  "aggiornato": "2026-11-29T12:11:14+01:00",
   "offerte": [
+    {
+      "id": "B0DWN52VMT",
+      "titolo": "Echo Spot (Ultimo modello) con Alexa+, Blu Oceano + Philips Hue White Lampadina LED Smart (E27), Bundle",
+      "url": "https://www.amazon.it/dp/B0DWN52VMT",
+      "immagine": "https://m.media-amazon.com/images/I/21t7DJlewAL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 54.99,
+      "prezzo_abituale": 136.37,
+      "minimo_storico": null,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Bundle Black Friday dispositivi Amazon: 54,99€ contro prezzo più basso degli ultimi 30 giorni 136,37€ (-60%); CamelCamelCamel lo rilevava a 112,98€ (set 2026). Venduto e spedito da Amazon, fino a esaurimento scorte promo.",
+      "trovata_il": "2026-11-29T12:11:14+01:00"
+    },
     {
       "id": "B0D7NM24GV",
       "titolo": "HyperX Cloud Mini Wireless Black Red - Cuffie gaming Bluetooth per ragazzi",
@@ -2984,20 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sotto il minimo storico Amazon registrato (135,35€ a marzo 2026, CamelCamelCamel); -37% sul prezzo medio di 202,13€.",
-      "trovata_il": "2026-11-29T00:35:22+01:00"
-    },
-    {
-      "id": "B09HGSN3L9",
-      "titolo": "Govee Glide Hexagon LED Panel, 10 Pannelli Esagonali RGBIC Smart",
-      "url": "https://www.amazon.it/dp/B09HGSN3L9",
-      "immagine": "https://m.media-amazon.com/images/I/61GD-YagmVL._AC_SL1441_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 169.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Govee EU (spedito da Amazon)",
-      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni indicato da Amazon (169,99€); venduto dallo store ufficiale Govee.",
       "trovata_il": "2026-11-29T00:35:22+01:00"
     }
   ]
