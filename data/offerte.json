@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T04:59:32+01:00",
+  "aggiornato": "2026-11-29T05:09:52+01:00",
   "offerte": [
+    {
+      "id": "B0CKLCWWT1",
+      "titolo": "LG AI DD D4R3009NSWB Lavasciuga 9/6 kg Serie R3, 1400 giri, Vapore, Direct Drive",
+      "url": "https://www.amazon.it/dp/B0CKLCWWT1",
+      "immagine": "https://m.media-amazon.com/images/I/71lved0gfsL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 408.0,
+      "prezzo_abituale": 517.75,
+      "minimo_storico": 408.0,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 408€ (min. 30gg Amazon 430,35€); CamelCamelCamel: minimo precedente 449€, media 517,75€ (-21%). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T05:09:52+01:00"
+    },
     {
       "id": "B0GY5CQB6L",
       "titolo": "Motorola razr 70 ultra 16/512GB, PANTONE Cocoa",
@@ -2974,21 +2989,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto calcolato sul prezzo consigliato (549,95 €). Keepa 180gg: minimo del periodo, abitualmente 380-500 €.",
-      "trovata_il": "2026-11-28T09:01:49+01:00"
-    },
-    {
-      "id": "B0D185RQ18",
-      "titolo": "Sony BRAVIA Theatre Bar 9 – Dolby Atmos single soundbar, DTS:X, 13 speakers, Wi-Fi, Bluetooth, 360 Spatial Sound Mapping, Hi Res Audio, Nera, HT-A9000",
-      "url": "https://www.amazon.it/dp/B0D185RQ18",
-      "immagine": "https://m.media-amazon.com/images/I/51DOyeAFycL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 809.33,
-      "prezzo_abituale": null,
-      "minimo_storico": null,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto calcolato sul prezzo consigliato (1.399 €). Keepa 180gg: minimo del periodo (prima 900-1.000 €).",
       "trovata_il": "2026-11-28T09:01:49+01:00"
     }
   ]
