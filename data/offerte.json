@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T20:17:39+01:00",
+  "aggiornato": "2026-11-29T20:18:18+01:00",
   "offerte": [
+    {
+      "id": "B0CWS2STNG",
+      "titolo": "Braun MultiMix 1 HM 1110 WH sbattitore elettrico 450W, 4 velocità + turbo",
+      "url": "https://www.amazon.it/dp/B0CWS2STNG",
+      "immagine": "https://m.media-amazon.com/images/I/61cWw54A7tL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.0,
+      "prezzo_abituale": 28.8,
+      "minimo_storico": 15.0,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-48% sul prezzo mediano Amazon di 28,80€ (anche CamelCamelCamel 28,80€ a nov 2026; listino 39,99€, sito Braun 27,90€). Venduto e spedito da Amazon, ultimo pezzo disponibile.",
+      "trovata_il": "2026-11-29T20:18:18+01:00"
+    },
     {
       "id": "B0H337ZT3L",
       "titolo": "Amazfit Balance 3 Smartwatch GPS 48mm, vetro zaffiro, acciaio inox, AMOLED 1,5\", NFC, 64GB",
@@ -2976,21 +2991,6 @@
       "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
       "url": "https://www.amazon.it/dp/B0GM11RDRN",
       "immagine": "https://m.media-amazon.com/images/I/510QOIzYvbL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 62.99,
-      "prezzo_abituale": 224.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 72,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (224,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GLZWMFFX",
-      "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
-      "url": "https://www.amazon.it/dp/B0GLZWMFFX",
-      "immagine": "https://m.media-amazon.com/images/I/41cPDiXevaL._SL1500_.jpg",
       "categoria": "Elettronica e informatica",
       "prezzo": 62.99,
       "prezzo_abituale": 224.98,
