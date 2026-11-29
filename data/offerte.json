@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T08:39:17+01:00",
+  "aggiornato": "2026-11-29T09:25:47+01:00",
   "offerte": [
+    {
+      "id": "B0GM1S9LV7",
+      "titolo": "Hisense 75E7DS Smart TV 75\" QLED 4K HDR Dolby Vision IQ",
+      "url": "https://www.amazon.it/dp/B0GM1S9LV7",
+      "immagine": "https://m.media-amazon.com/images/I/71FALmHAB4L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 582.0,
+      "prezzo_abituale": 799.0,
+      "minimo_storico": 582.0,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "582€ venduto da Amazon: a ottobre era in promo a 799€ (listino 1.199€). Probabile minimo storico.",
+      "trovata_il": "2026-11-29T09:25:47+01:00"
+    },
+    {
+      "id": "B0GWN8FYTQ",
+      "titolo": "LG OLED evo AI 55 Pollici, Serie C6 2026 - OLED55C64LA",
+      "url": "https://www.amazon.it/dp/B0GWN8FYTQ",
+      "immagine": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1099.99,
+      "prezzo_abituale": 1899.0,
+      "minimo_storico": 1099.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "OLED C6 2026 da 55\" a 1.099,99€ venduto da Amazon, vicino al minimo (listino 1.899€).",
+      "trovata_il": "2026-11-29T09:25:47+01:00"
+    },
+    {
+      "id": "B0HJB6SQS3",
+      "titolo": "Apple AirPods 5, Auricolari wireless",
+      "url": "https://www.amazon.it/dp/B0HJB6SQS3",
+      "immagine": "https://m.media-amazon.com/images/I/61EljWBP9+L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 119.0,
+      "prezzo_abituale": 149.0,
+      "minimo_storico": 119.0,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 119€ venduti da Amazon (prima 149€).",
+      "trovata_il": "2026-11-29T09:25:47+01:00"
+    },
     {
       "id": "B0H62L9Z1Z",
       "titolo": "Google Pixel 11 Pro – Smartphone Android sbloccato – Rosa opaco, 256GB",
@@ -2950,51 +2995,6 @@
       "venditore": "Dreame Official Store IT",
       "nota": "Minimo storico (599€ su 303 rilevazioni dal 04/2025, max 1.626€); prezzo mediano Amazon 749€.",
       "trovata_il": "2026-11-28T21:38:54+01:00"
-    },
-    {
-      "id": "B0DZCC95KN",
-      "titolo": "Insta360 X5 Pack Get Set - Action cam 360° 8K impermeabile",
-      "url": "https://www.amazon.it/dp/B0DZCC95KN",
-      "immagine": "https://m.media-amazon.com/images/I/61uMRHwepfL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 474.0,
-      "prezzo_abituale": 628.0,
-      "minimo_storico": 474.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU",
-      "nota": "Minimo storico (474€, TracciaPrezzo dal 05/2025); minimo 30gg Amazon 628€.",
-      "trovata_il": "2026-11-28T21:38:54+01:00"
-    },
-    {
-      "id": "B0DWN22427",
-      "titolo": "Echo Dot (modello 2022) con Alexa+, Antracite + Philips Hue White Lampadina LED Smart (E27)",
-      "url": "https://www.amazon.it/dp/B0DWN22427",
-      "immagine": "https://m.media-amazon.com/images/I/511WhGej5YL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 106.37,
-      "minimo_storico": null,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday: -62% sulla somma dei prezzi più bassi ultimi 30gg dei singoli articoli (106,37 €).",
-      "trovata_il": "2026-11-28T21:26:14+01:00"
-    },
-    {
-      "id": "B0HJ2FG2C3",
-      "titolo": "Amazon Echo Show 5 (ultimo modello), Antracite + Blink Videocitofono cablato 2K+, Nero",
-      "url": "https://www.amazon.it/dp/B0HJ2FG2C3",
-      "immagine": "https://m.media-amazon.com/images/I/61wABuUdpbL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.99,
-      "prezzo_abituale": 169.48,
-      "minimo_storico": null,
-      "sconto_percentuale": 59,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday: -59% sulla somma dei prezzi più bassi ultimi 30gg dei singoli articoli (169,48 €).",
-      "trovata_il": "2026-11-28T21:26:14+01:00"
     }
   ]
 }
