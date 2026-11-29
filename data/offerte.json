@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T17:40:42+01:00",
+  "aggiornato": "2026-11-29T17:54:56+01:00",
   "offerte": [
+    {
+      "id": "B0FDVXY5HJ",
+      "titolo": "Sennheiser IE 200 cuffie in-ear con cavo per audiofili (argento)",
+      "url": "https://www.amazon.it/dp/B0FDVXY5HJ",
+      "immagine": "https://m.media-amazon.com/images/I/517Om2keeNL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 149.9,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (Camel: minimo precedente 104,99€, media 141,61€, listino 149,90€); minimo 30gg 114,57€ (-21%). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T17:54:56+01:00"
+    },
+    {
+      "id": "B0DPZWDTGB",
+      "titolo": "MOVA AeroChef FD20 Pro friggitrice ad aria a doppio cestello (powered by Dreame)",
+      "url": "https://www.amazon.it/dp/B0DPZWDTGB",
+      "immagine": "https://m.media-amazon.com/images/I/61dpldwfocL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 74.99,
+      "prezzo_abituale": 149.99,
+      "minimo_storico": 74.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (Camel: minimo precedente 75€, media 100,10€, listino 149,99€); minimo 30gg 97,49€ (-23%). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T17:54:56+01:00"
+    },
+    {
+      "id": "B0GGC2HBBY",
+      "titolo": "Google Pixel 10a 256GB Nero ossidiana",
+      "url": "https://www.amazon.it/dp/B0GGC2HBBY",
+      "immagine": "https://m.media-amazon.com/images/I/610ZiBxq7bL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 479.0,
+      "prezzo_abituale": 580.48,
+      "minimo_storico": 479.0,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (Camel: 479€ ad agosto, media 580,48€); listino 649€ (-26%). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T17:54:56+01:00"
+    },
     {
       "id": "B0F8J7LK2X",
       "titolo": "Cecotec Conga 7000 Carpet&Spot Clean Steam XXL, pulitore tappezzeria 1700W",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (579€, dic 2025, CamelCamelCamel); min. 30gg 888,98€, media 845€. Kit con obiettivo 16-50 VR, versione Nital. Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:04:47+01:00"
-    },
-    {
-      "id": "B0027OGDWG",
-      "titolo": "SEVERIN Tostapane Automatico a Fessura Lunga, Tostapane con Scaldapanini Integrato in Acci",
-      "url": "https://www.amazon.it/dp/B0027OGDWG",
-      "immagine": "https://m.media-amazon.com/images/I/51cgku0khjL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 24.99,
-      "prezzo_abituale": 44.6,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico (CamelCamelCamel); min. 30gg 44,60€, media 38€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:04:47+01:00"
-    },
-    {
-      "id": "B0CSJQYDB4",
-      "titolo": "AT 4324 - Tostapane da Brand",
-      "url": "https://www.amazon.it/dp/B0CSJQYDB4",
-      "immagine": "https://m.media-amazon.com/images/I/61ZAnEj0saL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 16.99,
-      "prezzo_abituale": 33.92,
-      "minimo_storico": 16.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-50% rispetto al prezzo più basso degli ultimi 30 giorni (33,92€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:04:47+01:00"
-    },
-    {
-      "id": "B06ZY1JMNW",
-      "titolo": "COWAY Purificatore d'Aria HEPA Casa Allergie, MIGHTY AP-1512HH, Bianco",
-      "url": "https://www.amazon.it/dp/B06ZY1JMNW",
-      "immagine": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 159.99,
-      "prezzo_abituale": 269.99,
-      "minimo_storico": 159.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "CowayDirect IT",
-      "nota": "Pari al minimo storico (159,99€, nov 2024, CamelCamelCamel); min. 30gg 269,99€, media ~230-250€. Venduto da CowayDirect IT (store ufficiale).",
-      "trovata_il": "2026-11-29T05:54:42+01:00"
     }
   ]
 }
