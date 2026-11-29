@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T07:39:18+01:00",
+  "aggiornato": "2026-11-29T07:49:54+01:00",
   "offerte": [
+    {
+      "id": "B0FJGC5MYD",
+      "titolo": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore",
+      "url": "https://www.amazon.it/dp/B0FJGC5MYD",
+      "immagine": "https://m.media-amazon.com/images/I/61EbqPdZSgL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.0,
+      "prezzo_abituale": 128.99,
+      "minimo_storico": 99.0,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (Tecnofferte): 99€ venduto da Amazon, contro un minimo 30gg di 128,99€.",
+      "trovata_il": "2026-11-29T07:49:54+01:00"
+    },
     {
       "id": "B0BSNX9TBP",
       "titolo": "RadiX AXE6600 router Wi-Fi 6E tri-band",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "SHOKZ Store (spedito da Amazon)",
       "nota": "Minimo storico: 69€ contro prezzo più basso 30gg Amazon di 109€ (-37%); mai così basso nell'ultimo anno. Venditore ufficiale Shokz, spedito da Amazon.",
-      "trovata_il": "2026-11-28T20:35:30+01:00"
-    },
-    {
-      "id": "B0FNWCQ1CY",
-      "titolo": "Soundcore di Anker P31i Cuffie Bluetooth con Cancellazione Adattiva Rumore",
-      "url": "https://www.amazon.it/dp/B0FNWCQ1CY",
-      "immagine": "https://m.media-amazon.com/images/I/51nZ3njUL9L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 25.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 25.49,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Vicino al minimo storico (25,49€ il 20/11). -63% sul listino 69,99€, ma solo -5% sul minimo 30gg (27,49€).",
       "trovata_il": "2026-11-28T20:35:30+01:00"
     }
   ]
