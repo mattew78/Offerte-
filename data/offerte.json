@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T18:18:39+01:00",
+  "aggiornato": "2026-11-29T18:33:12+01:00",
   "offerte": [
+    {
+      "id": "B0DLP34ZJX",
+      "titolo": "MSI MAG CORELIQUID A13 240 dissipatore a liquido AIO per CPU",
+      "url": "https://www.amazon.it/dp/B0DLP34ZJX",
+      "immagine": "https://m.media-amazon.com/images/I/61OcrXmB7BL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 59.66,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (Camel: media 59,66€, listino 69€); minimo 30gg 57,49€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:33:12+01:00"
+    },
     {
       "id": "B0D9C1DT62",
       "titolo": "CORSAIR RM850x alimentatore ATX 850W completamente modulare, basso rumore - Nero",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (149,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0F2H7HJF3",
-      "titolo": "Govee Torchiere Lampada da Terra LED, RGBWWIC Lampada con Controllo 3-Zone",
-      "url": "https://www.amazon.it/dp/B0F2H7HJF3",
-      "immagine": "https://m.media-amazon.com/images/I/61OGuaaCeIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.99,
-      "prezzo_abituale": 139.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Govee EU",
-      "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (139,99€). Venduto da Govee EU, spedito da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
