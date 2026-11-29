@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T11:20:19+01:00",
+  "aggiornato": "2026-11-29T11:21:36+01:00",
   "offerte": [
+    {
+      "id": "B0DZ31WDCN",
+      "titolo": "MOVA V50 Ultra Robot Aspirapolvere Lavapavimenti con stazione, Nero",
+      "url": "https://www.amazon.it/dp/B0DZ31WDCN",
+      "immagine": "https://m.media-amazon.com/images/I/31sCv0yPdSL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 499.0,
+      "prezzo_abituale": 1000.37,
+      "minimo_storico": 499.0,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: 499€ contro minimo CamelCamelCamel Amazon precedente 649€ (media Amazon 1.000€, listino 1.199€; minimo terzi 339€ a feb 2026). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T11:21:36+01:00"
+    },
     {
       "id": "B0D2BJQFRW",
       "titolo": "HyperX Pulsefire Haste 2 Core Mouse Gaming Wireless 12000 DPI, Bianco",
@@ -2983,20 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato (Telefonino.net, @erroreofferte): sotto il minimo degli ultimi 30 giorni (219€), -25% sul listino 279€.",
       "trovata_il": "2026-11-29T00:13:42+01:00"
-    },
-    {
-      "id": "B0FB3S33F2",
-      "titolo": "Moto Buds Loop con cristalli by Swarovski, auricolari open-ear Bluetooth",
-      "url": "https://www.amazon.it/dp/B0FB3S33F2",
-      "immagine": "https://m.media-amazon.com/images/I/71TmvzR9ywL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.9,
-      "prezzo_abituale": 169.9,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (169,90€); Amazon lo vendeva a 263,81€ a dicembre 2025 (CamelCamelCamel).",
-      "trovata_il": "2026-11-29T00:02:51+01:00"
     }
   ]
 }
