@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T16:55:53+01:00",
+  "aggiornato": "2026-11-29T16:57:56+01:00",
   "offerte": [
+    {
+      "id": "B0F6Y4TKLH",
+      "titolo": "Belkin BoostCharge Caricatore USB C 45W, Ricarica Rapida da Parete",
+      "url": "https://www.amazon.it/dp/B0F6Y4TKLH",
+      "immagine": "https://m.media-amazon.com/images/I/51XdnZmtXeL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.99,
+      "prezzo_abituale": 21.11,
+      "minimo_storico": 12.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (12,99 €) secondo Prezzaffari; la media degli ultimi 90 giorni è 21,11 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:57:56+01:00"
+    },
+    {
+      "id": "B0FV92PFV5",
+      "titolo": "MSI MAG 242CA Monitor Gaming 24\" FHD curvo 1500R, VA, 180 Hz, 1ms",
+      "url": "https://www.amazon.it/dp/B0FV92PFV5",
+      "immagine": "https://m.media-amazon.com/images/I/71TQLfCBDlL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.0,
+      "prezzo_abituale": 107.17,
+      "minimo_storico": 89.0,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (89 €) secondo Prezzaffari; la media degli ultimi 90 giorni è 107,17 € e il minimo degli ultimi 30 giorni su Amazon è 99 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:57:56+01:00"
+    },
     {
       "id": "B0FPMDCNV8",
       "titolo": "JBL Tune 235BT, Auricolari Wireless Bluetooth In-Ear, Nero",
@@ -2970,36 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Minimo storico 24,99€ (CamelCamelCamel: precedente 25,64€, media 35,32€; min. 30gg 26,49€). Venduto da AnkerDirect, spedito da Amazon.",
       "trovata_il": "2026-11-29T04:59:32+01:00"
-    },
-    {
-      "id": "B0BX9FHXTX",
-      "titolo": "Lagostina Ingenio Essential Plus, Set Pentole e Padelle, Alluminio, 3 Pezzi",
-      "url": "https://www.amazon.it/dp/B0BX9FHXTX",
-      "immagine": "https://m.media-amazon.com/images/I/51HbHVbZUdL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.99,
-      "prezzo_abituale": 69.9,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo Keepa (90gg): stabile a 69,90€ da settembre, ora 39,99€ (min. 30gg Amazon 69,90€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T04:46:13+01:00"
-    },
-    {
-      "id": "B09VXMRVQ2",
-      "titolo": "BRA Daily Pro | Set di 3 padelle 20-24-28 cm, alluminio fuso",
-      "url": "https://www.amazon.it/dp/B09VXMRVQ2",
-      "immagine": "https://m.media-amazon.com/images/I/71NIgSzkPCL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.89,
-      "prezzo_abituale": 85.0,
-      "minimo_storico": 40.0,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul minimo 30gg Amazon (85€); Keepa: ~98-115€ da metà settembre, ma ~40€ a inizio settembre. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T04:46:13+01:00"
     }
   ]
 }
