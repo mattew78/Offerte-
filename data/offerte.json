@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T23:24:09+01:00",
+  "aggiornato": "2026-11-29T23:32:49+01:00",
   "offerte": [
+    {
+      "id": "B0FVXWPDD2",
+      "titolo": "Lefant M330 Pro Robot Aspirapolvere Lavapavimenti con Mappatura, 5000Pa, navigazione dToF",
+      "url": "https://www.amazon.it/dp/B0FVXWPDD2",
+      "immagine": "https://m.media-amazon.com/images/I/41OWm9lZtvL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 139.99,
+      "prezzo_abituale": 419.99,
+      "minimo_storico": 132.98,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (store ufficiale), spedito da Amazon",
+      "nota": "-67% sul minimo 30gg indicato da Amazon (419,99€), -56% sulla media Camel (319€); vicino al minimo storico 132,98€ (lug 2026).",
+      "trovata_il": "2026-11-29T23:32:49+01:00"
+    },
     {
       "id": "B0D5YWHLDJ",
       "titolo": "Ring Intercom + Echo Dot (modello 2022), Blue notte, apri il portone con la voce tramite Echo Dot, con",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (140,48€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0DDZJWCH4",
-      "titolo": "Echo Dot (modello 2022) | Bianco ghiaccio + TP-Link Tapo Presa intelligente, compatibile c",
-      "url": "https://www.amazon.it/dp/B0DDZJWCH4",
-      "immagine": "https://m.media-amazon.com/images/I/7189kuhgJaL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 110.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -64% sul prezzo più basso degli ultimi 30 giorni (110,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:36:30+01:00"
     }
   ]
