@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T02:05:07+01:00",
+  "aggiornato": "2026-11-29T02:22:17+01:00",
   "offerte": [
+    {
+      "id": "B0D359NFCX",
+      "titolo": "Electrolux Serie 600 Lavastoviglie da Incasso 60 cm 14 Coperti, EES68615L",
+      "url": "https://www.amazon.it/dp/B0D359NFCX",
+      "immagine": "https://m.media-amazon.com/images/I/61Z0lU6d2HL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 499.0,
+      "prezzo_abituale": 629.0,
+      "minimo_storico": 499.0,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa (12 mesi) a 499€; min 30gg 629€, abituale 550-650€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T02:22:17+01:00"
+    },
+    {
+      "id": "B0H5CMV688",
+      "titolo": "Lenovo LOQ 15\" 144Hz Notebook Gaming, RTX 5050 8GB, Ryzen 7 250, 16GB DDR5, 512GB SSD, Windows 11",
+      "url": "https://www.amazon.it/dp/B0H5CMV688",
+      "immagine": "https://m.media-amazon.com/images/I/71rXJuVOF4L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1098.0,
+      "prezzo_abituale": 1399.0,
+      "minimo_storico": 1098.0,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa a 1.098€ (abituale 1.300-1.400€, min 30gg 1.208€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T02:22:17+01:00"
+    },
     {
       "id": "B0DQWYBF55",
       "titolo": "Braun Series XT3 Rasoio Elettrico Barba Tutto-In-Uno XT3205 Giallo, 7 strumenti di styling",
@@ -2949,34 +2979,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Kit a -64% sul prezzo più basso degli ultimi 30 giorni del bundle (109,98 €). Echo Dot da solo è a 34,99 €. Stesso prezzo anche nei colori Blu notte e Bianco ghiaccio. Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0DDZNF61F",
-      "titolo": "Echo Dot (modello 2022) Blu notte + TP-Link Tapo Presa intelligente",
-      "url": "https://www.amazon.it/dp/B0DDZNF61F",
-      "immagine": "https://m.media-amazon.com/images/I/718o7kyn9cL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 110.98,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit a -64% sul prezzo più basso degli ultimi 30 giorni del bundle (110,98 €). Stesso prezzo anche negli altri colori. Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0DWN3MMX2",
-      "titolo": "Echo Dot (modello 2022) con Alexa+, Blu notte + Philips Hue White Lampadina LED Smart (E27)",
-      "url": "https://www.amazon.it/dp/B0DWN3MMX2",
-      "immagine": "https://m.media-amazon.com/images/I/51VJzHyXhJL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 106.37,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit a -62% sul prezzo più basso degli ultimi 30 giorni del bundle (106,37 €). Stesso prezzo anche nel colore Bianco ghiaccio. Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
