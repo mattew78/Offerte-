@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T11:39:27+01:00",
+  "aggiornato": "2026-11-29T11:51:53+01:00",
   "offerte": [
+    {
+      "id": "B0D7NM24GV",
+      "titolo": "HyperX Cloud Mini Wireless Black Red - Cuffie gaming Bluetooth per ragazzi",
+      "url": "https://www.amazon.it/dp/B0D7NM24GV",
+      "immagine": "https://m.media-amazon.com/images/I/41YEcvH+g7L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.99,
+      "prezzo_abituale": 42.49,
+      "minimo_storico": 22.99,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon. 22,99€ contro listino 42,49€ (-46%); ultimo prezzo Amazon tracciato da CamelCamelCamel 34,99€ (mag 2026, -34%): prezzo più basso mai rilevato. Offerta a tempo fino a esaurimento scorte promo.",
+      "trovata_il": "2026-11-29T11:51:53+01:00"
+    },
+    {
+      "id": "B0FNMTHBTD",
+      "titolo": "ECOVACS DEEBOT Soluzione detergente extra intensiva 1L per X11 & X12, accessorio ufficiale",
+      "url": "https://www.amazon.it/dp/B0FNMTHBTD",
+      "immagine": "https://m.media-amazon.com/images/I/31itMteefKL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.99,
+      "prezzo_abituale": 39.0,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Minimo storico segnalato: 19,99€ contro listino/prezzo abituale 39€ (-49%; recensioni confermano costo abituale ~40€). Venduto da ECOVACS ufficiale, spedito da Amazon.",
+      "trovata_il": "2026-11-29T11:51:53+01:00"
+    },
     {
       "id": "B0D3JFVGFV",
       "titolo": "Beats Solo Buds Auricolari wireless - Grigio tempesta",
@@ -2969,35 +2999,6 @@
       "venditore": "Govee EU (spedito da Amazon)",
       "nota": "-41% sul prezzo più basso degli ultimi 30 giorni indicato da Amazon (169,99€); venduto dallo store ufficiale Govee.",
       "trovata_il": "2026-11-29T00:35:22+01:00"
-    },
-    {
-      "id": "B09BZWZS6S",
-      "titolo": "Amazon Fire TV Cube (Ultimo modello) | Lettore multimediale per lo streaming 4K con Alexa e Wi-Fi 6E",
-      "url": "https://www.amazon.it/dp/B09BZWZS6S",
-      "immagine": "https://m.media-amazon.com/images/I/71ogus6vzKL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 129.99,
-      "prezzo_abituale": 229.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-43% sul prezzo più basso degli ultimi 30 giorni (229,99€, prezzo alzato da settembre 2026); minimo storico Amazon 109,99€ a ottobre 2025 (CamelCamelCamel).",
-      "trovata_il": "2026-11-29T00:13:42+01:00"
-    },
-    {
-      "id": "B0FJGHVKLW",
-      "titolo": "Russell Hobbs Tostapane Brontë Stone 2 Fette, Fessure Larghe, 26761-56",
-      "url": "https://www.amazon.it/dp/B0FJGHVKLW",
-      "immagine": "https://m.media-amazon.com/images/I/51Oc8eJXF1L._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 25.9,
-      "prezzo_abituale": 42.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (42,99€); Amazon lo vendeva a 42,30€ ad aprile 2026 (CamelCamelCamel).",
-      "trovata_il": "2026-11-29T00:13:42+01:00"
     }
   ]
 }
