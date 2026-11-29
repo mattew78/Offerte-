@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T06:36:30+01:00",
+  "aggiornato": "2026-11-29T06:54:14+01:00",
   "offerte": [
+    {
+      "id": "B0F943GKS3",
+      "titolo": "Braun Serie 5 Rasoio Elettrico Barba con Stazione SmartCare 4in1, 52-N7650cc, Nero",
+      "url": "https://www.amazon.it/dp/B0F943GKS3",
+      "immagine": "https://m.media-amazon.com/images/I/81CS79G0mAL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 164.18,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Keepa): -39% sul prezzo più basso degli ultimi 30 giorni (164,18€), di solito ~200€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T06:54:14+01:00"
+    },
+    {
+      "id": "B0D3KLZH2M",
+      "titolo": "HUAWEI FreeBuds SE 2, auricolari Bluetooth 5.3, fino a 40 ore, IP54, Nero",
+      "url": "https://www.amazon.it/dp/B0D3KLZH2M",
+      "immagine": "https://m.media-amazon.com/images/I/61uC4iYBirL._AC_SL1464_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 28.73,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Keepa): -30% sul minimo 30 giorni (28,73€), di solito ~29€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T06:54:14+01:00"
+    },
+    {
+      "id": "B0F66VB1SV",
+      "titolo": "CMF Watch 3 Pro – Smartwatch AMOLED 1,43\", GPS dual-band, 13 giorni di autonomia",
+      "url": "https://www.amazon.it/dp/B0F66VB1SV",
+      "immagine": "https://m.media-amazon.com/images/I/51nKhB-VZUL._AC_SL1010_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.0,
+      "prezzo_abituale": 70.01,
+      "minimo_storico": 59.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Keepa): 59€ contro 70,01€ minimo 30 giorni e ~80-99€ abituali. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T06:54:14+01:00"
+    },
     {
       "id": "B0C2RSJHS6",
       "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Blu, con Accesso Anticipato",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (TracciaPrezzo), -43% sulla media degli ultimi 30 giorni.",
       "trovata_il": "2026-11-28T18:38:04+01:00"
-    },
-    {
-      "id": "B0DQYKTFT3",
-      "titolo": "Netatmo Pack 4 Valvole Termostatiche WiFi intelligenti",
-      "url": "https://www.amazon.it/dp/B0DQYKTFT3",
-      "immagine": "https://m.media-amazon.com/images/I/61J7QREGTsL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 190.99,
-      "prezzo_abituale": 319.99,
-      "minimo_storico": 190.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, -40% sul prezzo consigliato; venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T18:38:04+01:00"
-    },
-    {
-      "id": "B0CTJJP4WF",
-      "titolo": "Netatmo Starter Pack Valvole Termostatiche Intelligenti + valvola aggiuntiva",
-      "url": "https://www.amazon.it/dp/B0CTJJP4WF",
-      "immagine": "https://m.media-amazon.com/images/I/41k9doYaj+L._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 165.98,
-      "prezzo_abituale": 248.64,
-      "minimo_storico": 165.98,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico assoluto (TracciaPrezzo), -33% sulla media 30 giorni.",
-      "trovata_il": "2026-11-28T18:38:04+01:00"
-    },
-    {
-      "id": "B07YX2QMFH",
-      "titolo": "Need for Speed Heat Deluxe Edition | Xbox One - Codice download",
-      "url": "https://www.amazon.it/dp/B07YX2QMFH",
-      "immagine": "https://m.media-amazon.com/images/I/71D1s+DLKaL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.08,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 16.08,
-      "sconto_percentuale": 80,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "Codice digitale Xbox One/Series a -80% sul listino, segnalato come minimo storico.",
-      "trovata_il": "2026-11-28T18:36:21+01:00"
     }
   ]
 }
