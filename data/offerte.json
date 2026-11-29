@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T01:41:44+01:00",
+  "aggiornato": "2026-11-29T01:56:46+01:00",
   "offerte": [
+    {
+      "id": "B0GC5JT8QX",
+      "titolo": "ECOVACS T80S OMNI Robot Aspirapolvere Lavapavimenti 24800 Pa OZMO ROLLER",
+      "url": "https://www.amazon.it/dp/B0GC5JT8QX",
+      "immagine": "https://m.media-amazon.com/images/I/6185Ojb1G4L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 349.0,
+      "prezzo_abituale": 549.0,
+      "minimo_storico": 349.0,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Al minimo storico Keepa: 349€ (prezzo abituale 549-649€, listino 649€). Venditore ufficiale, spedito da Amazon.",
+      "trovata_il": "2026-11-29T01:56:46+01:00"
+    },
+    {
+      "id": "B0DSC8JF59",
+      "titolo": "Garmin Instinct 3 AMOLED, 45mm Smartwatch GPS Ultra Resistente, Black",
+      "url": "https://www.amazon.it/dp/B0DSC8JF59",
+      "immagine": "https://m.media-amazon.com/images/I/61jJAOJFdPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 268.75,
+      "prezzo_abituale": 329.99,
+      "minimo_storico": 268.75,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Keepa: 268,75€ (min 30gg Amazon 305,55€, abituale ~330€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T01:56:46+01:00"
+    },
     {
       "id": "B0DC6ZD31R",
       "titolo": "Garmin fēnix 8, 47mm, Smartwatch GPS Premium Multisport AMOLED, Slate Grey",
@@ -2943,34 +2973,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-65% sul prezzo più basso degli ultimi 30 giorni (80 €). Keepa: oscilla spesso tra 26 e 89 €, quindi è vicino al minimo storico (circa 26 €) ma non è un evento raro. Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B0C9YLPBGV",
-      "titolo": "MSI MPG GUNGNIR 300P AIRFLOW - Case gaming mid-tower, supporto E-ATX",
-      "url": "https://www.amazon.it/dp/B0C9YLPBGV",
-      "immagine": "https://m.media-amazon.com/images/I/81ZmCvrhyGL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 94.9,
-      "prezzo_abituale": 165.21,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-43% sul prezzo più basso degli ultimi 30 giorni. Keepa: minimo storico (prima mai sotto circa 93 €, di solito 130-165 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B096DH3PGW",
-      "titolo": "GLORIOUS GMMK 2 Compact 65% Barebones Kit Custom (Nero) - ISO",
-      "url": "https://www.amazon.it/dp/B096DH3PGW",
-      "immagine": "https://m.media-amazon.com/images/I/71bkNNXdHVL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 59.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -42% sul prezzo più basso degli ultimi 30 giorni. Keepa: al minimo storico (di solito 60-90 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
