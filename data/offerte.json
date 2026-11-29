@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T12:39:25+01:00",
+  "aggiornato": "2026-11-29T12:48:54+01:00",
   "offerte": [
+    {
+      "id": "B0BV2D4FN1",
+      "titolo": "MSI MAG A750GLS PCIE5 Alimentatore PC 750W, 80 PLUS Gold, ATX 3.1",
+      "url": "https://www.amazon.it/dp/B0BV2D4FN1",
+      "immagine": "https://m.media-amazon.com/images/I/711MzPmEpgL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 75.99,
+      "prezzo_abituale": 113.46,
+      "minimo_storico": 75.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (Camel: 75,99€, media 113€); min 30gg 99,99€; listino 139€ (-45%).",
+      "trovata_il": "2026-11-29T12:48:54+01:00"
+    },
+    {
+      "id": "B0DTJSFC1Z",
+      "titolo": "MOVA P50 Ultra Robot Aspirapolvere Lavapavimenti, lavaggio panno 75°C, powered by Dreame",
+      "url": "https://www.amazon.it/dp/B0DTJSFC1Z",
+      "immagine": "https://m.media-amazon.com/images/I/61Ry6JDGdFL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.0,
+      "prezzo_abituale": 499.0,
+      "minimo_storico": 449.0,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "MOVA_Official (spedito da Amazon)",
+      "nota": "Sotto il minimo registrato da Camel (449€ gen 2026, media 555€; storico Camel non aggiornato da mesi); min 30gg 349€; listino 499€.",
+      "trovata_il": "2026-11-29T12:48:54+01:00"
+    },
+    {
+      "id": "B0CPDZ3HD9",
+      "titolo": "eufy X10 Pro Omni Robot Aspirapolvere Lavapavimenti, Nero",
+      "url": "https://www.amazon.it/dp/B0CPDZ3HD9",
+      "immagine": "https://m.media-amazon.com/images/I/61z8eeUwOvL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 407.55,
+      "prezzo_abituale": 541.37,
+      "minimo_storico": 419.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Sotto il minimo storico Camel (419€ ago 2026, media 541€); min 30gg 429€; listino 799€.",
+      "trovata_il": "2026-11-29T12:48:54+01:00"
+    },
     {
       "id": "B0CJ3G7DBS",
       "titolo": "Sony INZONE Buds Auricolari gaming True Wireless, 360 Spatial Sound, ANC",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Keepa con penna inclusa (abituale 245-250€, min 30gg 245€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T02:05:07+01:00"
-    },
-    {
-      "id": "B0GC5JT8QX",
-      "titolo": "ECOVACS T80S OMNI Robot Aspirapolvere Lavapavimenti 24800 Pa OZMO ROLLER",
-      "url": "https://www.amazon.it/dp/B0GC5JT8QX",
-      "immagine": "https://m.media-amazon.com/images/I/6185Ojb1G4L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 349.0,
-      "prezzo_abituale": 549.0,
-      "minimo_storico": 349.0,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
-      "nota": "Al minimo storico Keepa: 349€ (prezzo abituale 549-649€, listino 649€). Venditore ufficiale, spedito da Amazon.",
-      "trovata_il": "2026-11-29T01:56:46+01:00"
-    },
-    {
-      "id": "B0DSC8JF59",
-      "titolo": "Garmin Instinct 3 AMOLED, 45mm Smartwatch GPS Ultra Resistente, Black",
-      "url": "https://www.amazon.it/dp/B0DSC8JF59",
-      "immagine": "https://m.media-amazon.com/images/I/61jJAOJFdPL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 268.75,
-      "prezzo_abituale": 329.99,
-      "minimo_storico": 268.75,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa: 268,75€ (min 30gg Amazon 305,55€, abituale ~330€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T01:56:46+01:00"
-    },
-    {
-      "id": "B0DC6ZD31R",
-      "titolo": "Garmin fēnix 8, 47mm, Smartwatch GPS Premium Multisport AMOLED, Slate Grey",
-      "url": "https://www.amazon.it/dp/B0DC6ZD31R",
-      "immagine": "https://m.media-amazon.com/images/I/71p75rAKWML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 539.9,
-      "prezzo_abituale": 658.41,
-      "minimo_storico": 539.9,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Garmin fēnix 8 47mm al minimo storico: 539,90€ (min 30gg Amazon 576,27€, media storica ~658€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T01:41:44+01:00"
     }
   ]
 }
