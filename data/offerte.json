@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T21:16:51+01:00",
+  "aggiornato": "2026-11-29T21:37:37+01:00",
   "offerte": [
+    {
+      "id": "B0C22MYP21",
+      "titolo": "Ring videocamera interna (Indoor Camera 2ª gen.), confezione da 2",
+      "url": "https://www.amazon.it/dp/B0C22MYP21",
+      "immagine": "https://m.media-amazon.com/images/I/61r6cFuB-KL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.99,
+      "prezzo_abituale": 100.97,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 65,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Kit da 2 telecamere a 34,99€ (17,50€ l'una): -65% sul minimo degli ultimi 30 giorni mostrato da Amazon (100,97€). Venduto da Amazon, prezzo eccezionale che potrebbe sparire presto.",
+      "trovata_il": "2026-11-29T21:37:37+01:00"
+    },
     {
       "id": "B0FH5WVKHP",
       "titolo": "OtterBox Leather Alternative Slim MagSafe cover per iPhone 16 Pro, Blu",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-67% sul prezzo più basso degli ultimi 30 giorni (159,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0HJ9Z787T",
-      "titolo": "Ring Videocamera interna inclinabile 2K + Videocamera esterna 2K, facile installazione fai",
-      "url": "https://www.amazon.it/dp/B0HJ9Z787T",
-      "immagine": "https://m.media-amazon.com/images/I/51Ef+NDjA2L._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 169.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 65,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-65% sul prezzo più basso degli ultimi 30 giorni (169,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
