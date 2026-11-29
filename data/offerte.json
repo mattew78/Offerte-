@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T15:17:58+01:00",
+  "aggiornato": "2026-11-29T15:32:35+01:00",
   "offerte": [
+    {
+      "id": "B0GKGT264T",
+      "titolo": "ASUS ROG STRIX B850-A GAMING WIFI7 NEO, Scheda Madre AMD ATX, Slot DDR5",
+      "url": "https://www.amazon.it/dp/B0GKGT264T",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 249.99,
+      "prezzo_abituale": 309.99,
+      "minimo_storico": 249.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa (abituale 300-340€), min. 30 giorni 305,42€; venduto da Amazon",
+      "immagine": "https://m.media-amazon.com/images/I/61xlYF6zI8L._AC_SL1500_.jpg",
+      "trovata_il": "2026-11-29T15:32:35+01:00"
+    },
+    {
+      "id": "B0BJW7XKY2",
+      "titolo": "Sony Interactive Entertainment Controller wireless DualSense Edge",
+      "url": "https://www.amazon.it/dp/B0BJW7XKY2",
+      "categoria": "Videogiochi e console",
+      "prezzo": 189.99,
+      "prezzo_abituale": 219.0,
+      "minimo_storico": 189.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Keepa (abituale 200-220€), min. 30 giorni 219€; venduto da Amazon",
+      "immagine": "https://m.media-amazon.com/images/I/614v99L42vL._AC_SL1500_.jpg",
+      "trovata_il": "2026-11-29T15:32:35+01:00"
+    },
     {
       "id": "B0BQTQ5XGF",
       "titolo": "Star Wars Jedi: Survivor Deluxe | Codice Origin per PC",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa (90gg): stabile a ~35€ tra ottobre e novembre, ora 24,99€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T03:46:00+01:00"
-    },
-    {
-      "id": "B01NCS45TV",
-      "titolo": "SEVERIN ES 3566 - Centrifuga frutta e verdura 400 W, inox",
-      "url": "https://www.amazon.it/dp/B01NCS45TV",
-      "immagine": "https://m.media-amazon.com/images/I/5192oAHs57L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 28.99,
-      "prezzo_abituale": 41.0,
-      "minimo_storico": 28.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (90gg): tipico 39-44€, ora 28,99€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T03:46:00+01:00"
-    },
-    {
-      "id": "B07MNT79M4",
-      "titolo": "Philips BHS375/00 EssentialCare - Piastra per capelli in ceramica con cheratina",
-      "url": "https://www.amazon.it/dp/B07MNT79M4",
-      "immagine": "https://m.media-amazon.com/images/I/61eHBqbRSkL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 12.99,
-      "prezzo_abituale": 19.0,
-      "minimo_storico": 12.99,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Keepa (90gg): tipico 17-22€, ora 12,99€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T03:46:00+01:00"
     }
   ]
