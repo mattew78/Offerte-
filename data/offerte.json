@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-30T00:05:28+01:00",
+  "aggiornato": "2026-11-30T00:06:58+01:00",
   "offerte": [
+    {
+      "id": "B0H8D1J975",
+      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione + Videocitofono 2K+ a pile",
+      "url": "https://www.amazon.it/dp/B0H8D1J975",
+      "immagine": "https://m.media-amazon.com/images/I/51nAGYu8DtL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.99,
+      "prezzo_abituale": 149.98,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 83,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Kit telecamera + videocitofono allo stesso prezzo della sola Outdoor 4; prima segnalato a 47,99€. Poche unità.",
+      "trovata_il": "2026-11-30T00:06:58+01:00"
+    },
+    {
+      "id": "B0H8D21VWS",
+      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione + Videocitofono 2K+ cablato",
+      "url": "https://www.amazon.it/dp/B0H8D21VWS",
+      "immagine": "https://m.media-amazon.com/images/I/51-AFt-G41L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.99,
+      "prezzo_abituale": 129.98,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 81,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Kit simile segnalato prima a 47,99€; stesso prezzo anche per la variante B0H8CWY9ZN. Poche unità.",
+      "trovata_il": "2026-11-30T00:06:58+01:00"
+    },
+    {
+      "id": "B0GP88MDR8",
+      "titolo": "Ring Battery Video Doorbell Plus (ultimo modello) + Indoor Camera Plus",
+      "url": "https://www.amazon.it/dp/B0GP88MDR8",
+      "immagine": "https://m.media-amazon.com/images/I/51Q5GgISSyL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 239.98,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-62% sul minimo 30gg Amazon (239,98€): kit allo stesso prezzo del solo videocitofono Plus.",
+      "trovata_il": "2026-11-30T00:06:58+01:00"
+    },
     {
       "id": "B0DZ7WRNV4",
       "titolo": "Videocamera Blink Outdoor 4 + modulo estensione pile, videocamera di sicurezza smart HD wireless",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Keepa): -39% sul prezzo più basso degli ultimi 30 giorni (164,18€), di solito ~200€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:54:14+01:00"
-    },
-    {
-      "id": "B0D3KLZH2M",
-      "titolo": "HUAWEI FreeBuds SE 2, auricolari Bluetooth 5.3, fino a 40 ore, IP54, Nero",
-      "url": "https://www.amazon.it/dp/B0D3KLZH2M",
-      "immagine": "https://m.media-amazon.com/images/I/61uC4iYBirL._AC_SL1464_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 28.73,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Keepa): -30% sul minimo 30 giorni (28,73€), di solito ~29€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:54:14+01:00"
-    },
-    {
-      "id": "B0F66VB1SV",
-      "titolo": "CMF Watch 3 Pro – Smartwatch AMOLED 1,43\", GPS dual-band, 13 giorni di autonomia",
-      "url": "https://www.amazon.it/dp/B0F66VB1SV",
-      "immagine": "https://m.media-amazon.com/images/I/51nKhB-VZUL._AC_SL1010_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.0,
-      "prezzo_abituale": 70.01,
-      "minimo_storico": 59.0,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Keepa): 59€ contro 70,01€ minimo 30 giorni e ~80-99€ abituali. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:54:14+01:00"
-    },
-    {
-      "id": "B0C2RSJHS6",
-      "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Blu, con Accesso Anticipato",
-      "url": "https://www.amazon.it/dp/B0C2RSJHS6",
-      "immagine": "https://m.media-amazon.com/images/I/710jervy6dL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -58% sul prezzo più basso degli ultimi 30 giorni (119,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
     }
   ]
 }
