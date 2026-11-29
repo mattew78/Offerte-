@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T13:36:23+01:00",
+  "aggiornato": "2026-11-29T13:48:27+01:00",
   "offerte": [
+    {
+      "id": "B0DWF6QCGX",
+      "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
+      "url": "https://www.amazon.it/dp/B0DWF6QCGX",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 62.99,
+      "prezzo_abituale": 73.0,
+      "minimo_storico": 62.99,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT",
+      "nota": "Minimo storico Keepa a 12 mesi (abituale 69-80€); venduto da AnkerDirect, spedito da Amazon",
+      "immagine": "https://m.media-amazon.com/images/I/51FhlkLvaCL._AC_SL1200_.jpg",
+      "trovata_il": "2026-11-29T13:48:27+01:00"
+    },
+    {
+      "id": "B0DHMXMBLD",
+      "titolo": "Ninja Double Stack XL, Friggitrice ad Aria Verticale, 9,5L, Bianco",
+      "url": "https://www.amazon.it/dp/B0DHMXMBLD",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 139.99,
+      "prezzo_abituale": 219.99,
+      "minimo_storico": 139.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa (abituale 210-230€); venduto e spedito da Amazon",
+      "immagine": "https://m.media-amazon.com/images/I/619wjzPKkDL._AC_SL1500_.jpg",
+      "trovata_il": "2026-11-29T13:48:27+01:00"
+    },
+    {
+      "id": "B0C61L77FZ",
+      "titolo": "COMFEE' 174L Frigorifero Combinato, Low Frost, RCB169DK2(E)",
+      "url": "https://www.amazon.it/dp/B0C61L77FZ",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 169.9,
+      "prezzo_abituale": 219.9,
+      "minimo_storico": 169.9,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa (abituale 220-290€), min. 30 giorni 219,90€; venduto da Amazon",
+      "immagine": "https://m.media-amazon.com/images/I/41JxD4xtHtL._AC_SL1500_.jpg",
+      "trovata_il": "2026-11-29T13:48:27+01:00"
+    },
     {
       "id": "B0DT4W6GGL",
       "titolo": "Beats Powerbeats Pro 2 Auricolari - Jet Black",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Keepa (abituale 110-130€, min 30gg 119,99€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T02:28:48+01:00"
-    },
-    {
-      "id": "B0FVYJ78J2",
-      "titolo": "Instant Pot Vortex Dual 11L Friggitrice ad Aria senza PFAS, due cestelli 7L+4L",
-      "url": "https://www.amazon.it/dp/B0FVYJ78J2",
-      "immagine": "https://m.media-amazon.com/images/I/71nhiQ6CLeL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 129.99,
-      "prezzo_abituale": 239.99,
-      "minimo_storico": 129.99,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-46% sul prezzo più basso degli ultimi 30 giorni (239,99€); nuovo minimo storico Keepa. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T02:28:08+01:00"
-    },
-    {
-      "id": "B0DF7C4YPQ",
-      "titolo": "CORSAIR NAUTILUS 360 RS ARGB Raffreddatore CPU a Liquido – Nero",
-      "url": "https://www.amazon.it/dp/B0DF7C4YPQ",
-      "immagine": "https://m.media-amazon.com/images/I/510X4+092JL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 84.99,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": 84.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa (abituale 100-125€, min 30gg 105,20€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T02:28:08+01:00"
-    },
-    {
-      "id": "B0B8X3BM4N",
-      "titolo": "Epson Workforce WF-2910DWF Stampante Multifunzione A4 a getto d'inchiostro",
-      "url": "https://www.amazon.it/dp/B0B8X3BM4N",
-      "immagine": "https://m.media-amazon.com/images/I/71w2urJDZBL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.9,
-      "prezzo_abituale": 69.9,
-      "minimo_storico": 59.9,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Keepa (abituale ~70€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T02:28:08+01:00"
     }
   ]
 }
