@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T20:51:07+01:00",
+  "aggiornato": "2026-11-29T21:16:51+01:00",
   "offerte": [
+    {
+      "id": "B0FH5WVKHP",
+      "titolo": "OtterBox Leather Alternative Slim MagSafe cover per iPhone 16 Pro, Blu",
+      "url": "https://www.amazon.it/dp/B0FH5WVKHP",
+      "immagine": "https://m.media-amazon.com/images/I/31M+uIeXAlL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 15.4,
+      "prezzo_abituale": 51.59,
+      "minimo_storico": 15.4,
+      "sconto_percentuale": 70,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-70% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (51,59€). Venduto e spedito da Amazon, promo fino a esaurimento scorte; consegna stimata a febbraio.",
+      "trovata_il": "2026-11-29T21:16:51+01:00"
+    },
     {
       "id": "B08DJ18C85",
       "titolo": "Remington D3198 asciugacapelli ionico 2200W, 3 temperature, 2 velocità, diffusore e concentratore",
@@ -2976,21 +2991,6 @@
       "titolo": "Ring Videocamera interna inclinabile 2K + Videocamera esterna 2K, facile installazione fai",
       "url": "https://www.amazon.it/dp/B0HJ9Z787T",
       "immagine": "https://m.media-amazon.com/images/I/51Ef+NDjA2L._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 169.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 65,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-65% sul prezzo più basso degli ultimi 30 giorni (169,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0HJ9RS1D2",
-      "titolo": "Ring Videocamera interna inclinabile 2K + Videocamera esterna 2K, facile installazione fai",
-      "url": "https://www.amazon.it/dp/B0HJ9RS1D2",
-      "immagine": "https://m.media-amazon.com/images/I/519hfgeJpCL._SL1500_.jpg",
       "categoria": "Elettronica e informatica",
       "prezzo": 59.99,
       "prezzo_abituale": 169.98,
