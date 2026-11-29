@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T11:21:36+01:00",
+  "aggiornato": "2026-11-29T11:39:27+01:00",
   "offerte": [
+    {
+      "id": "B0D3JFVGFV",
+      "titolo": "Beats Solo Buds Auricolari wireless - Grigio tempesta",
+      "url": "https://www.amazon.it/dp/B0D3JFVGFV",
+      "immagine": "https://m.media-amazon.com/images/I/21nioexbxZL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.0,
+      "prezzo_abituale": 79.85,
+      "minimo_storico": 47.0,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (47€, nov 2025): 49€ contro media Amazon 79,85€ (CamelCamelCamel), listino 89,95€ (-45%), minimo 30gg 59,90€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T11:39:27+01:00"
+    },
     {
       "id": "B0DZ31WDCN",
       "titolo": "MOVA V50 Ultra Robot Aspirapolvere Lavapavimenti con stazione, Nero",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (42,99€); Amazon lo vendeva a 42,30€ ad aprile 2026 (CamelCamelCamel).",
-      "trovata_il": "2026-11-29T00:13:42+01:00"
-    },
-    {
-      "id": "B0HJB44KZS",
-      "titolo": "Apple Watch SE 3 GPS 40 mm Smartwatch",
-      "url": "https://www.amazon.it/dp/B0HJB44KZS",
-      "immagine": "https://m.media-amazon.com/images/I/614grzzErXL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 208.0,
-      "prezzo_abituale": 279.0,
-      "minimo_storico": 208.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato (Telefonino.net, @erroreofferte): sotto il minimo degli ultimi 30 giorni (219€), -25% sul listino 279€.",
       "trovata_il": "2026-11-29T00:13:42+01:00"
     }
   ]
