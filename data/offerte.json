@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T07:22:45+01:00",
+  "aggiornato": "2026-11-29T07:39:18+01:00",
   "offerte": [
+    {
+      "id": "B0BSNX9TBP",
+      "titolo": "RadiX AXE6600 router Wi-Fi 6E tri-band",
+      "url": "https://www.amazon.it/dp/B0BSNX9TBP",
+      "immagine": "https://m.media-amazon.com/images/I/712cAEQ+jEL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 211.76,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "79,99€ venduto da Amazon: prezzo più basso 30gg indicato da Amazon 211,76€ (mediano 201,14€). Storico esterno non verificabile.",
+      "trovata_il": "2026-11-29T07:39:18+01:00"
+    },
     {
       "id": "B0FX9QBXXY",
       "titolo": "Fire TV Stick 4K Plus + controller Luna | Bundle per giocare in streaming",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Vicino al minimo storico (25,49€ il 20/11). -63% sul listino 69,99€, ma solo -5% sul minimo 30gg (27,49€).",
-      "trovata_il": "2026-11-28T20:35:30+01:00"
-    },
-    {
-      "id": "B0GQLJN5TB",
-      "titolo": "Anker Nano caricatore iPhone da 45W con Smart Display",
-      "url": "https://www.amazon.it/dp/B0GQLJN5TB",
-      "immagine": "https://m.media-amazon.com/images/I/51C-03VR6oL._AC_SL1344_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 25.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 25.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Segnalato al minimo storico; -13% sul minimo 30gg Amazon (29,99€), -35% sul listino 39,99€.",
       "trovata_il": "2026-11-28T20:35:30+01:00"
     }
   ]
