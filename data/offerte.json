@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T16:33:30+01:00",
+  "aggiornato": "2026-11-29T16:36:20+01:00",
   "offerte": [
+    {
+      "id": "B0HLQ6NN4G",
+      "titolo": "Amazon Echo Show 8 (ultimo modello) Bianco ghiaccio + Ring Videocamera esterna 2K a batteria",
+      "url": "https://www.amazon.it/dp/B0HLQ6NN4G",
+      "immagine": "https://m.media-amazon.com/images/I/51e9M-tGMuL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139.99,
+      "prezzo_abituale": 319.98,
+      "minimo_storico": 139.99,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Bundle a -56% sul prezzo più basso degli ultimi 30 giorni indicato da Amazon (319,98 €). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:36:20+01:00"
+    },
+    {
+      "id": "B0FLDLL2GJ",
+      "titolo": "Amazon Kindle Colorsoft 16 GB + Custodia in tessuto rosa lampone + Caricatore 9 W",
+      "url": "https://www.amazon.it/dp/B0FLDLL2GJ",
+      "immagine": "https://m.media-amazon.com/images/I/41wNlyan6BL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 197.07,
+      "prezzo_abituale": 257.51,
+      "minimo_storico": 197.07,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 222,27 € (CamelCamelCamel), media 257 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:36:20+01:00"
+    },
+    {
+      "id": "B0DHY29PSM",
+      "titolo": "ASUS ROG Pelta cuffie gaming wireless 2.4 GHz e Bluetooth, nere",
+      "url": "https://www.amazon.it/dp/B0DHY29PSM",
+      "immagine": "https://m.media-amazon.com/images/I/41ojiD49RCL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 119.63,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel), media 119,63 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:36:20+01:00"
+    },
     {
       "id": "B0FPDDZFNH",
       "titolo": "Samsung Odyssey G6 (S27FG602EU) Monitor Gaming 27\" QHD IPS 350 Hz, 1 ms, G-Sync",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Keepa: 169€ al lancio, poi 159€ e 149€, ora 139€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T04:26:51+01:00"
-    },
-    {
-      "id": "B0BQ1SQ6DQ",
-      "titolo": "Cecotec Power Espresso 20 Retro Green - Macchina caffè espresso 1100 W, 20 bar",
-      "url": "https://www.amazon.it/dp/B0BQ1SQ6DQ",
-      "immagine": "https://m.media-amazon.com/images/I/51iVrZDNGPL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 54.99,
-      "prezzo_abituale": 90.0,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (90gg): 90€ da metà settembre a inizio novembre, ora 54,99€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T03:55:21+01:00"
-    },
-    {
-      "id": "B0GZKY3B1V",
-      "titolo": "Motorola moto g87 (8/256GB, 200MP, AMOLED 6.78\" 120Hz) con 3 anni di garanzia",
-      "url": "https://www.amazon.it/dp/B0GZKY3B1V",
-      "immagine": "https://m.media-amazon.com/images/I/81zWYUcvNCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.0,
-      "prezzo_abituale": 380.0,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (90gg): 350€ a settembre, 380-400€ tra ottobre e novembre, ora 299€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T03:55:21+01:00"
-    },
-    {
-      "id": "B0G6LCFT5L",
-      "titolo": "LEGO Batman: L'eredità del Cavaliere Oscuro - Standard Edition, Nintendo Switch 2",
-      "url": "https://www.amazon.it/dp/B0G6LCFT5L",
-      "immagine": "https://m.media-amazon.com/images/I/71hbNnrVxPL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 40.97,
-      "prezzo_abituale": 50.0,
-      "minimo_storico": 40.97,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (90gg): 66-71€ fino a ottobre, ~50€ a novembre, ora 40,97€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T03:55:21+01:00"
     }
   ]
 }
