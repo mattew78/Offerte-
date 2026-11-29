@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T13:27:07+01:00",
+  "aggiornato": "2026-11-29T13:28:18+01:00",
   "offerte": [
+    {
+      "id": "B0DVZPJMQ3",
+      "titolo": "Russell Hobbs Ferro a vapore Light & Easy Brights Aqua 26482-56, 2400W",
+      "url": "https://www.amazon.it/dp/B0DVZPJMQ3",
+      "immagine": "https://m.media-amazon.com/images/I/31vUBBm505L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 16.99,
+      "prezzo_abituale": 27.76,
+      "minimo_storico": 16.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: prezzo più basso tracciato (Camel Amazon 27,62€, listino 24,99€); prezzo più basso ultimi 30gg 27,76€ (-39%). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T13:28:18+01:00"
+    },
+    {
+      "id": "B0CVYHHPX6",
+      "titolo": "Elgato Wave Neo, microfono a condensatore USB con tasto Mute",
+      "url": "https://www.amazon.it/dp/B0CVYHHPX6",
+      "immagine": "https://m.media-amazon.com/images/I/31zBcSVqLWL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 76.58,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (59,99€, Camel lug 2026); media 76,58€, min30 84,99€ (-29%). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T13:28:18+01:00"
+    },
     {
       "id": "B0DJPC37LR",
       "titolo": "Philips Purificatore d'aria 900, filtro HEPA NanoProtect, 65m², CADR 250m³/h",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Keepa (abituale 240-270€, min 30gg 196,35€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T02:26:15+01:00"
-    },
-    {
-      "id": "B0BS37MJQY",
-      "titolo": "Ring videocamera Plus con faretti a batteria (Spotlight Cam Plus)",
-      "url": "https://www.amazon.it/dp/B0BS37MJQY",
-      "immagine": "https://m.media-amazon.com/images/I/51HEllormuL._SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.99,
-      "prezzo_abituale": 300.97,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-67% sul prezzo più basso degli ultimi 30 giorni (300,97€); pari al minimo storico Keepa. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T02:25:12+01:00"
-    },
-    {
-      "id": "B0FDWRGMM5",
-      "titolo": "Mova S2 Aspirapolvere Senza Fili, Powered by dreame",
-      "url": "https://www.amazon.it/dp/B0FDWRGMM5",
-      "immagine": "https://m.media-amazon.com/images/I/61XRv52rZ9L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.0,
-      "prezzo_abituale": 149.0,
-      "minimo_storico": 99.0,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa (abituale 150-200€, min 30gg 129€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T02:25:12+01:00"
     }
   ]
 }
