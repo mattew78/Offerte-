@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T13:24:27+01:00",
+  "aggiornato": "2026-11-29T13:27:07+01:00",
   "offerte": [
+    {
+      "id": "B0DJPC37LR",
+      "titolo": "Philips Purificatore d'aria 900, filtro HEPA NanoProtect, 65m², CADR 250m³/h",
+      "url": "https://www.amazon.it/dp/B0DJPC37LR",
+      "immagine": "https://m.media-amazon.com/images/I/31EXdA0GUjL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 106.99,
+      "prezzo_abituale": 174.02,
+      "minimo_storico": 119.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo Amazon di 119,99€ (Camel, nov 2025); media Camel 174,02€, min30 119,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T13:27:07+01:00"
+    },
+    {
+      "id": "B08ZK2T3GS",
+      "titolo": "Amazon eero 6+ Router Wi-Fi mesh (confezione da 1)",
+      "url": "https://www.amazon.it/dp/B08ZK2T3GS",
+      "immagine": "https://m.media-amazon.com/images/I/11NQ+V04jIL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 128.74,
+      "minimo_storico": 94.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo Amazon di 94,99€ (Camel, apr 2026); media 128,74€, listino 149,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T13:27:07+01:00"
+    },
     {
       "id": "B0CS3VGZVK",
       "titolo": "MSI Modern MD342CQP Monitor curvo 34\" UWQHD 1500R, 120Hz, VA",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Keepa (abituale 150-200€, min 30gg 129€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T02:25:12+01:00"
-    },
-    {
-      "id": "B0GT5KVWRG",
-      "titolo": "DREAME FP10 Purificatore d'aria, Massima Efficacia, Aria Pulita Più a Lungo",
-      "url": "https://www.amazon.it/dp/B0GT5KVWRG",
-      "immagine": "https://m.media-amazon.com/images/I/61dI6yhVL6L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.0,
-      "prezzo_abituale": 449.0,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa (abituale 400-550€, min 30gg 390,92€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T02:25:12+01:00"
-    },
-    {
-      "id": "B0FZLNNQ5P",
-      "titolo": "Amazfit T-Rex 3 Pro Smartwatch Outdoor 44mm, Torcia Built-in, Mappe Offline",
-      "url": "https://www.amazon.it/dp/B0FZLNNQ5P",
-      "immagine": "https://m.media-amazon.com/images/I/719Z03flVgL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 239.0,
-      "prezzo_abituale": 329.0,
-      "minimo_storico": 239.0,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Keepa (abituale 300-380€, min 30gg 309,49€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T02:24:07+01:00"
     }
   ]
 }
