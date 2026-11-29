@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T20:07:46+01:00",
+  "aggiornato": "2026-11-29T20:17:39+01:00",
   "offerte": [
+    {
+      "id": "B0H337ZT3L",
+      "titolo": "Amazfit Balance 3 Smartwatch GPS 48mm, vetro zaffiro, acciaio inox, AMOLED 1,5\", NFC, 64GB",
+      "url": "https://www.amazon.it/dp/B0H337ZT3L",
+      "immagine": "https://m.media-amazon.com/images/I/41x+zxDJcQL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 247.42,
+      "prezzo_abituale": 367.79,
+      "minimo_storico": 247.42,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: CamelCamelCamel minimo precedente 343€ (lug 2026), media 367,79€; listino 369,90€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T20:17:39+01:00"
+    },
     {
       "id": "B0H34B1JH9",
       "titolo": "Philips 50PUS7061/12 Smart TV LED 4K 50\" (Titan OS, Dolby Atmos)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (224,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GM11625Z",
-      "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
-      "url": "https://www.amazon.it/dp/B0GM11625Z",
-      "immagine": "https://m.media-amazon.com/images/I/51HFm6oKWdL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 86.99,
-      "prezzo_abituale": 294.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 71,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-71% sul prezzo più basso degli ultimi 30 giorni (294,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
