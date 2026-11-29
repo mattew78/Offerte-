@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T07:49:54+01:00",
+  "aggiornato": "2026-11-29T08:02:17+01:00",
   "offerte": [
+    {
+      "id": "B0CB8MFKJH",
+      "titolo": "LG AI DD F4R9009TPWC Lavatrice 9kg Classe A -40%, Serie R9, 1400 giri, Vapore, Wi-Fi",
+      "url": "https://www.amazon.it/dp/B0CB8MFKJH",
+      "immagine": "https://m.media-amazon.com/images/I/71KV8EYdWuL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 465.0,
+      "prezzo_abituale": 549.0,
+      "minimo_storico": 465.0,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (Scontiamolo): 465€ venduto da Amazon, minimo 30gg 490,21€.",
+      "trovata_il": "2026-11-29T08:02:17+01:00"
+    },
     {
       "id": "B0FJGC5MYD",
       "titolo": "Google Pixel Buds 2a - Auricolari wireless con cancellazione attiva del rumore",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Bundle Black Friday: -64% sulla somma dei prezzi più bassi ultimi 30gg dei singoli articoli (110,98 €).",
       "trovata_il": "2026-11-28T21:26:14+01:00"
-    },
-    {
-      "id": "B0CRTM6B55",
-      "titolo": "Shokz OpenFit Air cuffie open-ear, 28 ore di riproduzione - Nero",
-      "url": "https://www.amazon.it/dp/B0CRTM6B55",
-      "immagine": "https://m.media-amazon.com/images/I/61eNpp4eTlL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.0,
-      "prezzo_abituale": 109.0,
-      "minimo_storico": 69.0,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "SHOKZ Store (spedito da Amazon)",
-      "nota": "Minimo storico: 69€ contro prezzo più basso 30gg Amazon di 109€ (-37%); mai così basso nell'ultimo anno. Venditore ufficiale Shokz, spedito da Amazon.",
-      "trovata_il": "2026-11-28T20:35:30+01:00"
     }
   ]
 }
