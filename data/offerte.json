@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T18:17:43+01:00",
+  "aggiornato": "2026-11-29T18:18:39+01:00",
   "offerte": [
+    {
+      "id": "B0D9C1DT62",
+      "titolo": "CORSAIR RM850x alimentatore ATX 850W completamente modulare, basso rumore - Nero",
+      "url": "https://www.amazon.it/dp/B0D9C1DT62",
+      "immagine": "https://m.media-amazon.com/images/I/41X6Br20qJL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 107.9,
+      "prezzo_abituale": 144.33,
+      "minimo_storico": 107.9,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (Camel: media 144,33€, listino 169,90€); minimo 30gg 129,90€ (-17%). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:18:39+01:00"
+    },
     {
       "id": "B0GH5FW4GZ",
       "titolo": "ECOVACS WINBOT Mini 2 robot lavavetri",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Govee EU",
       "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (139,99€). Venduto da Govee EU, spedito da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0F9YFH2M4",
-      "titolo": "Govee Christmas Cone Tree Lights 2,28m, Ghirlanda RGBIC 370 LED, Nero",
-      "url": "https://www.amazon.it/dp/B0F9YFH2M4",
-      "immagine": "https://m.media-amazon.com/images/I/71jjuUS-lrL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109.99,
-      "prezzo_abituale": 199.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Govee EU",
-      "nota": "-45% sul minimo 30gg (199,99€); nuovo minimo storico (prec. 139,99€ ott 2025, CamelCamelCamel). Venduto da Govee EU, spedito da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
