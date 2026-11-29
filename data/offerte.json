@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T17:54:56+01:00",
+  "aggiornato": "2026-11-29T18:10:51+01:00",
   "offerte": [
+    {
+      "id": "B08CHH2N9D",
+      "titolo": "SEVERIN Set Fonduta Elettrico 1,4L 1500W, pentola inox - FO 2470",
+      "url": "https://www.amazon.it/dp/B08CHH2N9D",
+      "immagine": "https://m.media-amazon.com/images/I/31yl9LQ0gzL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 27.99,
+      "prezzo_abituale": 48.49,
+      "minimo_storico": 25.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (25,99€ nov 2023, media Camel 48,49€); minimo 30gg Amazon 40,99€ (-32%). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:10:51+01:00"
+    },
+    {
+      "id": "B0D5HY3F9X",
+      "titolo": "CORSAIR SF750 (2024) alimentatore SFX 750W 80+ Platinum completamente modulare",
+      "url": "https://www.amazon.it/dp/B0D5HY3F9X",
+      "immagine": "https://m.media-amazon.com/images/I/41cpadHkJxL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 115.99,
+      "prezzo_abituale": 169.91,
+      "minimo_storico": 115.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (Camel: media 169,91€, listino 179,90€); minimo 30gg 124,90€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:10:51+01:00"
+    },
+    {
+      "id": "B0DYCJSZLS",
+      "titolo": "Shokz OpenFit 2+ cuffie open-ear, audio Dolby - Nero",
+      "url": "https://www.amazon.it/dp/B0DYCJSZLS",
+      "immagine": "https://m.media-amazon.com/images/I/31PAOp4bHmL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.0,
+      "prezzo_abituale": 199.0,
+      "minimo_storico": 149.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "SHOKZ Store (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (Camel: minimo precedente 159€, listino 199€). Venduto dallo store ufficiale Shokz, spedito da Amazon.",
+      "trovata_il": "2026-11-29T18:10:51+01:00"
+    },
     {
       "id": "B0FDVXY5HJ",
       "titolo": "Sennheiser IE 200 cuffie in-ear con cavo per audiofili (argento)",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (49,99€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0BHDRLPW7",
-      "titolo": "Marshall Acton III Altoparlante Bluetooth Crema",
-      "url": "https://www.amazon.it/dp/B0BHDRLPW7",
-      "immagine": "https://m.media-amazon.com/images/I/91a8PZr8sJL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 178.0,
-      "prezzo_abituale": 279.88,
-      "minimo_storico": 178.0,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente 194,99€ (gen 2026, CamelCamelCamel); media Amazon 279,88€, listino 299€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:04:47+01:00"
-    },
-    {
-      "id": "B0DF2QL2GK",
-      "titolo": "SteelSeries Apex Pro TKL Gen 3 Tastiera Meccanica Gaming - HyperMagnetic OmniPoint 3.0 swi",
-      "url": "https://www.amazon.it/dp/B0DF2QL2GK",
-      "immagine": "https://m.media-amazon.com/images/I/713vLZcw3FL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.99,
-      "prezzo_abituale": 215.02,
-      "minimo_storico": 149.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente 166,73€ (ott 2025, CamelCamelCamel); media Amazon 215€. Layout US QWERTY. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:04:47+01:00"
-    },
-    {
-      "id": "B0B6GFQQMT",
-      "titolo": "Nikon Z30 + Z DX 16-50 VR fotocamera Mirrorless DX con SD, versione Nital",
-      "url": "https://www.amazon.it/dp/B0B6GFQQMT",
-      "immagine": "https://m.media-amazon.com/images/I/61B2tBpq9sL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 589.0,
-      "prezzo_abituale": 888.98,
-      "minimo_storico": 579.0,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (579€, dic 2025, CamelCamelCamel); min. 30gg 888,98€, media 845€. Kit con obiettivo 16-50 VR, versione Nital. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:04:47+01:00"
     }
   ]
 }
