@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T00:27:20+01:00",
+  "aggiornato": "2026-11-30T00:36:39+01:00",
   "offerte": [
+    {
+      "id": "B0GXW3NHKY",
+      "titolo": "dreame MOVA V70 Ultra Complete Robot Aspirapolvere Lavapavimenti, Bianco",
+      "url": "https://www.amazon.it/dp/B0GXW3NHKY",
+      "immagine": "https://m.media-amazon.com/images/I/61W5s1c6CzL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 799.0,
+      "prezzo_abituale": 949.0,
+      "minimo_storico": 799.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (799€); -16% sul minimo dei 30 giorni (949€), -34% sulla media storica (1.214€).",
+      "trovata_il": "2026-11-30T00:36:39+01:00"
+    },
+    {
+      "id": "B08DMTVL3M",
+      "titolo": "Hisense WF1G7021BW Lavatrice Slim a carica frontale 7 kg, Classe B, Vapore",
+      "url": "https://www.amazon.it/dp/B08DMTVL3M",
+      "immagine": "https://m.media-amazon.com/images/I/71n4I0Lcy9L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 249.0,
+      "prezzo_abituale": 295.0,
+      "minimo_storico": 249.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente era 265€ (set 2025); media storica 295€.",
+      "trovata_il": "2026-11-30T00:36:39+01:00"
+    },
     {
       "id": "B0CQ3XN67C",
       "titolo": "VOHALO Cavo microfonico XLR maschio - jack 6,3 mm TRS maschio, bilanciato, 2 m",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle a 72,98€: Amazon indica 154,98€ come prezzo più basso 30gg (somma dei due prodotti). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T07:22:45+01:00"
-    },
-    {
-      "id": "B09SVVVG16",
-      "titolo": "Telecomando vocale Alexa Pro per Fire TV, realizzato da Amazon",
-      "url": "https://www.amazon.it/dp/B09SVVVG16",
-      "immagine": "https://m.media-amazon.com/images/I/51wDUk9lNPL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 21.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 21.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Keepa 6 mesi); di solito 39,99€, minimo 30gg 39,99€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T07:22:45+01:00"
-    },
-    {
-      "id": "B0C2KMXRFV",
-      "titolo": "Garmin Edge 540, Ciclocomputer GPS a Doppia Frequenza, Cartografico, Display 2,6\"",
-      "url": "https://www.amazon.it/dp/B0C2KMXRFV",
-      "immagine": "https://m.media-amazon.com/images/I/51SaEEcxcGL._AC_SL1200_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 235.0,
-      "prezzo_abituale": 299.0,
-      "minimo_storico": 235.0,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Keepa 6 mesi): di solito 280-330€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T07:22:45+01:00"
     }
   ]
