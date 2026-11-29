@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T20:35:13+01:00",
+  "aggiornato": "2026-11-29T20:36:15+01:00",
   "offerte": [
+    {
+      "id": "B0B59Z1X62",
+      "titolo": "Oral-B iO 6 spazzolino elettrico, 3 testine di ricambio, custodia da viaggio, nero",
+      "url": "https://www.amazon.it/dp/B0B59Z1X62",
+      "immagine": "https://m.media-amazon.com/images/I/519Tamzk3UL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 169.9,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta lampo Black Friday: -41% sul prezzo mediano Amazon di 169,90€ (prezzo fuori offerta 169€; media CamelCamelCamel 203€), pari al minimo storico Amazon. Venduto e spedito da Amazon, può finire a breve.",
+      "trovata_il": "2026-11-29T20:36:15+01:00"
+    },
     {
       "id": "B0FKSY35WJ",
       "titolo": "Soundcore di Anker C50i, cuffie Bluetooth open-ear clip-on, Bluetooth 6.0, IP55, 28 ore",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-76% sul prezzo più basso degli ultimi 30 giorni (144,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0HNNZ11BL",
-      "titolo": "Videocamera Blink Outdoor 4 (Ultimo modello) - Videocamera di sicurezza smart HD wireless,",
-      "url": "https://www.amazon.it/dp/B0HNNZ11BL",
-      "immagine": "https://m.media-amazon.com/images/I/61ptQRIrFdL._SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 84.99,
-      "prezzo_abituale": 304.97,
-      "minimo_storico": null,
-      "sconto_percentuale": 72,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-72% sul prezzo più basso degli ultimi 30 giorni (304,97€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
