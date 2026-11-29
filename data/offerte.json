@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T04:26:51+01:00",
+  "aggiornato": "2026-11-29T04:46:13+01:00",
   "offerte": [
+    {
+      "id": "B0BX9FHXTX",
+      "titolo": "Lagostina Ingenio Essential Plus, Set Pentole e Padelle, Alluminio, 3 Pezzi",
+      "url": "https://www.amazon.it/dp/B0BX9FHXTX",
+      "immagine": "https://m.media-amazon.com/images/I/51HbHVbZUdL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 69.9,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo Keepa (90gg): stabile a 69,90€ da settembre, ora 39,99€ (min. 30gg Amazon 69,90€). Venduto da Amazon.",
+      "trovata_il": "2026-11-29T04:46:13+01:00"
+    },
+    {
+      "id": "B09VXMRVQ2",
+      "titolo": "BRA Daily Pro | Set di 3 padelle 20-24-28 cm, alluminio fuso",
+      "url": "https://www.amazon.it/dp/B09VXMRVQ2",
+      "immagine": "https://m.media-amazon.com/images/I/71NIgSzkPCL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.89,
+      "prezzo_abituale": 85.0,
+      "minimo_storico": 40.0,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-41% sul minimo 30gg Amazon (85€); Keepa: ~98-115€ da metà settembre, ma ~40€ a inizio settembre. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T04:46:13+01:00"
+    },
     {
       "id": "B0742H5CX6",
       "titolo": "De'Longhi HFX30C18.AG Termoventilatore Capsule da tavolo, tecnologia ceramica",
@@ -2959,36 +2989,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Abituale = prezzo più basso 30 giorni indicato da Amazon (44,50 €). Keepa 180gg: minimo del periodo (prima 28-50 €).",
-      "trovata_il": "2026-11-28T09:01:49+01:00"
-    },
-    {
-      "id": "B0FHBHFHJ7",
-      "titolo": "OSRAM Smart+ ZB Flex RGBW 3P Striscia LED 11W 700lm ZigBee",
-      "url": "https://www.amazon.it/dp/B0FHBHFHJ7",
-      "immagine": "https://m.media-amazon.com/images/I/71Yn3lbDlvL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 37.99,
-      "prezzo_abituale": 82.39,
-      "minimo_storico": null,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Abituale = prezzo più basso 30 giorni indicato da Amazon (82,39 €). Keepa 180gg: minimo del periodo; a 85 € da agosto, ~45 € a giugno-luglio.",
-      "trovata_il": "2026-11-28T09:01:49+01:00"
-    },
-    {
-      "id": "B0FGL1VSPZ",
-      "titolo": "EA SPORTS FC 26 Standard Edition Switch 2 | Chiave elettronica con software I Videogiochi | Italiano",
-      "url": "https://www.amazon.it/dp/B0FGL1VSPZ",
-      "immagine": "https://m.media-amazon.com/images/I/815t-cZDSGL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 14.99,
-      "prezzo_abituale": 25.85,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "offerteshockitalia 90gg: nuovo minimo (mai registrato più basso), media 25,85 €. Versione chiave nella confezione.",
       "trovata_il": "2026-11-28T09:01:49+01:00"
     }
   ]
