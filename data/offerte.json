@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T22:38:15+01:00",
+  "aggiornato": "2026-11-29T22:53:48+01:00",
   "offerte": [
+    {
+      "id": "B0GWMY3R9W",
+      "titolo": "LG OLED evo AI 42 pollici Serie C6 2026 Smart TV 4K - OLED42C64LA",
+      "url": "https://www.amazon.it/dp/B0GWMY3R9W",
+      "immagine": "https://m.media-amazon.com/images/I/41a+KMIeRxL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 799.0,
+      "prezzo_abituale": 857.0,
+      "minimo_storico": 799.0,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente Amazon su CamelCamelCamel era 901€ (ago 2026), media 1.177€; -32% sulla media, -7% sul minimo dei 30 giorni (857€).",
+      "trovata_il": "2026-11-29T22:53:48+01:00"
+    },
     {
       "id": "B0D8J8QC3Q",
       "titolo": "HP 480 Mouse Comfort Bluetooth 5.3, 4000 DPI, 6 pulsanti",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (139,48€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0DXQ84G65",
-      "titolo": "Echo Dot (modello 2022) | Bianco ghiaccio + Tapo L530EA Lampadina LED Smart (E27), Compati",
-      "url": "https://www.amazon.it/dp/B0DXQ84G65",
-      "immagine": "https://m.media-amazon.com/images/I/61lq+aonO0L._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 109.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -64% sul prezzo più basso degli ultimi 30 giorni (109,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:36:30+01:00"
     }
   ]
