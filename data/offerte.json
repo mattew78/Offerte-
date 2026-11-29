@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T10:02:26+01:00",
+  "aggiornato": "2026-11-29T10:24:07+01:00",
   "offerte": [
+    {
+      "id": "B0CYSYYWW8",
+      "titolo": "COMFEE' Forno a Microonde Nero, 20 Litri, 700 W",
+      "url": "https://www.amazon.it/dp/B0CYSYYWW8",
+      "immagine": "https://m.media-amazon.com/images/I/61JiVZ6XjwL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 48.9,
+      "prezzo_abituale": 59.9,
+      "minimo_storico": 48.9,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (Scontiamolo): 48,90€ venduto da Amazon, minimo 30gg 59,90€.",
+      "trovata_il": "2026-11-29T10:24:07+01:00"
+    },
     {
       "id": "B0F5FXBZLC",
       "titolo": "Amazon Kids Tablet 11 (ultimo modello), schermo 2,5K da 11\"",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (119,99€) indicato da Amazon; venduto e spedito da Amazon.",
       "trovata_il": "2026-11-28T22:06:26+01:00"
-    },
-    {
-      "id": "B0BWKBKD9S",
-      "titolo": "Philips Serie 7000 Wet & Dry Rasoio elettrico uomo - tecnologia SkinIQ, lame autoaffilanti",
-      "url": "https://www.amazon.it/dp/B0BWKBKD9S",
-      "immagine": "https://m.media-amazon.com/images/I/81fWoYe6wAL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 98.0,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": 93.99,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (93,99€, TracciaPrezzo); -51% solo sul consigliato 199,99€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T21:59:00+01:00"
     }
   ]
 }
