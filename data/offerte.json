@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T18:14:11+01:00",
+  "aggiornato": "2026-11-29T18:17:43+01:00",
   "offerte": [
+    {
+      "id": "B0GH5FW4GZ",
+      "titolo": "ECOVACS WINBOT Mini 2 robot lavavetri",
+      "url": "https://www.amazon.it/dp/B0GH5FW4GZ",
+      "immagine": "https://m.media-amazon.com/images/I/211xc9HC1hL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 185.14,
+      "prezzo_abituale": 284.94,
+      "minimo_storico": 185.14,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (Camel: minimo 249€, media 284,94€, listino 299€); minimo 30gg 194,88€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T18:17:43+01:00"
+    },
     {
       "id": "B0BYPFBY7L",
       "titolo": "Garmin Forerunner 265 smartwatch corsa 46mm AMOLED, GPS multi-band (Whitestone)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Govee EU",
       "nota": "-45% sul minimo 30gg (199,99€); nuovo minimo storico (prec. 139,99€ ott 2025, CamelCamelCamel). Venduto da Govee EU, spedito da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0CXT4W9C3",
-      "titolo": "Govee RGBIC LED Plafoniera, 2400lm Smart Lampadario Soffitto, Ronde, 30cm",
-      "url": "https://www.amazon.it/dp/B0CXT4W9C3",
-      "immagine": "https://m.media-amazon.com/images/I/71mmbV2HA3L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.89,
-      "prezzo_abituale": 66.25,
-      "minimo_storico": null,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Govee EU",
-      "nota": "-40% sul prezzo più basso degli ultimi 30 giorni (66,25€). Venduto da Govee EU, spedito da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
