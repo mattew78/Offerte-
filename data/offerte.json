@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T03:21:00+01:00",
+  "aggiornato": "2026-11-29T03:39:00+01:00",
   "offerte": [
+    {
+      "id": "B0CX1X84LR",
+      "titolo": "Sony ULT FIELD 1 - Speaker portatile wireless Bluetooth, IP67",
+      "url": "https://www.amazon.it/dp/B0CX1X84LR",
+      "immagine": "https://m.media-amazon.com/images/I/61InwKLDz7L._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.9,
+      "prezzo_abituale": 65.0,
+      "minimo_storico": 59.9,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa (90gg): abituale 62-69€, ora 59,90€. Sconto reale contenuto, -57% solo sul listino 139€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T03:39:00+01:00"
+    },
+    {
+      "id": "B0C2QCT9KD",
+      "titolo": "Garmin Forerunner 265 46mm - Smartwatch running GPS multi-band, AMOLED",
+      "url": "https://www.amazon.it/dp/B0C2QCT9KD",
+      "immagine": "https://m.media-amazon.com/images/I/71+6Ex7i-UL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299.0,
+      "prezzo_abituale": 329.0,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Keepa (90gg): tipico 320-360€ tra ottobre e novembre, ora 299€. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T03:39:00+01:00"
+    },
+    {
+      "id": "B0GZNXPD1N",
+      "titolo": "Samsung Galaxy Book4 - Intel Core 7, 16GB RAM, 512GB SSD, 3 anni di garanzia",
+      "url": "https://www.amazon.it/dp/B0GZNXPD1N",
+      "immagine": "https://m.media-amazon.com/images/I/71u1kNja5lL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 749.0,
+      "prezzo_abituale": 800.0,
+      "minimo_storico": 749.0,
+      "sconto_percentuale": 6,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Keepa (750€ a inizio settembre); tipico 800-835€ in ottobre e novembre. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T03:39:00+01:00"
+    },
     {
       "id": "B0F2J7NNQN",
       "titolo": "Oral-B iO 6 Spazzolino Elettrico, 2 Testine, Custodia, Dentifricio, Nero",
@@ -2945,51 +2990,6 @@
       "venditore": "Amazon",
       "nota": "Abituale = prezzo più basso 30 giorni indicato da Amazon (18 €). Storico non verificato. Offerta Top Black Friday.",
       "trovata_il": "2026-11-28T08:41:24+01:00"
-    },
-    {
-      "id": "B0CNS15D6K",
-      "titolo": "Cyberpunk 2077 Ultimate Edition PS5",
-      "url": "https://www.amazon.it/dp/B0CNS15D6K",
-      "immagine": "https://m.media-amazon.com/images/I/81ChrvCtzgL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 34.97,
-      "prezzo_abituale": 44.9,
-      "minimo_storico": null,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Keepa (circa 31 € a gennaio, poi stabilmente 45-50 €). Abituale = prezzo più basso 30 giorni indicato da Amazon. Offerta Black Friday, ultimi pezzi.",
-      "trovata_il": "2026-11-28T08:28:31+01:00"
-    },
-    {
-      "id": "B0DQ5X2D8H",
-      "titolo": "Split Fiction PS5 | Videogiochi | Italiano",
-      "url": "https://www.amazon.it/dp/B0DQ5X2D8H",
-      "immagine": "https://m.media-amazon.com/images/I/81eiavmwLPL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 27.99,
-      "prezzo_abituale": 30.99,
-      "minimo_storico": 27.99,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Keepa (abitualmente 35-45 €). Abituale = prezzo più basso 30 giorni indicato da Amazon. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T08:28:31+01:00"
-    },
-    {
-      "id": "B0D66F2YQ4",
-      "titolo": "Alan Wake 2 Deluxe Edition - PS5",
-      "url": "https://www.amazon.it/dp/B0D66F2YQ4",
-      "immagine": "https://m.media-amazon.com/images/I/81cG5CObuiL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 25.68,
-      "prezzo_abituale": 29.9,
-      "minimo_storico": 25.68,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Keepa (di solito 40-45 € nel 2026). Abituale = prezzo più basso 30 giorni indicato da Amazon. Offerta a tempo.",
-      "trovata_il": "2026-11-28T08:28:31+01:00"
     }
   ]
 }
