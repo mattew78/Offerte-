@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T22:53:48+01:00",
+  "aggiornato": "2026-11-29T23:05:46+01:00",
   "offerte": [
+    {
+      "id": "B08J41GC85",
+      "titolo": "Sony Alpha 7C - Fotocamera mirrorless full-frame 24,2 MP, corpo (Nero)",
+      "url": "https://www.amazon.it/dp/B08J41GC85",
+      "immagine": "https://m.media-amazon.com/images/I/41valXRoWYL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 999.0,
+      "prezzo_abituale": 1688.27,
+      "minimo_storico": 999.0,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 1.299€ (ago 2025), media 1.688€ (-41%). Il minimo dei 30 giorni mostrato da Amazon è 1.349€ (-26%). Venduto e spedito da Amazon, fino a esaurimento delle scorte in promozione.",
+      "trovata_il": "2026-11-29T23:05:46+01:00"
+    },
+    {
+      "id": "B0H83D9JC5",
+      "titolo": "LG Wallpaper W6 OLED evo AI TV 83 pollici Smart TV 4K 2026 - OLED83W69LA",
+      "url": "https://www.amazon.it/dp/B0H83D9JC5",
+      "immagine": "https://m.media-amazon.com/images/I/41mv1jmhHpL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 3749.25,
+      "prezzo_abituale": 4199.0,
+      "minimo_storico": 3749.25,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso rilevato: su Amazon era 3.899€ il 21/11, Unieuro e Comet 4.199€, listino 6.999€ (-46%). Spedito da Amazon, fino a esaurimento delle scorte in promozione.",
+      "trovata_il": "2026-11-29T23:05:46+01:00"
+    },
     {
       "id": "B0GWMY3R9W",
       "titolo": "LG OLED evo AI 42 pollici Serie C6 2026 Smart TV 4K - OLED42C64LA",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (139,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0DXQ8BWD9",
-      "titolo": "Echo Show 5 (3ª generazione) | Antracite + Tapo L530EA Lampadina LED Smart (E27), Compatib",
-      "url": "https://www.amazon.it/dp/B0DXQ8BWD9",
-      "immagine": "https://m.media-amazon.com/images/I/51bG6WyTDsL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.99,
-      "prezzo_abituale": 139.48,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (139,48€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0DXQ9PM39",
-      "titolo": "Echo Show 5 (3ª generazione) | Bianco + Tapo L530EA Lampadina LED Smart (E27), Compatibile",
-      "url": "https://www.amazon.it/dp/B0DXQ9PM39",
-      "immagine": "https://m.media-amazon.com/images/I/519JtBk3SBL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.99,
-      "prezzo_abituale": 139.48,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo più basso degli ultimi 30 giorni (139,48€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:36:30+01:00"
     }
   ]
