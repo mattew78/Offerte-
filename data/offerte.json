@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T16:53:43+01:00",
+  "aggiornato": "2026-11-29T16:55:53+01:00",
   "offerte": [
+    {
+      "id": "B0FPMDCNV8",
+      "titolo": "JBL Tune 235BT, Auricolari Wireless Bluetooth In-Ear, Nero",
+      "url": "https://www.amazon.it/dp/B0FPMDCNV8",
+      "immagine": "https://m.media-amazon.com/images/I/31f6yWTKUML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 39.22,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: secondo CamelCamelCamel il minimo era 35,77 € e la media 39,22 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:55:53+01:00"
+    },
+    {
+      "id": "B0BXH1K7WF",
+      "titolo": "SEVERIN Montalatte Elettrico SM 3588 con contenitore in acciaio inox, 5 programmi",
+      "url": "https://www.amazon.it/dp/B0BXH1K7WF",
+      "immagine": "https://m.media-amazon.com/images/I/31lI3rFXUKL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 51.99,
+      "prezzo_abituale": 73.96,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (49,99 € secondo CamelCamelCamel), con una media di 73,96 €. Venduto da Amazon.",
+      "trovata_il": "2026-11-29T16:55:53+01:00"
+    },
     {
       "id": "B0D2HKCMBP",
       "titolo": "Shokz OpenRun Pro 2 cuffie a conduzione ossea, IP55 - Nero",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "-41% sul minimo 30gg Amazon (85€); Keepa: ~98-115€ da metà settembre, ma ~40€ a inizio settembre. Venduto da Amazon.",
       "trovata_il": "2026-11-29T04:46:13+01:00"
-    },
-    {
-      "id": "B0742H5CX6",
-      "titolo": "De'Longhi HFX30C18.AG Termoventilatore Capsule da tavolo, tecnologia ceramica",
-      "url": "https://www.amazon.it/dp/B0742H5CX6",
-      "immagine": "https://m.media-amazon.com/images/I/71mayMKVz-L._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 34.99,
-      "prezzo_abituale": 61.0,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (90gg): stabile ~60-61€ da metà settembre, ora 34,99€ (min. 30gg Amazon 52,06€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T04:26:51+01:00"
-    },
-    {
-      "id": "B0FHWVK4NP",
-      "titolo": "Russell Hobbs Air Fryer Satisfry 5,5 L, 9 programmi, 27620-56",
-      "url": "https://www.amazon.it/dp/B0FHWVK4NP",
-      "immagine": "https://m.media-amazon.com/images/I/51HIx7Zu1uL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 56.9,
-      "prezzo_abituale": 94.0,
-      "minimo_storico": 56.9,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (90gg): ~93-98€ da ottobre (min. 30gg Amazon 90,61€), ora 56,90€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T04:26:51+01:00"
     }
   ]
 }
