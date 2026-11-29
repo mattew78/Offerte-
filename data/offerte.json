@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T01:23:04+01:00",
+  "aggiornato": "2026-11-29T01:41:44+01:00",
   "offerte": [
+    {
+      "id": "B0DC6ZD31R",
+      "titolo": "Garmin fēnix 8, 47mm, Smartwatch GPS Premium Multisport AMOLED, Slate Grey",
+      "url": "https://www.amazon.it/dp/B0DC6ZD31R",
+      "immagine": "https://m.media-amazon.com/images/I/71p75rAKWML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 539.9,
+      "prezzo_abituale": 658.41,
+      "minimo_storico": 539.9,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Garmin fēnix 8 47mm al minimo storico: 539,90€ (min 30gg Amazon 576,27€, media storica ~658€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T01:41:44+01:00"
+    },
     {
       "id": "B0HHMVKJ2C",
       "titolo": "Cecotec Friggitrice ad Aria in Vetro Air Fryer Cecofry&Glass Crunchy M Plus 5,2 L",
@@ -2956,20 +2971,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta lampo: -42% sul prezzo più basso degli ultimi 30 giorni. Keepa: al minimo storico (di solito 60-90 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B09F3VG33L",
-      "titolo": "OtterBox Cover Unlimited con tastiera per iPad 10,2\", Trasparente/Nero",
-      "url": "https://www.amazon.it/dp/B09F3VG33L",
-      "immagine": "https://m.media-amazon.com/images/I/41g9yAVkgLL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.2,
-      "prezzo_abituale": 47.8,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-49% sul prezzo più basso degli ultimi 30 giorni. Keepa: in linea col minimo storico (circa 24 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
