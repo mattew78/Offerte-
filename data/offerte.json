@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-29T01:11:40+01:00",
+  "aggiornato": "2026-11-29T01:23:04+01:00",
   "offerte": [
+    {
+      "id": "B0HHMVKJ2C",
+      "titolo": "Cecotec Friggitrice ad Aria in Vetro Air Fryer Cecofry&Glass Crunchy M Plus 5,2 L",
+      "url": "https://www.amazon.it/dp/B0HHMVKJ2C",
+      "immagine": "https://m.media-amazon.com/images/I/818TQBO4KAL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.9,
+      "prezzo_abituale": 149.0,
+      "minimo_storico": 79.9,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -46% sul minimo 30gg (149€, prezzo Amazon da metà novembre). Prodotto nuovo, storico breve.",
+      "trovata_il": "2026-11-29T01:23:04+01:00"
+    },
     {
       "id": "B0DKKH9H5V",
       "titolo": "Philips Airfryer Serie 1000 - Doppio Cestello Flessibile, 7,1 L, 10 Modalità (NA154/00)",
@@ -2955,20 +2970,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-49% sul prezzo più basso degli ultimi 30 giorni. Keepa: in linea col minimo storico (circa 24 €). Venduto da Amazon.",
-      "trovata_il": "2026-11-28T07:44:20+01:00"
-    },
-    {
-      "id": "B07YCKSDF9",
-      "titolo": "HP 220 Mouse wireless, sensore ottico 1300 DPI",
-      "url": "https://www.amazon.it/dp/B07YCKSDF9",
-      "immagine": "https://m.media-amazon.com/images/I/61OqefejTCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 8.99,
-      "prezzo_abituale": 15.49,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -42% sul prezzo più basso degli ultimi 30 giorni. Keepa: minimo storico (prima mai sotto circa 10,7 €). Venduto da Amazon.",
       "trovata_il": "2026-11-28T07:44:20+01:00"
     }
   ]
