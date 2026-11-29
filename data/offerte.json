@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-29T21:37:37+01:00",
+  "aggiornato": "2026-11-29T21:38:58+01:00",
   "offerte": [
+    {
+      "id": "B0FX9C5QVJ",
+      "titolo": "GL.iNet GL-BE6500 Flint 3e router Wi-Fi 7 con VPN",
+      "url": "https://www.amazon.it/dp/B0FX9C5QVJ",
+      "immagine": "https://m.media-amazon.com/images/I/51ucjLxeUfL._AC_SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 120.24,
+      "prezzo_abituale": 184.29,
+      "minimo_storico": 120.24,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "GL.iNet Technologie (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 147,99€. -35% sul minimo degli ultimi 30 giorni mostrato da Amazon (184,29€).",
+      "trovata_il": "2026-11-29T21:38:58+01:00"
+    },
+    {
+      "id": "B095CLQ1PT",
+      "titolo": "Tapo C210 2K 3MP telecamera Wi-Fi da interno 360° PTZ",
+      "url": "https://www.amazon.it/dp/B095CLQ1PT",
+      "immagine": "https://m.media-amazon.com/images/I/51yEUNVa6FL._AC_SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 23.41,
+      "minimo_storico": 18.52,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicina al minimo storico (18,52€ a gennaio 2026), media di 23,41€. Il listino da 39,99€ citato nei canali è gonfiato.",
+      "trovata_il": "2026-11-29T21:38:58+01:00"
+    },
+    {
+      "id": "B07X8N3PQW",
+      "titolo": "Gabel Million completo letto singolo, Blu Imperiale",
+      "url": "https://www.amazon.it/dp/B07X8N3PQW",
+      "immagine": "https://m.media-amazon.com/images/I/71VFL2+kh8L._AC_SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 27.56,
+      "prezzo_abituale": 34.03,
+      "minimo_storico": 27.56,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: il precedente Amazon era 30,46€. Il -62% mostrato rispetto ai 72,26€ è gonfiato; lo sconto reale sulla media è circa -19%.",
+      "trovata_il": "2026-11-29T21:38:58+01:00"
+    },
     {
       "id": "B0C22MYP21",
       "titolo": "Ring videocamera interna (Indoor Camera 2ª gen.), confezione da 2",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Bundle Black Friday dispositivi Amazon: -59% sul prezzo di riferimento Amazon (134,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0HLQ7964T",
-      "titolo": "Amazon Echo Show 8 (ultimo modello), Grafite + Ring Videocamera esterna 2K a batteria (ult",
-      "url": "https://www.amazon.it/dp/B0HLQ7964T",
-      "immagine": "https://m.media-amazon.com/images/I/51weARUc4+L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 158.99,
-      "prezzo_abituale": 319.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: -50% sul prezzo di riferimento Amazon (319,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:36:30+01:00"
-    },
-    {
-      "id": "B0HBWZ9QJ1",
-      "titolo": "Ring videocamera esterna 2K a batteria con videocamera interna Plus inclusa",
-      "url": "https://www.amazon.it/dp/B0HBWZ9QJ1",
-      "immagine": "https://m.media-amazon.com/images/I/714rsJSyeQL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 159.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 69,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-69% sul prezzo più basso degli ultimi 30 giorni (159,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0G2KGXGDD",
-      "titolo": "Ring Intercom Video + Ring videocamera interna Plus",
-      "url": "https://www.amazon.it/dp/B0G2KGXGDD",
-      "immagine": "https://m.media-amazon.com/images/I/51bCjpHzNCL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 52.99,
-      "prezzo_abituale": 159.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-67% sul prezzo più basso degli ultimi 30 giorni (159,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
 }
