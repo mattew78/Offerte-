@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T20:36:15+01:00",
+  "aggiornato": "2026-11-29T20:51:07+01:00",
   "offerte": [
+    {
+      "id": "B08DJ18C85",
+      "titolo": "Remington D3198 asciugacapelli ionico 2200W, 3 temperature, 2 velocità, diffusore e concentratore",
+      "url": "https://www.amazon.it/dp/B08DJ18C85",
+      "immagine": "https://m.media-amazon.com/images/I/41GYJBMJZ5L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 16.9,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 16.19,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Black Friday: -44% sul prezzo mediano Amazon di 29,99€ (media CamelCamelCamel 26,43€), a 0,71€ dal minimo storico Amazon (16,19€ nel 2021). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T20:51:07+01:00"
+    },
+    {
+      "id": "B09TW215N7",
+      "titolo": "Rowenta x Karl Lagerfeld Studio Dry CV581L asciugacapelli 2100W, 6 combinazioni, concentratore 12 mm",
+      "url": "https://www.amazon.it/dp/B09TW215N7",
+      "immagine": "https://m.media-amazon.com/images/I/51uGjJvqyDL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 16.48,
+      "prezzo_abituale": 19.99,
+      "minimo_storico": 16.48,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: 16,48€ contro il precedente 16,49€ (CamelCamelCamel, media 19,66€; RRP indicato da Amazon 29,99€, -45%). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T20:51:07+01:00"
+    },
     {
       "id": "B0B59Z1X62",
       "titolo": "Oral-B iO 6 spazzolino elettrico, 3 testine di ricambio, custodia da viaggio, nero",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-65% sul prezzo più basso degli ultimi 30 giorni (169,98€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0CFZT3VP8",
-      "titolo": "Ring videocamera esterna a batteria (Stick Up Cam), Confezione da 2",
-      "url": "https://www.amazon.it/dp/B0CFZT3VP8",
-      "immagine": "https://m.media-amazon.com/images/I/61st3FGw15L._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 160.97,
-      "minimo_storico": null,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-63% sul prezzo più basso degli ultimi 30 giorni (160,97€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T06:25:44+01:00"
-    },
-    {
-      "id": "B0GM1DJ7T7",
-      "titolo": "Videocamera esterna 2K+ Blink con Modulo di sincronizzazione di base, videocamera Mini 2K+",
-      "url": "https://www.amazon.it/dp/B0GM1DJ7T7",
-      "immagine": "https://m.media-amazon.com/images/I/71Z5z5AA+OL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 144.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 76,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-76% sul prezzo più basso degli ultimi 30 giorni (144,98€). Venduto da Amazon.",
       "trovata_il": "2026-11-29T06:25:44+01:00"
     }
   ]
