@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-29T02:28:08+01:00",
+  "aggiornato": "2026-11-29T02:28:48+01:00",
   "offerte": [
+    {
+      "id": "B0BHF568M7",
+      "titolo": "Electrolux Serie 700 Asciugatrice Pompa di Calore 8 kg EW7H583W",
+      "url": "https://www.amazon.it/dp/B0BHF568M7",
+      "immagine": "https://m.media-amazon.com/images/I/71oQR12MruL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 469.0,
+      "prezzo_abituale": 579.0,
+      "minimo_storico": 469.0,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Keepa (abituale 550-600€, min 30gg 529€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T02:28:48+01:00"
+    },
+    {
+      "id": "B0DX1GQK9J",
+      "titolo": "Cosori Friggitrice ad Aria Turbo Blaze 6 Litri, DC Motore, 9 Funzioni 1725W",
+      "url": "https://www.amazon.it/dp/B0DX1GQK9J",
+      "immagine": "https://m.media-amazon.com/images/I/715X7enSqNL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 104.48,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 104.48,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Keepa (abituale 110-130€, min 30gg 119,99€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T02:28:48+01:00"
+    },
     {
       "id": "B0FVYJ78J2",
       "titolo": "Instant Pot Vortex Dual 11L Friggitrice ad Aria senza PFAS, due cestelli 7L+4L",
@@ -2960,36 +2990,6 @@
       "venditore": "Amazon",
       "nota": "Minimo da quando è uscito (settembre, 499,90 €; Keepa). Abituale = prezzo più basso 30 giorni di Amazon (399,90 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-28T08:13:58+01:00"
-    },
-    {
-      "id": "B0DHW558TP",
-      "titolo": "HP Envy 6520e 714N9B, Stampante Multifunzione a Getto d'Inchiostro A4 a Colori, Fronte/Retro automatico",
-      "url": "https://www.amazon.it/dp/B0DHW558TP",
-      "immagine": "https://m.media-amazon.com/images/I/61RiVvF3rtL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 52.49,
-      "prezzo_abituale": 64.9,
-      "minimo_storico": 52.49,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo degli ultimi 12 mesi su Keepa (di solito 60-70 €). Il listino da 198,99 € è gonfiato. Abituale = prezzo più basso 30 giorni di Amazon (64,90 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-28T08:13:58+01:00"
-    },
-    {
-      "id": "B0DCHMZX65",
-      "titolo": "GLORIOUS GMMK 3 PRO HE 75% Tastiera Wireless (Nero) - US QWERTY",
-      "url": "https://www.amazon.it/dp/B0DCHMZX65",
-      "immagine": "https://m.media-amazon.com/images/I/61zg6CVPfuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 70.99,
-      "prezzo_abituale": 163.99,
-      "minimo_storico": 70.99,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta venduta e spedita da Amazon a 70,99 € (in 'Altre offerte': in evidenza c'è un venditore terzo a 347,04 €). Prezzo barrato di Amazon 163,99 €; Keepa: per gran parte del 2026 stava a 300-400 €, oggi è al minimo. Layout US QWERTY.",
-      "trovata_il": "2026-11-28T08:03:16+01:00"
     }
   ]
 }
