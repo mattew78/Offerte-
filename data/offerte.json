@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T02:10:36+01:00",
+  "aggiornato": "2026-11-30T02:27:06+01:00",
   "offerte": [
+    {
+      "id": "B0F94PV9QJ",
+      "titolo": "Videocamera esterna 2K+ Blink (ultimo modello) — videocamera di sicurezza smart senza fili",
+      "url": "https://www.amazon.it/dp/B0F94PV9QJ",
+      "immagine": "https://m.media-amazon.com/images/I/71gcZD2yZIL._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 89.99,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Camel min Amazon 29,99€); prezzo più basso 30gg mostrato da Amazon 89,99€, media 65,61€. Solo videocamera aggiuntiva, Sync Module non incluso",
+      "trovata_il": "2026-11-30T02:27:06+01:00"
+    },
+    {
+      "id": "B0D9C3P46P",
+      "titolo": "CORSAIR RM1000x Alimentatore ATX Basso Rumore Completamente Modulare — Nero",
+      "url": "https://www.amazon.it/dp/B0D9C3P46P",
+      "immagine": "https://m.media-amazon.com/images/I/71K5YbKrcYL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 125.9,
+      "prezzo_abituale": 159.9,
+      "minimo_storico": 134.9,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: Camel min Amazon finora 134,90€ (giu 2026), media 181,39€, min 30gg 159,90€",
+      "trovata_il": "2026-11-30T02:27:06+01:00"
+    },
     {
       "id": "B0FJMQ9Z9P",
       "titolo": "Amazfit T-Rex 3 Pro Smartwatch Outdoor 48mm, 25 Giorni di Autonomia, Torcia",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 29,99€ contro minimo CamelCamelCamel precedente 39,90€ (media Amazon 48,84€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T11:20:19+01:00"
-    },
-    {
-      "id": "B091TV6LWN",
-      "titolo": "UGREEN Nexode 100W Caricatore USB-C GaN Ricarica Rapida",
-      "url": "https://www.amazon.it/dp/B091TV6LWN",
-      "immagine": "https://m.media-amazon.com/images/I/31xfhqfpgML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 27.49,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "29,99€: sotto il minimo Amazon diretto (39,99€), vicino al minimo assoluto terzi 27,49€; listino 49,99€, min30 35,99€. Venditore ufficiale UGREEN, spedito da Amazon.",
-      "trovata_il": "2026-11-29T11:20:19+01:00"
-    },
-    {
-      "id": "B07VC68RW1",
-      "titolo": "TP-Link LS1005G Switch 5 Porte Gigabit",
-      "url": "https://www.amazon.it/dp/B07VC68RW1",
-      "immagine": "https://m.media-amazon.com/images/I/41qL23HyLNL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.99,
-      "prezzo_abituale": 13.46,
-      "minimo_storico": 9.99,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico CamelCamelCamel (9,99€); media 13,46€, listino 14,99€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T11:20:19+01:00"
     }
   ]
