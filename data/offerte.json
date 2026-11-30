@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T03:48:46+01:00",
+  "aggiornato": "2026-11-30T03:51:17+01:00",
   "offerte": [
+    {
+      "id": "B0GRGLHF3Q",
+      "titolo": "Baseus EP10 NC Auricolari Bluetooth con cancellazione del rumore -43 dB ANC, IP55, 41 ore",
+      "url": "https://www.amazon.it/dp/B0GRGLHF3Q",
+      "immagine": "https://m.media-amazon.com/images/I/31A-55Sb+lL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 16.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "Baseus IT Official Store (spedito da Amazon)",
+      "nota": "-58% sul prezzo più basso degli ultimi 30 giorni (39,99€, pari al listino). Prodotto recente, nessuno storico su Camel. Venduto da Baseus IT Official Store, spedito da Amazon",
+      "trovata_il": "2026-11-30T03:51:17+01:00"
+    },
     {
       "id": "B0FMXY4ZKG",
       "titolo": "XGIMI Horizon 20 Pro Proiettore home cinema 4K laser",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico Camel (52,99€), media 81,44€; min 30gg 73,71€; listino 109€.",
-      "trovata_il": "2026-11-29T12:39:25+01:00"
-    },
-    {
-      "id": "B083X25B6K",
-      "titolo": "JBL Quantum 400, Cuffie Gaming Over-Ear con Filo USB, Nero",
-      "url": "https://www.amazon.it/dp/B083X25B6K",
-      "immagine": "https://m.media-amazon.com/images/I/71hdHYzXnIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 90.06,
-      "minimo_storico": 51.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sotto il minimo storico Amazon (Camel: 51,99€), media 90,06€; listino 99,99€.",
       "trovata_il": "2026-11-29T12:39:25+01:00"
     }
   ]
