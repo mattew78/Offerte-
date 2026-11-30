@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T02:56:42+01:00",
+  "aggiornato": "2026-11-30T03:09:58+01:00",
   "offerte": [
+    {
+      "id": "B0CZPKPFTW",
+      "titolo": "Beats Solo 4 Cuffie on-ear wireless, 50 ore di autonomia - Rosa nuvola",
+      "url": "https://www.amazon.it/dp/B0CZPKPFTW",
+      "immagine": "https://m.media-amazon.com/images/I/314VE0AG1CL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.0,
+      "prezzo_abituale": 188.86,
+      "minimo_storico": 99.0,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 107€ (Camel, media 188,86€; listino 229,95€, -57%). Venduto e spedito da Amazon",
+      "trovata_il": "2026-11-30T03:09:58+01:00"
+    },
     {
       "id": "B0DZD6RW7L",
       "titolo": "Samsung Forno a Microonde Grill MG23K3515CSE1 con Piatto Doratore, 23L, Silver",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon. 22,99€ contro listino 42,49€ (-46%); ultimo prezzo Amazon tracciato da CamelCamelCamel 34,99€ (mag 2026, -34%): prezzo più basso mai rilevato. Offerta a tempo fino a esaurimento scorte promo.",
-      "trovata_il": "2026-11-29T11:51:53+01:00"
-    },
-    {
-      "id": "B0FNMTHBTD",
-      "titolo": "ECOVACS DEEBOT Soluzione detergente extra intensiva 1L per X11 & X12, accessorio ufficiale",
-      "url": "https://www.amazon.it/dp/B0FNMTHBTD",
-      "immagine": "https://m.media-amazon.com/images/I/31itMteefKL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.99,
-      "prezzo_abituale": 39.0,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
-      "nota": "Minimo storico segnalato: 19,99€ contro listino/prezzo abituale 39€ (-49%; recensioni confermano costo abituale ~40€). Venduto da ECOVACS ufficiale, spedito da Amazon.",
       "trovata_il": "2026-11-29T11:51:53+01:00"
     }
   ]
