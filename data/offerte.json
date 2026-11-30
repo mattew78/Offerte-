@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T06:35:01+01:00",
+  "aggiornato": "2026-11-30T06:36:12+01:00",
   "offerte": [
+    {
+      "id": "B0DLGY23VQ",
+      "titolo": "Mova S4 Detect Aspirapolvere Senza Fili, fino a 91 min, spazzola OptiInsight",
+      "url": "https://www.amazon.it/dp/B0DLGY23VQ",
+      "immagine": "https://m.media-amazon.com/images/I/31ILyUFgMUL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 69.0,
+      "prezzo_abituale": 119.0,
+      "minimo_storico": 69.0,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "MOVA_Official (store ufficiale del marchio)",
+      "nota": "-42% vs prezzo più basso ultimi 30gg mostrato da Amazon (119€); prezzo di lancio 249€. Storico Camel non disponibile.",
+      "trovata_il": "2026-11-30T06:36:12+01:00"
+    },
     {
       "id": "B0FHWNZLKT",
       "titolo": "Nothing Ear (3) Auricolari Wireless In-Ear con cancellazione adattiva del rumore, Hi-Res LDAC – Bianco",
@@ -2984,21 +2999,6 @@
       "nota": "Al minimo storico Keepa, min. 30 giorni 38,99€; venduto da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/71V5LMzjFxL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:27:35+01:00"
-    },
-    {
-      "id": "B0H4H7FW1X",
-      "titolo": "REDMI Note 17 5G, Smartphone 8+256GB, Black, Batteria da 7700 mAh",
-      "url": "https://www.amazon.it/dp/B0H4H7FW1X",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.9,
-      "prezzo_abituale": 359.9,
-      "minimo_storico": 299.9,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (uscito a 449,90€, poi 359,90€); venduto da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/612Fin0Br4L._AC_SL1500_.jpg",
-      "trovata_il": "2026-11-29T14:07:22+01:00"
     }
   ]
 }
