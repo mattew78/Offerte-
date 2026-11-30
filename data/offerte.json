@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T07:24:49+01:00",
+  "aggiornato": "2026-11-30T07:37:15+01:00",
   "offerte": [
+    {
+      "id": "B0BK1SN2BM",
+      "titolo": "Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 176 caps, Limone (Pack XL)",
+      "url": "https://www.amazon.it/dp/B0BK1SN2BM",
+      "immagine": "https://m.media-amazon.com/images/I/81WAXAFWMKL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 27.99,
+      "prezzo_abituale": 50.5,
+      "minimo_storico": 27.57,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-45% vs minimo 30gg Amazon (50,50€); vicino al minimo storico 27,57€ (CamelCamelCamel, media 41,35€). 0,16€/pastiglia.",
+      "trovata_il": "2026-11-30T07:37:15+01:00"
+    },
     {
       "id": "B08J49F1KZ",
       "titolo": "Music Sound HEADBAND Bluetooth Basic - Cuffie on-ear Bluetooth, archetto estendibile, 14h, nero",
@@ -2984,21 +2999,6 @@
       "nota": "Al minimo storico Keepa (abituale ~130€); venduto da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/81AEyvU-UTL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:32:03+01:00"
-    },
-    {
-      "id": "B0GQJ3J6Y4",
-      "titolo": "TP-Link Deco X1500-5G Router 5G con Sim Mesh WiFi 6 AX1500 fino a 4.67Gbps",
-      "url": "https://www.amazon.it/dp/B0GQJ3J6Y4",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.99,
-      "prezzo_abituale": 249.99,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "TP-Link IT",
-      "nota": "Minimo storico Keepa (abituale 220-270€); venduto da TP-Link IT, spedito da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/51n-YqojuPL._AC_SL1000_.jpg",
-      "trovata_il": "2026-11-29T14:27:35+01:00"
     }
   ]
 }
