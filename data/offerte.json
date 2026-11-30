@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T06:36:12+01:00",
+  "aggiornato": "2026-11-30T06:37:03+01:00",
   "offerte": [
+    {
+      "id": "B0CG19QXWD",
+      "titolo": "DJI Osmo Pocket 3, fotocamera per vlog con CMOS da 1'', 4K/120fps",
+      "url": "https://www.amazon.it/dp/B0CG19QXWD",
+      "immagine": "https://m.media-amazon.com/images/I/61+EdO2qYIL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 258.99,
+      "prezzo_abituale": 371.54,
+      "minimo_storico": 258.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: Camel min Amazon precedente 315€ (giu 2026), media 371,54€; listino 439€ (-41%), min 30gg 279€.",
+      "trovata_il": "2026-11-30T06:37:03+01:00"
+    },
     {
       "id": "B0DLGY23VQ",
       "titolo": "Mova S4 Detect Aspirapolvere Senza Fili, fino a 91 min, spazzola OptiInsight",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Keepa (abituale ~100€), min. 30 giorni 98,90€; venduto da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/61j529lOWJL._AC_SL1500_.jpg",
-      "trovata_il": "2026-11-29T14:27:35+01:00"
-    },
-    {
-      "id": "B0FF9SCJHD",
-      "titolo": "Rowenta Compact Power, Termoventilatore Compatto per Piccoli Spazi, Ventilazione Calda e F",
-      "url": "https://www.amazon.it/dp/B0FF9SCJHD",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 30.99,
-      "prezzo_abituale": 38.99,
-      "minimo_storico": 30.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Keepa, min. 30 giorni 38,99€; venduto da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/71V5LMzjFxL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:27:35+01:00"
     }
   ]
