@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-30T06:05:13+01:00",
+  "aggiornato": "2026-11-30T06:30:40+01:00",
   "offerte": [
+    {
+      "id": "B0DG2WQMRD",
+      "titolo": "Anker cavo USB C a USB C 240W 90cm (iPad, MacBook, iPhone 15/16, Galaxy)",
+      "url": "https://www.amazon.it/dp/B0DG2WQMRD",
+      "immagine": "https://m.media-amazon.com/images/I/3134DX7ALKL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.69,
+      "prezzo_abituale": 16.9,
+      "minimo_storico": 9.69,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "-43% vs prezzo più basso ultimi 30gg mostrato da Amazon (16,90€). Nuovo minimo storico: Camel min precedente 13,69€ (feb 2026), media 15,89€.",
+      "trovata_il": "2026-11-30T06:30:40+01:00"
+    },
+    {
+      "id": "B0F8NL2BCS",
+      "titolo": "UGREEN 2 Pezzi Cavo USB C 240W Ricarica Rapida Nylon Intrecciato (2M)",
+      "url": "https://www.amazon.it/dp/B0F8NL2BCS",
+      "immagine": "https://m.media-amazon.com/images/I/41i3zB0OsrL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 10.39,
+      "prezzo_abituale": 13.04,
+      "minimo_storico": 10.39,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico: sotto il minimo Camel di 10,55€ (giu 2026); media Camel 13,04€, min 30gg Amazon 11,99€. Confezione da 2 cavi.",
+      "trovata_il": "2026-11-30T06:30:40+01:00"
+    },
+    {
+      "id": "B0H62LL171",
+      "titolo": "Google Pixel 11 Pro XL – Smartphone Android sbloccato - Nero, 512GB",
+      "url": "https://www.amazon.it/dp/B0H62LL171",
+      "immagine": "https://m.media-amazon.com/images/I/3111-kDourL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1129.0,
+      "prezzo_abituale": 1329.0,
+      "minimo_storico": 1129.0,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -15% vs minimo 30gg Amazon (1.329€), -26% vs 1.529€; Camel (dati fino a set 2026) min 1.491€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-30T06:30:40+01:00"
+    },
     {
       "id": "B0D9LYBCLN",
       "titolo": "Vitafit Smart Bilancia Pesapersone Digitale Impedenziometrica 250kg, 13 misurazioni",
@@ -2954,51 +2999,6 @@
       "nota": "Minimo storico Keepa (abituale 20-30€); venduto e spedito da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/81a7kwbJhhL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:07:22+01:00"
-    },
-    {
-      "id": "B0D3HL364P",
-      "titolo": "Logitech G G515 LIGHTSPEED TKL Tastiera gaming, ITA QWERTY - Graphite",
-      "url": "https://www.amazon.it/dp/B0D3HL364P",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (abituale 90-110€); venduto da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/61dYxJm0jKL._AC_SL1500_.jpg",
-      "trovata_il": "2026-11-29T14:07:22+01:00"
-    },
-    {
-      "id": "B0CT91XL3S",
-      "titolo": "HP OfficeJet Pro 8135e 40Q47B, Stampante Multifunzione a Getto d'Inchiostro A4 a Colori, F",
-      "url": "https://www.amazon.it/dp/B0CT91XL3S",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 98.99,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": 98.99,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Keepa, min. 30 giorni 105,05€; venduto da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/615XYzlOubL._AC_SL1500_.jpg",
-      "trovata_il": "2026-11-29T14:07:22+01:00"
-    },
-    {
-      "id": "B0DWF6QCGX",
-      "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
-      "url": "https://www.amazon.it/dp/B0DWF6QCGX",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 62.99,
-      "prezzo_abituale": 73.0,
-      "minimo_storico": 62.99,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT",
-      "nota": "Minimo storico Keepa a 12 mesi (abituale 69-80€); venduto da AnkerDirect, spedito da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/51FhlkLvaCL._AC_SL1200_.jpg",
-      "trovata_il": "2026-11-29T13:48:27+01:00"
     }
   ]
 }
