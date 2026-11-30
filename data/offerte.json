@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T08:41:44+01:00",
+  "aggiornato": "2026-11-30T08:57:23+01:00",
   "offerte": [
+    {
+      "id": "B0H8SLF5NK",
+      "titolo": "Panasonic Smart TV 43 pollici W80C 4K Vivid QLED+, Fire TV [2026]",
+      "url": "https://www.amazon.it/dp/B0H8SLF5NK",
+      "immagine": "https://m.media-amazon.com/images/I/41IbNLSl4qL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 319.0,
+      "prezzo_abituale": 499.0,
+      "minimo_storico": 319.0,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: prezzo più basso mai tracciato (Amazon 499€ ad agosto su CamelCamelCamel, barrato 599€). Cyber Monday.",
+      "trovata_il": "2026-11-30T08:57:23+01:00"
+    },
+    {
+      "id": "B0GWN3FKJZ",
+      "titolo": "LG QNED evo AI MiniLED 43 Pollici, QNED86B 2026 Smart TV 4K - 43QNED86B6B",
+      "url": "https://www.amazon.it/dp/B0GWN3FKJZ",
+      "immagine": "https://m.media-amazon.com/images/I/41YJMkGGK7L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 449.0,
+      "prezzo_abituale": 700.23,
+      "minimo_storico": 449.0,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico tracciato: venduto da Amazon a 449€ (barrato 799€, 700€ a giugno su CamelCamelCamel). Cyber Monday.",
+      "trovata_il": "2026-11-30T08:57:23+01:00"
+    },
     {
       "id": "B0CC6FW5HL",
       "titolo": "Netatmo Telecamera Wi-Fi Interno 1080P con supporto a parete, visione notturna, senza abbonamenti",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (89 €) secondo Prezzaffari; la media degli ultimi 90 giorni è 107,17 € e il minimo degli ultimi 30 giorni su Amazon è 99 €. Venduto da Amazon.",
       "trovata_il": "2026-11-29T16:57:56+01:00"
-    },
-    {
-      "id": "B0FPMDCNV8",
-      "titolo": "JBL Tune 235BT, Auricolari Wireless Bluetooth In-Ear, Nero",
-      "url": "https://www.amazon.it/dp/B0FPMDCNV8",
-      "immagine": "https://m.media-amazon.com/images/I/31f6yWTKUML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 39.22,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: secondo CamelCamelCamel il minimo era 35,77 € e la media 39,22 €. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T16:55:53+01:00"
-    },
-    {
-      "id": "B0BXH1K7WF",
-      "titolo": "SEVERIN Montalatte Elettrico SM 3588 con contenitore in acciaio inox, 5 programmi",
-      "url": "https://www.amazon.it/dp/B0BXH1K7WF",
-      "immagine": "https://m.media-amazon.com/images/I/31lI3rFXUKL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 51.99,
-      "prezzo_abituale": 73.96,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (49,99 € secondo CamelCamelCamel), con una media di 73,96 €. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T16:55:53+01:00"
     }
   ]
 }
