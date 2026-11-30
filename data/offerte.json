@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-30T01:11:17+01:00",
+  "aggiornato": "2026-11-30T01:24:43+01:00",
   "offerte": [
+    {
+      "id": "B0H8R8WGBV",
+      "titolo": "SoundPEATS Clip1 auricolari open-ear a clip",
+      "url": "https://www.amazon.it/dp/B0H8R8WGBV",
+      "immagine": "https://m.media-amazon.com/images/I/413xK9HweUL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 85.99,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "SoundPEATS EU (spedito da Amazon)",
+      "nota": "-42% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (85,99€); prodotto nuovo, venduto dallo store ufficiale.",
+      "trovata_il": "2026-11-30T01:24:43+01:00"
+    },
+    {
+      "id": "B00JSK4RBQ",
+      "titolo": "KitchenAid tostapane 2 fessure 5KMT221",
+      "url": "https://www.amazon.it/dp/B00JSK4RBQ",
+      "immagine": "https://m.media-amazon.com/images/I/81MydqP+ZZL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 65.0,
+      "prezzo_abituale": 97.68,
+      "minimo_storico": 65.0,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Camel, dal 2016): 65€ contro media 97,68€ e massimo 139€.",
+      "trovata_il": "2026-11-30T01:24:43+01:00"
+    },
+    {
+      "id": "B0CHN4BDYF",
+      "titolo": "Google Fitbit Charge 6 activity tracker + 3 mesi Google Health Premium",
+      "url": "https://www.amazon.it/dp/B0CHN4BDYF",
+      "immagine": "https://m.media-amazon.com/images/I/61Xrva7M2+L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.0,
+      "prezzo_abituale": 118.25,
+      "minimo_storico": 84.9,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (84,90€, giu 2026): media Camel 118,25€, minimo 30 giorni 97€, listino 159,95€.",
+      "trovata_il": "2026-11-30T01:24:43+01:00"
+    },
     {
       "id": "B0FNYCH1VL",
       "titolo": "Philips Airfryer 4000 - Friggitrice ad aria verticale 10L (5+5L) NA460/00",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato (Scontiamolo): 48,90€ venduto da Amazon, minimo 30gg 59,90€.",
       "trovata_il": "2026-11-29T10:24:07+01:00"
-    },
-    {
-      "id": "B0F5FXBZLC",
-      "titolo": "Amazon Kids Tablet 11 (ultimo modello), schermo 2,5K da 11\"",
-      "url": "https://www.amazon.it/dp/B0F5FXBZLC",
-      "immagine": "https://m.media-amazon.com/images/I/71CZbjm8hML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.99,
-      "prezzo_abituale": 329.99,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "199,99€ contro un minimo 30gg di 329,99€ indicato da Amazon (-39%).",
-      "trovata_il": "2026-11-29T10:02:26+01:00"
-    },
-    {
-      "id": "B0BRL8B5L5",
-      "titolo": "Samsung Odyssey G5 (C34G55) Monitor Gaming Curvo 34\" Ultra WQHD 165 Hz",
-      "url": "https://www.amazon.it/dp/B0BRL8B5L5",
-      "immagine": "https://m.media-amazon.com/images/I/71j7quVjlJL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.0,
-      "prezzo_abituale": 228.99,
-      "minimo_storico": 199.0,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "199€ venduto da Amazon: prezzo più basso tra i negozi (altri 228-264€), ad aprile era in promo a 237€. Probabile minimo storico.",
-      "trovata_il": "2026-11-29T09:46:27+01:00"
-    },
-    {
-      "id": "B0GM1S9LV7",
-      "titolo": "Hisense 75E7DS Smart TV 75\" QLED 4K HDR Dolby Vision IQ",
-      "url": "https://www.amazon.it/dp/B0GM1S9LV7",
-      "immagine": "https://m.media-amazon.com/images/I/71FALmHAB4L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 582.0,
-      "prezzo_abituale": 799.0,
-      "minimo_storico": 582.0,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "582€ venduto da Amazon: a ottobre era in promo a 799€ (listino 1.199€). Probabile minimo storico.",
-      "trovata_il": "2026-11-29T09:25:47+01:00"
     }
   ]
 }
