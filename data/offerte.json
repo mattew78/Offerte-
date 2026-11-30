@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T03:36:52+01:00",
+  "aggiornato": "2026-11-30T03:48:46+01:00",
   "offerte": [
+    {
+      "id": "B0FMXY4ZKG",
+      "titolo": "XGIMI Horizon 20 Pro Proiettore home cinema 4K laser",
+      "url": "https://www.amazon.it/dp/B0FMXY4ZKG",
+      "immagine": "https://m.media-amazon.com/images/I/41DRccXl+QL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1599.0,
+      "prezzo_abituale": 1999.0,
+      "minimo_storico": 1749.0,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "XGIMI Official Store (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: sotto il minimo Camel di 1.749€ (giu 2026); min. 30gg 1.999€, media 1.997,88€, listino 2.099€ (-24%). Venduto da XGIMI Official Store, spedito da Amazon",
+      "trovata_il": "2026-11-30T03:48:46+01:00"
+    },
+    {
+      "id": "B0GF2WZ1BF",
+      "titolo": "EZVIZ C6N G1 4K Telecamera Wi-Fi Interno 8MP 360° Pan/Tilt/Zoom (confezione da 2)",
+      "url": "https://www.amazon.it/dp/B0GF2WZ1BF",
+      "immagine": "https://m.media-amazon.com/images/I/41TQvIdboFL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 112.54,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Ezviz Direct (spedito da Amazon)",
+      "nota": "Al minimo storico: pari al minimo di 89,99€ (Camel, giu 2026; media 112,54€, listino 119,99€ -25%, min. 30gg 102,14€). Kit 2 telecamere, venduto da Ezviz Direct, spedito da Amazon",
+      "trovata_il": "2026-11-30T03:48:46+01:00"
+    },
     {
       "id": "B0FCY5R37G",
       "titolo": "EZVIZ C6N G1 4K Telecamera Wi-Fi Interno 8MP Pan/Tilt/Zoom, visione notturna a colori",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Sotto il minimo storico Amazon (Camel: 51,99€), media 90,06€; listino 99,99€.",
       "trovata_il": "2026-11-29T12:39:25+01:00"
-    },
-    {
-      "id": "B0GXWHDT97",
-      "titolo": "Samsung 48\"  QE48S83HAEXZT OLED 4K AI Football Mode Smart TV Vision AI 2026",
-      "url": "https://www.amazon.it/dp/B0GXWHDT97",
-      "immagine": "https://m.media-amazon.com/images/I/71vGUsxvE8L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 749.25,
-      "prezzo_abituale": 949.0,
-      "minimo_storico": 749.25,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: 749,25€ contro prezzo più basso ultimi 30gg 828€ e unico prezzo Amazon tracciato da CamelCamelCamel 949€ (giu 2026); listino 1.299€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T12:22:20+01:00"
-    },
-    {
-      "id": "B0987C1JFD",
-      "titolo": "Imetec Ceramic Compact – Termoventilatore ceramico",
-      "url": "https://www.amazon.it/dp/B0987C1JFD",
-      "immagine": "https://m.media-amazon.com/images/I/81JSc-RtbdL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.99,
-      "prezzo_abituale": 73.2,
-      "minimo_storico": 49.39,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico CamelCamelCamel (49,39€, nov 2022): 49,99€ contro media Amazon 73,20€, listino 84,99€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T12:22:20+01:00"
     }
   ]
 }
