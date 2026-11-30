@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T08:21:27+01:00",
+  "aggiornato": "2026-11-30T08:41:44+01:00",
   "offerte": [
+    {
+      "id": "B0CC6FW5HL",
+      "titolo": "Netatmo Telecamera Wi-Fi Interno 1080P con supporto a parete, visione notturna, senza abbonamenti",
+      "url": "https://www.amazon.it/dp/B0CC6FW5HL",
+      "immagine": "https://m.media-amazon.com/images/I/31EChA3aqxL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 199.99,
+      "minimo_storico": 109.89,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon 109,89€ (CamelCamelCamel, media 158,83€); -45% vs prezzo abituale 199,99€.",
+      "trovata_il": "2026-11-30T08:41:44+01:00"
+    },
+    {
+      "id": "B09QBR7XJD",
+      "titolo": "SwitchBot Termometro Igrometro Bluetooth da interno con memorizzazione dati",
+      "url": "https://www.amazon.it/dp/B09QBR7XJD",
+      "immagine": "https://m.media-amazon.com/images/I/41y4VydhVpL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 10.44,
+      "prezzo_abituale": 21.99,
+      "minimo_storico": 10.44,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "SwitchBot (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: sotto il minimo Amazon 12,29€ e terzi 10,99€ (CamelCamelCamel, media 20,87€); -50% vs media.",
+      "trovata_il": "2026-11-30T08:41:44+01:00"
+    },
     {
       "id": "B0FDL1XP3J",
       "titolo": "Philips Multigroom serie 3000 9 in 1 - Rifinitore barba, capelli e corpo MG3946/15",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (49,99 € secondo CamelCamelCamel), con una media di 73,96 €. Venduto da Amazon.",
       "trovata_il": "2026-11-29T16:55:53+01:00"
-    },
-    {
-      "id": "B0D2HKCMBP",
-      "titolo": "Shokz OpenRun Pro 2 cuffie a conduzione ossea, IP55 - Nero",
-      "url": "https://www.amazon.it/dp/B0D2HKCMBP",
-      "immagine": "https://m.media-amazon.com/images/I/212C4tzT1dL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.0,
-      "prezzo_abituale": 199.0,
-      "minimo_storico": 149.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "SHOKZ Store (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: CamelCamelCamel registrava al massimo 159 € come prezzo più basso; il minimo degli ultimi 30 giorni era 199 €.",
-      "trovata_il": "2026-11-29T16:53:43+01:00"
-    },
-    {
-      "id": "B0GVG3GHS8",
-      "titolo": "Dell 24 Monitor SE2426HS, Full HD, 144Hz, IPS, 1ms MPRT",
-      "url": "https://www.amazon.it/dp/B0GVG3GHS8",
-      "immagine": "https://m.media-amazon.com/images/I/416E60FWkwL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 92.0,
-      "prezzo_abituale": 115.0,
-      "minimo_storico": 92.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 92 € contro un minimo di 115 € negli ultimi 30 giorni secondo Amazon. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T16:53:43+01:00"
     }
   ]
 }
