@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T06:56:44+01:00",
+  "aggiornato": "2026-11-30T07:24:49+01:00",
   "offerte": [
+    {
+      "id": "B08J49F1KZ",
+      "titolo": "Music Sound HEADBAND Bluetooth Basic - Cuffie on-ear Bluetooth, archetto estendibile, 14h, nero",
+      "url": "https://www.amazon.it/dp/B08J49F1KZ",
+      "immagine": "https://m.media-amazon.com/images/I/91N4RAsyGML.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.0,
+      "prezzo_abituale": 12.99,
+      "minimo_storico": 8.0,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (8,00€ CamelCamelCamel); media Amazon 12,99€, minimo 30gg 11,99€.",
+      "trovata_il": "2026-11-30T07:24:49+01:00"
+    },
     {
       "id": "B07W6GVS5C",
       "titolo": "Logitech G G213 Prodigy Tastiera Gaming Cablata (Nero) ITA QWERTY",
@@ -2983,21 +2998,6 @@
       "venditore": "TP-Link IT",
       "nota": "Minimo storico Keepa (abituale 220-270€); venduto da TP-Link IT, spedito da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/51n-YqojuPL._AC_SL1000_.jpg",
-      "trovata_il": "2026-11-29T14:27:35+01:00"
-    },
-    {
-      "id": "B07VSY6C48",
-      "titolo": "Philips Robot da cucina multifunzione Viva, 850W, 31 funzioni",
-      "url": "https://www.amazon.it/dp/B07VSY6C48",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 164.99,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Keepa (abituale recente 130-170€); venduto da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/510+bWVmVmL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:27:35+01:00"
     }
   ]
