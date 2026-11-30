@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-11-30T01:24:43+01:00",
+  "aggiornato": "2026-11-30T01:43:05+01:00",
   "offerte": [
+    {
+      "id": "B0DKFMSMYK",
+      "titolo": "AMD Ryzen 7 9800X3D 8 core/16 thread, AM5, 104 MB cache",
+      "url": "https://www.amazon.it/dp/B0DKFMSMYK",
+      "immagine": "https://m.media-amazon.com/images/I/41RRIy3PyvL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 378.99,
+      "prezzo_abituale": 439.27,
+      "minimo_storico": 378.99,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: sotto il precedente 380,82€ (CamelCamelCamel, lug 2026); minimo 30gg Amazon 404€.",
+      "trovata_il": "2026-11-30T01:43:05+01:00"
+    },
+    {
+      "id": "B0CSPN2G5Z",
+      "titolo": "Razer Viper V3 Pro mouse gaming wireless 54g, 8K Hz",
+      "url": "https://www.amazon.it/dp/B0CSPN2G5Z",
+      "immagine": "https://m.media-amazon.com/images/I/31f-at+es2L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 107.29,
+      "prezzo_abituale": 166.32,
+      "minimo_storico": 107.29,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel); -35% sulla media storica 166,32€, listino 179,99€.",
+      "trovata_il": "2026-11-30T01:43:05+01:00"
+    },
+    {
+      "id": "B0FLDVJSZQ",
+      "titolo": "Tineco Floor ONE S7 Stretch Steam lavapavimenti a vapore senza fili",
+      "url": "https://www.amazon.it/dp/B0FLDVJSZQ",
+      "immagine": "https://m.media-amazon.com/images/I/41QW8B+u1zL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 329.0,
+      "prezzo_abituale": 569.96,
+      "minimo_storico": 329.0,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Tineco (store ufficiale)",
+      "nota": "Nuovo minimo storico: prima il più basso era 474€ (Camel); -42% sulla media 569,96€, -25% sul minimo 30gg 439€.",
+      "trovata_il": "2026-11-30T01:43:05+01:00"
+    },
     {
       "id": "B0H8R8WGBV",
       "titolo": "SoundPEATS Clip1 auricolari open-ear a clip",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico CamelCamelCamel (35,14€, media 45,78€, listino 58€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T10:56:56+01:00"
-    },
-    {
-      "id": "B0FVFNGXSM",
-      "titolo": "Dyson Clean+Wash Hygiene Lavapavimenti Elettrico, Senza Filtri",
-      "url": "https://www.amazon.it/dp/B0FVFNGXSM",
-      "immagine": "https://m.media-amazon.com/images/I/61dbc0AJbgL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.0,
-      "prezzo_abituale": 407.3,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico CamelCamelCamel (299€, media 407€, massimo 499€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T10:56:56+01:00"
-    },
-    {
-      "id": "B0F93T1XLC",
-      "titolo": "Electrolux Serie 700 Lavatrice 9 kg 1400 giri SteamCare EW7F39",
-      "url": "https://www.amazon.it/dp/B0F93T1XLC",
-      "immagine": "https://m.media-amazon.com/images/I/415EVzA9GqL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 452.27,
-      "prezzo_abituale": 561.76,
-      "minimo_storico": 447.15,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico CamelCamelCamel (447,15€ ad agosto), media 561,76€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T10:56:56+01:00"
-    },
-    {
-      "id": "B0CYSYYWW8",
-      "titolo": "COMFEE' Forno a Microonde Nero, 20 Litri, 700 W",
-      "url": "https://www.amazon.it/dp/B0CYSYYWW8",
-      "immagine": "https://m.media-amazon.com/images/I/61JiVZ6XjwL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 48.9,
-      "prezzo_abituale": 59.9,
-      "minimo_storico": 48.9,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato (Scontiamolo): 48,90€ venduto da Amazon, minimo 30gg 59,90€.",
-      "trovata_il": "2026-11-29T10:24:07+01:00"
     }
   ]
 }
