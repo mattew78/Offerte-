@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T03:51:17+01:00",
+  "aggiornato": "2026-11-30T03:53:45+01:00",
   "offerte": [
+    {
+      "id": "B007HMQO18",
+      "titolo": "SEVERIN DK 1091 Fornello elettrico Ø 18 cm 1.500 W, piastra in ghisa, termostato",
+      "url": "https://www.amazon.it/dp/B007HMQO18",
+      "immagine": "https://m.media-amazon.com/images/I/31uS1TASNaL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 16.99,
+      "prezzo_abituale": 28.43,
+      "minimo_storico": 16.82,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (16,82€, Camel 2014): -40% sulla media Camel di 28,43€, -32% sul minimo dei 30 giorni (24,99€). Venduto e spedito da Amazon",
+      "trovata_il": "2026-11-30T03:53:45+01:00"
+    },
     {
       "id": "B0GRGLHF3Q",
       "titolo": "Baseus EP10 NC Auricolari Bluetooth con cancellazione del rumore -43 dB ANC, IP55, 41 ore",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: Camel min Amazon 299,99€, media 341,92€; listino 429,99€.",
-      "trovata_il": "2026-11-29T12:39:25+01:00"
-    },
-    {
-      "id": "B0CC5DT54L",
-      "titolo": "MSI MAG CORELIQUID E240 AIO Dissipatore a Liquido",
-      "url": "https://www.amazon.it/dp/B0CC5DT54L",
-      "immagine": "https://m.media-amazon.com/images/I/61JT5K4mR5L._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 52.99,
-      "prezzo_abituale": 81.44,
-      "minimo_storico": 52.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Camel (52,99€), media 81,44€; min 30gg 73,71€; listino 109€.",
       "trovata_il": "2026-11-29T12:39:25+01:00"
     }
   ]
