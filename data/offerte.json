@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T05:37:04+01:00",
+  "aggiornato": "2026-11-30T05:51:40+01:00",
   "offerte": [
+    {
+      "id": "B087CTR5VW",
+      "titolo": "Twinkly Music, Sensore Sonoro per Luci LED Twinkly (Bluetooth e Wi-Fi, USB)",
+      "url": "https://www.amazon.it/dp/B087CTR5VW",
+      "immagine": "https://m.media-amazon.com/images/I/71hWNhz9TtL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 11.99,
+      "prezzo_abituale": 26.45,
+      "minimo_storico": 11.99,
+      "sconto_percentuale": 55,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-55% vs prezzo più basso ultimi 30gg mostrato da Amazon (26,45€); pari al minimo storico Amazon (CamelCamelCamel, media 16,92€). Venduto da Amazon.",
+      "trovata_il": "2026-11-30T05:51:40+01:00"
+    },
+    {
+      "id": "B0B1P5DJSL",
+      "titolo": "Garmin Forerunner 265S 42mm, Smartwatch GPS per la Corsa, Black",
+      "url": "https://www.amazon.it/dp/B0B1P5DJSL",
+      "immagine": "https://m.media-amazon.com/images/I/41G8-peQrgL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 279.0,
+      "prezzo_abituale": 299.0,
+      "minimo_storico": 279.0,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo tracciato da CamelCamelCamel (284,05€, media terzi 441,55€, storico da nov 2025); -7% vs minimo 30gg Amazon 299€. Venduto da Amazon.",
+      "trovata_il": "2026-11-30T05:51:40+01:00"
+    },
     {
       "id": "B0GLYFK4J2",
       "titolo": "DREAME Z30 Pro Aqua-A Aspirapolvere Lavapavimenti senza fili, 28.000 Pa/310 AW",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (uscito a 1.399€ a settembre, poi 1.099€); venduto da Amazon",
-      "trovata_il": "2026-11-29T13:36:23+01:00"
-    },
-    {
-      "id": "B0H1JC29D3",
-      "titolo": "DREAME Matrix10 Pro Robot Aspirapolvere Lavapavimenti, Aspir. 30.000 Pa",
-      "url": "https://www.amazon.it/dp/B0H1JC29D3",
-      "immagine": "https://m.media-amazon.com/images/I/81wgCMm6nzL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 569.0,
-      "prezzo_abituale": 999.0,
-      "minimo_storico": 569.0,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa, min. 30 giorni 999€; venduto da Amazon",
-      "trovata_il": "2026-11-29T13:36:23+01:00"
-    },
-    {
-      "id": "B0FS762MLX",
-      "titolo": "Amazfit T-Rex 3 Pro Smartwatch Outdoor 44mm, Torcia Built-in, Mappe Offline",
-      "url": "https://www.amazon.it/dp/B0FS762MLX",
-      "immagine": "https://m.media-amazon.com/images/I/71MbMH7GLIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 239.0,
-      "prezzo_abituale": 309.29,
-      "minimo_storico": 239.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (abituale 310-350€); venduto da Amazon",
       "trovata_il": "2026-11-29T13:36:23+01:00"
     }
   ]
