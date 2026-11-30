@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T02:34:13+01:00",
+  "aggiornato": "2026-11-30T02:56:42+01:00",
   "offerte": [
+    {
+      "id": "B0DZD6RW7L",
+      "titolo": "Samsung Forno a Microonde Grill MG23K3515CSE1 con Piatto Doratore, 23L, Silver",
+      "url": "https://www.amazon.it/dp/B0DZD6RW7L",
+      "immagine": "https://m.media-amazon.com/images/I/31PDR4jB4UL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.0,
+      "prezzo_abituale": 127.99,
+      "minimo_storico": 99.0,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 111,33€ (Camel, media 126,27€); prezzo più basso 30gg 127,99€. Venduto e spedito da Amazon",
+      "trovata_il": "2026-11-30T02:56:42+01:00"
+    },
+    {
+      "id": "B0H333H18G",
+      "titolo": "Amazfit Balance 3 Smartwatch GPS 48mm, Vetro Zaffiro, Cassa in Titanio",
+      "url": "https://www.amazon.it/dp/B0H333H18G",
+      "immagine": "https://m.media-amazon.com/images/I/41hOO0l+GcL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 329.99,
+      "prezzo_abituale": 445.0,
+      "minimo_storico": 329.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (prodotto uscito da pochi mesi a 449,90€); prezzo più basso 30gg mostrato da Amazon 445€. Venduto e spedito da Amazon",
+      "trovata_il": "2026-11-30T02:56:42+01:00"
+    },
     {
       "id": "B0CHMN4KVN",
       "titolo": "JBL Live 770 NC Cuffie Over-Ear Wireless, Nero",
@@ -2969,36 +2999,6 @@
       "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
       "nota": "Minimo storico segnalato: 19,99€ contro listino/prezzo abituale 39€ (-49%; recensioni confermano costo abituale ~40€). Venduto da ECOVACS ufficiale, spedito da Amazon.",
       "trovata_il": "2026-11-29T11:51:53+01:00"
-    },
-    {
-      "id": "B0D3JFVGFV",
-      "titolo": "Beats Solo Buds Auricolari wireless - Grigio tempesta",
-      "url": "https://www.amazon.it/dp/B0D3JFVGFV",
-      "immagine": "https://m.media-amazon.com/images/I/21nioexbxZL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.0,
-      "prezzo_abituale": 79.85,
-      "minimo_storico": 47.0,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon (47€, nov 2025): 49€ contro media Amazon 79,85€ (CamelCamelCamel), listino 89,95€ (-45%), minimo 30gg 59,90€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T11:39:27+01:00"
-    },
-    {
-      "id": "B0DZ31WDCN",
-      "titolo": "MOVA V50 Ultra Robot Aspirapolvere Lavapavimenti con stazione, Nero",
-      "url": "https://www.amazon.it/dp/B0DZ31WDCN",
-      "immagine": "https://m.media-amazon.com/images/I/31sCv0yPdSL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 1000.37,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon: 499€ contro minimo CamelCamelCamel Amazon precedente 649€ (media Amazon 1.000€, listino 1.199€; minimo terzi 339€ a feb 2026). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T11:21:36+01:00"
     }
   ]
 }
