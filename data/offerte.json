@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T08:57:23+01:00",
+  "aggiornato": "2026-11-30T09:05:50+01:00",
   "offerte": [
+    {
+      "id": "B0FR9BQ3ZC",
+      "titolo": "Blink Arc (ultimo modello) con 2 videocamere Blink Mini 2K+ incluse, visione panoramica 180°",
+      "url": "https://www.amazon.it/dp/B0FR9BQ3ZC",
+      "immagine": "https://m.media-amazon.com/images/I/71HOu+HmppL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 40.99,
+      "prezzo_abituale": 109.98,
+      "minimo_storico": 40.99,
+      "sconto_percentuale": 63,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: kit Arc + 2 Mini 2K+ a 40,99€ venduto da Amazon, minimo 30gg 109,98€. Può sparire presto.",
+      "trovata_il": "2026-11-30T09:05:50+01:00"
+    },
     {
       "id": "B0H8SLF5NK",
       "titolo": "Panasonic Smart TV 43 pollici W80C 4K Vivid QLED+, Fire TV [2026]",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (12,99 €) secondo Prezzaffari; la media degli ultimi 90 giorni è 21,11 €. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T16:57:56+01:00"
-    },
-    {
-      "id": "B0FV92PFV5",
-      "titolo": "MSI MAG 242CA Monitor Gaming 24\" FHD curvo 1500R, VA, 180 Hz, 1ms",
-      "url": "https://www.amazon.it/dp/B0FV92PFV5",
-      "immagine": "https://m.media-amazon.com/images/I/71TQLfCBDlL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.0,
-      "prezzo_abituale": 107.17,
-      "minimo_storico": 89.0,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (89 €) secondo Prezzaffari; la media degli ultimi 90 giorni è 107,17 € e il minimo degli ultimi 30 giorni su Amazon è 99 €. Venduto da Amazon.",
       "trovata_il": "2026-11-29T16:57:56+01:00"
     }
   ]
