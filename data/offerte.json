@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T03:53:45+01:00",
+  "aggiornato": "2026-11-30T04:17:46+01:00",
   "offerte": [
+    {
+      "id": "B0BCTPGB6P",
+      "titolo": "Hisense H20MOWP1 Forno Microonde con Controllo Meccanico, 20 L, 700 W, Bianco",
+      "url": "https://www.amazon.it/dp/B0BCTPGB6P",
+      "immagine": "https://m.media-amazon.com/images/I/31Clo4B26lL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 58.9,
+      "prezzo_abituale": 78.6,
+      "minimo_storico": 59.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 59,00€ (CamelCamelCamel, dic 2025); -25% vs minimo 30gg 78,60€.",
+      "trovata_il": "2026-11-30T04:17:46+01:00"
+    },
+    {
+      "id": "B0FGJC449H",
+      "titolo": "TCL C1 Mini Proiettore Portatile, Google TV/Netflix integrati, 4K compatibile, 8W Dolby Audio, Auto Focus",
+      "url": "https://www.amazon.it/dp/B0FGJC449H",
+      "immagine": "https://m.media-amazon.com/images/I/31e0cg3H-mL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.0,
+      "prezzo_abituale": 228.23,
+      "minimo_storico": 189.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "TCL Projector Official (spedito da Amazon)",
+      "nota": "Vicino al minimo storico (189,99€ giu 2026, Camel); -13% vs minimo 30gg 228,23€. Venduto dallo store ufficiale TCL.",
+      "trovata_il": "2026-11-30T04:17:46+01:00"
+    },
     {
       "id": "B007HMQO18",
       "titolo": "SEVERIN DK 1091 Fornello elettrico Ø 18 cm 1.500 W, piastra in ghisa, termostato",
@@ -2969,36 +2999,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Sotto il minimo storico Camel (419€ ago 2026, media 541€); min 30gg 429€; listino 799€.",
       "trovata_il": "2026-11-29T12:48:54+01:00"
-    },
-    {
-      "id": "B0CJ3G7DBS",
-      "titolo": "Sony INZONE Buds Auricolari gaming True Wireless, 360 Spatial Sound, ANC",
-      "url": "https://www.amazon.it/dp/B0CJ3G7DBS",
-      "immagine": "https://m.media-amazon.com/images/I/61XrIQUmwAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.0,
-      "prezzo_abituale": 173.26,
-      "minimo_storico": 139.0,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sotto il minimo storico Amazon (Camel: 139€ giu 2026, media 173€); min 30gg Amazon 129€; listino 199€.",
-      "trovata_il": "2026-11-29T12:39:25+01:00"
-    },
-    {
-      "id": "B0BW4H5VZR",
-      "titolo": "Electrolux Serie 700 Scopa Elettrica senza Fili con Mocio, EP71B14WET",
-      "url": "https://www.amazon.it/dp/B0BW4H5VZR",
-      "immagine": "https://m.media-amazon.com/images/I/71sZwrefbUL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 219.99,
-      "prezzo_abituale": 341.92,
-      "minimo_storico": 299.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: Camel min Amazon 299,99€, media 341,92€; listino 429,99€.",
-      "trovata_il": "2026-11-29T12:39:25+01:00"
     }
   ]
 }
