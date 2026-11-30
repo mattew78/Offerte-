@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T03:09:58+01:00",
+  "aggiornato": "2026-11-30T03:24:02+01:00",
   "offerte": [
+    {
+      "id": "B0D9MCK4R8",
+      "titolo": "HyperX QuadCast 2 Microfono USB a condensatore per gaming e streaming, Nero/Rosso",
+      "url": "https://www.amazon.it/dp/B0D9MCK4R8",
+      "immagine": "https://m.media-amazon.com/images/I/31-uD2poU2L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 125.77,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 94,05€ (Camel, media 125,77€; listino 149,99€, -40%). Nuovo, venduto e spedito da Amazon",
+      "trovata_il": "2026-11-30T03:24:02+01:00"
+    },
+    {
+      "id": "B091BRJSRN",
+      "titolo": "UGREEN Nexode 65W Caricatore USB C GaN 3 porte (Nero)",
+      "url": "https://www.amazon.it/dp/B091BRJSRN",
+      "immagine": "https://m.media-amazon.com/images/I/3103U0AJkhL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.42,
+      "prezzo_abituale": 25.96,
+      "minimo_storico": 19.42,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Al minimo storico (Camel: minimo 19,42€, media 25,96€; listino 29,99€, -35%). Venduto dal marchio UGREEN, spedito da Amazon",
+      "trovata_il": "2026-11-30T03:24:02+01:00"
+    },
     {
       "id": "B0CZPKPFTW",
       "titolo": "Beats Solo 4 Cuffie on-ear wireless, 50 ore di autonomia - Rosa nuvola",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico CamelCamelCamel (99€, dic 2025): 99,99€ contro media Amazon 124,75€ e prezzo più basso ultimi 30gg 129,99€; listino 179€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T12:22:20+01:00"
-    },
-    {
-      "id": "B0DWN52VMT",
-      "titolo": "Echo Spot (Ultimo modello) con Alexa+, Blu Oceano + Philips Hue White Lampadina LED Smart (E27), Bundle",
-      "url": "https://www.amazon.it/dp/B0DWN52VMT",
-      "immagine": "https://m.media-amazon.com/images/I/21t7DJlewAL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 136.37,
-      "minimo_storico": null,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Black Friday dispositivi Amazon: 54,99€ contro prezzo più basso degli ultimi 30 giorni 136,37€ (-60%); CamelCamelCamel lo rilevava a 112,98€ (set 2026). Venduto e spedito da Amazon, fino a esaurimento scorte promo.",
-      "trovata_il": "2026-11-29T12:11:14+01:00"
-    },
-    {
-      "id": "B0D7NM24GV",
-      "titolo": "HyperX Cloud Mini Wireless Black Red - Cuffie gaming Bluetooth per ragazzi",
-      "url": "https://www.amazon.it/dp/B0D7NM24GV",
-      "immagine": "https://m.media-amazon.com/images/I/41YEcvH+g7L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 22.99,
-      "prezzo_abituale": 42.49,
-      "minimo_storico": 22.99,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon. 22,99€ contro listino 42,49€ (-46%); ultimo prezzo Amazon tracciato da CamelCamelCamel 34,99€ (mag 2026, -34%): prezzo più basso mai rilevato. Offerta a tempo fino a esaurimento scorte promo.",
-      "trovata_il": "2026-11-29T11:51:53+01:00"
     }
   ]
 }
