@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T06:37:03+01:00",
+  "aggiornato": "2026-11-30T06:56:44+01:00",
   "offerte": [
+    {
+      "id": "B07W6GVS5C",
+      "titolo": "Logitech G G213 Prodigy Tastiera Gaming Cablata (Nero) ITA QWERTY",
+      "url": "https://www.amazon.it/dp/B07W6GVS5C",
+      "immagine": "https://m.media-amazon.com/images/I/31Hu+oydAbL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.99,
+      "prezzo_abituale": 45.6,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (34,99€ CamelCamelCamel); media Amazon 45,60€.",
+      "trovata_il": "2026-11-30T06:56:44+01:00"
+    },
     {
       "id": "B0CG19QXWD",
       "titolo": "DJI Osmo Pocket 3, fotocamera per vlog con CMOS da 1'', 4K/120fps",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Keepa (abituale recente 130-170€); venduto da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/510+bWVmVmL._AC_SL1500_.jpg",
-      "trovata_il": "2026-11-29T14:27:35+01:00"
-    },
-    {
-      "id": "B0D9KKXDZK",
-      "titolo": "Ariston DEOS EVO 10 - Deumidificatore Portatile Casa 10L Ambienti Fino 35㎡",
-      "url": "https://www.amazon.it/dp/B0D9KKXDZK",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 85.46,
-      "prezzo_abituale": 99.9,
-      "minimo_storico": 85.46,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Keepa (abituale ~100€), min. 30 giorni 98,90€; venduto da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/61j529lOWJL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:27:35+01:00"
     }
   ]
