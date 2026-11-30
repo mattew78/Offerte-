@@ -1,21 +1,6 @@
 {
-  "aggiornato": "2026-11-30T03:24:43+01:00",
+  "aggiornato": "2026-11-30T03:24:02+01:00",
   "offerte": [
-    {
-      "id": "B0FJGHVKLW",
-      "titolo": "Russell Hobbs Brontë Stone Tostapane 2 fette, 6 livelli di doratura, fessure larghe (26761-56)",
-      "url": "https://www.amazon.it/dp/B0FJGHVKLW",
-      "immagine": "https://m.media-amazon.com/images/I/31zzOAp5fHL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 25.9,
-      "prezzo_abituale": 50.7,
-      "minimo_storico": 25.9,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-49% sul prezzo mediano Amazon di 50,70€ (Camel: ultimo prezzo Amazon 42,30€; listino 69,90€). Venduto e spedito da Amazon",
-      "trovata_il": "2026-11-30T03:24:43+01:00"
-    },
     {
       "id": "B0D9MCK4R8",
       "titolo": "HyperX QuadCast 2 Microfono USB a condensatore per gaming e streaming, Nero/Rosso",
@@ -2998,6 +2983,21 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico CamelCamelCamel (49,39€, nov 2022): 49,99€ contro media Amazon 73,20€, listino 84,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-11-29T12:22:20+01:00"
+    },
+    {
+      "id": "B0D96C62JX",
+      "titolo": "Hoover HF1 Plus Aspirapolvere Scopa Senza Fili | 45 Min Autonomia",
+      "url": "https://www.amazon.it/dp/B0D96C62JX",
+      "immagine": "https://m.media-amazon.com/images/I/61v6-TQ1pDL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 124.75,
+      "minimo_storico": 99.0,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico CamelCamelCamel (99€, dic 2025): 99,99€ contro media Amazon 124,75€ e prezzo più basso ultimi 30gg 129,99€; listino 179€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T12:22:20+01:00"
     }
   ]
