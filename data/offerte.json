@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-11-30T06:30:40+01:00",
+  "aggiornato": "2026-11-30T06:35:01+01:00",
   "offerte": [
+    {
+      "id": "B0FHWNZLKT",
+      "titolo": "Nothing Ear (3) Auricolari Wireless In-Ear con cancellazione adattiva del rumore, Hi-Res LDAC – Bianco",
+      "url": "https://www.amazon.it/dp/B0FHWNZLKT",
+      "immagine": "https://m.media-amazon.com/images/I/71mToU0TGeL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 103.55,
+      "prezzo_abituale": 179.0,
+      "minimo_storico": 103.55,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-42% vs listino 179€ (media Camel 156,73€). Nuovo minimo storico: Camel min Amazon precedente 122,55€ (giu 2026); min 30gg 109€.",
+      "trovata_il": "2026-11-30T06:35:01+01:00"
+    },
     {
       "id": "B0DG2WQMRD",
       "titolo": "Anker cavo USB C a USB C 240W 90cm (iPad, MacBook, iPhone 15/16, Galaxy)",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico Keepa (uscito a 449,90€, poi 359,90€); venduto da Amazon",
       "immagine": "https://m.media-amazon.com/images/I/612Fin0Br4L._AC_SL1500_.jpg",
-      "trovata_il": "2026-11-29T14:07:22+01:00"
-    },
-    {
-      "id": "B0G39ZXB2W",
-      "titolo": "Star Wars Outlaws (Xbox X)",
-      "url": "https://www.amazon.it/dp/B0G39ZXB2W",
-      "categoria": "Videogiochi e console",
-      "prezzo": 14.99,
-      "prezzo_abituale": 24.99,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Keepa (abituale 20-30€); venduto e spedito da Amazon",
-      "immagine": "https://m.media-amazon.com/images/I/81a7kwbJhhL._AC_SL1500_.jpg",
       "trovata_il": "2026-11-29T14:07:22+01:00"
     }
   ]
