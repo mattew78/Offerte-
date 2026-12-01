@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T18:22:53+01:00",
+  "aggiornato": "2026-12-01T18:38:31+01:00",
   "offerte": [
+    {
+      "id": "B0G442LF3B",
+      "titolo": "UGREEN Switch Ethernet Gigabit 24 Porte, montaggio desktop o a parete",
+      "url": "https://www.amazon.it/dp/B0G442LF3B",
+      "immagine": "https://m.media-amazon.com/images/I/61kzFqUENOL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 51.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 51.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico; sotto il minimo dei 30 giorni (55,99€).",
+      "trovata_il": "2026-12-01T18:38:31+01:00"
+    },
     {
       "id": "B0FXMJ82HK",
       "titolo": "UGREEN Zapix Qi2 25W Caricatore Wireless 2 in 1 MagSafe (Bianco)",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente su Camel era 219,99€ (media 262,49€, minimo 30gg 239,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:21:29+01:00"
-    },
-    {
-      "id": "B0D42BR1WT",
-      "titolo": "Logitech Combo Touch per iPad Air 11 pollici (M2, M3, M4) ITA QWERTY, Grigio",
-      "url": "https://www.amazon.it/dp/B0D42BR1WT",
-      "immagine": "https://m.media-amazon.com/images/I/61kZSc31nuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 134.99,
-      "prezzo_abituale": 173.34,
-      "minimo_storico": 131.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (Camel 131,99€), media 173€, minimo 30gg 169€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:21:29+01:00"
     }
   ]
