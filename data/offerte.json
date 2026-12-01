@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T22:04:48+01:00",
+  "aggiornato": "2026-12-01T22:17:27+01:00",
   "offerte": [
+    {
+      "id": "B087GL3HY8",
+      "titolo": "Spontex Easy System Max+ lavapavimenti, mop piatto in microfibra con strizzatura integrata",
+      "url": "https://www.amazon.it/dp/B087GL3HY8",
+      "immagine": "https://m.media-amazon.com/images/I/31oIwsm2rvL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.78,
+      "prezzo_abituale": 23.9,
+      "minimo_storico": 15.78,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato, venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-01T22:17:27+01:00"
+    },
     {
       "id": "B0FCS8JWLQ",
       "titolo": "Moulinex Easy Fry Silence EZ5521, friggitrice ad aria silenziosa 5L, bianca",
@@ -2984,21 +2999,6 @@
       "venditore": "SwitchBot (spedito da Amazon)",
       "nota": "Pari al minimo storico (CamelCamelCamel: 179,99€, media 228,14€, listino 249,99€). Venduto da SwitchBot, spedito da Amazon.",
       "trovata_il": "2026-11-29T20:06:25+01:00"
-    },
-    {
-      "id": "B092R71V77",
-      "titolo": "Razer DeathAdder Essential (2021) mouse gaming cablato 6400 DPI, bianco",
-      "url": "https://www.amazon.it/dp/B092R71V77",
-      "immagine": "https://m.media-amazon.com/images/I/31-KN6O7kWL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 18.99,
-      "prezzo_abituale": 27.1,
-      "minimo_storico": 18.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel: 18,99€, media 27,10€, listino 39,99€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T19:47:59+01:00"
     }
   ]
 }
