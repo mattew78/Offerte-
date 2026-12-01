@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-01T21:10:01+01:00",
+  "aggiornato": "2026-12-01T21:25:19+01:00",
   "offerte": [
+    {
+      "id": "B0DQ5X2D8H",
+      "titolo": "Split Fiction PS5 | Videogiochi | Italiano",
+      "url": "https://www.amazon.it/dp/B0DQ5X2D8H",
+      "immagine": "https://m.media-amazon.com/images/I/51WxDz7LMZL._AC_SL1000_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 25.99,
+      "prezzo_abituale": 49.99,
+      "minimo_storico": 25.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 25,99 € venduto e spedito da Amazon (prima segnalato a 27,99 €), da 49,99 €.",
+      "trovata_il": "2026-12-01T21:25:19+01:00"
+    },
+    {
+      "id": "B0G3QF1GGW",
+      "titolo": "CORSAIR IRONCLAW Wireless SE (2026) Mouse da gioco 26.000 DPI, 10 pulsanti programmabili, nero",
+      "url": "https://www.amazon.it/dp/B0G3QF1GGW",
+      "immagine": "https://m.media-amazon.com/images/I/31K0tdCKeLL.png",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 64.99,
+      "prezzo_abituale": 89.99,
+      "minimo_storico": 64.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 64,99 € venduto e spedito da Amazon, da 89,99 € di listino (104 € da terzi ad aprile).",
+      "trovata_il": "2026-12-01T21:25:19+01:00"
+    },
     {
       "id": "B0GS5NVZZY",
       "titolo": "ECOVACS DEEBOT T30e OMNI Robot aspirapolvere lavapavimenti 25.000 Pa, ZeroTangle 3.0, stazione OMNI, bianco",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (Camel: media 19,03€, listino 24,99€); minimo 30gg 19€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T18:35:14+01:00"
-    },
-    {
-      "id": "B0DLP34ZJX",
-      "titolo": "MSI MAG CORELIQUID A13 240 dissipatore a liquido AIO per CPU",
-      "url": "https://www.amazon.it/dp/B0DLP34ZJX",
-      "immagine": "https://m.media-amazon.com/images/I/61OcrXmB7BL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 59.66,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (Camel: media 59,66€, listino 69€); minimo 30gg 57,49€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T18:33:12+01:00"
-    },
-    {
-      "id": "B0D9C1DT62",
-      "titolo": "CORSAIR RM850x alimentatore ATX 850W completamente modulare, basso rumore - Nero",
-      "url": "https://www.amazon.it/dp/B0D9C1DT62",
-      "immagine": "https://m.media-amazon.com/images/I/41X6Br20qJL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 107.9,
-      "prezzo_abituale": 144.33,
-      "minimo_storico": 107.9,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (Camel: media 144,33€, listino 169,90€); minimo 30gg 129,90€ (-17%). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T18:18:39+01:00"
     }
   ]
 }
