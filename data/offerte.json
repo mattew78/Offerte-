@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T19:49:19+01:00",
+  "aggiornato": "2026-12-01T20:23:50+01:00",
   "offerte": [
+    {
+      "id": "B0HF6FY9H6",
+      "titolo": "Sony ULT FIELD 1 - Altoparlante Bluetooth portatile wireless IP67, Blu",
+      "url": "https://www.amazon.it/dp/B0HF6FY9H6",
+      "immagine": "https://m.media-amazon.com/images/I/31l08O7JrtL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.9,
+      "prezzo_abituale": 139.0,
+      "minimo_storico": 59.9,
+      "sconto_percentuale": 57,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Variante blu tornata a 59,90 € (alle 20:0x era a 120,68 €), pari al minimo già visto per le altre colorazioni; venduto da Amazon, listino 139 €.",
+      "trovata_il": "2026-12-01T20:23:50+01:00"
+    },
     {
       "id": "B0GHSNQKXX",
       "titolo": "Google Fitbit Air - Activity tracker senza schermo, Nero ossidiana",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (Camel: minimo precedente 104,99€, media 141,61€, listino 149,90€); minimo 30gg 114,57€ (-21%). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:54:56+01:00"
-    },
-    {
-      "id": "B0DPZWDTGB",
-      "titolo": "MOVA AeroChef FD20 Pro friggitrice ad aria a doppio cestello (powered by Dreame)",
-      "url": "https://www.amazon.it/dp/B0DPZWDTGB",
-      "immagine": "https://m.media-amazon.com/images/I/61dpldwfocL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 74.99,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 74.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (Camel: minimo precedente 75€, media 100,10€, listino 149,99€); minimo 30gg 97,49€ (-23%). Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:54:56+01:00"
     }
   ]
