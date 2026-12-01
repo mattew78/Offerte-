@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T15:53:53+01:00",
+  "aggiornato": "2026-12-01T16:23:18+01:00",
   "offerte": [
+    {
+      "id": "B07SR2KZLQ",
+      "titolo": "Electrolux Serie 500 Forno da Incasso SteamBake 72 L, EOD5H40X",
+      "url": "https://www.amazon.it/dp/B07SR2KZLQ",
+      "immagine": "https://m.media-amazon.com/images/I/31K0tdCKeLL.png",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 329,
+      "prezzo_abituale": 372.38,
+      "minimo_storico": 329,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 332€); minimo 30 giorni 349€. Listino 739,99€ non realistico.",
+      "trovata_il": "2026-12-01T16:23:18+01:00"
+    },
     {
       "id": "B0GHN39ZGJ",
       "titolo": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, lavaggio panno 75°C",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (499€, già toccato a giugno), minimo 30gg 599€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:21:29+01:00"
-    },
-    {
-      "id": "B0HC6DZMHN",
-      "titolo": "Braun Regolabarba Uomo Serie 9 BT9525 Titanio, +7 Accessori, Custodia",
-      "url": "https://www.amazon.it/dp/B0HC6DZMHN",
-      "immagine": "https://m.media-amazon.com/images/I/81l-UyksdeL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.99,
-      "prezzo_abituale": 179.99,
-      "minimo_storico": 69.99,
-      "sconto_percentuale": 61,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: 69,99€ contro un minimo 30gg di 179,99€, venduto da Amazon. Potrebbe sparire presto.",
-      "trovata_il": "2026-11-29T17:11:11+01:00"
     }
   ]
 }
