@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-11-30T09:05:50+01:00",
+  "aggiornato": "2026-12-01T15:53:53+01:00",
   "offerte": [
+    {
+      "id": "B0GHN39ZGJ",
+      "titolo": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, lavaggio panno 75°C",
+      "url": "https://www.amazon.it/dp/B0GHN39ZGJ",
+      "immagine": "https://m.media-amazon.com/images/I/61UmiO9S3wL._AC_SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 329.99,
+      "prezzo_abituale": 589.99,
+      "minimo_storico": 329.99,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: -44% sul minimo dei 30 giorni (589,99€); prima il più basso era 369,99€.",
+      "trovata_il": "2026-12-01T15:53:53+01:00"
+    },
+    {
+      "id": "B0CRS25V19",
+      "titolo": "Arlo Essential 2K XL (2ª gen.) kit 3 telecamere WiFi senza fili esterno/interno",
+      "url": "https://www.amazon.it/dp/B0CRS25V19",
+      "immagine": "https://m.media-amazon.com/images/I/61UxLIFl-tL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 159.99,
+      "prezzo_abituale": 327.51,
+      "minimo_storico": 159.99,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Kit da 3 a 53€ l'una: -51% sul minimo dei 30 giorni, nuovo minimo storico Amazon (prima 309,99€).",
+      "trovata_il": "2026-12-01T15:53:53+01:00"
+    },
     {
       "id": "B0FR9BQ3ZC",
       "titolo": "Blink Arc (ultimo modello) con 2 videocamere Blink Mini 2K+ incluse, visione panoramica 180°",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Probabile errore di prezzo: 69,99€ contro un minimo 30gg di 179,99€, venduto da Amazon. Potrebbe sparire presto.",
       "trovata_il": "2026-11-29T17:11:11+01:00"
-    },
-    {
-      "id": "B0D5QX3LVV",
-      "titolo": "BenQ ZOWIE XL2566X+ Monitor Gaming eSports 24\", 400Hz, TN, DyAc 2, 1080p",
-      "url": "https://www.amazon.it/dp/B0D5QX3LVV",
-      "immagine": "https://m.media-amazon.com/images/I/41JpyjhS%2BML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 487.49,
-      "prezzo_abituale": 642.42,
-      "minimo_storico": 487.49,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: secondo CamelCamelCamel il minimo su Amazon era 599,99 € (media 642,42 €); il minimo degli ultimi 30 giorni era 613 €. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T16:59:28+01:00"
-    },
-    {
-      "id": "B0F6Y4TKLH",
-      "titolo": "Belkin BoostCharge Caricatore USB C 45W, Ricarica Rapida da Parete",
-      "url": "https://www.amazon.it/dp/B0F6Y4TKLH",
-      "immagine": "https://m.media-amazon.com/images/I/51XdnZmtXeL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 12.99,
-      "prezzo_abituale": 21.11,
-      "minimo_storico": 12.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (12,99 €) secondo Prezzaffari; la media degli ultimi 90 giorni è 21,11 €. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T16:57:56+01:00"
     }
   ]
 }
