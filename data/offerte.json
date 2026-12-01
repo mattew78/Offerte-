@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T19:40:01+01:00",
+  "aggiornato": "2026-12-01T19:49:19+01:00",
   "offerte": [
+    {
+      "id": "B0GHSNQKXX",
+      "titolo": "Google Fitbit Air - Activity tracker senza schermo, Nero ossidiana",
+      "url": "https://www.amazon.it/dp/B0GHSNQKXX",
+      "immagine": "https://m.media-amazon.com/images/I/41+jm+LvfsL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 84.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 84.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 87,99 € a novembre; Camel minimo 99,90 €), venduto da Amazon; stesso prezzo anche per Grigio nebbia e Viola lavanda (B0GHSBX655). Include 3 mesi di Google Health Premium.",
+      "trovata_il": "2026-12-01T19:49:19+01:00"
+    },
     {
       "id": "B0H5JSL19S",
       "titolo": "Samsung Galaxy Watch9 44mm LTE Silver (versione italiana)",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Amazon (Camel: minimo precedente 75€, media 100,10€, listino 149,99€); minimo 30gg 97,49€ (-23%). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:54:56+01:00"
-    },
-    {
-      "id": "B0GGC2HBBY",
-      "titolo": "Google Pixel 10a 256GB Nero ossidiana",
-      "url": "https://www.amazon.it/dp/B0GGC2HBBY",
-      "immagine": "https://m.media-amazon.com/images/I/610ZiBxq7bL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 479.0,
-      "prezzo_abituale": 580.48,
-      "minimo_storico": 479.0,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (Camel: 479€ ad agosto, media 580,48€); listino 649€ (-26%). Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:54:56+01:00"
     }
   ]
