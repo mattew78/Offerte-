@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T21:50:26+01:00",
+  "aggiornato": "2026-12-01T22:04:48+01:00",
   "offerte": [
+    {
+      "id": "B0FCS8JWLQ",
+      "titolo": "Moulinex Easy Fry Silence EZ5521, friggitrice ad aria silenziosa 5L, bianca",
+      "url": "https://www.amazon.it/dp/B0FCS8JWLQ",
+      "immagine": "https://m.media-amazon.com/images/I/41ExBky8vQL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 98.66,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 89,98€ su CamelCamelCamel).",
+      "trovata_il": "2026-12-01T22:04:48+01:00"
+    },
     {
       "id": "B0C3838D3H",
       "titolo": "Beats Studio Buds+ Auricolari, 36 ore - Trasparente",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel: 18,99€, media 27,10€, listino 39,99€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T19:47:59+01:00"
-    },
-    {
-      "id": "B0GTNPSJ5Q",
-      "titolo": "GL.iNet Mudi 7 (GL-E5800) router da viaggio 5G Wi-Fi 7 tri-band con eSIM e doppia SIM",
-      "url": "https://www.amazon.it/dp/B0GTNPSJ5Q",
-      "immagine": "https://m.media-amazon.com/images/I/31L1XUqMy5L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 361.24,
-      "prezzo_abituale": 424.99,
-      "minimo_storico": 361.24,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "GL.iNet Technologie (spedito da Amazon)",
-      "nota": "Pari al minimo storico (CamelCamelCamel: 361,24€ ad agosto 2026, media 400,70€, prezzo pieno 424,99€). Venduto dal negozio ufficiale GL.iNet, spedito da Amazon.",
-      "trovata_il": "2026-11-29T19:39:21+01:00"
     }
   ]
 }
