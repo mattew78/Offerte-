@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T23:22:21+01:00",
+  "aggiornato": "2026-12-02T00:55:40+01:00",
   "offerte": [
+    {
+      "id": "B0HMHM9Z1R",
+      "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa Grigio",
+      "url": "https://www.amazon.it/dp/B0HMHM9Z1R",
+      "immagine": null,
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 599.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "-67% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (599,99 €); prodotto nuovo, storico Keepa/Camel non disponibile.",
+      "trovata_il": "2026-12-02T00:55:40+01:00"
+    },
     {
       "id": "B0GZ4G8JL9",
       "titolo": "Star Wars: Galactic Racer Deluxe Edition (PS5)",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: CamelCamelCamel minimo precedente 343€ (lug 2026), media 367,79€; listino 369,90€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T20:17:39+01:00"
-    },
-    {
-      "id": "B0H34B1JH9",
-      "titolo": "Philips 50PUS7061/12 Smart TV LED 4K 50\" (Titan OS, Dolby Atmos)",
-      "url": "https://www.amazon.it/dp/B0H34B1JH9",
-      "immagine": "https://m.media-amazon.com/images/I/91SiQ7yq9CL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 269.99,
-      "prezzo_abituale": 335.62,
-      "minimo_storico": 269.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: Amazon indica prezzo più basso degli ultimi 30 giorni 339€; CamelCamelCamel min precedente 299€, media 335,62€. Pochi pezzi disponibili.",
-      "trovata_il": "2026-11-29T20:07:46+01:00"
     }
   ]
 }
