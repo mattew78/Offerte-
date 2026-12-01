@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T16:23:18+01:00",
+  "aggiornato": "2026-12-01T17:52:11+01:00",
   "offerte": [
+    {
+      "id": "B0GTR7Y6Y1",
+      "titolo": "MOUSE: P.I. For Hire - PS5",
+      "url": "https://www.amazon.it/dp/B0GTR7Y6Y1",
+      "immagine": "https://m.media-amazon.com/images/I/71qI2FgqRwL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 23.66,
+      "prezzo_abituale": 34.99,
+      "minimo_storico": 23.66,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico; sotto il minimo dei 30 giorni (24,90€).",
+      "trovata_il": "2026-12-01T17:52:11+01:00"
+    },
     {
       "id": "B07SR2KZLQ",
       "titolo": "Electrolux Serie 500 Forno da Incasso SteamBake 72 L, EOD5H40X",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "17,88€ contro un minimo 30gg di 29,99€ (-40%). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:21:29+01:00"
-    },
-    {
-      "id": "B0G81KCX7L",
-      "titolo": "Xiaomi Mijia Front Load Washer Dryer Pro, lavasciuga 9 kg / 6 kg",
-      "url": "https://www.amazon.it/dp/B0G81KCX7L",
-      "immagine": "https://m.media-amazon.com/images/I/71FSfykwMNL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 599.0,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (499€, già toccato a giugno), minimo 30gg 599€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:21:29+01:00"
     }
   ]
