@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T18:52:12+01:00",
+  "aggiornato": "2026-12-01T19:02:12+01:00",
   "offerte": [
+    {
+      "id": "B0GJT26L7Z",
+      "titolo": "Dyson PencilWash Lavapavimenti ultrasottile e leggera, autonomia 30 min",
+      "url": "https://www.amazon.it/dp/B0GJT26L7Z",
+      "immagine": "https://m.media-amazon.com/images/I/21w9g4wY-KL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 175.0,
+      "prezzo_abituale": 349.0,
+      "minimo_storico": 175.0,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: 175€ contro 199€ del minimo precedente (CamelCamelCamel, novembre); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-01T19:02:12+01:00"
+    },
     {
       "id": "B0FKNK6MXS",
       "titolo": "CRONOS: The New Dawn PS5",
@@ -2984,21 +2999,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Pari al minimo storico Camel (54,99€); media 74,97€, minimo 30gg 57,99€. Venditore ufficiale Anker, spedito da Amazon.",
       "trovata_il": "2026-11-29T17:30:52+01:00"
-    },
-    {
-      "id": "B0FNY58KNK",
-      "titolo": "Battlefield 6 Standard Edition | Xbox Series X|S - Codice download",
-      "url": "https://www.amazon.it/dp/B0FNY58KNK",
-      "immagine": "https://m.media-amazon.com/images/I/41YuSAJOQgL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 26.4,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "Codice digitale Xbox a 26,40€ contro un minimo 30gg di 79,99€ mostrato da Amazon (-67%). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:21:29+01:00"
     }
   ]
 }
