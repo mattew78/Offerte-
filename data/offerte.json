@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T20:37:12+01:00",
+  "aggiornato": "2026-12-01T21:10:01+01:00",
   "offerte": [
+    {
+      "id": "B0GS5NVZZY",
+      "titolo": "ECOVACS DEEBOT T30e OMNI Robot aspirapolvere lavapavimenti 25.000 Pa, ZeroTangle 3.0, stazione OMNI, bianco",
+      "url": "https://www.amazon.it/dp/B0GS5NVZZY",
+      "immagine": "https://m.media-amazon.com/images/I/61SoCKAyjwL._AC_SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 248.99,
+      "prezzo_abituale": 399.0,
+      "minimo_storico": 248.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Offerta a tempo: al minimo storico noto (249 € a ottobre), da 399 € di listino/prezzo abituale.",
+      "trovata_il": "2026-12-01T21:10:01+01:00"
+    },
     {
       "id": "B0B2PV3VCP",
       "titolo": "JBL Reflect Aero Cuffie In-Ear True Wireless con cancellazione adattiva del rumore, IP68, Blu",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (Camel: media 144,33€, listino 169,90€); minimo 30gg 129,90€ (-17%). Venduto da Amazon.",
       "trovata_il": "2026-11-29T18:18:39+01:00"
-    },
-    {
-      "id": "B0GH5FW4GZ",
-      "titolo": "ECOVACS WINBOT Mini 2 robot lavavetri",
-      "url": "https://www.amazon.it/dp/B0GH5FW4GZ",
-      "immagine": "https://m.media-amazon.com/images/I/211xc9HC1hL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 185.14,
-      "prezzo_abituale": 284.94,
-      "minimo_storico": 185.14,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (Camel: minimo 249€, media 284,94€, listino 299€); minimo 30gg 194,88€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T18:17:43+01:00"
     }
   ]
 }
