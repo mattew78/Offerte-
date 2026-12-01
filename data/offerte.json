@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T18:10:02+01:00",
+  "aggiornato": "2026-12-01T18:22:53+01:00",
   "offerte": [
+    {
+      "id": "B0FXMJ82HK",
+      "titolo": "UGREEN Zapix Qi2 25W Caricatore Wireless 2 in 1 MagSafe (Bianco)",
+      "url": "https://www.amazon.it/dp/B0FXMJ82HK",
+      "immagine": "https://m.media-amazon.com/images/I/41AM6kNWQLL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 31.99,
+      "prezzo_abituale": 49.99,
+      "minimo_storico": 31.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico; sotto il minimo dei 30 giorni (34,99€).",
+      "trovata_il": "2026-12-01T18:22:53+01:00"
+    },
     {
       "id": "B0HFWHQNNK",
       "titolo": "Samsung Monitor Gaming Odyssey G55H (LS32HG552EUXEN) curvo 32\"",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (Camel 131,99€), media 173€, minimo 30gg 169€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:21:29+01:00"
-    },
-    {
-      "id": "B0FFP61L6C",
-      "titolo": "Turtle Beach Victrix Gambit Prime Controller gaming con cavo per Xbox e PC",
-      "url": "https://www.amazon.it/dp/B0FFP61L6C",
-      "immagine": "https://m.media-amazon.com/images/I/710r+t423qL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 49.99,
-      "prezzo_abituale": 71.65,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso rilevato: minimo 30gg 71,65€, Camel lo registrava a 77,96€. Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:21:29+01:00"
     }
   ]
