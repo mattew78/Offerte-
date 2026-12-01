@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-01T19:25:42+01:00",
+  "aggiornato": "2026-12-01T19:40:01+01:00",
   "offerte": [
+    {
+      "id": "B0H5JSL19S",
+      "titolo": "Samsung Galaxy Watch9 44mm LTE Silver (versione italiana)",
+      "url": "https://www.amazon.it/dp/B0H5JSL19S",
+      "immagine": "https://m.media-amazon.com/images/I/41V02wd4JFL._AC_SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 369.35,
+      "prezzo_abituale": 489.0,
+      "minimo_storico": 369.35,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico su Amazon (segnalato da Tuttoandroid), sotto il prezzo della Black Week; venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-01T19:40:01+01:00"
+    },
+    {
+      "id": "B09NQ459K3",
+      "titolo": "Samsung caricabatterie Fast Charging 15W USB-C con cavo, nero",
+      "url": "https://www.amazon.it/dp/B09NQ459K3",
+      "immagine": "https://m.media-amazon.com/images/I/31u+vvUm9uL._AC_SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.99,
+      "prezzo_abituale": 19.9,
+      "minimo_storico": 8.99,
+      "sconto_percentuale": 55,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (segnalato da Tuttoandroid): -55% sul listino di 19,90 €; venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-01T19:40:01+01:00"
+    },
     {
       "id": "B0FJY2C7LR",
       "titolo": "Samsung Galaxy Buds3 FE, Auricolari Wireless [Versione Italiana]",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (Camel: 479€ ad agosto, media 580,48€); listino 649€ (-26%). Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:54:56+01:00"
-    },
-    {
-      "id": "B0F8J7LK2X",
-      "titolo": "Cecotec Conga 7000 Carpet&Spot Clean Steam XXL, pulitore tappezzeria 1700W",
-      "url": "https://www.amazon.it/dp/B0F8J7LK2X",
-      "immagine": "https://m.media-amazon.com/images/I/71OxeiwQetL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 80.99,
-      "prezzo_abituale": 171.36,
-      "minimo_storico": 80.99,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (Camel: minimo 80,99€, media 171,36€, massimo 209€); minimo 30gg 129€ (-37%). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:40:42+01:00"
-    },
-    {
-      "id": "B0B7X7PK9S",
-      "titolo": "SteelSeries Arctis Nova 1, cuffie gaming multisistema (PC, PS5, Switch, Xbox), nere",
-      "url": "https://www.amazon.it/dp/B0B7X7PK9S",
-      "immagine": "https://m.media-amazon.com/images/I/71G7cTO3-TL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 37.9,
-      "prezzo_abituale": 50.41,
-      "minimo_storico": 37.9,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: Camel registrava al massimo 39,99€ (media 50,41€, listino 69,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:40:42+01:00"
     }
   ]
 }
