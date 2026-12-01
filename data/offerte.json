@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T21:25:19+01:00",
+  "aggiornato": "2026-12-01T21:36:53+01:00",
   "offerte": [
+    {
+      "id": "B0H6GGGWNK",
+      "titolo": "Trust Velora Lettore Smart Card eID/DNIe 4.0/CIE, USB-C e USB-A",
+      "url": "https://www.amazon.it/dp/B0H6GGGWNK",
+      "immagine": "https://m.media-amazon.com/images/I/41l9yZLP0lL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.99,
+      "prezzo_abituale": 14.99,
+      "minimo_storico": 8.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Lettore CIE/smart card a 8,99 € venduto e spedito da Amazon (listino 14,99 €): -40%, segnalato come minimo storico.",
+      "trovata_il": "2026-12-01T21:36:53+01:00"
+    },
     {
       "id": "B0DQ5X2D8H",
       "titolo": "Split Fiction PS5 | Videogiochi | Italiano",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon: 261€ (Camel: minimo precedente 301€, media 347,92€, listino 499,99€ = -48%). Scende ancora rispetto ai 269€ di ieri. Venduto da Amazon.",
       "trovata_il": "2026-11-29T18:42:35+01:00"
-    },
-    {
-      "id": "B08KHNDPJ3",
-      "titolo": "Girmi PS84 bilancia da cucina 5 kg con ciotola inox 1 L",
-      "url": "https://www.amazon.it/dp/B08KHNDPJ3",
-      "immagine": "https://m.media-amazon.com/images/I/41cdmyB+-kL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 16.43,
-      "prezzo_abituale": 19.03,
-      "minimo_storico": 16.43,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (Camel: media 19,03€, listino 24,99€); minimo 30gg 19€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T18:35:14+01:00"
     }
   ]
 }
