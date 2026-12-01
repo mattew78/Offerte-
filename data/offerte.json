@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T17:52:11+01:00",
+  "aggiornato": "2026-12-01T18:10:02+01:00",
   "offerte": [
+    {
+      "id": "B0HFWHQNNK",
+      "titolo": "Samsung Monitor Gaming Odyssey G55H (LS32HG552EUXEN) curvo 32\"",
+      "url": "https://www.amazon.it/dp/B0HFWHQNNK",
+      "immagine": "https://m.media-amazon.com/images/I/814NercCxML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229.9,
+      "prezzo_abituale": 259,
+      "minimo_storico": 229.9,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico; sotto il minimo dei 30 giorni (246,04€).",
+      "trovata_il": "2026-12-01T18:10:02+01:00"
+    },
     {
       "id": "B0GTR7Y6Y1",
       "titolo": "MOUSE: P.I. For Hire - PS5",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Prezzo più basso rilevato: minimo 30gg 71,65€, Camel lo registrava a 77,96€. Venduto da Amazon.",
-      "trovata_il": "2026-11-29T17:21:29+01:00"
-    },
-    {
-      "id": "B09CH85TBN",
-      "titolo": "Instant Sports Winter Games, Nintendo Switch",
-      "url": "https://www.amazon.it/dp/B09CH85TBN",
-      "immagine": "https://m.media-amazon.com/images/I/51TTg-hKnoL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 17.88,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 17.88,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "17,88€ contro un minimo 30gg di 29,99€ (-40%). Venduto da Amazon.",
       "trovata_il": "2026-11-29T17:21:29+01:00"
     }
   ]
