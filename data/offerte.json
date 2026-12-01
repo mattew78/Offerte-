@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-01T22:17:27+01:00",
+  "aggiornato": "2026-12-01T23:22:21+01:00",
   "offerte": [
+    {
+      "id": "B0GZ4G8JL9",
+      "titolo": "Star Wars: Galactic Racer Deluxe Edition (PS5)",
+      "url": "https://www.amazon.it/dp/B0GZ4G8JL9",
+      "immagine": null,
+      "categoria": "Videogiochi e console",
+      "prezzo": 46.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 46.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico, -41% indicato da Amazon; Deluxe con steelbook.",
+      "trovata_il": "2026-12-01T23:22:21+01:00"
+    },
     {
       "id": "B087GL3HY8",
       "titolo": "Spontex Easy System Max+ lavapavimenti, mop piatto in microfibra con strizzatura integrata",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: Amazon indica prezzo più basso degli ultimi 30 giorni 339€; CamelCamelCamel min precedente 299€, media 335,62€. Pochi pezzi disponibili.",
       "trovata_il": "2026-11-29T20:07:46+01:00"
-    },
-    {
-      "id": "B0F2HLJCDR",
-      "titolo": "SwitchBot Smart Lock Ultra con tastierino touchscreen e impronte digitali (Matter/Alexa/Google)",
-      "url": "https://www.amazon.it/dp/B0F2HLJCDR",
-      "immagine": "https://m.media-amazon.com/images/I/41ryrNt1LlL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 179.99,
-      "prezzo_abituale": 228.14,
-      "minimo_storico": 179.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "SwitchBot (spedito da Amazon)",
-      "nota": "Pari al minimo storico (CamelCamelCamel: 179,99€, media 228,14€, listino 249,99€). Venduto da SwitchBot, spedito da Amazon.",
-      "trovata_il": "2026-11-29T20:06:25+01:00"
     }
   ]
 }
