@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T06:41:33+01:00",
+  "aggiornato": "2026-12-02T08:21:59+01:00",
   "offerte": [
+    {
+      "id": "B07D3FH46K",
+      "titolo": "Amazon Basics Termoventilatore oscillante in ceramica 1800 W con termostato regolabile, Nero",
+      "url": "https://www.amazon.it/dp/B07D3FH46K",
+      "immagine": "https://m.media-amazon.com/images/I/81LV02uA3vL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 14.24,
+      "prezzo_abituale": 35.3,
+      "minimo_storico": 14.24,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: min precedente 16,12€, media 32,56€); -60% sul prezzo mediano mostrato da Amazon; venduto da Amazon, può finire presto",
+      "trovata_il": "2026-12-02T08:21:59+01:00"
+    },
+    {
+      "id": "B0FBGNP8SX",
+      "titolo": "Samsung Sport Band cinturino in gomma (S/M) per Galaxy Watch8 / Watch8 Classic, Graphite",
+      "url": "https://www.amazon.it/dp/B0FBGNP8SX",
+      "immagine": "https://m.media-amazon.com/images/I/51DRLZpomDL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18.29,
+      "prezzo_abituale": 42.69,
+      "minimo_storico": 18.29,
+      "sconto_percentuale": 57,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cinturino originale Samsung: 18,29€ contro 42,69€ di ottobre (Camel), listino 54,90€ (-67%); segnalato come errore di prezzo sui canali Telegram",
+      "trovata_il": "2026-12-02T08:21:59+01:00"
+    },
+    {
+      "id": "B0DQ8TPYZC",
+      "titolo": "Girmi AP25 Vibra-Clean Battimaterassi 300 W, 12 kPa, lampada UV, filtro HEPA",
+      "url": "https://www.amazon.it/dp/B0DQ8TPYZC",
+      "immagine": "https://m.media-amazon.com/images/I/61euezdziLL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 34.99,
+      "prezzo_abituale": 59.9,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (Camel ultimo prezzo noto 39,90€); -42% sul prezzo abituale 59,90€; venduto da Amazon",
+      "trovata_il": "2026-12-02T08:21:59+01:00"
+    },
     {
       "id": "B07NLL3DVC",
       "titolo": "Adobe Lightroom incl. Lightroom Classic 1TB | 1 Anno | PC/Mac | Download Digitale",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Prezzo molto basso: il minimo Amazon registrato su Camel era 18,43€ (media 21,53€, storico datato). Venduto da Amazon.",
       "trovata_il": "2026-11-29T22:38:15+01:00"
-    },
-    {
-      "id": "B0GX12RDK1",
-      "titolo": "Epson EcoTank ET-2912 multifunzione Wi-Fi a serbatoi",
-      "url": "https://www.amazon.it/dp/B0GX12RDK1",
-      "immagine": "https://m.media-amazon.com/images/I/61zBdrQiqxL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 169.99,
-      "prezzo_abituale": 189.99,
-      "minimo_storico": 169.99,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per un modello recente (segnalato dai canali): -11% sul minimo dei 30 giorni (189,99€), listino 219,99€.",
-      "trovata_il": "2026-11-29T22:38:15+01:00"
-    },
-    {
-      "id": "B0DFWPBFXV",
-      "titolo": "AVM FRITZ!Box 7690 International, router DSL Wi-Fi 7",
-      "url": "https://www.amazon.it/dp/B0DFWPBFXV",
-      "immagine": "https://m.media-amazon.com/images/I/61gSx7mTADL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 219.99,
-      "prezzo_abituale": 248.95,
-      "minimo_storico": 219.99,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "FRITZ! (store ufficiale AVM)",
-      "nota": "Nuovo minimo storico su Amazon (prima 222,98€); -12% sul minimo degli ultimi 30 giorni (248,95€). Venduto dallo store ufficiale FRITZ!.",
-      "trovata_il": "2026-11-29T22:20:23+01:00"
-    },
-    {
-      "id": "B0DXYV6TXJ",
-      "titolo": "COMFEE' Forno elettrico da incasso ventilato 60 L, classe A, 8 funzioni, AirFry, Nero",
-      "url": "https://www.amazon.it/dp/B0DXYV6TXJ",
-      "immagine": "https://m.media-amazon.com/images/I/61vqXVLmMZL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 165.99,
-      "prezzo_abituale": 203.24,
-      "minimo_storico": 165.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 179,90€ (ago 2026), media 203,24€; minimo 30 giorni Amazon 189,90€.",
-      "trovata_il": "2026-11-29T22:20:23+01:00"
     }
   ]
 }
