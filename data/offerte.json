@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T16:48:51+01:00",
+  "aggiornato": "2026-12-02T17:11:28+01:00",
   "offerte": [
+    {
+      "id": "B0D35MQ16X",
+      "titolo": "Bissell CrossWave OmniFind Aspirapolvere Lavapavimenti Senza Fili 4006N",
+      "url": "https://www.amazon.it/dp/B0D35MQ16X",
+      "immagine": "https://m.media-amazon.com/images/I/31--ZL6PajL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 140.53,
+      "prezzo_abituale": 254.83,
+      "minimo_storico": 140.53,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo Amazon di 174€ (CamelCamelCamel), media 254,83€; listino 349,99€ (-60%)",
+      "trovata_il": "2026-12-02T17:11:28+01:00"
+    },
+    {
+      "id": "B0BH51NX1B",
+      "titolo": "Bissell CrossWave HF3 Aspirapolvere Lavapavimenti Senza Fili 3598N",
+      "url": "https://www.amazon.it/dp/B0BH51NX1B",
+      "immagine": "https://m.media-amazon.com/images/I/31JQHJz9CVL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 129.63,
+      "prezzo_abituale": 208.2,
+      "minimo_storico": 129.63,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo di 133,11€ (CamelCamelCamel), media 208,20€; listino 289,99€ (-55%)",
+      "trovata_il": "2026-12-02T17:11:28+01:00"
+    },
     {
       "id": "B0GX9JNFGJ",
       "titolo": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 79,99€ (Camel); prezzo più basso 30gg 99€, media storica 99,71€. Venduto e spedito da Amazon",
       "trovata_il": "2026-11-30T02:34:13+01:00"
-    },
-    {
-      "id": "B0F94PV9QJ",
-      "titolo": "Videocamera esterna 2K+ Blink (ultimo modello) — videocamera di sicurezza smart senza fili",
-      "url": "https://www.amazon.it/dp/B0F94PV9QJ",
-      "immagine": "https://m.media-amazon.com/images/I/71gcZD2yZIL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 89.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Camel min Amazon 29,99€); prezzo più basso 30gg mostrato da Amazon 89,99€, media 65,61€. Solo videocamera aggiuntiva, Sync Module non incluso",
-      "trovata_il": "2026-11-30T02:27:06+01:00"
-    },
-    {
-      "id": "B0D9C3P46P",
-      "titolo": "CORSAIR RM1000x Alimentatore ATX Basso Rumore Completamente Modulare — Nero",
-      "url": "https://www.amazon.it/dp/B0D9C3P46P",
-      "immagine": "https://m.media-amazon.com/images/I/71K5YbKrcYL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 125.9,
-      "prezzo_abituale": 159.9,
-      "minimo_storico": 134.9,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: Camel min Amazon finora 134,90€ (giu 2026), media 181,39€, min 30gg 159,90€",
-      "trovata_il": "2026-11-30T02:27:06+01:00"
     }
   ]
 }
