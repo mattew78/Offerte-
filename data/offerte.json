@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T21:52:53+01:00",
+  "aggiornato": "2026-12-02T22:11:28+01:00",
   "offerte": [
+    {
+      "id": "B0722JC9PJ",
+      "titolo": "Razer Goliathus Mobile Stealth Edition - Tappetino per mouse da gioco, nero",
+      "url": "https://www.amazon.it/dp/B0722JC9PJ",
+      "immagine": "https://m.media-amazon.com/images/I/31bqa66iF6L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.7,
+      "prezzo_abituale": 18.16,
+      "minimo_storico": 13.7,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a 13,70€: minimo storico (segnalato da Scontiamolo), sotto il minimo dei 30 giorni (14,71€)",
+      "trovata_il": "2026-12-02T22:11:28+01:00"
+    },
     {
       "id": "B09ZL9SSD5",
       "titolo": "eneloop - Batterie Ricaricabili AA (Confezione da 4) - 2000 mAh NiMH",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: precedente minimo Amazon 709,99€ (Camel), media 919€; minimo 30gg Amazon 748,99€. Venduto da Amazon.",
-      "trovata_il": "2026-11-30T06:05:13+01:00"
-    },
-    {
-      "id": "B0GTRQSFTW",
-      "titolo": "Panasonic LUMIX DC-TZ300E 20,1MP Fotocamera Zoom da Viaggio, Obiettivo LEICA 15x, Sensore 1\"",
-      "url": "https://www.amazon.it/dp/B0GTRQSFTW",
-      "immagine": "https://m.media-amazon.com/images/I/31Lo2lQ-TAL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 699.0,
-      "prezzo_abituale": 969.85,
-      "minimo_storico": 699.0,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per un modello nuovo: -28% vs minimo 30gg Amazon (969,85€), Camel ultimo prezzo 999,97€. Venduto da Amazon.",
       "trovata_il": "2026-11-30T06:05:13+01:00"
     }
   ]
