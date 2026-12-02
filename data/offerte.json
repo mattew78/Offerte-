@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T04:12:55+01:00",
+  "aggiornato": "2026-12-02T04:40:09+01:00",
   "offerte": [
+    {
+      "id": "B0CGF8NNSW",
+      "titolo": "Sony Alpha 7CII fotocamera mirrorless full-frame compatta 33 MP",
+      "url": "https://www.amazon.it/dp/B0CGF8NNSW",
+      "immagine": "https://m.media-amazon.com/images/I/41nV9TBDNTL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1699.0,
+      "prezzo_abituale": 2099.0,
+      "minimo_storico": 1699.0,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 1699€ venduto da Amazon (TracciaPrezzo, 205 rilevazioni dal 10/2024, max 2249€).",
+      "trovata_il": "2026-12-02T04:40:09+01:00"
+    },
+    {
+      "id": "B0DZCBYCNY",
+      "titolo": "Insta360 X5 videocamera 8K 360° sensori da 1/1.28\"",
+      "url": "https://www.amazon.it/dp/B0DZCBYCNY",
+      "immagine": "https://m.media-amazon.com/images/I/31uyA3xVxVL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 439.0,
+      "prezzo_abituale": 579.62,
+      "minimo_storico": 439.0,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
+      "nota": "Minimo storico: 439€ (TracciaPrezzo, 649 rilevazioni dal 07/2025; media 30gg 568€).",
+      "trovata_il": "2026-12-02T04:40:09+01:00"
+    },
+    {
+      "id": "B0DYDV1KDM",
+      "titolo": "Microsoft Surface Pro Copilot+ PC 12\" Snapdragon X Plus 16GB",
+      "url": "https://www.amazon.it/dp/B0DYDV1KDM",
+      "immagine": "https://m.media-amazon.com/images/I/31yguUyS9AL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 749.0,
+      "prezzo_abituale": 892.99,
+      "minimo_storico": 749.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 749€ venduto da Amazon (TracciaPrezzo dal 07/2026, range 749-999€).",
+      "trovata_il": "2026-12-02T04:40:09+01:00"
+    },
     {
       "id": "B00ET01FR4",
       "titolo": "Canon PG-545XL FINE Cartuccia Nera Alta Capacità Originale",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon (33,59€, dic 2025); media Camel 42,17€.",
       "trovata_il": "2026-11-29T22:05:59+01:00"
-    },
-    {
-      "id": "B0D7CSK75M",
-      "titolo": "Evolution Power Tools ST1400-G2 guida/binario per seghe circolari 1,4 m (2 x 700 mm)",
-      "url": "https://www.amazon.it/dp/B0D7CSK75M",
-      "immagine": "https://m.media-amazon.com/images/I/41NYUFRYu8L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 40.63,
-      "prezzo_abituale": 94.99,
-      "minimo_storico": 40.63,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-57% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (94,99€). Ultimo prezzo Amazon su CamelCamelCamel: 85,23€.",
-      "trovata_il": "2026-11-29T21:51:52+01:00"
-    },
-    {
-      "id": "B0FX9C5QVJ",
-      "titolo": "GL.iNet GL-BE6500 Flint 3e router Wi-Fi 7 con VPN",
-      "url": "https://www.amazon.it/dp/B0FX9C5QVJ",
-      "immagine": "https://m.media-amazon.com/images/I/51ucjLxeUfL._AC_SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 120.24,
-      "prezzo_abituale": 184.29,
-      "minimo_storico": 120.24,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "GL.iNet Technologie (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 147,99€. -35% sul minimo degli ultimi 30 giorni mostrato da Amazon (184,29€).",
-      "trovata_il": "2026-11-29T21:38:58+01:00"
-    },
-    {
-      "id": "B095CLQ1PT",
-      "titolo": "Tapo C210 2K 3MP telecamera Wi-Fi da interno 360° PTZ",
-      "url": "https://www.amazon.it/dp/B095CLQ1PT",
-      "immagine": "https://m.media-amazon.com/images/I/51yEUNVa6FL._AC_SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 23.41,
-      "minimo_storico": 18.52,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicina al minimo storico (18,52€ a gennaio 2026), media di 23,41€. Il listino da 39,99€ citato nei canali è gonfiato.",
-      "trovata_il": "2026-11-29T21:38:58+01:00"
     }
   ]
 }
