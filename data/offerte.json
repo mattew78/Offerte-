@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T14:06:52+01:00",
+  "aggiornato": "2026-12-02T14:25:19+01:00",
   "offerte": [
+    {
+      "id": "B07XHFKF8T",
+      "titolo": "Elden Ring - Xbox",
+      "url": "https://www.amazon.it/dp/B07XHFKF8T",
+      "immagine": "https://m.media-amazon.com/images/I/41NYdKYUdyL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.97,
+      "prezzo_abituale": 44.7,
+      "minimo_storico": 19.97,
+      "sconto_percentuale": 55,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 28,49€ Camel, nov 2025); -55% sulla media Camel 44,70€, -51% sul listino 40,97€",
+      "trovata_il": "2026-12-02T14:25:19+01:00"
+    },
+    {
+      "id": "B000957U90",
+      "titolo": "Leifheit Boccola a Terra per Stendibiancheria, 50 mm, in Calcestruzzo",
+      "url": "https://www.amazon.it/dp/B000957U90",
+      "immagine": "https://m.media-amazon.com/images/I/31uPlCJK3lL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 9.49,
+      "prezzo_abituale": 17.85,
+      "minimo_storico": 7.66,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-47% sul minimo dei 30 giorni (17,85€) e -38% sulla media Camel 15,29€; minimo storico 7,66€ (2018)",
+      "trovata_il": "2026-12-02T14:25:19+01:00"
+    },
     {
       "id": "B0GXWTH75T",
       "titolo": "iRobot Roomba Max 775 Combo robot aspirapolvere lavapavimenti, 30.000 Pa, nero",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico: minimo 30gg Amazon 1.399€, Camel 1.499€; listino 1.549€.",
-      "trovata_il": "2026-11-30T00:55:19+01:00"
-    },
-    {
-      "id": "B076CW33JZ",
-      "titolo": "SodaStream Fuse – 2 bottiglie in plastica da 1L per gasare l'acqua, nere",
-      "url": "https://www.amazon.it/dp/B076CW33JZ",
-      "immagine": "https://m.media-amazon.com/images/I/61iAYj1amrL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 12.34,
-      "prezzo_abituale": 18.19,
-      "minimo_storico": 12.34,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Camel (12,34€), media 18,19€, listino 23,99€ (-49%).",
-      "trovata_il": "2026-11-30T00:55:19+01:00"
-    },
-    {
-      "id": "B0F1FTH2QB",
-      "titolo": "Edifier ES850NB cuffie over-ear wireless ANC 45dB, LDAC, marrone",
-      "url": "https://www.amazon.it/dp/B0F1FTH2QB",
-      "immagine": "https://m.media-amazon.com/images/I/41JmJqYI6hL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "EdifierDirect IT (spedito da Amazon)",
-      "nota": "-40% sul minimo dei 30 giorni mostrato da Amazon (149,99€); venduto dallo store ufficiale Edifier.",
       "trovata_il": "2026-11-30T00:55:19+01:00"
     }
   ]
