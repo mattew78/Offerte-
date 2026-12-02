@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T19:50:19+01:00",
+  "aggiornato": "2026-12-02T19:51:10+01:00",
   "offerte": [
+    {
+      "id": "B0FKQSPH3N",
+      "titolo": "Oura Ring 4 Ceramic Tide - Misura 9",
+      "url": "https://www.amazon.it/dp/B0FKQSPH3N",
+      "immagine": "https://m.media-amazon.com/images/I/41Pig-XoRAL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229.0,
+      "prezzo_abituale": 278.63,
+      "minimo_storico": 229.0,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (TracciaPrezzo), venduto da Amazon; minimo 30gg Amazon 278,63€, media 30gg 282€",
+      "trovata_il": "2026-12-02T19:51:10+01:00"
+    },
     {
       "id": "B0H294SMWD",
       "titolo": "Samsung Galaxy Z Fold8 Ultra, 256GB, Cream [Versione Italiana]",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico: il minimo Amazon precedente era 189,95€ (CamelCamelCamel, media 256,99€); minimo 30gg Amazon 224€. Venduto da Amazon.",
-      "trovata_il": "2026-11-30T05:13:08+01:00"
-    },
-    {
-      "id": "B0BLNQV4P5",
-      "titolo": "Hisense RB329N4AWE Frigorifero Combinato Total No Frost 255 Litri, Bianco",
-      "url": "https://www.amazon.it/dp/B0BLNQV4P5",
-      "immagine": "https://m.media-amazon.com/images/I/31LMvInZmZL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 368.0,
-      "prezzo_abituale": 433.74,
-      "minimo_storico": 368.0,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il minimo Amazon precedente era 389€ (CamelCamelCamel dal 2023, media 433,74€). Venduto da Amazon.",
       "trovata_il": "2026-11-30T05:13:08+01:00"
     }
   ]
