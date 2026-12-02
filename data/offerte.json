@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T20:23:33+01:00",
+  "aggiornato": "2026-12-02T20:38:42+01:00",
   "offerte": [
+    {
+      "id": "B0FCCB583S",
+      "titolo": "SEVERIN Friggitrice ad Aria Dual Zone 8 L (2x4 L), 2600 W, display touch - FR 2463",
+      "url": "https://www.amazon.it/dp/B0FCCB583S",
+      "immagine": "https://m.media-amazon.com/images/I/515c+AsZadL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.99,
+      "prezzo_abituale": 97.99,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduta da Amazon a 59,99€: è il prezzo più basso trovato in Italia (altrove 77-111€, Yeppon 97,99€). Il listino da 149,90€ è gonfiato",
+      "trovata_il": "2026-12-02T20:38:42+01:00"
+    },
     {
       "id": "B0FJG3NRSD",
       "titolo": "DREAME H15 Pro FoamWash Aspirapolvere Lavapavimenti, Pulizia Mirata",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il minimo Amazon precedente era 429€ (CamelCamelCamel, media 523,64€); -11% vs minimo 30gg Amazon 388,90€. Venduto da Amazon.",
-      "trovata_il": "2026-11-30T05:37:04+01:00"
-    },
-    {
-      "id": "B0DCW1L7XY",
-      "titolo": "DREAME H14 Pro Aspirapolvere Lavapavimenti, Design Piatto a 180°",
-      "url": "https://www.amazon.it/dp/B0DCW1L7XY",
-      "immagine": "https://m.media-amazon.com/images/I/3188Wy4Fd-L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 229.0,
-      "prezzo_abituale": 347.09,
-      "minimo_storico": 229.0,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il minimo Amazon precedente era 249€ (CamelCamelCamel, media 347,09€); minimo 30gg Amazon 244€. Venduto da Amazon.",
       "trovata_il": "2026-11-30T05:37:04+01:00"
     }
   ]
