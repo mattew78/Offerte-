@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T14:55:19+01:00",
+  "aggiornato": "2026-12-02T15:09:10+01:00",
   "offerte": [
+    {
+      "id": "B0DZ2YC2VG",
+      "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti 24.000 Pa, svuotamento automatico, lavaggio termico",
+      "url": "https://www.amazon.it/dp/B0DZ2YC2VG",
+      "immagine": "https://m.media-amazon.com/images/I/51c5DcAtF8L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 499.0,
+      "prezzo_abituale": 899.29,
+      "minimo_storico": 499.0,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 665€ (Camel, giu 2026); -45% sulla media Camel 899€, -29% su 699€ (TracciaPrezzo)",
+      "trovata_il": "2026-12-02T15:09:10+01:00"
+    },
     {
       "id": "B0H9MK3Q1K",
       "titolo": "ASUS ROG Strix G16 G615LW 16\" 300Hz, Intel Core Ultra 9 290HX Plus, RTX 5080, 32GB RAM, 2TB SSD",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon: sotto il precedente 380,82€ (CamelCamelCamel, lug 2026); minimo 30gg Amazon 404€.",
-      "trovata_il": "2026-11-30T01:43:05+01:00"
-    },
-    {
-      "id": "B0CSPN2G5Z",
-      "titolo": "Razer Viper V3 Pro mouse gaming wireless 54g, 8K Hz",
-      "url": "https://www.amazon.it/dp/B0CSPN2G5Z",
-      "immagine": "https://m.media-amazon.com/images/I/31f-at+es2L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 107.29,
-      "prezzo_abituale": 166.32,
-      "minimo_storico": 107.29,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel); -35% sulla media storica 166,32€, listino 179,99€.",
       "trovata_il": "2026-11-30T01:43:05+01:00"
     }
   ]
