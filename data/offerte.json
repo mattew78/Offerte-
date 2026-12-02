@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T15:53:37+01:00",
+  "aggiornato": "2026-12-02T16:04:53+01:00",
   "offerte": [
+    {
+      "id": "B0BGPRJHJJ",
+      "titolo": "CORSAIR KATAR ELITE WIRELESS Mouse da Gioco FPS Ultraleggero – Nero",
+      "url": "https://www.amazon.it/dp/B0BGPRJHJJ",
+      "immagine": "https://m.media-amazon.com/images/I/31Jraq+spQL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 69.37,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 54,99€ su CamelCamelCamel): -28% sulla media 69,37€, -38% sul listino 79,99€",
+      "trovata_il": "2026-12-02T16:04:53+01:00"
+    },
     {
       "id": "B0FBGMWQJG",
       "titolo": "Samsung Fabric Band Cinturino in tessuto (M/L) per Galaxy Watch8 | Watch8 Classic, Mint",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle videocitofono 2K a batteria + Indoor Cam Plus, -66% sul prezzo di riferimento",
-      "trovata_il": "2026-11-30T02:10:36+01:00"
-    },
-    {
-      "id": "B0GKHP65F3",
-      "titolo": "Ring Videocitofono Pro (Ultima Gen.) Retinal 4K & Zoom 10x + 0€ Telecamera Interni Plus Re",
-      "url": "https://www.amazon.it/dp/B0GKHP65F3",
-      "immagine": "https://m.media-amazon.com/images/I/51TyqOAunoL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.99,
-      "prezzo_abituale": 249.99,
-      "minimo_storico": 149.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ring Pro 4K + camera interna Plus a 149,99€; Camel ultimo prezzo 249,99€ (-40%)",
       "trovata_il": "2026-11-30T02:10:36+01:00"
     }
   ]
