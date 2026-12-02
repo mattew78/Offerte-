@@ -1,11 +1,26 @@
 {
-  "aggiornato": "2026-12-02T01:06:38+01:00",
+  "aggiornato": "2026-12-02T01:26:29+01:00",
   "offerte": [
+    {
+      "id": "B0H7RB3KW3",
+      "titolo": "EA SPORTS FC 27 Edizione Standard Xbox Series X (Disco, Italiano)",
+      "url": "https://www.amazon.it/dp/B0H7RB3KW3",
+      "immagine": "https://m.media-amazon.com/images/I/51gxTq78R-L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 46.99,
+      "prezzo_abituale": 65.9,
+      "minimo_storico": 46.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (CamelCamelCamel), sotto il prezzo più basso degli ultimi 30 giorni mostrato da Amazon (65,90 €); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-02T01:26:29+01:00"
+    },
     {
       "id": "B0GSW8D7HP",
       "titolo": "Resonance: A Plague Tale Legacy (PS5)",
       "url": "https://www.amazon.it/dp/B0GSW8D7HP",
-      "immagine": null,
+      "immagine": "https://m.media-amazon.com/images/I/41z0vVeSvxL._SL500_.jpg",
       "categoria": "Videogiochi e console",
       "prezzo": 48.2,
       "prezzo_abituale": 59.99,
@@ -2984,21 +2999,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico: CamelCamelCamel registra minimo 38,99€ e media 46,15€ (listino 69,99€, -47%). Venduto da AnkerDirect IT, spedito da Amazon.",
       "trovata_il": "2026-11-29T20:35:13+01:00"
-    },
-    {
-      "id": "B0CWS2STNG",
-      "titolo": "Braun MultiMix 1 HM 1110 WH sbattitore elettrico 450W, 4 velocità + turbo",
-      "url": "https://www.amazon.it/dp/B0CWS2STNG",
-      "immagine": "https://m.media-amazon.com/images/I/61cWw54A7tL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 15.0,
-      "prezzo_abituale": 28.8,
-      "minimo_storico": 15.0,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-48% sul prezzo mediano Amazon di 28,80€ (anche CamelCamelCamel 28,80€ a nov 2026; listino 39,99€, sito Braun 27,90€). Venduto e spedito da Amazon, ultimo pezzo disponibile.",
-      "trovata_il": "2026-11-29T20:18:18+01:00"
     }
   ]
 }
