@@ -10,10 +10,10 @@
       "prezzo": 749.0,
       "prezzo_abituale": 799.0,
       "minimo_storico": 749.0,
-      "sconto_percentuale": 50,
+      "sconto_percentuale": 6,
       "tipo": "offerta",
       "venditore": "Amazon",
-      "nota": "TV RGB MiniLED 2026 a 749€ venduto da Amazon: prezzo più basso tra 29 offerte su idealo (altrove 799-889€), prima 799€ su Amazon; -50% sul consigliato 1499€. Segnalato come errore a 549€ alle 16:30, ora risalito",
+      "nota": "TV RGB MiniLED 2026 a 749€ venduto da Amazon: prezzo più basso tra 29 offerte su idealo (altrove 799-889€), prima 799€ su Amazon; -6% sul prezzo precedente Amazon 799€ (-50% sul consigliato 1499€, listino non indicativo). Segnalato come errore a 549€ alle 16:30, ora risalito",
       "trovata_il": "2026-12-02T16:48:51+01:00"
     },
     {
