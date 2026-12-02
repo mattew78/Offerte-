@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T13:10:34+01:00",
+  "aggiornato": "2026-12-02T13:13:28+01:00",
   "offerte": [
+    {
+      "id": "B0F2J9BVCF",
+      "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina di Ricambio, Custodia, Nero",
+      "url": "https://www.amazon.it/dp/B0F2J9BVCF",
+      "immagine": "https://m.media-amazon.com/images/I/81-4+6BfD3L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 76.82,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 44,99€); -48% sul prezzo più basso degli ultimi 30 giorni (76,82€); venduto da Amazon",
+      "trovata_il": "2026-12-02T13:13:28+01:00"
+    },
+    {
+      "id": "B0HK7LZGQN",
+      "titolo": "Braun Series 3 Rasoio Elettrico Barba Wet&Dry",
+      "url": "https://www.amazon.it/dp/B0HK7LZGQN",
+      "immagine": "https://m.media-amazon.com/images/I/61lp1O+ef8L._AC_SL1024_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.98,
+      "prezzo_abituale": 84.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (84,99€, indicato da Amazon); storico Camel non ancora disponibile; venduto da Amazon",
+      "trovata_il": "2026-12-02T13:13:28+01:00"
+    },
+    {
+      "id": "B0GH23296C",
+      "titolo": "LG GBBSJ10EPY Frigorifero Combinato 333L, Larghezza 60cm, Classe E",
+      "url": "https://www.amazon.it/dp/B0GH23296C",
+      "immagine": "https://m.media-amazon.com/images/I/51ynwx8giaL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 389.1,
+      "prezzo_abituale": 499,
+      "minimo_storico": 389.1,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso rilevato (Camel: 519€ ad agosto; mediano Amazon 499€); modelli gemelli a 514-517€; venduto da Amazon",
+      "trovata_il": "2026-12-02T13:13:28+01:00"
+    },
     {
       "id": "B0DL6KSW78",
       "titolo": "Apple Magic Mouse (USB-C), Bluetooth, ricaricabile, bianco, superficie Multi-Touch",
@@ -2953,51 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (466€); min 30gg 549€.",
       "trovata_il": "2026-11-30T00:27:20+01:00"
-    },
-    {
-      "id": "B0H8D1J975",
-      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione + Videocitofono 2K+ a pile",
-      "url": "https://www.amazon.it/dp/B0H8D1J975",
-      "immagine": "https://m.media-amazon.com/images/I/51nAGYu8DtL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 149.98,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 83,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit telecamera + videocitofono allo stesso prezzo della sola Outdoor 4; prima segnalato a 47,99€. Poche unità.",
-      "trovata_il": "2026-11-30T00:06:58+01:00"
-    },
-    {
-      "id": "B0H8D21VWS",
-      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione + Videocitofono 2K+ cablato",
-      "url": "https://www.amazon.it/dp/B0H8D21VWS",
-      "immagine": "https://m.media-amazon.com/images/I/51-AFt-G41L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 129.98,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 81,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit simile segnalato prima a 47,99€; stesso prezzo anche per la variante B0H8CWY9ZN. Poche unità.",
-      "trovata_il": "2026-11-30T00:06:58+01:00"
-    },
-    {
-      "id": "B0GP88MDR8",
-      "titolo": "Ring Battery Video Doorbell Plus (ultimo modello) + Indoor Camera Plus",
-      "url": "https://www.amazon.it/dp/B0GP88MDR8",
-      "immagine": "https://m.media-amazon.com/images/I/51Q5GgISSyL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 239.98,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-62% sul minimo 30gg Amazon (239,98€): kit allo stesso prezzo del solo videocitofono Plus.",
-      "trovata_il": "2026-11-30T00:06:58+01:00"
     }
   ]
 }
