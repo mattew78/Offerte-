@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T20:08:06+01:00",
+  "aggiornato": "2026-12-02T20:23:33+01:00",
   "offerte": [
+    {
+      "id": "B0FJG3NRSD",
+      "titolo": "DREAME H15 Pro FoamWash Aspirapolvere Lavapavimenti, Pulizia Mirata",
+      "url": "https://www.amazon.it/dp/B0FJG3NRSD",
+      "immagine": "https://m.media-amazon.com/images/I/31zqlQGHPIL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 349.99,
+      "prezzo_abituale": 579.21,
+      "minimo_storico": 349.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 409€ (giu 2026, CamelCamelCamel), media 579€; listino 599€. Venduto da Amazon",
+      "trovata_il": "2026-12-02T20:23:33+01:00"
+    },
+    {
+      "id": "B0HJB69JGZ",
+      "titolo": "Apple iPhone 18 Pro 256 GB - Nero",
+      "url": "https://www.amazon.it/dp/B0HJB69JGZ",
+      "immagine": "https://m.media-amazon.com/images/I/31bBG1jPYnL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1399.0,
+      "prezzo_abituale": 1489.0,
+      "minimo_storico": 1399.0,
+      "sconto_percentuale": 6,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (TracciaPrezzo, range 1.399-1.489€, media 30gg 1.461€); stesso prezzo per Argento e Glacier. Venduto da Amazon",
+      "trovata_il": "2026-12-02T20:23:33+01:00"
+    },
     {
       "id": "B0GR1FDH65",
       "titolo": "Apple MacBook Air 15\" con chip M5, display Liquid Retina 15,3\"",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il minimo Amazon precedente era 249€ (CamelCamelCamel, media 347,09€); minimo 30gg Amazon 244€. Venduto da Amazon.",
-      "trovata_il": "2026-11-30T05:37:04+01:00"
-    },
-    {
-      "id": "B0CHJZC1YT",
-      "titolo": "Logitech Wave Keys tastiera wireless ergonomica, ITA QWERTY",
-      "url": "https://www.amazon.it/dp/B0CHJZC1YT",
-      "immagine": "https://m.media-amazon.com/images/I/41dsqy50wWL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 54.23,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il minimo Amazon precedente era 46,39€ (CamelCamelCamel, media 54,23€; listino 84,99€). Venduto da Amazon.",
-      "trovata_il": "2026-11-30T05:37:04+01:00"
-    },
-    {
-      "id": "B0BT4VRZGV",
-      "titolo": "Razer Basilisk V3 X HyperSpeed - Mouse wireless da gaming",
-      "url": "https://www.amazon.it/dp/B0BT4VRZGV",
-      "immagine": "https://m.media-amazon.com/images/I/31lZPsdb8SL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.57,
-      "prezzo_abituale": 60.17,
-      "minimo_storico": 48.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon di 48,99€ (+1%, CamelCamelCamel, media 60,17€; listino 79,99€). Venduto da Amazon.",
       "trovata_il": "2026-11-30T05:37:04+01:00"
     }
   ]
