@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T02:20:43+01:00",
+  "aggiornato": "2026-12-02T02:37:07+01:00",
   "offerte": [
+    {
+      "id": "B0H8XYQXWB",
+      "titolo": "EA SPORTS FC 27 Edizione Standard PC | Codice EA App",
+      "url": "https://www.amazon.it/dp/B0H8XYQXWB",
+      "immagine": "https://m.media-amazon.com/images/I/51i0a6wfdHL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 34.99,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU S.à.r.l.",
+      "nota": "-50% rispetto al prezzo più basso degli ultimi 30 giorni mostrato da Amazon (69,99 €); codice digitale venduto da Amazon.",
+      "trovata_il": "2026-12-02T02:37:07+01:00"
+    },
+    {
+      "id": "B0FQWBM2LN",
+      "titolo": "Hyrule Warriors: L'era dell'esilio - Nintendo Switch 2, Ed. Italiana",
+      "url": "https://www.amazon.it/dp/B0FQWBM2LN",
+      "immagine": "https://m.media-amazon.com/images/I/51T2vrzGHZL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 47.99,
+      "prezzo_abituale": 73.85,
+      "minimo_storico": 47.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo CamelCamelCamel di 57 €; venduto da Amazon.",
+      "trovata_il": "2026-12-02T02:37:07+01:00"
+    },
+    {
+      "id": "B0D9KKXDZL",
+      "titolo": "Ariston DEOS EVO 12 - Deumidificatore Portatile 12L, ambienti fino a 35 m²",
+      "url": "https://www.amazon.it/dp/B0D9KKXDZL",
+      "immagine": "https://m.media-amazon.com/images/I/314EucGYCVL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.9,
+      "prezzo_abituale": 164.85,
+      "minimo_storico": 99.9,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo CamelCamelCamel di 103,49 € (media 164,85 €); venduto da Amazon.",
+      "trovata_il": "2026-12-02T02:37:07+01:00"
+    },
     {
       "id": "B0GZZTG9VS",
       "titolo": "roborock Qrevo 2 Pro Robot Aspirapolvere Lavapavimenti 25.000Pa, Bianco",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Kit da 2 telecamere a 34,99€ (17,50€ l'una): -65% sul minimo degli ultimi 30 giorni mostrato da Amazon (100,97€). Venduto da Amazon, prezzo eccezionale che potrebbe sparire presto.",
       "trovata_il": "2026-11-29T21:37:37+01:00"
-    },
-    {
-      "id": "B0FH5WVKHP",
-      "titolo": "OtterBox Leather Alternative Slim MagSafe cover per iPhone 16 Pro, Blu",
-      "url": "https://www.amazon.it/dp/B0FH5WVKHP",
-      "immagine": "https://m.media-amazon.com/images/I/31M+uIeXAlL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 15.4,
-      "prezzo_abituale": 51.59,
-      "minimo_storico": 15.4,
-      "sconto_percentuale": 70,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-70% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (51,59€). Venduto e spedito da Amazon, promo fino a esaurimento scorte; consegna stimata a febbraio.",
-      "trovata_il": "2026-11-29T21:16:51+01:00"
-    },
-    {
-      "id": "B08DJ18C85",
-      "titolo": "Remington D3198 asciugacapelli ionico 2200W, 3 temperature, 2 velocità, diffusore e concentratore",
-      "url": "https://www.amazon.it/dp/B08DJ18C85",
-      "immagine": "https://m.media-amazon.com/images/I/41GYJBMJZ5L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 16.9,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 16.19,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Black Friday: -44% sul prezzo mediano Amazon di 29,99€ (media CamelCamelCamel 26,43€), a 0,71€ dal minimo storico Amazon (16,19€ nel 2021). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T20:51:07+01:00"
-    },
-    {
-      "id": "B09TW215N7",
-      "titolo": "Rowenta x Karl Lagerfeld Studio Dry CV581L asciugacapelli 2100W, 6 combinazioni, concentratore 12 mm",
-      "url": "https://www.amazon.it/dp/B09TW215N7",
-      "immagine": "https://m.media-amazon.com/images/I/51uGjJvqyDL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 16.48,
-      "prezzo_abituale": 19.99,
-      "minimo_storico": 16.48,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon: 16,48€ contro il precedente 16,49€ (CamelCamelCamel, media 19,66€; RRP indicato da Amazon 29,99€, -45%). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T20:51:07+01:00"
     }
   ]
 }
