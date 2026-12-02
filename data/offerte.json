@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T12:16:57+01:00",
+  "aggiornato": "2026-12-02T12:54:08+01:00",
   "offerte": [
+    {
+      "id": "B0FLYHPWGM",
+      "titolo": "Ray-Ban Meta (Gen 2) Wayfarer Large, montatura nera lucida, lenti G15 verdi (camera 12MP, video 3K)",
+      "url": "https://www.amazon.it/dp/B0FLYHPWGM",
+      "immagine": "https://m.media-amazon.com/images/I/51et9LhfguL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 313.9,
+      "prezzo_abituale": 419,
+      "minimo_storico": 313,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (313€ il 24/11, media 30gg ~377€); listino 419€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-02T12:54:08+01:00"
+    },
     {
       "id": "B0DZY1XM77",
       "titolo": "Panasonic RF-D40EG-K Radio Internet e DAB+/FM con Bluetooth, Wi-Fi, display a colori, Nero",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "-69% rispetto al minimo 30gg Amazon (109,98€); venduto da Amazon, poche unità disponibili.",
       "trovata_il": "2026-11-30T00:05:28+01:00"
-    },
-    {
-      "id": "B0DX284QY3",
-      "titolo": "Girmi SR05 Spremiagrumi 25W, 500cc, doppia coppa, Bianco/Rosso",
-      "url": "https://www.amazon.it/dp/B0DX284QY3",
-      "immagine": "https://m.media-amazon.com/images/I/31PQH+Ez7xL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 9.49,
-      "prezzo_abituale": 14.9,
-      "minimo_storico": 9.49,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (segnalato su Telegram), sotto il minimo 30gg Amazon di 10,99€; prezzo abituale 14,90€.",
-      "trovata_il": "2026-11-29T23:49:35+01:00"
     }
   ]
 }
