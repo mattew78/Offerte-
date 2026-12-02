@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T02:37:07+01:00",
+  "aggiornato": "2026-12-02T03:35:59+01:00",
   "offerte": [
+    {
+      "id": "B0GM1GRB7M",
+      "titolo": "Hisense 65E6ST Smart TV 65\" Direct LED Ultra HD 4K HDR10",
+      "url": "https://www.amazon.it/dp/B0GM1GRB7M",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399.0,
+      "prezzo_abituale": 749.0,
+      "minimo_storico": 399.0,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sceso ancora: 399€ (era 406€ nella segnalazione precedente), nuovo minimo rilevato; venduto da Amazon.",
+      "trovata_il": "2026-12-02T03:35:59+01:00"
+    },
     {
       "id": "B0H8XYQXWB",
       "titolo": "EA SPORTS FC 27 Edizione Standard PC | Codice EA App",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: il precedente Amazon era 30,46€. Il -62% mostrato rispetto ai 72,26€ è gonfiato; lo sconto reale sulla media è circa -19%.",
       "trovata_il": "2026-11-29T21:38:58+01:00"
-    },
-    {
-      "id": "B0C22MYP21",
-      "titolo": "Ring videocamera interna (Indoor Camera 2ª gen.), confezione da 2",
-      "url": "https://www.amazon.it/dp/B0C22MYP21",
-      "immagine": "https://m.media-amazon.com/images/I/61r6cFuB-KL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 100.97,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 65,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit da 2 telecamere a 34,99€ (17,50€ l'una): -65% sul minimo degli ultimi 30 giorni mostrato da Amazon (100,97€). Venduto da Amazon, prezzo eccezionale che potrebbe sparire presto.",
-      "trovata_il": "2026-11-29T21:37:37+01:00"
     }
   ]
 }
