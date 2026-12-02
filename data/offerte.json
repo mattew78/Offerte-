@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T17:41:42+01:00",
+  "aggiornato": "2026-12-02T17:57:25+01:00",
   "offerte": [
+    {
+      "id": "B07PKWCP3F",
+      "titolo": "Kenwood KAH359GL Accessorio Frullatore in vetro Thermoresist 1,6L per impastatrici planetarie",
+      "url": "https://www.amazon.it/dp/B07PKWCP3F",
+      "immagine": "https://m.media-amazon.com/images/I/41oEiVdidSL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 62.05,
+      "prezzo_abituale": 72.64,
+      "minimo_storico": 60.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (CamelCamelCamel 60,99€), media 72,64€, listino 113,88€; venduto da Amazon",
+      "trovata_il": "2026-12-02T17:57:25+01:00"
+    },
     {
       "id": "B0H9MFBQ7M",
       "titolo": "ASUS ROG Strix G16 G614PW Notebook gaming 16\" IPS 300Hz, AMD Ryzen 9",
@@ -2984,21 +2999,6 @@
       "venditore": "Ezviz Direct (spedito da Amazon)",
       "nota": "Al minimo storico: pari al minimo di 44,99€ (Camel, giugno 2026; media 55,31€, listino 59,99€ -25%). Venduto da Ezviz Direct, spedito da Amazon",
       "trovata_il": "2026-11-30T03:36:52+01:00"
-    },
-    {
-      "id": "B0D9MCK4R8",
-      "titolo": "HyperX QuadCast 2 Microfono USB a condensatore per gaming e streaming, Nero/Rosso",
-      "url": "https://www.amazon.it/dp/B0D9MCK4R8",
-      "immagine": "https://m.media-amazon.com/images/I/31-uD2poU2L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 125.77,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 94,05€ (Camel, media 125,77€; listino 149,99€, -40%). Nuovo, venduto e spedito da Amazon",
-      "trovata_il": "2026-11-30T03:24:02+01:00"
     }
   ]
 }
