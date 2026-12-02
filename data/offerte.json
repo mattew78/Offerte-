@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T08:21:59+01:00",
+  "aggiornato": "2026-12-02T08:39:12+01:00",
   "offerte": [
+    {
+      "id": "B0DM6PVLLK",
+      "titolo": "Belkin SoundForm Mini - Cuffie wireless per bambini con microfono, 30 ore di autonomia",
+      "url": "https://www.amazon.it/dp/B0DM6PVLLK",
+      "immagine": "https://m.media-amazon.com/images/I/61cmZWfi0EL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 6.9,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 6.9,
+      "sconto_percentuale": 77,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: 6,90€ contro listino 29,99€ e 17,99€ di prezzo Amazon recente (Camel); venduto da Amazon, potrebbe sparire a breve",
+      "trovata_il": "2026-12-02T08:39:12+01:00"
+    },
     {
       "id": "B07D3FH46K",
       "titolo": "Amazon Basics Termoventilatore oscillante in ceramica 1800 W con termostato regolabile, Nero",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-33% sul minimo dei 30 giorni mostrato da Amazon (117,60€); ultimo prezzo Camel 145€ (-46%). Probabile minimo storico.",
-      "trovata_il": "2026-11-29T22:38:15+01:00"
-    },
-    {
-      "id": "B01EFVDDH6",
-      "titolo": "Lenovo 300 mouse wireless compatto 1000 DPI",
-      "url": "https://www.amazon.it/dp/B01EFVDDH6",
-      "immagine": "https://m.media-amazon.com/images/I/61H9oK3SJ3L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 7.99,
-      "prezzo_abituale": 18.43,
-      "minimo_storico": 7.99,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo molto basso: il minimo Amazon registrato su Camel era 18,43€ (media 21,53€, storico datato). Venduto da Amazon.",
       "trovata_il": "2026-11-29T22:38:15+01:00"
     }
   ]
