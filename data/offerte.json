@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T09:24:29+01:00",
+  "aggiornato": "2026-12-02T09:47:48+01:00",
   "offerte": [
+    {
+      "id": "B0FLYC222N",
+      "titolo": "Ray-Ban Meta Wayfarer Gen 2 - Occhiali smart unisex, Nero lucido, L",
+      "url": "https://www.amazon.it/dp/B0FLYC222N",
+      "immagine": "https://m.media-amazon.com/images/I/51IK2l2msBL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 374.25,
+      "prezzo_abituale": 499,
+      "minimo_storico": 374.25,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Camel: sempre 499€ finora); venduto e spedito da Amazon",
+      "trovata_il": "2026-12-02T09:47:48+01:00"
+    },
+    {
+      "id": "B09FL1RJT4",
+      "titolo": "TECLAST M50T Tablet 10\" Android 16, 32GB+128GB, WiFi 6, 7000mAh",
+      "url": "https://www.amazon.it/dp/B09FL1RJT4",
+      "immagine": "https://m.media-amazon.com/images/I/71NDiy8tPZL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 94,
+      "prezzo_abituale": 109.99,
+      "minimo_storico": 94,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Teclast Shop (spedito da Amazon)",
+      "nota": "Minimo storico segnalato da Scontiamolo; venduto dallo store ufficiale Teclast, spedito da Amazon",
+      "trovata_il": "2026-12-02T09:47:48+01:00"
+    },
     {
       "id": "B0HJ9XRKGR",
       "titolo": "Apple Watch Series 12 GPS 42 mm Smartwatch",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente Amazon su CamelCamelCamel era 901€ (ago 2026), media 1.177€; -32% sulla media, -7% sul minimo dei 30 giorni (857€).",
       "trovata_il": "2026-11-29T22:53:48+01:00"
-    },
-    {
-      "id": "B0D8J8QC3Q",
-      "titolo": "HP 480 Mouse Comfort Bluetooth 5.3, 4000 DPI, 6 pulsanti",
-      "url": "https://www.amazon.it/dp/B0D8J8QC3Q",
-      "immagine": "https://m.media-amazon.com/images/I/71bKbNA+7hL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 25.49,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente Amazon su CamelCamelCamel era 22,79€ (giu 2026), media 27,25€; -22% sul minimo dei 30 giorni (25,49€).",
-      "trovata_il": "2026-11-29T22:38:15+01:00"
-    },
-    {
-      "id": "B0F24K6YDG",
-      "titolo": "Sony BRAVIA Theatre Sub 7 subwoofer wireless 100 W",
-      "url": "https://www.amazon.it/dp/B0F24K6YDG",
-      "immagine": "https://m.media-amazon.com/images/I/41TFJUHVhZL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 187.42,
-      "prezzo_abituale": 249.0,
-      "minimo_storico": 187.42,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente Amazon era 223,99€ (set 2025), media Camel 234,74€; -25% sul minimo dei 30 giorni (249€).",
-      "trovata_il": "2026-11-29T22:38:15+01:00"
     }
   ]
 }
