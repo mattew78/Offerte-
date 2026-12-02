@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T01:26:29+01:00",
+  "aggiornato": "2026-12-02T02:20:43+01:00",
   "offerte": [
+    {
+      "id": "B0GZZTG9VS",
+      "titolo": "roborock Qrevo 2 Pro Robot Aspirapolvere Lavapavimenti 25.000Pa, Bianco",
+      "url": "https://www.amazon.it/dp/B0GZZTG9VS",
+      "immagine": "https://m.media-amazon.com/images/I/51p69B0JmmL._AC_SL1267_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 399.99,
+      "prezzo_abituale": 689.99,
+      "minimo_storico": 379.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "-42% rispetto al prezzo più basso degli ultimi 30 giorni mostrato da Amazon (689,99 €); variante nera vista a 379,99 € il 28/11.",
+      "trovata_il": "2026-12-02T02:20:43+01:00"
+    },
+    {
+      "id": "B08Z4HCGDH",
+      "titolo": "Instant Pot Duo 7-in-1 Pentola a Pressione Multifunzione 5,7L, Acciaio Inossidabile",
+      "url": "https://www.amazon.it/dp/B08Z4HCGDH",
+      "immagine": "https://m.media-amazon.com/images/I/41Y5zBVQe9L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 64.99,
+      "prezzo_abituale": 159.0,
+      "minimo_storico": 64.99,
+      "sconto_percentuale": 59,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (CamelCamelCamel, 64,99 €), -59% rispetto al minimo dei 30 giorni mostrato da Amazon (159 €); venduto da Amazon.",
+      "trovata_il": "2026-12-02T02:20:43+01:00"
+    },
     {
       "id": "B0H7RB3KW3",
       "titolo": "EA SPORTS FC 27 Edizione Standard Xbox Series X (Disco, Italiano)",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon: 16,48€ contro il precedente 16,49€ (CamelCamelCamel, media 19,66€; RRP indicato da Amazon 29,99€, -45%). Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-29T20:51:07+01:00"
-    },
-    {
-      "id": "B0B59Z1X62",
-      "titolo": "Oral-B iO 6 spazzolino elettrico, 3 testine di ricambio, custodia da viaggio, nero",
-      "url": "https://www.amazon.it/dp/B0B59Z1X62",
-      "immagine": "https://m.media-amazon.com/images/I/519Tamzk3UL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 169.9,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo Black Friday: -41% sul prezzo mediano Amazon di 169,90€ (prezzo fuori offerta 169€; media CamelCamelCamel 203€), pari al minimo storico Amazon. Venduto e spedito da Amazon, può finire a breve.",
-      "trovata_il": "2026-11-29T20:36:15+01:00"
-    },
-    {
-      "id": "B0FKSY35WJ",
-      "titolo": "Soundcore di Anker C50i, cuffie Bluetooth open-ear clip-on, Bluetooth 6.0, IP55, 28 ore",
-      "url": "https://www.amazon.it/dp/B0FKSY35WJ",
-      "immagine": "https://m.media-amazon.com/images/I/21MoINoCDKL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 36.99,
-      "prezzo_abituale": 46.15,
-      "minimo_storico": 36.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: CamelCamelCamel registra minimo 38,99€ e media 46,15€ (listino 69,99€, -47%). Venduto da AnkerDirect IT, spedito da Amazon.",
-      "trovata_il": "2026-11-29T20:35:13+01:00"
     }
   ]
 }
