@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T13:50:53+01:00",
+  "aggiornato": "2026-12-02T14:06:52+01:00",
   "offerte": [
+    {
+      "id": "B0GXWTH75T",
+      "titolo": "iRobot Roomba Max 775 Combo robot aspirapolvere lavapavimenti, 30.000 Pa, nero",
+      "url": "https://www.amazon.it/dp/B0GXWTH75T",
+      "immagine": "https://m.media-amazon.com/images/I/31Up-ssG-6L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 529.0,
+      "prezzo_abituale": 757.66,
+      "minimo_storico": 529.0,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 699€ Camel); -30% sulla media Camel 757,66€, -41% sul listino 899€",
+      "trovata_il": "2026-12-02T14:06:52+01:00"
+    },
+    {
+      "id": "B0F6YSQ3V8",
+      "titolo": "Moulinex Easy Fry Mega, Friggitrice ad Aria 7,5L/2kg per 8 Persone, EZ855B",
+      "url": "https://www.amazon.it/dp/B0F6YSQ3V8",
+      "immagine": "https://m.media-amazon.com/images/I/31Or+v01loL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89.99,
+      "prezzo_abituale": 106.66,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico (89,99€ Camel, lug 2026); -31% sul listino 129,99€, -16% sulla media Camel; min30 99,99€",
+      "trovata_il": "2026-12-02T14:06:52+01:00"
+    },
     {
       "id": "B0F9X92FQH",
       "titolo": "Braun Serie 5 Rasoio Elettrico Barba, Wet&Dry, 1 Accessorio, 52-B1200si, Blu",
@@ -2969,36 +2999,6 @@
       "venditore": "EdifierDirect IT (spedito da Amazon)",
       "nota": "-40% sul minimo dei 30 giorni mostrato da Amazon (149,99€); venduto dallo store ufficiale Edifier.",
       "trovata_il": "2026-11-30T00:55:19+01:00"
-    },
-    {
-      "id": "B000AJIF4E",
-      "titolo": "Sony MDR-7506 cuffie monitor da studio chiuse con filo",
-      "url": "https://www.amazon.it/dp/B000AJIF4E",
-      "immagine": "https://m.media-amazon.com/images/I/31MpF9xyfGL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 74.99,
-      "prezzo_abituale": 116.86,
-      "minimo_storico": 70.7,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (70,70€ a marzo 2026); media Camel 116,86€, minimo 30gg 95,81€.",
-      "trovata_il": "2026-11-30T00:55:19+01:00"
-    },
-    {
-      "id": "B0DHS94V8Y",
-      "titolo": "LG CordZero A9TX PRIME Aspirapolvere senza fili con All-in-One Tower, 280 W, 2 batterie",
-      "url": "https://www.amazon.it/dp/B0DHS94V8Y",
-      "immagine": "https://m.media-amazon.com/images/I/61COi1y3-iL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 355.6,
-      "prezzo_abituale": 442.41,
-      "minimo_storico": 355.6,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Probabile minimo storico: -20% sul minimo dei 30 giorni (442,41€), Camel lo registrava a 495€; listino 899€.",
-      "trovata_il": "2026-11-30T00:38:15+01:00"
     }
   ]
 }
