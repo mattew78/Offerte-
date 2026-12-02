@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T13:23:15+01:00",
+  "aggiornato": "2026-12-02T13:36:47+01:00",
   "offerte": [
+    {
+      "id": "B0DKTXTS4Z",
+      "titolo": "Lowepro ProTactic BP 350 AW III Zaino Professionale per Fotocamera, 17L",
+      "url": "https://www.amazon.it/dp/B0DKTXTS4Z",
+      "immagine": "https://m.media-amazon.com/images/I/41fzsvrTGOL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 107.28,
+      "prezzo_abituale": 218.03,
+      "minimo_storico": 107.28,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 130,35€ Camel); -51% sul prezzo medio Camel 218€, -62% sul listino 279,99€; min30 Amazon 135,32€",
+      "trovata_il": "2026-12-02T13:36:47+01:00"
+    },
     {
       "id": "B0FQPD78WL",
       "titolo": "Lefant M1 Robot Aspirapolvere Lavapavimenti 3 in 1 con Mappatura, 5500Pa",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico, -40% sul prezzo abituale e -31% sul minimo 30gg (218,73€).",
-      "trovata_il": "2026-11-30T00:27:20+01:00"
-    },
-    {
-      "id": "B0FWC5BMY8",
-      "titolo": "Dyson Cyclone V10 Submarine Aspirapolvere senza filo, 150 AW",
-      "url": "https://www.amazon.it/dp/B0FWC5BMY8",
-      "immagine": "https://m.media-amazon.com/images/I/31Sdzb3dVBL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 349.0,
-      "prezzo_abituale": 442.24,
-      "minimo_storico": 349.0,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico; listino 549€.",
       "trovata_il": "2026-11-30T00:27:20+01:00"
     }
   ]
