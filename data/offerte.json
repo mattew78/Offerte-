@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T13:36:47+01:00",
+  "aggiornato": "2026-12-02T13:38:23+01:00",
   "offerte": [
+    {
+      "id": "B0F2J7HCVF",
+      "titolo": "Oral-B iO 6 Spazzolino Elettrico, 2 Testine, Custodia, Dentifricio, Nero",
+      "url": "https://www.amazon.it/dp/B0F2J7HCVF",
+      "immagine": "https://m.media-amazon.com/images/I/51zWBzOvNgL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.87,
+      "prezzo_abituale": 148.85,
+      "minimo_storico": 119.87,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 119,89€ Camel); -45% sul listino 249,99€, media Camel 148,85€; min30 152,67€",
+      "trovata_il": "2026-12-02T13:38:23+01:00"
+    },
+    {
+      "id": "B0F2J8X7HZ",
+      "titolo": "Oral-B iO 3 Spazzolino Elettrico, 1 Testina, Custodia, Dentifricio, Nero",
+      "url": "https://www.amazon.it/dp/B0F2J8X7HZ",
+      "immagine": "https://m.media-amazon.com/images/I/41k1u1Rjt+L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.98,
+      "prezzo_abituale": 87.48,
+      "minimo_storico": 59.91,
+      "sconto_percentuale": 57,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A un passo dal minimo storico (59,91€ Camel, mag 2026); -57% sul listino 139,99€, -31% sulla media Camel 87,48€; min30 80€",
+      "trovata_il": "2026-12-02T13:38:23+01:00"
+    },
     {
       "id": "B0DKTXTS4Z",
       "titolo": "Lowepro ProTactic BP 350 AW III Zaino Professionale per Fotocamera, 17L",
@@ -2967,36 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prec. 20,98€).",
-      "trovata_il": "2026-11-30T00:27:20+01:00"
-    },
-    {
-      "id": "B0DTTTWYQT",
-      "titolo": "Cosori Twinfry Friggitrice ad aria 10 L doppio cestello 5+5 L con Wi-Fi",
-      "url": "https://www.amazon.it/dp/B0DTTTWYQT",
-      "immagine": "https://m.media-amazon.com/images/I/41z-KBY6d2L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 176.98,
-      "prezzo_abituale": 230.06,
-      "minimo_storico": 177.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prec. 177€ a giugno); min 30gg 209,99€.",
-      "trovata_il": "2026-11-30T00:27:20+01:00"
-    },
-    {
-      "id": "B0DPXQR418",
-      "titolo": "Bissell PowerClean FurGuard 4091N Aspirapolvere senza fili 280W",
-      "url": "https://www.amazon.it/dp/B0DPXQR418",
-      "immagine": "https://m.media-amazon.com/images/I/41Ww+mxPRpL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 149.98,
-      "prezzo_abituale": 249.99,
-      "minimo_storico": 189.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico, -40% sul prezzo abituale e -31% sul minimo 30gg (218,73€).",
       "trovata_il": "2026-11-30T00:27:20+01:00"
     }
   ]
