@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T18:56:12+01:00",
+  "aggiornato": "2026-12-02T19:03:25+01:00",
   "offerte": [
+    {
+      "id": "B0GWMTXL1G",
+      "titolo": "LG OLED evo AI 55 Pollici Serie G6S 2026 Smart TV 4K - OLED55G66LS",
+      "url": "https://www.amazon.it/dp/B0GWMTXL1G",
+      "immagine": "https://m.media-amazon.com/images/I/41JBgVbcWgL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1296.0,
+      "prezzo_abituale": 1791.12,
+      "minimo_storico": 1437.0,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 1.296€ venduto da Amazon, sotto il minimo CamelCamelCamel (1.437€, ago 2026) e la media 1.791€; listino 2.499€ (-48%)",
+      "trovata_il": "2026-12-02T19:03:25+01:00"
+    },
     {
       "id": "B08553PNYK",
       "titolo": "Moulinex DD95HD InfinyForce Pro Powelix Mixer a Immersione 1200W",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Calo del 41% rispetto al prezzo precedente di 147,32€ (CamelCamelCamel); -45% vs consigliato 159€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-30T04:49:53+01:00"
-    },
-    {
-      "id": "B0DC71V3ZD",
-      "titolo": "Garmin fēnix 8, 51mm, Smartwatch GPS Premium Multisport, Slate Grey",
-      "url": "https://www.amazon.it/dp/B0DC71V3ZD",
-      "immagine": "https://m.media-amazon.com/images/I/71xutZ-wSnL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 649.9,
-      "prezzo_abituale": 850.9,
-      "minimo_storico": 649.9,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel, monitorato da ago 2024; media 850,90€, massimo 1.099,99€); -28% vs consigliato 899,99€.",
       "trovata_il": "2026-11-30T04:49:53+01:00"
     }
   ]
