@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T15:25:50+01:00",
+  "aggiornato": "2026-12-02T15:32:43+01:00",
   "offerte": [
+    {
+      "id": "B0DG2HGDNN",
+      "titolo": "Sharkoon VK2 Full Tower Nero, case ATX con 2 ventole da 120 mm",
+      "url": "https://www.amazon.it/dp/B0DG2HGDNN",
+      "immagine": "https://m.media-amazon.com/images/I/41w-bhij1DL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 40.16,
+      "prezzo_abituale": 70.85,
+      "minimo_storico": 40.16,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "PWARE",
+      "nota": "Nuovo minimo storico (prima 52,99€ terzi / 62€ Amazon su CamelCamelCamel): -43% sul prezzo mediano 70,85€; venduto e spedito da PWARE, pochi pezzi",
+      "trovata_il": "2026-12-02T15:32:43+01:00"
+    },
     {
       "id": "B0G6FZGZLM",
       "titolo": "Samsung Galaxy Buds4 Pro Black, auricolari wireless con altoparlante a 2 vie [ver. italiana]",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico per il Nero: precedente minimo 337€ (18 nov); min 30gg Amazon 356,49€, listino 429€.",
-      "trovata_il": "2026-11-30T01:49:38+01:00"
-    },
-    {
-      "id": "B0D94D1MTS",
-      "titolo": "Caricatore Google USB-C 45 W per Pixel, Bianco ghiaccio",
-      "url": "https://www.amazon.it/dp/B0D94D1MTS",
-      "immagine": "https://m.media-amazon.com/images/I/31NRMr8eoAL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.99,
-      "prezzo_abituale": 29.39,
-      "minimo_storico": 17.49,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico 17,49€ (Camel, apr 2026); media 29,39€, listino 34,99€ (-49%).",
       "trovata_il": "2026-11-30T01:49:38+01:00"
     }
   ]
