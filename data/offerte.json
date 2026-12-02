@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T06:25:46+01:00",
+  "aggiornato": "2026-12-02T06:39:25+01:00",
   "offerte": [
+    {
+      "id": "B0GR57BRHF",
+      "titolo": "Govee RGBIC Lampada da Terra LED smart (Alexa, Matter, 16 Mln colori), Dorato",
+      "url": "https://www.amazon.it/dp/B0GR57BRHF",
+      "immagine": "https://m.media-amazon.com/images/I/41xoJx0SeoL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 53.99,
+      "prezzo_abituale": 89.99,
+      "minimo_storico": 53.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "-40% e pari al minimo storico (CamelCamelCamel: min 53,99€, media 76,79€); venduto da Govee EU, spedito da Amazon",
+      "trovata_il": "2026-12-02T06:39:25+01:00"
+    },
     {
       "id": "B0GQZPJ25R",
       "titolo": "HP OmniBook Ultra 14 Copilot+ PC (Core Ultra 7 356H, 16GB, 1TB, 14\" 3K OLED touch 120Hz)",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico per un prodotto recente: -14% sul minimo dei 30 giorni mostrato da Amazon (698,56€), listino 749€. Non ancora su CamelCamelCamel.",
-      "trovata_il": "2026-11-29T22:20:23+01:00"
-    },
-    {
-      "id": "B0H7CQNL2Z",
-      "titolo": "MSI Cyborg 15 C13WEO-495ITY, notebook gaming 15,6\" FHD 144Hz",
-      "url": "https://www.amazon.it/dp/B0H7CQNL2Z",
-      "immagine": "https://m.media-amazon.com/images/I/716GFOfvEHL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 999.0,
-      "prezzo_abituale": 1199.0,
-      "minimo_storico": 999.0,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per un modello recente: -17% sul minimo dei 30 giorni mostrato da Amazon (1.199€). Non ancora su CamelCamelCamel.",
       "trovata_il": "2026-11-29T22:20:23+01:00"
     }
   ]
