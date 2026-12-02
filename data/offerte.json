@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T16:06:02+01:00",
+  "aggiornato": "2026-12-02T16:20:22+01:00",
   "offerte": [
+    {
+      "id": "B0C5JT8ZQG",
+      "titolo": "Braun Serie 9 Pro + Rasoio Elettrico Barba con Powercase, 9577cc Argento",
+      "url": "https://www.amazon.it/dp/B0C5JT8ZQG",
+      "immagine": "https://m.media-amazon.com/images/I/41pTsL-5wuL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 269.99,
+      "prezzo_abituale": 426.51,
+      "minimo_storico": 269.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 299,99€ su CamelCamelCamel): -37% sulla media 426,51€, -21% sul minimo 30gg 342,50€, -50% sul listino 534,99€",
+      "trovata_il": "2026-12-02T16:20:22+01:00"
+    },
+    {
+      "id": "B0GLNQSF9C",
+      "titolo": "ECOVACS X12 PRO OMNI Robot Aspirapolvere Lavapavimenti 22000 Pa",
+      "url": "https://www.amazon.it/dp/B0GLNQSF9C",
+      "immagine": "https://m.media-amazon.com/images/I/41IT9jyvrwL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 599.0,
+      "prezzo_abituale": 967.75,
+      "minimo_storico": 599.0,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Venduto dallo store ufficiale Ecovacs: nuovo minimo (prima 699€, minimo 30gg Amazon 699€; CamelCamelCamel media 967,75€): -38%, -50% sul listino 1199€",
+      "trovata_il": "2026-12-02T16:20:22+01:00"
+    },
     {
       "id": "B0GL34PLT6",
       "titolo": "The Elder Scrolls V: Skyrim Anniversary Edition - Nintendo Switch 2 [codice nella confezione]",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: Camel min Amazon finora 298,90€ (ago 2026), min 30gg 287,49€",
-      "trovata_il": "2026-11-30T02:10:36+01:00"
-    },
-    {
-      "id": "B0B6GKNJPR",
-      "titolo": "Ring videocamera interna (Indoor Camera 2ª gen.)",
-      "url": "https://www.amazon.it/dp/B0B6GKNJPR",
-      "immagine": "https://m.media-amazon.com/images/I/61r6cFuB-KL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Camel (24,99€), metà del prezzo abituale 49,99€",
-      "trovata_il": "2026-11-30T02:10:36+01:00"
-    },
-    {
-      "id": "B0HPTJD97T",
-      "titolo": "Ring Videocitofono a batteria e Ring videocamera interna",
-      "url": "https://www.amazon.it/dp/B0HPTJD97T",
-      "immagine": "https://m.media-amazon.com/images/I/71bATtxj6KL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 149.98,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle videocitofono a batteria + videocamera interna a 49,99€ (prezzo dei due singoli 149,98€)",
       "trovata_il": "2026-11-30T02:10:36+01:00"
     }
   ]
