@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T21:23:03+01:00",
+  "aggiornato": "2026-12-02T21:41:58+01:00",
   "offerte": [
+    {
+      "id": "B0DZ31B4HR",
+      "titolo": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+      "url": "https://www.amazon.it/dp/B0DZ31B4HR",
+      "immagine": "https://m.media-amazon.com/images/I/51-tBYaJv+L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 27.99,
+      "prezzo_abituale": 41.9,
+      "minimo_storico": 27.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a 27,99€: calo reale (minimo 30 giorni 35,90€), sotto ogni prezzo registrato da CamelCamelCamel (min 44,99€); -54% sul listino 60,99€",
+      "trovata_il": "2026-12-02T21:41:58+01:00"
+    },
     {
       "id": "B0CVYD9HB4",
       "titolo": "Elgato Key Light Neo con supporto monitor - Luce da studio per videochiamate e streaming",
@@ -2984,21 +2999,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Pari al minimo storico (54,99€, Camel); media 75,61€, minimo 30gg Amazon 57,99€. Venditore ufficiale Anker, spedito da Amazon.",
       "trovata_il": "2026-11-30T06:05:13+01:00"
-    },
-    {
-      "id": "B087CTR5VW",
-      "titolo": "Twinkly Music, Sensore Sonoro per Luci LED Twinkly (Bluetooth e Wi-Fi, USB)",
-      "url": "https://www.amazon.it/dp/B087CTR5VW",
-      "immagine": "https://m.media-amazon.com/images/I/71hWNhz9TtL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 11.99,
-      "prezzo_abituale": 26.45,
-      "minimo_storico": 11.99,
-      "sconto_percentuale": 55,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-55% vs prezzo più basso ultimi 30gg mostrato da Amazon (26,45€); pari al minimo storico Amazon (CamelCamelCamel, media 16,92€). Venduto da Amazon.",
-      "trovata_il": "2026-11-30T05:51:40+01:00"
     }
   ]
 }
