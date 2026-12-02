@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T11:53:57+01:00",
+  "aggiornato": "2026-12-02T12:16:57+01:00",
   "offerte": [
+    {
+      "id": "B0DZY1XM77",
+      "titolo": "Panasonic RF-D40EG-K Radio Internet e DAB+/FM con Bluetooth, Wi-Fi, display a colori, Nero",
+      "url": "https://www.amazon.it/dp/B0DZY1XM77",
+      "immagine": "https://m.media-amazon.com/images/I/71HzqBa-E1L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 131.26,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: precedente 91,19€, media 131,26€); listino 139,99€; venduto da Amazon",
+      "trovata_il": "2026-12-02T12:16:57+01:00"
+    },
+    {
+      "id": "B0GXL9RP6S",
+      "titolo": "Meta AI Glasses Adventurer Large, Nero, lenti marroni (camera 12MP, video 3K)",
+      "url": "https://www.amazon.it/dp/B0GXL9RP6S",
+      "immagine": "https://m.media-amazon.com/images/I/516RdnUBmbL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 262,
+      "prezzo_abituale": 309,
+      "minimo_storico": 262,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Camel: finora sempre 309€); venduto da Amazon",
+      "trovata_il": "2026-12-02T12:16:57+01:00"
+    },
     {
       "id": "B0GWN5NDL7",
       "titolo": "LG QNED AI MiniLED 50\" Serie QNED7EB 2026 Smart TV 4K - 50QNED7EB3C",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (segnalato su Telegram), sotto il minimo 30gg Amazon di 10,99€; prezzo abituale 14,90€.",
       "trovata_il": "2026-11-29T23:49:35+01:00"
-    },
-    {
-      "id": "B0DQ8QPG2Z",
-      "titolo": "ECOVACS WINBOT MINI Robot Lavavetri, Design Compatto",
-      "url": "https://www.amazon.it/dp/B0DQ8QPG2Z",
-      "immagine": "https://m.media-amazon.com/images/I/31K1Qg55cgL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 149.0,
-      "prezzo_abituale": 212.17,
-      "minimo_storico": 144.4,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Camel (144,40€, ago 2026); -30% sulla media Camel 212€, sotto il minimo 30gg Amazon di 159€.",
-      "trovata_il": "2026-11-29T23:49:35+01:00"
-    },
-    {
-      "id": "B0FVXWPDD2",
-      "titolo": "Lefant M330 Pro Robot Aspirapolvere Lavapavimenti con Mappatura, 5000Pa, navigazione dToF",
-      "url": "https://www.amazon.it/dp/B0FVXWPDD2",
-      "immagine": "https://m.media-amazon.com/images/I/41OWm9lZtvL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 139.99,
-      "prezzo_abituale": 419.99,
-      "minimo_storico": 132.98,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (store ufficiale), spedito da Amazon",
-      "nota": "-67% sul minimo 30gg indicato da Amazon (419,99€), -56% sulla media Camel (319€); vicino al minimo storico 132,98€ (lug 2026).",
-      "trovata_il": "2026-11-29T23:32:49+01:00"
     }
   ]
 }
