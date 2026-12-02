@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T21:41:58+01:00",
+  "aggiornato": "2026-12-02T21:52:53+01:00",
   "offerte": [
+    {
+      "id": "B09ZL9SSD5",
+      "titolo": "eneloop - Batterie Ricaricabili AA (Confezione da 4) - 2000 mAh NiMH",
+      "url": "https://www.amazon.it/dp/B09ZL9SSD5",
+      "immagine": "https://m.media-amazon.com/images/I/41vrpKOSe5L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.04,
+      "prezzo_abituale": 16.96,
+      "minimo_storico": 11.04,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a 11,04€: pari al minimo storico CamelCamelCamel (media 19,57€), -35% sul minimo dei 30 giorni (16,96€)",
+      "trovata_il": "2026-12-02T21:52:53+01:00"
+    },
     {
       "id": "B0DZ31B4HR",
       "titolo": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico per un modello nuovo: -28% vs minimo 30gg Amazon (969,85€), Camel ultimo prezzo 999,97€. Venduto da Amazon.",
-      "trovata_il": "2026-11-30T06:05:13+01:00"
-    },
-    {
-      "id": "B0DT4F8JWQ",
-      "titolo": "Soundcore di Anker Liberty 5, Cuffie Bluetooth In Ear con ANC, Dolby Audio",
-      "url": "https://www.amazon.it/dp/B0DT4F8JWQ",
-      "immagine": "https://m.media-amazon.com/images/I/31wz1hJDB3L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 75.61,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Pari al minimo storico (54,99€, Camel); media 75,61€, minimo 30gg Amazon 57,99€. Venditore ufficiale Anker, spedito da Amazon.",
       "trovata_il": "2026-11-30T06:05:13+01:00"
     }
   ]
