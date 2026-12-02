@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T23:38:26+01:00",
+  "aggiornato": "2026-12-02T23:52:07+01:00",
   "offerte": [
+    {
+      "id": "B0FBH27WGW",
+      "titolo": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
+      "url": "https://www.amazon.it/dp/B0FBH27WGW",
+      "immagine": "https://m.media-amazon.com/images/I/4176mlb76ZL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 226.6,
+      "prezzo_abituale": 267.84,
+      "minimo_storico": 227.51,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "226,60€ venduto da Amazon: nuovo minimo storico, sotto il precedente minimo CamelCamelCamel (227,51€, giu 2026; media 267,84€, listino 379€)",
+      "trovata_il": "2026-12-02T23:52:07+01:00"
+    },
     {
       "id": "B0F548N1C2",
       "titolo": "Lefant M330 Pro Robot Aspirapolvere Lavapavimenti 5000Pa, Laser dToF, Grigio",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "-43% vs prezzo più basso ultimi 30gg mostrato da Amazon (16,90€). Nuovo minimo storico: Camel min precedente 13,69€ (feb 2026), media 15,89€.",
-      "trovata_il": "2026-11-30T06:30:40+01:00"
-    },
-    {
-      "id": "B0F8NL2BCS",
-      "titolo": "UGREEN 2 Pezzi Cavo USB C 240W Ricarica Rapida Nylon Intrecciato (2M)",
-      "url": "https://www.amazon.it/dp/B0F8NL2BCS",
-      "immagine": "https://m.media-amazon.com/images/I/41i3zB0OsrL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 10.39,
-      "prezzo_abituale": 13.04,
-      "minimo_storico": 10.39,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico: sotto il minimo Camel di 10,55€ (giu 2026); media Camel 13,04€, min 30gg Amazon 11,99€. Confezione da 2 cavi.",
       "trovata_il": "2026-11-30T06:30:40+01:00"
     }
   ]
