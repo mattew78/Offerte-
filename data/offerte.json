@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T16:04:53+01:00",
+  "aggiornato": "2026-12-02T16:06:02+01:00",
   "offerte": [
+    {
+      "id": "B0GL34PLT6",
+      "titolo": "The Elder Scrolls V: Skyrim Anniversary Edition - Nintendo Switch 2 [codice nella confezione]",
+      "url": "https://www.amazon.it/dp/B0GL34PLT6",
+      "immagine": "https://m.media-amazon.com/images/I/41R2OcN4KcL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 30.5,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 30.5,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon a 30,50€ contro i 59,99€ registrati da CamelCamelCamel: -49%; versione con codice nella confezione",
+      "trovata_il": "2026-12-02T16:06:02+01:00"
+    },
     {
       "id": "B0BGPRJHJJ",
       "titolo": "CORSAIR KATAR ELITE WIRELESS Mouse da Gioco FPS Ultraleggero – Nero",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle videocitofono a batteria + videocamera interna a 49,99€ (prezzo dei due singoli 149,98€)",
-      "trovata_il": "2026-11-30T02:10:36+01:00"
-    },
-    {
-      "id": "B0GPYD8LXN",
-      "titolo": "Ring Videocitofono 2K a batteria e videocamera interna Plus",
-      "url": "https://www.amazon.it/dp/B0GPYD8LXN",
-      "immagine": "https://m.media-amazon.com/images/I/5130b1hBACL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 159.98,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle videocitofono 2K a batteria + Indoor Cam Plus, -66% sul prezzo di riferimento",
       "trovata_il": "2026-11-30T02:10:36+01:00"
     }
   ]
