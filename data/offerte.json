@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T18:39:38+01:00",
+  "aggiornato": "2026-12-02T18:54:51+01:00",
   "offerte": [
+    {
+      "id": "B08KV8KKTV",
+      "titolo": "Warner Bros Hogwarts Legacy - PS5",
+      "url": "https://www.amazon.it/dp/B08KV8KKTV",
+      "immagine": "https://m.media-amazon.com/images/I/41t865wkBfL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 16.97,
+      "prezzo_abituale": 20.49,
+      "minimo_storico": 18.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 16,97€ venduto e spedito da Amazon, sotto il precedente minimo CamelCamelCamel (18,99€, nov 2025) e il minimo 30gg Amazon (18,49€)",
+      "trovata_il": "2026-12-02T18:54:51+01:00"
+    },
     {
       "id": "B0FXX6XRQ6",
       "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo, 23.000Pa, autosvuotamento",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Prezzo più basso registrato da CamelCamelCamel (\"Best Price\", calo di 200€ in 24h); -17% vs prezzo mediano Amazon 599€.",
-      "trovata_il": "2026-11-30T04:49:53+01:00"
-    },
-    {
-      "id": "B0GSGW8PLB",
-      "titolo": "JBL PartyBox 130, Diffusore Portatile con Manico Pieghevole, Nero",
-      "url": "https://www.amazon.it/dp/B0GSGW8PLB",
-      "immagine": "https://m.media-amazon.com/images/I/71hWKcdCfmL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.0,
-      "prezzo_abituale": 342.02,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (CamelCamelCamel: minimo 299€, media 342€, massimo 377€); -25% vs consigliato 399,99€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-11-30T04:49:53+01:00"
     }
   ]
