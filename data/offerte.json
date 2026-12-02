@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T12:54:08+01:00",
+  "aggiornato": "2026-12-02T12:55:02+01:00",
   "offerte": [
+    {
+      "id": "B0FXHCHC1D",
+      "titolo": "Assassin's Creed Shadows (Switch 2)",
+      "url": "https://www.amazon.it/dp/B0FXHCHC1D",
+      "immagine": "https://m.media-amazon.com/images/I/71mNds8zc9L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 27.99,
+      "prezzo_abituale": 52.37,
+      "minimo_storico": 27.99,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 29,97€; Camel media 52,37€); listino 59,99€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-02T12:55:02+01:00"
+    },
     {
       "id": "B0FLYHPWGM",
       "titolo": "Ray-Ban Meta (Gen 2) Wayfarer Large, montatura nera lucida, lenti G15 verdi (camera 12MP, video 3K)",
@@ -883,21 +898,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo per la versione Switch 2: prima 29,99€ (Camel, media 42,53€); venduto da Amazon.",
-      "trovata_il": "2026-12-01T19:25:42+01:00"
-    },
-    {
-      "id": "B0FXHCHC1D",
-      "titolo": "Assassin's Creed Shadows (Switch 2)",
-      "url": "https://www.amazon.it/dp/B0FXHCHC1D",
-      "immagine": "https://m.media-amazon.com/images/I/41eNwLC7ZsL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.97,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 29.97,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: prima 34,99€ (Camel, media 52,37€); venduto da Amazon.",
       "trovata_il": "2026-12-01T19:25:42+01:00"
     },
     {
