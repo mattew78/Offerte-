@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T12:55:02+01:00",
+  "aggiornato": "2026-12-02T13:10:34+01:00",
   "offerte": [
+    {
+      "id": "B0DL6KSW78",
+      "titolo": "Apple Magic Mouse (USB-C), Bluetooth, ricaricabile, bianco, superficie Multi-Touch",
+      "url": "https://www.amazon.it/dp/B0DL6KSW78",
+      "immagine": "https://m.media-amazon.com/images/I/51utTTF3AYL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 74.76,
+      "minimo_storico": 59.83,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A 16 centesimi dal minimo storico (59,83€ a giugno 2026); media Camel 74,76€, listino 85€; venduto da Amazon",
+      "trovata_il": "2026-12-02T13:10:34+01:00"
+    },
     {
       "id": "B0FXHCHC1D",
       "titolo": "Assassin's Creed Shadows (Switch 2)",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "-62% sul minimo 30gg Amazon (239,98€): kit allo stesso prezzo del solo videocitofono Plus.",
       "trovata_il": "2026-11-30T00:06:58+01:00"
-    },
-    {
-      "id": "B0DZ7WRNV4",
-      "titolo": "Videocamera Blink Outdoor 4 + modulo estensione pile, videocamera di sicurezza smart HD wireless",
-      "url": "https://www.amazon.it/dp/B0DZ7WRNV4",
-      "immagine": "https://m.media-amazon.com/images/I/513p6LdSAJL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 33.99,
-      "prezzo_abituale": 109.98,
-      "minimo_storico": 33.99,
-      "sconto_percentuale": 69,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-69% rispetto al minimo 30gg Amazon (109,98€); venduto da Amazon, poche unità disponibili.",
-      "trovata_il": "2026-11-30T00:05:28+01:00"
     }
   ]
 }
