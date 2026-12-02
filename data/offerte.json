@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-02T10:49:33+01:00",
+  "aggiornato": "2026-12-02T11:08:10+01:00",
   "offerte": [
+    {
+      "id": "B0FMXSTSMR",
+      "titolo": "TomTom Segnalatore Autovelox per auto – fissi e mobili, senza abbonamento",
+      "url": "https://www.amazon.it/dp/B0FMXSTSMR",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 46.91,
+      "prezzo_abituale": 68.66,
+      "minimo_storico": 46.91,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: precedente 53,19€, media 68,66€); listino 79,99€; venduto da Amazon",
+      "trovata_il": "2026-12-02T11:08:10+01:00"
+    },
     {
       "id": "B07W6GVS5C",
       "titolo": "Logitech G213 Prodigy Tastiera Gaming cablata RGB, layout italiano QWERTY, Nero",
@@ -2984,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Echo Time + lampadina Tapo a 109,99€: -53% sul minimo dei 30 giorni mostrato da Amazon (234,98€), quasi allo stesso prezzo della sola Echo Time. Venduto da Amazon.",
       "trovata_il": "2026-11-29T23:24:09+01:00"
-    },
-    {
-      "id": "B08J41GC85",
-      "titolo": "Sony Alpha 7C - Fotocamera mirrorless full-frame 24,2 MP, corpo (Nero)",
-      "url": "https://www.amazon.it/dp/B08J41GC85",
-      "immagine": "https://m.media-amazon.com/images/I/41valXRoWYL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 999.0,
-      "prezzo_abituale": 1688.27,
-      "minimo_storico": 999.0,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 1.299€ (ago 2025), media 1.688€ (-41%). Il minimo dei 30 giorni mostrato da Amazon è 1.349€ (-26%). Venduto e spedito da Amazon, fino a esaurimento delle scorte in promozione.",
-      "trovata_il": "2026-11-29T23:05:46+01:00"
     }
   ]
 }
