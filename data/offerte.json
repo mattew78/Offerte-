@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T15:32:43+01:00",
+  "aggiornato": "2026-12-02T15:53:37+01:00",
   "offerte": [
+    {
+      "id": "B0FBGMWQJG",
+      "titolo": "Samsung Fabric Band Cinturino in tessuto (M/L) per Galaxy Watch8 | Watch8 Classic, Mint",
+      "url": "https://www.amazon.it/dp/B0FBGMWQJG",
+      "immagine": "https://m.media-amazon.com/images/I/21jQhs1mNPL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 16.79,
+      "prezzo_abituale": 30.81,
+      "minimo_storico": 16.79,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 19,60€ su CamelCamelCamel): -45% sulla media 30,81€, -69% sul listino 54,90€",
+      "trovata_il": "2026-12-02T15:53:37+01:00"
+    },
+    {
+      "id": "B0FJY1CCQW",
+      "titolo": "Battlefield 6 Standard Edition Xbox Series X - Italiano",
+      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
+      "immagine": "https://m.media-amazon.com/images/I/51Y9LMfTHUL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.99,
+      "prezzo_abituale": 46.66,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 57,
+      "tipo": "offerta",
+      "venditore": "ITALYON SRL",
+      "nota": "Nuovo minimo storico (prima 20,60€ Amazon su CamelCamelCamel): -57% sulla media 46,66€; venduto da negozio italiano terzo",
+      "trovata_il": "2026-12-02T15:53:37+01:00"
+    },
+    {
+      "id": "B0FGK33DCX",
+      "titolo": "EA SPORTS FC 26 Standard Edition Xbox Series X / Xbox One - Disco - Italiano",
+      "url": "https://www.amazon.it/dp/B0FGK33DCX",
+      "immagine": "https://m.media-amazon.com/images/I/51csryoS2UL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 16.18,
+      "prezzo_abituale": 49.68,
+      "minimo_storico": 15.9,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Cine Sud srl",
+      "nota": "Vicino al minimo storico (15,90€ a luglio, CamelCamelCamel): -67% sulla media 49,68€; venduto da Cine Sud",
+      "trovata_il": "2026-12-02T15:53:37+01:00"
+    },
     {
       "id": "B0DG2HGDNN",
       "titolo": "Sharkoon VK2 Full Tower Nero, case ATX con 2 ventole da 120 mm",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Ring Pro 4K + camera interna Plus a 149,99€; Camel ultimo prezzo 249,99€ (-40%)",
       "trovata_il": "2026-11-30T02:10:36+01:00"
-    },
-    {
-      "id": "B0HBCD8SS5",
-      "titolo": "DREAME L60 Ultra CE robot aspira e lava 35.000 Pa, spazzola antigroviglio",
-      "url": "https://www.amazon.it/dp/B0HBCD8SS5",
-      "immagine": "https://m.media-amazon.com/images/I/61vG0vXfm1L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 799.0,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Esclusiva Amazon, miglior prezzo dal lancio (min 30gg 799€); promo Dreame indicata fino al 30 novembre.",
-      "trovata_il": "2026-11-30T01:49:38+01:00"
-    },
-    {
-      "id": "B0GXZFVQ46",
-      "titolo": "XGIMI Elfin Flip 4K proiettore portatile, laser RGB triplo, 1600 ISO lumen",
-      "url": "https://www.amazon.it/dp/B0GXZFVQ46",
-      "immagine": "https://m.media-amazon.com/images/I/311dYgQwqbL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 699.0,
-      "prezzo_abituale": 999.0,
-      "minimo_storico": 699.0,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "XGIMI Official Store (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: sotto il precedente 849€ (CamelCamelCamel, set 2026); min 30gg Amazon 999€.",
-      "trovata_il": "2026-11-30T01:49:38+01:00"
-    },
-    {
-      "id": "B0H7HZNYRC",
-      "titolo": "HUAWEI WATCH GT 7 Pro 46mm smartwatch, fino a 21 giorni, Nero",
-      "url": "https://www.amazon.it/dp/B0H7HZNYRC",
-      "immagine": "https://m.media-amazon.com/images/I/41x3C+0so-L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 284.0,
-      "prezzo_abituale": 356.49,
-      "minimo_storico": 284.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per il Nero: precedente minimo 337€ (18 nov); min 30gg Amazon 356,49€, listino 429€.",
-      "trovata_il": "2026-11-30T01:49:38+01:00"
     }
   ]
 }
