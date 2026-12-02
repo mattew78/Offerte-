@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T00:55:40+01:00",
+  "aggiornato": "2026-12-02T01:06:38+01:00",
   "offerte": [
+    {
+      "id": "B0GSW8D7HP",
+      "titolo": "Resonance: A Plague Tale Legacy (PS5)",
+      "url": "https://www.amazon.it/dp/B0GSW8D7HP",
+      "immagine": null,
+      "categoria": "Videogiochi e console",
+      "prezzo": 48.2,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 48.2,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: sotto il prezzo più basso degli ultimi 30 giorni mostrato da Amazon (52,90 €); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-02T01:06:38+01:00"
+    },
     {
       "id": "B0HMHM9Z1R",
       "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa Grigio",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "-48% sul prezzo mediano Amazon di 28,80€ (anche CamelCamelCamel 28,80€ a nov 2026; listino 39,99€, sito Braun 27,90€). Venduto e spedito da Amazon, ultimo pezzo disponibile.",
       "trovata_il": "2026-11-29T20:18:18+01:00"
-    },
-    {
-      "id": "B0H337ZT3L",
-      "titolo": "Amazfit Balance 3 Smartwatch GPS 48mm, vetro zaffiro, acciaio inox, AMOLED 1,5\", NFC, 64GB",
-      "url": "https://www.amazon.it/dp/B0H337ZT3L",
-      "immagine": "https://m.media-amazon.com/images/I/41x+zxDJcQL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 247.42,
-      "prezzo_abituale": 367.79,
-      "minimo_storico": 247.42,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: CamelCamelCamel minimo precedente 343€ (lug 2026), media 367,79€; listino 369,90€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-11-29T20:17:39+01:00"
     }
   ]
 }
