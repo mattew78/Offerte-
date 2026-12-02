@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T21:11:57+01:00",
+  "aggiornato": "2026-12-02T21:23:03+01:00",
   "offerte": [
+    {
+      "id": "B0CVYD9HB4",
+      "titolo": "Elgato Key Light Neo con supporto monitor - Luce da studio per videochiamate e streaming",
+      "url": "https://www.amazon.it/dp/B0CVYD9HB4",
+      "immagine": "https://m.media-amazon.com/images/I/31XLXlsRaSL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 56.3,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduta e spedita da Amazon a 59,99€ (-40% sul listino 99,99€, di solito 69,99€): vicino al minimo storico di 56,30€ (luglio 2026)",
+      "trovata_il": "2026-12-02T21:23:03+01:00"
+    },
     {
       "id": "B0CBBPCSRN",
       "titolo": "Razer Huntsman Mini (switch ottici viola) - Tastiera gaming 60%, layout italiano, nera",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-55% vs prezzo più basso ultimi 30gg mostrato da Amazon (26,45€); pari al minimo storico Amazon (CamelCamelCamel, media 16,92€). Venduto da Amazon.",
-      "trovata_il": "2026-11-30T05:51:40+01:00"
-    },
-    {
-      "id": "B0B1P5DJSL",
-      "titolo": "Garmin Forerunner 265S 42mm, Smartwatch GPS per la Corsa, Black",
-      "url": "https://www.amazon.it/dp/B0B1P5DJSL",
-      "immagine": "https://m.media-amazon.com/images/I/41G8-peQrgL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 279.0,
-      "prezzo_abituale": 299.0,
-      "minimo_storico": 279.0,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo tracciato da CamelCamelCamel (284,05€, media terzi 441,55€, storico da nov 2025); -7% vs minimo 30gg Amazon 299€. Venduto da Amazon.",
       "trovata_il": "2026-11-30T05:51:40+01:00"
     }
   ]
