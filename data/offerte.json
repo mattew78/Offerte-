@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T05:09:02+01:00",
+  "aggiornato": "2026-12-02T06:08:54+01:00",
   "offerte": [
+    {
+      "id": "B0FJFTN4XV",
+      "titolo": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Day One Edition",
+      "url": "https://www.amazon.it/dp/B0FJFTN4XV",
+      "immagine": "https://m.media-amazon.com/images/I/71s2XkrLZHL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 30.97,
+      "prezzo_abituale": 59.45,
+      "minimo_storico": 30.97,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), -48% sulla media 90gg di 59,45€; offerta a tempo, venduto e spedito da Amazon",
+      "trovata_il": "2026-12-02T06:08:54+01:00"
+    },
     {
       "id": "B0GMGT447Q",
       "titolo": "roborock Qrevo Edge 2 robot aspirapolvere lavapavimenti 25.000Pa, nero",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 319€ a marzo 2026, media Camel 393,60€); listino 479,99€ (-36%). DJI Store: 345€.",
-      "trovata_il": "2026-11-29T22:05:59+01:00"
-    },
-    {
-      "id": "B0FL7QLH89",
-      "titolo": "Logitech G G321 LIGHTSPEED, cuffia gaming wireless - Bianco",
-      "url": "https://www.amazon.it/dp/B0FL7QLH89",
-      "immagine": "https://m.media-amazon.com/images/I/31UaahLVeiL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 36.76,
-      "prezzo_abituale": 49.72,
-      "minimo_storico": 36.56,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A pochi centesimi dal minimo storico Amazon (36,56€); -47% sul listino 69,99€, media Camel 49,72€.",
       "trovata_il": "2026-11-29T22:05:59+01:00"
     }
   ]
