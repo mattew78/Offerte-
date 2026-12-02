@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T17:57:25+01:00",
+  "aggiornato": "2026-12-02T18:13:31+01:00",
   "offerte": [
+    {
+      "id": "B0GL28FZHH",
+      "titolo": "MOVA M50 Aspirapolvere Lavapavimenti, Powered by dreame",
+      "url": "https://www.amazon.it/dp/B0GL28FZHH",
+      "immagine": "https://m.media-amazon.com/images/I/31MB49Y6h8L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 169.0,
+      "prezzo_abituale": 253.63,
+      "minimo_storico": 217.55,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo Amazon CamelCamelCamel (217,55€), media 253,63€, listino 349€; venduto da Amazon",
+      "trovata_il": "2026-12-02T18:13:31+01:00"
+    },
+    {
+      "id": "B0DK9SYKP2",
+      "titolo": "Wahoo Fitness ELEMNT ACE Computer da Ciclismo",
+      "url": "https://www.amazon.it/dp/B0DK9SYKP2",
+      "immagine": "https://m.media-amazon.com/images/I/2141i8xkoKL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 349.99,
+      "prezzo_abituale": 399.99,
+      "minimo_storico": 349.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (CamelCamelCamel: 399,99€ finora), listino 599€; venduto da Amazon",
+      "trovata_il": "2026-12-02T18:13:31+01:00"
+    },
+    {
+      "id": "B0F8QSLQLK",
+      "titolo": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione",
+      "url": "https://www.amazon.it/dp/B0F8QSLQLK",
+      "immagine": "https://m.media-amazon.com/images/I/31q1RYlZJML._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 159.99,
+      "prezzo_abituale": 191.59,
+      "minimo_storico": 159.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (CamelCamelCamel 159€), media 191,59€, listino 299€; venduto da Amazon",
+      "trovata_il": "2026-12-02T18:13:31+01:00"
+    },
     {
       "id": "B07PKWCP3F",
       "titolo": "Kenwood KAH359GL Accessorio Frullatore in vetro Thermoresist 1,6L per impastatrici planetarie",
@@ -2954,51 +2999,6 @@
       "venditore": "Baseus IT Official Store (spedito da Amazon)",
       "nota": "-58% sul prezzo più basso degli ultimi 30 giorni (39,99€, pari al listino). Prodotto recente, nessuno storico su Camel. Venduto da Baseus IT Official Store, spedito da Amazon",
       "trovata_il": "2026-11-30T03:51:17+01:00"
-    },
-    {
-      "id": "B0FMXY4ZKG",
-      "titolo": "XGIMI Horizon 20 Pro Proiettore home cinema 4K laser",
-      "url": "https://www.amazon.it/dp/B0FMXY4ZKG",
-      "immagine": "https://m.media-amazon.com/images/I/41DRccXl+QL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1599.0,
-      "prezzo_abituale": 1999.0,
-      "minimo_storico": 1749.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "XGIMI Official Store (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: sotto il minimo Camel di 1.749€ (giu 2026); min. 30gg 1.999€, media 1.997,88€, listino 2.099€ (-24%). Venduto da XGIMI Official Store, spedito da Amazon",
-      "trovata_il": "2026-11-30T03:48:46+01:00"
-    },
-    {
-      "id": "B0GF2WZ1BF",
-      "titolo": "EZVIZ C6N G1 4K Telecamera Wi-Fi Interno 8MP 360° Pan/Tilt/Zoom (confezione da 2)",
-      "url": "https://www.amazon.it/dp/B0GF2WZ1BF",
-      "immagine": "https://m.media-amazon.com/images/I/41TQvIdboFL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 112.54,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Ezviz Direct (spedito da Amazon)",
-      "nota": "Al minimo storico: pari al minimo di 89,99€ (Camel, giu 2026; media 112,54€, listino 119,99€ -25%, min. 30gg 102,14€). Kit 2 telecamere, venduto da Ezviz Direct, spedito da Amazon",
-      "trovata_il": "2026-11-30T03:48:46+01:00"
-    },
-    {
-      "id": "B0FCY5R37G",
-      "titolo": "EZVIZ C6N G1 4K Telecamera Wi-Fi Interno 8MP Pan/Tilt/Zoom, visione notturna a colori",
-      "url": "https://www.amazon.it/dp/B0FCY5R37G",
-      "immagine": "https://m.media-amazon.com/images/I/41jkt5mj6oL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 55.31,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Ezviz Direct (spedito da Amazon)",
-      "nota": "Al minimo storico: pari al minimo di 44,99€ (Camel, giugno 2026; media 55,31€, listino 59,99€ -25%). Venduto da Ezviz Direct, spedito da Amazon",
-      "trovata_il": "2026-11-30T03:36:52+01:00"
     }
   ]
 }
