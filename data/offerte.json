@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T08:39:12+01:00",
+  "aggiornato": "2026-12-02T09:24:29+01:00",
   "offerte": [
+    {
+      "id": "B0HJ9XRKGR",
+      "titolo": "Apple Watch Series 12 GPS 42 mm Smartwatch",
+      "url": "https://www.amazon.it/dp/B0HJ9XRKGR",
+      "immagine": "https://m.media-amazon.com/images/I/71g7vjemCjL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 389,
+      "prezzo_abituale": 459,
+      "minimo_storico": 389,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Camel: 389€ dal 28/11, mai più basso); listino 459€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-02T09:24:29+01:00"
+    },
     {
       "id": "B0DM6PVLLK",
       "titolo": "Belkin SoundForm Mini - Cuffie wireless per bambini con microfono, 30 ore di autonomia",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente Amazon era 223,99€ (set 2025), media Camel 234,74€; -25% sul minimo dei 30 giorni (249€).",
-      "trovata_il": "2026-11-29T22:38:15+01:00"
-    },
-    {
-      "id": "B0F99YG1X8",
-      "titolo": "Sony GP-VPT3 impugnatura/treppiede wireless per fotocamere Sony",
-      "url": "https://www.amazon.it/dp/B0F99YG1X8",
-      "immagine": "https://m.media-amazon.com/images/I/61wr3lvm9-L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.0,
-      "prezzo_abituale": 117.6,
-      "minimo_storico": 79.0,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-33% sul minimo dei 30 giorni mostrato da Amazon (117,60€); ultimo prezzo Camel 145€ (-46%). Probabile minimo storico.",
       "trovata_il": "2026-11-29T22:38:15+01:00"
     }
   ]
