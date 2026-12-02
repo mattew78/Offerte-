@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T04:40:09+01:00",
+  "aggiornato": "2026-12-02T05:09:02+01:00",
   "offerte": [
+    {
+      "id": "B0GMGT447Q",
+      "titolo": "roborock Qrevo Edge 2 robot aspirapolvere lavapavimenti 25.000Pa, nero",
+      "url": "https://www.amazon.it/dp/B0GMGT447Q",
+      "immagine": "https://m.media-amazon.com/images/I/41k0T7qnqVL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 479.99,
+      "prezzo_abituale": 786.27,
+      "minimo_storico": 479.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "Minimo storico: 479,99€ (TracciaPrezzo dal 10/2026, media 695€); Amazon indica minimo 30gg 786,27€.",
+      "trovata_il": "2026-12-02T05:09:02+01:00"
+    },
     {
       "id": "B0CGF8NNSW",
       "titolo": "Sony Alpha 7CII fotocamera mirrorless full-frame compatta 33 MP",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "A pochi centesimi dal minimo storico Amazon (36,56€); -47% sul listino 69,99€, media Camel 49,72€.",
-      "trovata_il": "2026-11-29T22:05:59+01:00"
-    },
-    {
-      "id": "B07W6J6TG5",
-      "titolo": "Logitech G G335, cuffia gaming cablata con microfono flip-to-mute",
-      "url": "https://www.amazon.it/dp/B07W6J6TG5",
-      "immagine": "https://m.media-amazon.com/images/I/41NVI9RUgkS._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 34.99,
-      "prezzo_abituale": 42.17,
-      "minimo_storico": 33.59,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon (33,59€, dic 2025); media Camel 42,17€.",
       "trovata_il": "2026-11-29T22:05:59+01:00"
     }
   ]
