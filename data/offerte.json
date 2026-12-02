@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-02T11:18:15+01:00",
+  "aggiornato": "2026-12-02T11:53:57+01:00",
   "offerte": [
+    {
+      "id": "B0GWN5NDL7",
+      "titolo": "LG QNED AI MiniLED 50\" Serie QNED7EB 2026 Smart TV 4K - 50QNED7EB3C",
+      "url": "https://www.amazon.it/dp/B0GWN5NDL7",
+      "immagine": "https://m.media-amazon.com/images/I/81P0SmMaHrL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 388.99,
+      "prezzo_abituale": 499,
+      "minimo_storico": 388.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Camel: finora 499€; TracciaPrezzo 'di solito 549€'); venduto da Amazon",
+      "trovata_il": "2026-12-02T11:53:57+01:00"
+    },
+    {
+      "id": "B0F1CS4VC2",
+      "titolo": "Govee Lampada da Terra Uplighter Tri-Zone RGBIC, compatibile Matter",
+      "url": "https://www.amazon.it/dp/B0F1CS4VC2",
+      "immagine": "https://m.media-amazon.com/images/I/71DOim+JEHL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 132.99,
+      "prezzo_abituale": 173.27,
+      "minimo_storico": 132.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "Pari al minimo storico (Camel: min 132,99€, media 173,27€); store ufficiale Govee, spedito da Amazon",
+      "trovata_il": "2026-12-02T11:53:57+01:00"
+    },
+    {
+      "id": "B07NH26T31",
+      "titolo": "De'Longhi Tasciugo AriaDry DDSX225 Deumidificatore 25 l/giorno, antimuffa, asciugabiancheria",
+      "url": "https://www.amazon.it/dp/B07NH26T31",
+      "immagine": "https://m.media-amazon.com/images/I/51bmgJ+ZBHL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 259.99,
+      "prezzo_abituale": 301.97,
+      "minimo_storico": 239.99,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (Camel: min 239,99€ nel 2021, media 301,97€); venduto da Amazon",
+      "trovata_il": "2026-12-02T11:53:57+01:00"
+    },
     {
       "id": "B0D412FWZH",
       "titolo": "Turtle Beach Recon 70 - Cuffie da gioco multipiattaforma (PC, PS5, Xbox, Switch)",
@@ -2953,51 +2998,6 @@
       "venditore": "Lefant Robotics (store ufficiale), spedito da Amazon",
       "nota": "-67% sul minimo 30gg indicato da Amazon (419,99€), -56% sulla media Camel (319€); vicino al minimo storico 132,98€ (lug 2026).",
       "trovata_il": "2026-11-29T23:32:49+01:00"
-    },
-    {
-      "id": "B0D5YWHLDJ",
-      "titolo": "Ring Intercom + Echo Dot (modello 2022), Blue notte, apri il portone con la voce tramite Echo Dot, con",
-      "url": "https://www.amazon.it/dp/B0D5YWHLDJ",
-      "immagine": "https://m.media-amazon.com/images/I/61ZBASfSysL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 169.98,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 68,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Ring Intercom + Echo Dot a 54,99€: -68% sul minimo dei 30 giorni mostrato da Amazon (169,98€). Venduto da Amazon; stessa offerta già vista sulla variante Antracite.",
-      "trovata_il": "2026-11-29T23:24:09+01:00"
-    },
-    {
-      "id": "B0D5YVL6QR",
-      "titolo": "Ring Intercom + Echo Dot (modello 2022), Bianco ghiaccio, apri il portone con la voce tramite Echo Dot, con",
-      "url": "https://www.amazon.it/dp/B0D5YVL6QR",
-      "immagine": "https://m.media-amazon.com/images/I/61SHrpz+2zL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 169.98,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 68,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Ring Intercom + Echo Dot a 54,99€: -68% sul minimo dei 30 giorni mostrato da Amazon (169,98€). Venduto da Amazon; stessa offerta già vista sulla variante Antracite.",
-      "trovata_il": "2026-11-29T23:24:09+01:00"
-    },
-    {
-      "id": "B0DWN2FB8M",
-      "titolo": "Echo Dot (modello 2022) con Alexa+, Bianco Ghiaccio + Philips Hue White Lampadina LED Smart (E27), Bundle",
-      "url": "https://www.amazon.it/dp/B0DWN2FB8M",
-      "immagine": "https://m.media-amazon.com/images/I/51L-oQkbY1L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 106.37,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Echo Dot + lampadina Philips Hue White a 39,99€: -62% sul minimo dei 30 giorni mostrato da Amazon (106,37€). Venduto da Amazon, prezzo Black Friday.",
-      "trovata_il": "2026-11-29T23:24:09+01:00"
     }
   ]
 }
