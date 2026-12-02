@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T10:23:10+01:00",
+  "aggiornato": "2026-12-02T10:49:33+01:00",
   "offerte": [
+    {
+      "id": "B07W6GVS5C",
+      "titolo": "Logitech G213 Prodigy Tastiera Gaming cablata RGB, layout italiano QWERTY, Nero",
+      "url": "https://www.amazon.it/dp/B07W6GVS5C",
+      "immagine": "https://m.media-amazon.com/images/I/61+nBbVYSsL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 33.74,
+      "prezzo_abituale": 45.6,
+      "minimo_storico": 33.74,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: precedente 34,99€, media 45,60€); prezzo più basso degli ultimi 30 giorni secondo Selecta; venduto da Amazon",
+      "trovata_il": "2026-12-02T10:49:33+01:00"
+    },
+    {
+      "id": "B0D3J7CKFR",
+      "titolo": "Apple Pencil Pro",
+      "url": "https://www.amazon.it/dp/B0D3J7CKFR",
+      "immagine": "https://m.media-amazon.com/images/I/411fbNBnJAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 134.48,
+      "minimo_storico": 104.01,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (Camel: min 104,01€, media 134,48€); listino 149€; venduto da Amazon",
+      "trovata_il": "2026-12-02T10:49:33+01:00"
+    },
     {
       "id": "B07W4DGLY6",
       "titolo": "Logitech MX Anywhere 3S Mouse Wireless Compatto (Grafite)",
@@ -1622,21 +1652,6 @@
       "trovata_il": "2026-11-30T07:24:49+01:00"
     },
     {
-      "id": "B07W6GVS5C",
-      "titolo": "Logitech G G213 Prodigy Tastiera Gaming Cablata (Nero) ITA QWERTY",
-      "url": "https://www.amazon.it/dp/B07W6GVS5C",
-      "immagine": "https://m.media-amazon.com/images/I/31Hu+oydAbL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 36.99,
-      "prezzo_abituale": 45.6,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (34,99€ CamelCamelCamel); media Amazon 45,60€.",
-      "trovata_il": "2026-11-30T06:56:44+01:00"
-    },
-    {
       "id": "B0CG19QXWD",
       "titolo": "DJI Osmo Pocket 3, fotocamera per vlog con CMOS da 1'', 4K/120fps",
       "url": "https://www.amazon.it/dp/B0CG19QXWD",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 1.299€ (ago 2025), media 1.688€ (-41%). Il minimo dei 30 giorni mostrato da Amazon è 1.349€ (-26%). Venduto e spedito da Amazon, fino a esaurimento delle scorte in promozione.",
-      "trovata_il": "2026-11-29T23:05:46+01:00"
-    },
-    {
-      "id": "B0H83D9JC5",
-      "titolo": "LG Wallpaper W6 OLED evo AI TV 83 pollici Smart TV 4K 2026 - OLED83W69LA",
-      "url": "https://www.amazon.it/dp/B0H83D9JC5",
-      "immagine": "https://m.media-amazon.com/images/I/41mv1jmhHpL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 3749.25,
-      "prezzo_abituale": 4199.0,
-      "minimo_storico": 3749.25,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso rilevato: su Amazon era 3.899€ il 21/11, Unieuro e Comet 4.199€, listino 6.999€ (-46%). Spedito da Amazon, fino a esaurimento delle scorte in promozione.",
       "trovata_il": "2026-11-29T23:05:46+01:00"
     }
   ]
