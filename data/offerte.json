@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-02T18:13:31+01:00",
+  "aggiornato": "2026-12-02T18:25:29+01:00",
   "offerte": [
+    {
+      "id": "B0GFNPY9RM",
+      "titolo": "instax mini Evo Cinema, 3-in-1 Fotocamera Ibrida, Videocamera e Stampante per Smartphone",
+      "url": "https://www.amazon.it/dp/B0GFNPY9RM",
+      "immagine": "https://m.media-amazon.com/images/I/81loEPSmURL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 198.98,
+      "prezzo_abituale": 299.99,
+      "minimo_storico": 198.98,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo in Italia: sotto i 299,99€ del miglior prezzo idealo pre-Black Friday, listino 389,99€ (-49%); venduto da Amazon",
+      "trovata_il": "2026-12-02T18:25:29+01:00"
+    },
+    {
+      "id": "B0CZ8G716J",
+      "titolo": "Soundcore di Anker Space One Pro, Cuffie Bluetooth Over Ear, ANC Adattiva",
+      "url": "https://www.amazon.it/dp/B0CZ8G716J",
+      "immagine": "https://m.media-amazon.com/images/I/31vam3+5EML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 115.99,
+      "prezzo_abituale": 155.29,
+      "minimo_storico": 119.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: sotto i 119,99€ di CamelCamelCamel, media 155,29€, listino 199,99€; venditore ufficiale Anker, spedito da Amazon",
+      "trovata_il": "2026-12-02T18:25:29+01:00"
+    },
     {
       "id": "B0GL28FZHH",
       "titolo": "MOVA M50 Aspirapolvere Lavapavimenti, Powered by dreame",
@@ -2969,36 +2999,6 @@
       "venditore": "TCL Projector Official (spedito da Amazon)",
       "nota": "Vicino al minimo storico (189,99€ giu 2026, Camel); -13% vs minimo 30gg 228,23€. Venduto dallo store ufficiale TCL.",
       "trovata_il": "2026-11-30T04:17:46+01:00"
-    },
-    {
-      "id": "B007HMQO18",
-      "titolo": "SEVERIN DK 1091 Fornello elettrico Ø 18 cm 1.500 W, piastra in ghisa, termostato",
-      "url": "https://www.amazon.it/dp/B007HMQO18",
-      "immagine": "https://m.media-amazon.com/images/I/31uS1TASNaL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 16.99,
-      "prezzo_abituale": 28.43,
-      "minimo_storico": 16.82,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (16,82€, Camel 2014): -40% sulla media Camel di 28,43€, -32% sul minimo dei 30 giorni (24,99€). Venduto e spedito da Amazon",
-      "trovata_il": "2026-11-30T03:53:45+01:00"
-    },
-    {
-      "id": "B0GRGLHF3Q",
-      "titolo": "Baseus EP10 NC Auricolari Bluetooth con cancellazione del rumore -43 dB ANC, IP55, 41 ore",
-      "url": "https://www.amazon.it/dp/B0GRGLHF3Q",
-      "immagine": "https://m.media-amazon.com/images/I/31A-55Sb+lL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 16.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Baseus IT Official Store (spedito da Amazon)",
-      "nota": "-58% sul prezzo più basso degli ultimi 30 giorni (39,99€, pari al listino). Prodotto recente, nessuno storico su Camel. Venduto da Baseus IT Official Store, spedito da Amazon",
-      "trovata_il": "2026-11-30T03:51:17+01:00"
     }
   ]
 }
