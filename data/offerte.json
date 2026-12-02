@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T06:39:25+01:00",
+  "aggiornato": "2026-12-02T06:41:33+01:00",
   "offerte": [
+    {
+      "id": "B07NLL3DVC",
+      "titolo": "Adobe Lightroom incl. Lightroom Classic 1TB | 1 Anno | PC/Mac | Download Digitale",
+      "url": "https://www.amazon.it/dp/B07NLL3DVC",
+      "immagine": "https://m.media-amazon.com/images/I/416nJxDKQiL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 64.5,
+      "prezzo_abituale": 145.52,
+      "minimo_storico": 64.5,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU",
+      "nota": "Minimo storico (TracciaPrezzo: min 64,50€, media 12 mesi 108€, max 145,52€); -56% mostrato da Amazon; venduto da Amazon",
+      "trovata_il": "2026-12-02T06:41:33+01:00"
+    },
     {
       "id": "B0GR57BRHF",
       "titolo": "Govee RGBIC Lampada da Terra LED smart (Alexa, Matter, 16 Mln colori), Dorato",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 179,90€ (ago 2026), media 203,24€; minimo 30 giorni Amazon 189,90€.",
-      "trovata_il": "2026-11-29T22:20:23+01:00"
-    },
-    {
-      "id": "B0H7XTC72W",
-      "titolo": "Lenovo Yoga Tab 11.1\" 3.2K 144Hz con penna, Snapdragon 8 Gen 3, 8GB/256GB, Seashell",
-      "url": "https://www.amazon.it/dp/B0H7XTC72W",
-      "immagine": "https://m.media-amazon.com/images/I/613rjs4yp2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 599.0,
-      "prezzo_abituale": 698.56,
-      "minimo_storico": 599.0,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per un prodotto recente: -14% sul minimo dei 30 giorni mostrato da Amazon (698,56€), listino 749€. Non ancora su CamelCamelCamel.",
       "trovata_il": "2026-11-29T22:20:23+01:00"
     }
   ]
