@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T05:25:41+01:00",
+  "aggiornato": "2026-12-03T05:33:54+01:00",
   "offerte": [
+    {
+      "id": "B0HF47DNBR",
+      "titolo": "STRONG Powerline WiFi AV600 con Presa Passante, 300 Mbps, Kit",
+      "url": "https://www.amazon.it/dp/B0HF47DNBR",
+      "immagine": "https://m.media-amazon.com/images/I/51AZE0f2rPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon a 59,99€ invece di 79,99€: segnalato come minimo storico (nessuno storico Camel per questo ASIN)",
+      "trovata_il": "2026-12-03T05:33:54+01:00"
+    },
     {
       "id": "B0D97XZFN8",
       "titolo": "Hama Tappetino per mouse in alluminio, argento",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Cyber Monday: 2 telecamere a 17,50€ l'una; -62% vs minimo 30gg Amazon (90,97€), ultimo prezzo tracciato 75,97€.",
-      "trovata_il": "2026-11-30T07:54:06+01:00"
-    },
-    {
-      "id": "B0FTST1GY5",
-      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione di base + Videocamera Mini 2K+ Blink",
-      "url": "https://www.amazon.it/dp/B0FTST1GY5",
-      "immagine": "https://m.media-amazon.com/images/I/31hJ75pKfpL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 124.98,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 80,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prima 29,99€ su CamelCamelCamel); -80% vs prezzo bundle 124,98€.",
       "trovata_il": "2026-11-30T07:54:06+01:00"
     }
   ]
