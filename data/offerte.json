@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T09:08:56+01:00",
+  "aggiornato": "2026-12-03T09:13:11+01:00",
   "offerte": [
+    {
+      "id": "B0FBH34TNZ",
+      "titolo": "Samsung Galaxy Watch8 (Dark Gray, BT, 44mm), Galaxy AI",
+      "url": "https://www.amazon.it/dp/B0FBH34TNZ",
+      "immagine": "https://m.media-amazon.com/images/I/4176mlb76ZL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229.99,
+      "prezzo_abituale": 278.75,
+      "minimo_storico": 227.04,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A un passo dal minimo storico (227,04€, Camel); venduto e spedito da Amazon, media 278,75€, listino 359€.",
+      "trovata_il": "2026-12-03T09:13:11+01:00"
+    },
     {
       "id": "B08DMT3N6S",
       "titolo": "Hisense DH3S902BWCCA Asciugatrice a Pompa di Calore 9 kg, A+++, WiFi",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Fire TV Stick 4K Select + cavo alimentazione, -48%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0HGFK6MQF",
-      "titolo": "Fire TV Stick 4K Max di Amazon (ultimo modello) e Cavo di alimentazione USB Made for Amazo",
-      "url": "https://www.amazon.it/dp/B0HGFK6MQF",
-      "immagine": "https://m.media-amazon.com/images/I/21-V-SgDTpL._AC_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 74.83,
-      "prezzo_abituale": 140.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Fire TV Stick 4K Max + cavo alimentazione, -47%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
