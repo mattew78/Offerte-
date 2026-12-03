@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T03:19:04+01:00",
+  "aggiornato": "2026-12-03T03:39:50+01:00",
   "offerte": [
+    {
+      "id": "B0GKFQ3WVN",
+      "titolo": "Lefant M330 Plus Robot Aspirapolvere Lavapavimenti Anti-Groviglio, Laser dToF, 5000Pa",
+      "url": "https://www.amazon.it/dp/B0GKFQ3WVN",
+      "immagine": "https://m.media-amazon.com/images/I/71GHY-RqBML._AC_SX425_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 125.97,
+      "prezzo_abituale": 139.99,
+      "minimo_storico": 125.97,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Offerta a tempo a 125,97€: sotto i 139,99€ abituali delle altre versioni M330 Plus, probabile minimo. Il -69% sul 'minimo 30gg' di 399,99€ è gonfiato",
+      "trovata_il": "2026-12-03T03:39:50+01:00"
+    },
     {
       "id": "B0HMSHBMLZ",
       "titolo": "Battlefield 6 Game of the Year Edition PC | Codice EA App",
@@ -2984,21 +2999,6 @@
       "venditore": "MOVA_Official (store ufficiale del marchio)",
       "nota": "-42% vs prezzo più basso ultimi 30gg mostrato da Amazon (119€); prezzo di lancio 249€. Storico Camel non disponibile.",
       "trovata_il": "2026-11-30T06:36:12+01:00"
-    },
-    {
-      "id": "B0FHWNZLKT",
-      "titolo": "Nothing Ear (3) Auricolari Wireless In-Ear con cancellazione adattiva del rumore, Hi-Res LDAC – Bianco",
-      "url": "https://www.amazon.it/dp/B0FHWNZLKT",
-      "immagine": "https://m.media-amazon.com/images/I/71mToU0TGeL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 103.55,
-      "prezzo_abituale": 179.0,
-      "minimo_storico": 103.55,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-42% vs listino 179€ (media Camel 156,73€). Nuovo minimo storico: Camel min Amazon precedente 122,55€ (giu 2026); min 30gg 109€.",
-      "trovata_il": "2026-11-30T06:35:01+01:00"
     }
   ]
 }
