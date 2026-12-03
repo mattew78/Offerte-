@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T14:55:02+01:00",
+  "aggiornato": "2026-12-03T15:11:00+01:00",
   "offerte": [
+    {
+      "id": "B0H3W5V1TN",
+      "titolo": "CONTROL Resonant - PS5 (esclusiva Amazon)",
+      "url": "https://www.amazon.it/dp/B0H3W5V1TN",
+      "immagine": "https://m.media-amazon.com/images/I/71rJPRhUDlL._AC_SX679_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 49.56,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 49.56,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta lampo fino alle 23:59: è il primo sconto e il minimo storico (prima sempre 59,99€).",
+      "trovata_il": "2026-12-03T15:11:00+01:00"
+    },
     {
       "id": "B0BWSRLXXC",
       "titolo": "HyperX Clutch Gladiate controller cablato USB-C con licenza Xbox",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Ring Videocitofono Pro cablato + Chime, -40%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0F7T7W959",
-      "titolo": "Ring Videocitofono 4K Pro cablato (Wired Video Doorbell 4K Pro, ultimo modello) Installazi",
-      "url": "https://www.amazon.it/dp/B0F7T7W959",
-      "immagine": "https://m.media-amazon.com/images/I/41KfT3bFMuL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.99,
-      "prezzo_abituale": 249.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ring Videocitofono 4K Pro cablato, -40% Cyber Monday.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
