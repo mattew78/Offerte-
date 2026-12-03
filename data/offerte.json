@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T13:32:17+01:00",
+  "aggiornato": "2026-12-03T13:53:31+01:00",
   "offerte": [
+    {
+      "id": "B0GVK9DCZJ",
+      "titolo": "OPPO Watch X2 Mini smartwatch 1,32\" AMOLED, Nebula Black",
+      "url": "https://www.amazon.it/dp/B0GVK9DCZJ",
+      "immagine": "https://m.media-amazon.com/images/I/71KiomSBn5L._AC_SX679_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 176.21,
+      "prezzo_abituale": 195.79,
+      "minimo_storico": 176.21,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Tuttoandroid. Sconto calcolato sul listino di 329€; il prezzo precedente su Amazon era 195,79€.",
+      "trovata_il": "2026-12-03T13:53:31+01:00"
+    },
     {
       "id": "B0DFHNV7TK",
       "titolo": "CORSAIR FRAME 4000D RS ARGB case modulare Mid-Tower ATX, Nero",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Blink Outdoor 4 + Mini 2K+, -65%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GZQDJ9M5",
-      "titolo": "Videocamera esterna 2K+ Blink con modulo di sincronizzazione, Videocitofono 2K+ a pile (ul",
-      "url": "https://www.amazon.it/dp/B0GZQDJ9M5",
-      "immagine": "https://m.media-amazon.com/images/I/115X9r20FaL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 137.98,
-      "prezzo_abituale": 379.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Blink 2K+ esterna + videocitofono a pile, -64%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
