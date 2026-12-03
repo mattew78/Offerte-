@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T16:23:06+01:00",
+  "aggiornato": "2026-12-03T16:46:46+01:00",
   "offerte": [
+    {
+      "id": "B0HHF1PXPH",
+      "titolo": "Trust GXT Rayne II cuffie gaming doppio wireless PC/PS5/Switch, Nero",
+      "url": "https://www.amazon.it/dp/B0HHF1PXPH",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 28.49,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 28.49,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (prodotto nuovo, minimo 30 giorni 29,99€).",
+      "trovata_il": "2026-12-03T16:46:46+01:00"
+    },
     {
       "id": "B0DR9FFSF8",
       "titolo": "Canon PIXMA PRO-200S stampante fotografica A3+ 8 colori",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Ring Videocitofono Plus + batteria Ultra, -43%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0HM7C5CF9",
-      "titolo": "Ring Videocitofono Plus a batteria (ultimo modello) e Batteria ricaricabile a sgancio rapi",
-      "url": "https://www.amazon.it/dp/B0HM7C5CF9",
-      "immagine": "https://m.media-amazon.com/images/I/21Y9K7LM-7L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 119.98,
-      "prezzo_abituale": 209.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Ring Videocitofono Plus + batteria extra, -43%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
