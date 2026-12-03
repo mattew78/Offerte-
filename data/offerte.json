@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-02T23:52:07+01:00",
+  "aggiornato": "2026-12-03T03:19:04+01:00",
   "offerte": [
+    {
+      "id": "B0HMSHBMLZ",
+      "titolo": "Battlefield 6 Game of the Year Edition PC | Codice EA App",
+      "url": "https://www.amazon.it/dp/B0HMSHBMLZ",
+      "immagine": "https://m.media-amazon.com/images/I/71UBVcoxqSL._AC_SL1200_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 54.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU",
+      "nota": "Codice digitale GOTY venduto da Amazon a 54,99€ invece di 99,99€ (-45%), stesso prezzo dello store EA; nessuno storico Keepa/Camel per il nuovo ASIN",
+      "trovata_il": "2026-12-03T03:19:04+01:00"
+    },
     {
       "id": "B0FBH27WGW",
       "titolo": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "-42% vs listino 179€ (media Camel 156,73€). Nuovo minimo storico: Camel min Amazon precedente 122,55€ (giu 2026); min 30gg 109€.",
       "trovata_il": "2026-11-30T06:35:01+01:00"
-    },
-    {
-      "id": "B0DG2WQMRD",
-      "titolo": "Anker cavo USB C a USB C 240W 90cm (iPad, MacBook, iPhone 15/16, Galaxy)",
-      "url": "https://www.amazon.it/dp/B0DG2WQMRD",
-      "immagine": "https://m.media-amazon.com/images/I/3134DX7ALKL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.69,
-      "prezzo_abituale": 16.9,
-      "minimo_storico": 9.69,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "-43% vs prezzo più basso ultimi 30gg mostrato da Amazon (16,90€). Nuovo minimo storico: Camel min precedente 13,69€ (feb 2026), media 15,89€.",
-      "trovata_il": "2026-11-30T06:30:40+01:00"
     }
   ]
 }
