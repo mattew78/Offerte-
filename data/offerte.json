@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T19:21:40+01:00",
+  "aggiornato": "2026-12-03T20:04:50+01:00",
   "offerte": [
+    {
+      "id": "B0HHMG23YT",
+      "titolo": "Xiaomi 18 Pro 12+512GB, Black",
+      "url": "https://www.amazon.it/dp/B0HHMG23YT",
+      "immagine": "https://m.media-amazon.com/images/I/61EkYY0mY4L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1499.9,
+      "prezzo_abituale": 1649.9,
+      "minimo_storico": 1499.9,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (prodotto nuovo; minimo 30 giorni 1.599,90€).",
+      "trovata_il": "2026-12-03T20:04:50+01:00"
+    },
     {
       "id": "B0GHSNQKXX",
       "titolo": "Google Fitbit Air - Activity tracker senza schermo, fitness e battito cardiaco",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico 49,99€ (CamelCamelCamel, media 76€), -50% vs listino.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GP79BRWL",
-      "titolo": "Ring Battery Video Doorbell Plus (ultimo modello) + Chime (3ª gen.) | Retinal 2K, zoom ava",
-      "url": "https://www.amazon.it/dp/B0GP79BRWL",
-      "immagine": "https://m.media-amazon.com/images/I/311IDs2EyeL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 214.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Ring Battery Doorbell Plus + Chime, -49%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
