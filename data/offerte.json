@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T00:19:10+01:00",
+  "aggiornato": "2026-12-04T00:34:00+01:00",
   "offerte": [
+    {
+      "id": "B09GSRBNH5",
+      "titolo": "Gran Turismo 7 - Standard Edition - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B09GSRBNH5",
+      "immagine": "https://m.media-amazon.com/images/I/81y0MS5YKiL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 35.5,
+      "prezzo_abituale": 50.11,
+      "minimo_storico": 32.77,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Vicino al minimo storico (32,77€), più basso della segnalazione precedente (36,99€)",
+      "trovata_il": "2026-12-04T00:34:00+01:00"
+    },
     {
       "id": "B0D989SVB6",
       "titolo": "EA SPORTS FC 25 Standard Edition - Xbox Series X|S / Xbox One",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Roborock Official EU (spedito da Amazon)",
       "nota": "Nuovo minimo storico: -44% sul minimo dei 30 giorni (589,99€); prima il più basso era 369,99€.",
-      "trovata_il": "2026-12-01T15:53:53+01:00"
-    },
-    {
-      "id": "B0CRS25V19",
-      "titolo": "Arlo Essential 2K XL (2ª gen.) kit 3 telecamere WiFi senza fili esterno/interno",
-      "url": "https://www.amazon.it/dp/B0CRS25V19",
-      "immagine": "https://m.media-amazon.com/images/I/61UxLIFl-tL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 159.99,
-      "prezzo_abituale": 327.51,
-      "minimo_storico": 159.99,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit da 3 a 53€ l'una: -51% sul minimo dei 30 giorni, nuovo minimo storico Amazon (prima 309,99€).",
       "trovata_il": "2026-12-01T15:53:53+01:00"
     }
   ]
