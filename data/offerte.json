@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T04:39:20+01:00",
+  "aggiornato": "2026-12-03T04:45:52+01:00",
   "offerte": [
+    {
+      "id": "B0CVGZBYBQ",
+      "titolo": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
+      "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
+      "immagine": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 36.75,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: 23,99€ contro il precedente minimo di 24,99€ e una media di 36,75€ (CamelCamelCamel)",
+      "trovata_il": "2026-12-03T04:45:52+01:00"
+    },
     {
       "id": "B0H4S8BVGL",
       "titolo": "F1 25 2026 Season Edition | Xbox Series X|S - Codice download",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday venduto da Amazon a 24,99€ (-81% vs 129,98€), stesso prezzo delle varianti gemelle.",
       "trovata_il": "2026-11-30T07:54:06+01:00"
-    },
-    {
-      "id": "B0BK1SN2BM",
-      "titolo": "Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 176 caps, Limone (Pack XL)",
-      "url": "https://www.amazon.it/dp/B0BK1SN2BM",
-      "immagine": "https://m.media-amazon.com/images/I/81WAXAFWMKL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 27.99,
-      "prezzo_abituale": 50.5,
-      "minimo_storico": 27.57,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-45% vs minimo 30gg Amazon (50,50€); vicino al minimo storico 27,57€ (CamelCamelCamel, media 41,35€). 0,16€/pastiglia.",
-      "trovata_il": "2026-11-30T07:37:15+01:00"
     }
   ]
 }
