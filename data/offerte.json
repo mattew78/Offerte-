@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T20:23:13+01:00",
+  "aggiornato": "2026-12-03T20:39:02+01:00",
   "offerte": [
+    {
+      "id": "B0FC6SWP8K",
+      "titolo": "Sonic Racing: CrossWorlds - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0FC6SWP8K",
+      "immagine": "https://m.media-amazon.com/images/I/81Vnw8ymKiL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 26.97,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 26.97,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (lancio 70,99€; minimo 30 giorni 28,49€).",
+      "trovata_il": "2026-12-03T20:39:02+01:00"
+    },
     {
       "id": "B0DL59GWWK",
       "titolo": "UGREEN Zapix 200W Stazione di ricarica GaN USB-C multipla",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Echo Dot (Bianco) + Ring videocitofono, -61%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GH1ZWH5J",
-      "titolo": "Ring Intercom Video (versione 2025, ultimo modello) + Ring Chime (ultimo modello)",
-      "url": "https://www.amazon.it/dp/B0GH1ZWH5J",
-      "immagine": "https://m.media-amazon.com/images/I/21+LxFWAOtL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 64.99,
-      "prezzo_abituale": 134.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 52,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Ring Intercom Video + Chime, -52%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
