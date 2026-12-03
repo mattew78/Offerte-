@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T09:50:20+01:00",
+  "aggiornato": "2026-12-03T10:09:00+01:00",
   "offerte": [
+    {
+      "id": "B0DH2NXK6C",
+      "titolo": "Redragon K515 PRO Shiva tastiera a membrana wireless RGB (layout US)",
+      "url": "https://www.amazon.it/dp/B0DH2NXK6C",
+      "immagine": "https://m.media-amazon.com/images/I/41Q+XUKOFVL._AC_SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 17,
+      "prezzo_abituale": 53.5,
+      "minimo_storico": 17,
+      "sconto_percentuale": 68,
+      "tipo": "offerta",
+      "venditore": "Radioddity Italia (spedito da Amazon)",
+      "nota": "Segnalata come errore di prezzo (prima 53,50€); storico Camel assente. Layout US, ultimo pezzo disponibile: può sparire a breve.",
+      "trovata_il": "2026-12-03T10:09:00+01:00"
+    },
     {
       "id": "B0B6DFBH1F",
       "titolo": "KitchenAid 5KSMICM accessorio gelatiera per robot da cucina, 1,9 L",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Blink Outdoor 4 + videocitofono, -41%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GHSJ67PG",
-      "titolo": "Amazon Fire TV Stick 4K Select con Amazon - Adattatore Ethernet",
-      "url": "https://www.amazon.it/dp/B0GHSJ67PG",
-      "immagine": "https://m.media-amazon.com/images/I/312UJfWRXOL._AC_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 42.43,
-      "prezzo_abituale": 86.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Fire TV Stick 4K Select + adattatore Ethernet, -51%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
