@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T00:34:00+01:00",
+  "aggiornato": "2026-12-04T00:50:42+01:00",
   "offerte": [
+    {
+      "id": "B0DFJGKW2L",
+      "titolo": "XIAOMI X20 Pro Robot aspirapolvere con lavaggio, aspirazione 7000 Pa",
+      "url": "https://www.amazon.it/dp/B0DFJGKW2L",
+      "immagine": "https://m.media-amazon.com/images/I/31P42hurRLL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.99,
+      "prezzo_abituale": 420.89,
+      "minimo_storico": 349.0,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 349€, media 420,89€), venduto da Amazon",
+      "trovata_il": "2026-12-04T00:50:42+01:00"
+    },
+    {
+      "id": "B0D1VN2VB7",
+      "titolo": "Marshall Major V Cuffie Wireless Bluetooth, nero",
+      "url": "https://www.amazon.it/dp/B0D1VN2VB7",
+      "immagine": "https://m.media-amazon.com/images/I/51K8eJaYsKL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 74.5,
+      "prezzo_abituale": 92.45,
+      "minimo_storico": 75.97,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Nuovo minimo storico (prima 75,97€, minimo Amazon Camel 77,99€)",
+      "trovata_il": "2026-12-04T00:50:42+01:00"
+    },
     {
       "id": "B09GSRBNH5",
       "titolo": "Gran Turismo 7 - Standard Edition - PlayStation 5",
@@ -29,21 +59,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Pari al minimo storico (4,99€), venduto da Amazon",
-      "trovata_il": "2026-12-04T00:19:10+01:00"
-    },
-    {
-      "id": "B0D1VN2VB7",
-      "titolo": "Marshall Major V Cuffie Wireless Bluetooth, nero",
-      "url": "https://www.amazon.it/dp/B0D1VN2VB7",
-      "immagine": "https://m.media-amazon.com/images/I/51K8eJaYsKL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 75.97,
-      "prezzo_abituale": 92.45,
-      "minimo_storico": 75.97,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico su Amazon (prima 77,99€)",
       "trovata_il": "2026-12-04T00:19:10+01:00"
     },
     {
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 332€); minimo 30 giorni 349€. Listino 739,99€ non realistico.",
       "trovata_il": "2026-12-01T16:23:18+01:00"
-    },
-    {
-      "id": "B0GHN39ZGJ",
-      "titolo": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, lavaggio panno 75°C",
-      "url": "https://www.amazon.it/dp/B0GHN39ZGJ",
-      "immagine": "https://m.media-amazon.com/images/I/61UmiO9S3wL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 329.99,
-      "prezzo_abituale": 589.99,
-      "minimo_storico": 329.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Roborock Official EU (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: -44% sul minimo dei 30 giorni (589,99€); prima il più basso era 369,99€.",
-      "trovata_il": "2026-12-01T15:53:53+01:00"
     }
   ]
 }
