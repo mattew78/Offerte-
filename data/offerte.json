@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T10:54:25+01:00",
+  "aggiornato": "2026-12-03T12:39:02+01:00",
   "offerte": [
+    {
+      "id": "B0GGCDV1Q1",
+      "titolo": "Google Pixel 10a 128GB Nero ossidiana",
+      "url": "https://www.amazon.it/dp/B0GGCDV1Q1",
+      "immagine": "https://m.media-amazon.com/images/I/610ZiBxq7bL._AC_SX679_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 349,
+      "prezzo_abituale": 474.32,
+      "minimo_storico": 349,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "399€ + codice UNI50PIXEL (-50€) al checkout: nuovo minimo storico (prima 394,99€). Listino 549€.",
+      "trovata_il": "2026-12-03T12:39:02+01:00"
+    },
     {
       "id": "B0D3JHB24Q",
       "titolo": "Beats Solo Buds auricolari wireless - Nero opaco",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Blink 2K+ esterna + videocitofono cablato, -60%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0FL8T1SMY",
-      "titolo": "Blink Solaris 2K+ (ultima gen.), Videocamera di sicurezza intelligente senza fili a energi",
-      "url": "https://www.amazon.it/dp/B0FL8T1SMY",
-      "immagine": "https://m.media-amazon.com/images/I/31dXAeSVMKL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 47.99,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": 47.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-60% vs listino, pari al minimo registrato 47,99€ (CamelCamelCamel).",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
