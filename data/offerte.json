@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T13:53:31+01:00",
+  "aggiornato": "2026-12-03T14:25:21+01:00",
   "offerte": [
+    {
+      "id": "B07GS6ZS8J",
+      "titolo": "Logitech G502 HERO mouse gaming, sensore HERO 25K",
+      "url": "https://www.amazon.it/dp/B07GS6ZS8J",
+      "immagine": "https://m.media-amazon.com/images/I/51suTCFcjaL._AC_SX679_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 32.9,
+      "prezzo_abituale": 49.04,
+      "minimo_storico": 32.9,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 32,99€, media 49,04€ su CamelCamelCamel); il 26/11 costava 48,70€.",
+      "trovata_il": "2026-12-03T14:25:21+01:00"
+    },
     {
       "id": "B0GVK9DCZJ",
       "titolo": "OPPO Watch X2 Mini smartwatch 1,32\" AMOLED, Nebula Black",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta Cyber Monday Blink Outdoor 4, -69% vs prezzo di riferimento.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0HKKBFC5V",
-      "titolo": "Videocamera Blink Outdoor 4 + Videocamera Mini 2K+ Blink (Bianco), Modulo di sincronizzazi",
-      "url": "https://www.amazon.it/dp/B0HKKBFC5V",
-      "immagine": "https://m.media-amazon.com/images/I/21EPboVntcL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.97,
-      "prezzo_abituale": 199.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 65,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Blink Outdoor 4 + Mini 2K+, -65%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
