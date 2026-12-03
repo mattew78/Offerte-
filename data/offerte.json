@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T21:55:34+01:00",
+  "aggiornato": "2026-12-03T22:02:41+01:00",
   "offerte": [
+    {
+      "id": "B0FHBCYH5N",
+      "titolo": "Samsung Caricabatteria Super Fast Charging 45W con cavo USB-C",
+      "url": "https://www.amazon.it/dp/B0FHBCYH5N",
+      "immagine": "https://m.media-amazon.com/images/I/51rNL7ZHu0L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 25.84,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (media Camel 25,84€; listino 54,90€).",
+      "trovata_il": "2026-12-03T22:02:41+01:00"
+    },
     {
       "id": "B0FR9DHN1W",
       "titolo": "Mario Tennis Fever - Nintendo Switch 2 - Ed. Italiana",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon 40,80€ (CamelCamelCamel, media 62€); min 30gg 67€.",
       "trovata_il": "2026-11-30T08:21:27+01:00"
-    },
-    {
-      "id": "B0GVV2SRGV",
-      "titolo": "Mova P70 Pro Ultra Robot Aspirapolvere, Powered by dreame",
-      "url": "https://www.amazon.it/dp/B0GVV2SRGV",
-      "immagine": "https://m.media-amazon.com/images/I/31BA8g1hXSL._AC_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 429.0,
-      "prezzo_abituale": 699,
-      "minimo_storico": 429.0,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon 499€ (CamelCamelCamel, media 619€); min 30gg 499€.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
 }
