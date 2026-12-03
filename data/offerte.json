@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-03T12:54:16+01:00",
+  "aggiornato": "2026-12-03T13:03:44+01:00",
   "offerte": [
+    {
+      "id": "B0CWS5461M",
+      "titolo": "Turtle Beach Recon 70 cuffie gaming con cavo per Xbox, PC, PS5",
+      "url": "https://www.amazon.it/dp/B0CWS5461M",
+      "immagine": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SX679_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 24.99,
+      "prezzo_abituale": 36.12,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (24,99€, CamelCamelCamel). Minimo 30 giorni 34,99€.",
+      "trovata_il": "2026-12-03T13:03:44+01:00"
+    },
+    {
+      "id": "B0H2D5C6MS",
+      "titolo": "Samsung Marine Band per Galaxy Watch Ultra 2 / Watch Ultra, Blue",
+      "url": "https://www.amazon.it/dp/B0H2D5C6MS",
+      "immagine": "https://m.media-amazon.com/images/I/61hCH1DIxfL._AC_SX679_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 48.38,
+      "prezzo_abituale": 89.9,
+      "minimo_storico": 48.38,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-46% sul prezzo ufficiale Samsung di 89,90€. Prodotto nuovo, senza storico prezzi.",
+      "trovata_il": "2026-12-03T13:03:44+01:00"
+    },
     {
       "id": "B07W7KV3SR",
       "titolo": "Ultimate Ears WONDERBOOM PLAY altoparlante Bluetooth portatile impermeabile, Nero",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Blink 2K+ esterna + videocitofono cablato, -63%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GZQBXNP4",
-      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione, Videocitofono 2K+ a pile (ulti",
-      "url": "https://www.amazon.it/dp/B0GZQBXNP4",
-      "immagine": "https://m.media-amazon.com/images/I/41L0qn7BdsL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.98,
-      "prezzo_abituale": 149.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Blink Outdoor 4 + videocitofono 2K+, -63%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GZR5VMMF",
-      "titolo": "Videocamera esterna 2K+ Blink con modulo di sincronizzazione, Videocitofono 2K+ a pile (ul",
-      "url": "https://www.amazon.it/dp/B0GZR5VMMF",
-      "immagine": "https://m.media-amazon.com/images/I/31iOcEf-KFL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 64.98,
-      "prezzo_abituale": 169.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Blink 2K+ esterna + videocitofono a pile, -62%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
