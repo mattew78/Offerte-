@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T13:03:44+01:00",
+  "aggiornato": "2026-12-03T13:32:17+01:00",
   "offerte": [
+    {
+      "id": "B0DFHNV7TK",
+      "titolo": "CORSAIR FRAME 4000D RS ARGB case modulare Mid-Tower ATX, Nero",
+      "url": "https://www.amazon.it/dp/B0DFHNV7TK",
+      "immagine": "https://m.media-amazon.com/images/I/81A2RcBaIwL._AC_SX679_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 86.5,
+      "prezzo_abituale": 112.3,
+      "minimo_storico": 86.5,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 89,90€, media 112,30€ su CamelCamelCamel). Listino 119,90€.",
+      "trovata_il": "2026-12-03T13:32:17+01:00"
+    },
     {
       "id": "B0CWS5461M",
       "titolo": "Turtle Beach Recon 70 cuffie gaming con cavo per Xbox, PC, PS5",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Blink 2K+ esterna + videocitofono a pile, -64%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0GZQDJYN3",
-      "titolo": "Videocamera esterna 2K+ Blink con modulo di sincronizzazione, Videocitofono 2K+ cablato (u",
-      "url": "https://www.amazon.it/dp/B0GZQDJYN3",
-      "immagine": "https://m.media-amazon.com/images/I/11tRuRHIu7L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 132.98,
-      "prezzo_abituale": 359.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday Blink 2K+ esterna + videocitofono cablato, -63%.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
