@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T04:45:52+01:00",
+  "aggiornato": "2026-12-03T05:25:41+01:00",
   "offerte": [
+    {
+      "id": "B0D97XZFN8",
+      "titolo": "Hama Tappetino per mouse in alluminio, argento",
+      "url": "https://www.amazon.it/dp/B0D97XZFN8",
+      "immagine": "https://m.media-amazon.com/images/I/51pmHHIyhgL._AC_SL1100_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.49,
+      "prezzo_abituale": 20.05,
+      "minimo_storico": 8.49,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon a 8,49€: sotto gli unici 9,99€ Amazon registrati da Camel (gen 2025), terzi a 29,74€. Segnalato come errore su Telegram, ma sembra solo un buon minimo",
+      "trovata_il": "2026-12-03T05:25:41+01:00"
+    },
     {
       "id": "B0CVGZBYBQ",
       "titolo": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (prima 29,99€ su CamelCamelCamel); -80% vs prezzo bundle 124,98€.",
-      "trovata_il": "2026-11-30T07:54:06+01:00"
-    },
-    {
-      "id": "B0H8CWY9ZN",
-      "titolo": "Videocamera Blink Outdoor 4 con modulo di sincronizzazione + Videocitofono 2K+ cablato",
-      "url": "https://www.amazon.it/dp/B0H8CWY9ZN",
-      "immagine": "https://m.media-amazon.com/images/I/51eD6hZOgdL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 129.98,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 81,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Cyber Monday venduto da Amazon a 24,99€ (-81% vs 129,98€), stesso prezzo delle varianti gemelle.",
       "trovata_il": "2026-11-30T07:54:06+01:00"
     }
   ]
