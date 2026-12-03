@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T18:47:52+01:00",
+  "aggiornato": "2026-12-03T19:21:40+01:00",
   "offerte": [
+    {
+      "id": "B0GHSNQKXX",
+      "titolo": "Google Fitbit Air - Activity tracker senza schermo, fitness e battito cardiaco",
+      "url": "https://www.amazon.it/dp/B0GHSNQKXX",
+      "immagine": "https://m.media-amazon.com/images/I/815S1p23YiL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 76.9,
+      "prezzo_abituale": 110.4,
+      "minimo_storico": 76.9,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 84,99€; media Camel 110,40€).",
+      "trovata_il": "2026-12-03T19:21:40+01:00"
+    },
     {
       "id": "B0H1RFST3R",
       "titolo": "OPPO Reno16 F 5G 8+256GB, 6500mAh, 120Hz, 50MP, IP68, Purple Black",
@@ -2444,21 +2459,6 @@
       "venditore": "Amazon",
       "nota": "Variante blu tornata a 59,90 € (alle 20:0x era a 120,68 €), pari al minimo già visto per le altre colorazioni; venduto da Amazon, listino 139 €.",
       "trovata_il": "2026-12-01T20:23:50+01:00"
-    },
-    {
-      "id": "B0GHSNQKXX",
-      "titolo": "Google Fitbit Air - Activity tracker senza schermo, Nero ossidiana",
-      "url": "https://www.amazon.it/dp/B0GHSNQKXX",
-      "immagine": "https://m.media-amazon.com/images/I/41+jm+LvfsL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 84.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 84.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 87,99 € a novembre; Camel minimo 99,90 €), venduto da Amazon; stesso prezzo anche per Grigio nebbia e Viola lavanda (B0GHSBX655). Include 3 mesi di Google Health Premium.",
-      "trovata_il": "2026-12-01T19:49:19+01:00"
     },
     {
       "id": "B0H5JSL19S",
