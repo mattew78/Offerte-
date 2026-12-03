@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-03T22:40:16+01:00",
+  "aggiornato": "2026-12-03T22:50:57+01:00",
   "offerte": [
+    {
+      "id": "B0FC31HQD4",
+      "titolo": "Final Fantasy Tactics - The Ivalice Chronicles - PS5",
+      "url": "https://www.amazon.it/dp/B0FC31HQD4",
+      "immagine": "https://m.media-amazon.com/images/I/91MiUyod3BL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.97,
+      "prezzo_abituale": 52.56,
+      "minimo_storico": 29.97,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 39,99€; media Camel 52,56€).",
+      "trovata_il": "2026-12-03T22:50:57+01:00"
+    },
+    {
+      "id": "B0D6NYS7L2",
+      "titolo": "Metal Gear Solid Delta: Snake Eater D1 Edition - PS5",
+      "url": "https://www.amazon.it/dp/B0D6NYS7L2",
+      "immagine": "https://m.media-amazon.com/images/I/81V363Ib+XL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 46.47,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Minimo storico (Amazon minimo 41,62€; listino 79,99€). Venduto da Prezzo Bomba.",
+      "trovata_il": "2026-12-03T22:50:57+01:00"
+    },
     {
       "id": "B0F5BN2K5V",
       "titolo": "Beurer BF 990 bilancia impedenziometrica smart Wi-Fi/Bluetooth",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon 34,99€ (CamelCamelCamel, media 47€); -45% vs minimo 30gg 54,99€.",
-      "trovata_il": "2026-11-30T08:21:27+01:00"
-    },
-    {
-      "id": "B0F2J8W6CB",
-      "titolo": "Oral-B iO 6 Spazzolino Elettrico, 2 Testine, Custodia, Dentifricio, Nero",
-      "url": "https://www.amazon.it/dp/B0F2J8W6CB",
-      "immagine": "https://m.media-amazon.com/images/I/51CxXLxlimL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 181.74,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: precedente minimo Amazon 119,93€, media 182€ (CamelCamelCamel); min 30gg 119,89€.",
-      "trovata_il": "2026-11-30T08:21:27+01:00"
-    },
-    {
-      "id": "B0CCPB1JQ8",
-      "titolo": "Russell Hobbs Ferro da Stiro Verticale Steam Genie 1500 W, 26740-56",
-      "url": "https://www.amazon.it/dp/B0CCPB1JQ8",
-      "immagine": "https://m.media-amazon.com/images/I/412oDh3aSNL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 21.89,
-      "prezzo_abituale": 41.19,
-      "minimo_storico": 21.89,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-47% rispetto al minimo degli ultimi 30 giorni (41,19€) mostrato da Amazon; Camel senza storico recente.",
       "trovata_il": "2026-11-30T08:21:27+01:00"
     }
   ]
