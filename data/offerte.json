@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-03T23:39:40+01:00",
+  "aggiornato": "2026-12-04T00:03:36+01:00",
   "offerte": [
+    {
+      "id": "B07XFH66NZ",
+      "titolo": "Elden Ring - PlayStation 4",
+      "url": "https://www.amazon.it/dp/B07XFH66NZ",
+      "immagine": "https://m.media-amazon.com/images/I/71IiOYCXxeL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 18.47,
+      "prezzo_abituale": 35.78,
+      "minimo_storico": 18.47,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Nuovo minimo storico, ancora più basso della segnalazione precedente (19,97€)",
+      "trovata_il": "2026-12-04T00:03:36+01:00"
+    },
+    {
+      "id": "B09GSQ11YY",
+      "titolo": "Gran Turismo 7 - Standard Edition - PlayStation 4",
+      "url": "https://www.amazon.it/dp/B09GSQ11YY",
+      "immagine": "https://m.media-amazon.com/images/I/81hH-IYfVIL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 28.49,
+      "prezzo_abituale": 42.24,
+      "minimo_storico": 28,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Vicino al minimo storico (28€); di listino costava 70,99€",
+      "trovata_il": "2026-12-04T00:03:36+01:00"
+    },
     {
       "id": "B0GSG1W777",
       "titolo": "Redkey W13SE aspirapolvere lavapavimenti senza fili, 23 kPa, 75 min",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: prezzo più basso mai tracciato (Amazon 499€ ad agosto su CamelCamelCamel, barrato 599€). Cyber Monday.",
       "trovata_il": "2026-11-30T08:57:23+01:00"
-    },
-    {
-      "id": "B0GWN3FKJZ",
-      "titolo": "LG QNED evo AI MiniLED 43 Pollici, QNED86B 2026 Smart TV 4K - 43QNED86B6B",
-      "url": "https://www.amazon.it/dp/B0GWN3FKJZ",
-      "immagine": "https://m.media-amazon.com/images/I/41YJMkGGK7L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 449.0,
-      "prezzo_abituale": 700.23,
-      "minimo_storico": 449.0,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico tracciato: venduto da Amazon a 449€ (barrato 799€, 700€ a giugno su CamelCamelCamel). Cyber Monday.",
-      "trovata_il": "2026-11-30T08:57:23+01:00"
-    },
-    {
-      "id": "B0CC6FW5HL",
-      "titolo": "Netatmo Telecamera Wi-Fi Interno 1080P con supporto a parete, visione notturna, senza abbonamenti",
-      "url": "https://www.amazon.it/dp/B0CC6FW5HL",
-      "immagine": "https://m.media-amazon.com/images/I/31EChA3aqxL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 199.99,
-      "minimo_storico": 109.89,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon 109,89€ (CamelCamelCamel, media 158,83€); -45% vs prezzo abituale 199,99€.",
-      "trovata_il": "2026-11-30T08:41:44+01:00"
     }
   ]
 }
