@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T03:39:50+01:00",
+  "aggiornato": "2026-12-03T03:49:47+01:00",
   "offerte": [
+    {
+      "id": "B0H8SKD7KZ",
+      "titolo": "STRONG Saponetta WiFi 4G LTE con SIM, Router WiFi Portatile CAT4 150 Mbps",
+      "url": "https://www.amazon.it/dp/B0H8SKD7KZ",
+      "immagine": "https://m.media-amazon.com/images/I/419EtReR61L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 38.2,
+      "prezzo_abituale": 47.9,
+      "minimo_storico": 38.2,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon a 38,20€ invece di 47,90€: segnalato come minimo storico (prima solo venditori terzi a 53,99€)",
+      "trovata_il": "2026-12-03T03:49:47+01:00"
+    },
     {
       "id": "B0GKFQ3WVN",
       "titolo": "Lefant M330 Plus Robot Aspirapolvere Lavapavimenti Anti-Groviglio, Laser dToF, 5000Pa",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: Camel min Amazon precedente 315€ (giu 2026), media 371,54€; listino 439€ (-41%), min 30gg 279€.",
       "trovata_il": "2026-11-30T06:37:03+01:00"
-    },
-    {
-      "id": "B0DLGY23VQ",
-      "titolo": "Mova S4 Detect Aspirapolvere Senza Fili, fino a 91 min, spazzola OptiInsight",
-      "url": "https://www.amazon.it/dp/B0DLGY23VQ",
-      "immagine": "https://m.media-amazon.com/images/I/31ILyUFgMUL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.0,
-      "prezzo_abituale": 119.0,
-      "minimo_storico": 69.0,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "MOVA_Official (store ufficiale del marchio)",
-      "nota": "-42% vs prezzo più basso ultimi 30gg mostrato da Amazon (119€); prezzo di lancio 249€. Storico Camel non disponibile.",
-      "trovata_il": "2026-11-30T06:36:12+01:00"
     }
   ]
 }
