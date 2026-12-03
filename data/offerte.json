@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T20:04:50+01:00",
+  "aggiornato": "2026-12-03T20:23:13+01:00",
   "offerte": [
+    {
+      "id": "B0DL59GWWK",
+      "titolo": "UGREEN Zapix 200W Stazione di ricarica GaN USB-C multipla",
+      "url": "https://www.amazon.it/dp/B0DL59GWWK",
+      "immagine": "https://m.media-amazon.com/images/I/51XAoD5UyxL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 61.72,
+      "prezzo_abituale": 82,
+      "minimo_storico": 61.72,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico (prima 62,99€; media Camel 82€).",
+      "trovata_il": "2026-12-03T20:23:13+01:00"
+    },
     {
       "id": "B0HHMG23YT",
       "titolo": "Xiaomi 18 Pro 12+512GB, Black",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Bundle Cyber Monday Ring Intercom Video + Chime, -52%.",
-      "trovata_il": "2026-11-30T08:10:09+01:00"
-    },
-    {
-      "id": "B0G2D26DYL",
-      "titolo": "Ring Videocitofono 2K, batteria (Battery Video Doorbell 2K, ultimo modello)",
-      "url": "https://www.amazon.it/dp/B0G2D26DYL",
-      "immagine": "https://m.media-amazon.com/images/I/41IDB2+hb-L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico 49,99€ (CamelCamelCamel, media 76€), -50% vs listino.",
       "trovata_il": "2026-11-30T08:10:09+01:00"
     }
   ]
