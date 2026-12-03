@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-03T23:25:21+01:00",
+  "aggiornato": "2026-12-03T23:39:40+01:00",
   "offerte": [
+    {
+      "id": "B0GSG1W777",
+      "titolo": "Redkey W13SE aspirapolvere lavapavimenti senza fili, 23 kPa, 75 min",
+      "url": "https://www.amazon.it/dp/B0GSG1W777",
+      "immagine": "https://m.media-amazon.com/images/I/71r44yJAAjL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99,
+      "prezzo_abituale": 183.32,
+      "minimo_storico": 99,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 169,99€ (media Camel 183,32€), venduto da Amazon.",
+      "trovata_il": "2026-12-03T23:39:40+01:00"
+    },
     {
       "id": "B0FJY1CCQW",
       "titolo": "Battlefield 6 Standard Edition - Xbox Series X",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon 109,89€ (CamelCamelCamel, media 158,83€); -45% vs prezzo abituale 199,99€.",
-      "trovata_il": "2026-11-30T08:41:44+01:00"
-    },
-    {
-      "id": "B09QBR7XJD",
-      "titolo": "SwitchBot Termometro Igrometro Bluetooth da interno con memorizzazione dati",
-      "url": "https://www.amazon.it/dp/B09QBR7XJD",
-      "immagine": "https://m.media-amazon.com/images/I/41y4VydhVpL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 10.44,
-      "prezzo_abituale": 21.99,
-      "minimo_storico": 10.44,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "SwitchBot (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: sotto il minimo Amazon 12,29€ e terzi 10,99€ (CamelCamelCamel, media 20,87€); -50% vs media.",
       "trovata_il": "2026-11-30T08:41:44+01:00"
     }
   ]
