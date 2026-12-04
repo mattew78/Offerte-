@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T07:14:02+01:00",
+  "aggiornato": "2026-12-04T07:40:22+01:00",
   "offerte": [
+    {
+      "id": "B0B75H2R9G",
+      "titolo": "OtterBox Bumper Eclipse con vetro temperato integrato per Apple Watch Series 9/8/7 45mm, Verde Scuro",
+      "url": "https://www.amazon.it/dp/B0B75H2R9G",
+      "immagine": "https://m.media-amazon.com/images/I/41H669HgOIL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 6.49,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 7.79,
+      "sconto_percentuale": 78,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 6,49€ venduto e spedito da Amazon (prima minimo 7,79€ da terzi, prezzo Amazon 29,99€ su CamelCamelCamel)",
+      "trovata_il": "2026-12-04T07:40:22+01:00"
+    },
     {
       "id": "B0BCWRMWR1",
       "titolo": "Electrolux Serie 600 Piano Cottura a Gas 75 cm 5 Fuochi, EGG75372K",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: sotto il prezzo più basso degli ultimi 30 giorni mostrato da Amazon (52,90 €); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-02T01:06:38+01:00"
-    },
-    {
-      "id": "B0HMHM9Z1R",
-      "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa Grigio",
-      "url": "https://www.amazon.it/dp/B0HMHM9Z1R",
-      "immagine": null,
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199.99,
-      "prezzo_abituale": 599.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "-67% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (599,99 €); prodotto nuovo, storico Keepa/Camel non disponibile.",
-      "trovata_il": "2026-12-02T00:55:40+01:00"
     }
   ]
 }
