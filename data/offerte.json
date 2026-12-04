@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T17:04:31+01:00",
+  "aggiornato": "2026-12-04T17:21:29+01:00",
   "offerte": [
+    {
+      "id": "B0H7RCJKW9",
+      "titolo": "EA SPORTS FC 27 Edizione Standard PlayStation 4 (disco, italiano)",
+      "url": "https://www.amazon.it/dp/B0H7RCJKW9",
+      "immagine": "https://m.media-amazon.com/images/I/51Q-uf+egsL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 45.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 45.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon, -43% sul prezzo di lancio; stesso prezzo minimo rilevato da CamelCamelCamel",
+      "trovata_il": "2026-12-04T17:21:29+01:00"
+    },
     {
       "id": "B0FLF3PW3M",
       "titolo": "OtterBox Symmetry Clear MagSafe cover per iPhone 17, Stardust",
@@ -2982,21 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (Camel: min 48,79€, media 68,22€); listino 89,99€; venduto da Amazon",
       "trovata_il": "2026-12-02T10:23:10+01:00"
-    },
-    {
-      "id": "B0FLYC222N",
-      "titolo": "Ray-Ban Meta Wayfarer Gen 2 - Occhiali smart unisex, Nero lucido, L",
-      "url": "https://www.amazon.it/dp/B0FLYC222N",
-      "immagine": "https://m.media-amazon.com/images/I/51IK2l2msBL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 374.25,
-      "prezzo_abituale": 499,
-      "minimo_storico": 374.25,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Camel: sempre 499€ finora); venduto e spedito da Amazon",
-      "trovata_il": "2026-12-02T09:47:48+01:00"
     }
   ]
 }
