@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T07:40:22+01:00",
+  "aggiornato": "2026-12-04T08:33:49+01:00",
   "offerte": [
+    {
+      "id": "B0GGCB1GRZ",
+      "titolo": "Google Pixel 10a 256GB Grigio nebbia",
+      "url": "https://www.amazon.it/dp/B0GGCB1GRZ",
+      "immagine": "https://m.media-amazon.com/images/I/31iBVnlEC1L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 452,
+      "prezzo_abituale": 562.99,
+      "minimo_storico": 479,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 452€ venduto e spedito da Amazon (prima 479€ ad agosto, media 562,99€ su CamelCamelCamel); -30% sul listino 649€",
+      "trovata_il": "2026-12-04T08:33:49+01:00"
+    },
     {
       "id": "B0B75H2R9G",
       "titolo": "OtterBox Bumper Eclipse con vetro temperato integrato per Apple Watch Series 9/8/7 45mm, Verde Scuro",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (CamelCamelCamel), sotto il prezzo più basso degli ultimi 30 giorni mostrato da Amazon (65,90 €); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-02T01:26:29+01:00"
-    },
-    {
-      "id": "B0GSW8D7HP",
-      "titolo": "Resonance: A Plague Tale Legacy (PS5)",
-      "url": "https://www.amazon.it/dp/B0GSW8D7HP",
-      "immagine": "https://m.media-amazon.com/images/I/41z0vVeSvxL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 48.2,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 48.2,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: sotto il prezzo più basso degli ultimi 30 giorni mostrato da Amazon (52,90 €); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-02T01:06:38+01:00"
     }
   ]
 }
