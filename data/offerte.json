@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T23:25:01+01:00",
+  "aggiornato": "2026-12-04T23:35:03+01:00",
   "offerte": [
+    {
+      "id": "B0HC745KDL",
+      "titolo": "ASUS Chromebook CX3402CVA 14\" FHD, Intel Core 3 100U, 8GB RAM, 128GB UFS, ChromeOS",
+      "url": "https://www.amazon.it/dp/B0HC745KDL",
+      "immagine": "https://m.media-amazon.com/images/I/61DQktlQXhL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399,
+      "prezzo_abituale": 592.82,
+      "minimo_storico": null,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: -33% sul prezzo più basso degli ultimi 30 giorni (592,82€)",
+      "trovata_il": "2026-12-04T23:35:03+01:00"
+    },
     {
       "id": "B07FFKQN58",
       "titolo": "Ratchet & Clank (PS Hits) - PlayStation 4",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 29,97€; Camel media 52,37€); listino 59,99€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-02T12:55:02+01:00"
-    },
-    {
-      "id": "B0FLYHPWGM",
-      "titolo": "Ray-Ban Meta (Gen 2) Wayfarer Large, montatura nera lucida, lenti G15 verdi (camera 12MP, video 3K)",
-      "url": "https://www.amazon.it/dp/B0FLYHPWGM",
-      "immagine": "https://m.media-amazon.com/images/I/51et9LhfguL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 313.9,
-      "prezzo_abituale": 419,
-      "minimo_storico": 313,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (313€ il 24/11, media 30gg ~377€); listino 419€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-02T12:54:08+01:00"
     }
   ]
 }
