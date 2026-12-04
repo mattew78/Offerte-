@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T22:23:10+01:00",
+  "aggiornato": "2026-12-04T23:25:01+01:00",
   "offerte": [
+    {
+      "id": "B07FFKQN58",
+      "titolo": "Ratchet & Clank (PS Hits) - PlayStation 4",
+      "url": "https://www.amazon.it/dp/B07FFKQN58",
+      "immagine": "https://m.media-amazon.com/images/I/91E-HGhe3hL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 9.99,
+      "prezzo_abituale": 16.77,
+      "minimo_storico": 7.79,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sulla media, a novembre era 20,35€",
+      "trovata_il": "2026-12-04T23:25:01+01:00"
+    },
     {
       "id": "B0821GZLF1",
       "titolo": "Need for Speed: Payback Edition | Xbox One - Codice download",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (313€ il 24/11, media 30gg ~377€); listino 419€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-02T12:54:08+01:00"
-    },
-    {
-      "id": "B0DZY1XM77",
-      "titolo": "Panasonic RF-D40EG-K Radio Internet e DAB+/FM con Bluetooth, Wi-Fi, display a colori, Nero",
-      "url": "https://www.amazon.it/dp/B0DZY1XM77",
-      "immagine": "https://m.media-amazon.com/images/I/71HzqBa-E1L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.99,
-      "prezzo_abituale": 131.26,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Camel: precedente 91,19€, media 131,26€); listino 139,99€; venduto da Amazon",
-      "trovata_il": "2026-12-02T12:16:57+01:00"
     }
   ]
 }
