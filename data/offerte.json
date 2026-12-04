@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T12:53:49+01:00",
+  "aggiornato": "2026-12-04T14:08:45+01:00",
   "offerte": [
+    {
+      "id": "B0CLDM18CY",
+      "titolo": "Bissell CrossWave HF2 3845N lavapavimenti e aspirapolvere con filo",
+      "url": "https://www.amazon.it/dp/B0CLDM18CY",
+      "immagine": "https://m.media-amazon.com/images/I/51gCQZgdXmL._AC_SL1409_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 129.99,
+      "prezzo_abituale": 179.99,
+      "minimo_storico": 129.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima il minimo Amazon era 136,78€ (CamelCamelCamel, media 173€)",
+      "trovata_il": "2026-12-04T14:08:45+01:00"
+    },
+    {
+      "id": "B0DDY4LY35",
+      "titolo": "Trust Liro soundbar PC 12W con illuminazione RGB, Nero",
+      "url": "https://www.amazon.it/dp/B0DDY4LY35",
+      "immagine": "https://m.media-amazon.com/images/I/713D2dsADUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 17.99,
+      "prezzo_abituale": 27.99,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima il minimo Amazon era 18,99€ (CamelCamelCamel)",
+      "trovata_il": "2026-12-04T14:08:45+01:00"
+    },
     {
       "id": "B0GT9C354C",
       "titolo": "HUAWEI WATCH FIT 5 smartwatch AMOLED 1,82\", Bianco",
@@ -2969,36 +2999,6 @@
       "venditore": "Govee EU (spedito da Amazon)",
       "nota": "-40% e pari al minimo storico (CamelCamelCamel: min 53,99€, media 76,79€); venduto da Govee EU, spedito da Amazon",
       "trovata_il": "2026-12-02T06:39:25+01:00"
-    },
-    {
-      "id": "B0GQZPJ25R",
-      "titolo": "HP OmniBook Ultra 14 Copilot+ PC (Core Ultra 7 356H, 16GB, 1TB, 14\" 3K OLED touch 120Hz)",
-      "url": "https://www.amazon.it/dp/B0GQZPJ25R",
-      "immagine": "https://m.media-amazon.com/images/I/410RmIwr4UL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1239.99,
-      "prezzo_abituale": 1329.99,
-      "minimo_storico": 1239.99,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: sotto il precedente minimo Amazon di 1.329€ (storico Ratake/SmartWorld); venduto e spedito da Amazon",
-      "trovata_il": "2026-12-02T06:25:46+01:00"
-    },
-    {
-      "id": "B0FJFTN4XV",
-      "titolo": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Day One Edition",
-      "url": "https://www.amazon.it/dp/B0FJFTN4XV",
-      "immagine": "https://m.media-amazon.com/images/I/71s2XkrLZHL.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 30.97,
-      "prezzo_abituale": 59.45,
-      "minimo_storico": 30.97,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), -48% sulla media 90gg di 59,45€; offerta a tempo, venduto e spedito da Amazon",
-      "trovata_il": "2026-12-02T06:08:54+01:00"
     }
   ]
 }
