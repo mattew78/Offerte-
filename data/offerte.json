@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-04T01:21:00+01:00",
+  "aggiornato": "2026-12-04T01:23:57+01:00",
   "offerte": [
+    {
+      "id": "B0HGGL3M5N",
+      "titolo": "Apple Mac mini con chip Apple M5 Pro - Argento, CPU 15 core e GPU 16 core",
+      "url": "https://www.amazon.it/dp/B0HGGL3M5N",
+      "immagine": "https://m.media-amazon.com/images/I/11dTI-4+epL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1799.49,
+      "prezzo_abituale": 1899.32,
+      "minimo_storico": 1799.0,
+      "sconto_percentuale": 5,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (1.799€ secondo TracciaPrezzo), media 90 giorni 1.899€, massimo 2.029€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:23:57+01:00"
+    },
+    {
+      "id": "B09BK26CMQ",
+      "titolo": "ASUS ROG Swift OLED PG32UCWM, monitor gaming 31,5\" WOLED 4K",
+      "url": "https://www.amazon.it/dp/B09BK26CMQ",
+      "immagine": "https://m.media-amazon.com/images/I/41RQYADnmeL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1302.03,
+      "prezzo_abituale": 1402.27,
+      "minimo_storico": 1302.03,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico TracciaPrezzo (1.302,03€), media 30 giorni 1.402€, massimo 1.494€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:23:57+01:00"
+    },
+    {
+      "id": "B0FH21TM4L",
+      "titolo": "Insta360 GO Ultra Pack Creator Bianco - Mini action cam 4K",
+      "url": "https://www.amazon.it/dp/B0FH21TM4L",
+      "immagine": "https://m.media-amazon.com/images/I/31jwVRue64L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 379.0,
+      "prezzo_abituale": 424.08,
+      "minimo_storico": 379.0,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
+      "nota": "Al minimo storico (379€), di solito 479€, media 12 mesi 424€; venduto dallo store ufficiale Insta360 e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:23:57+01:00"
+    },
     {
       "id": "B0FLHZTWVR",
       "titolo": "Tineco Floor ONE S6 Stretch Steam Lavapavimenti a Vapore Con Fili, 18.000Pa",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico; minimo 30 giorni 54,87€ (-27%). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-01T18:52:12+01:00"
-    },
-    {
-      "id": "B0GW975FZ3",
-      "titolo": "STRONG Ripetitore WiFi AC1200, Amplificatore WiFi Dual Band",
-      "url": "https://www.amazon.it/dp/B0GW975FZ3",
-      "immagine": "https://m.media-amazon.com/images/I/21tAanHiRDL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.57,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 17.57,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, offerta lampo fino alle 23:59; sotto il minimo dei 30 giorni (18,99€).",
-      "trovata_il": "2026-12-01T18:52:12+01:00"
-    },
-    {
-      "id": "B0G442LF3B",
-      "titolo": "UGREEN Switch Ethernet Gigabit 24 Porte, montaggio desktop o a parete",
-      "url": "https://www.amazon.it/dp/B0G442LF3B",
-      "immagine": "https://m.media-amazon.com/images/I/61kzFqUENOL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 51.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 51.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico; sotto il minimo dei 30 giorni (55,99€).",
-      "trovata_il": "2026-12-01T18:38:31+01:00"
-    },
-    {
-      "id": "B0FXMJ82HK",
-      "titolo": "UGREEN Zapix Qi2 25W Caricatore Wireless 2 in 1 MagSafe (Bianco)",
-      "url": "https://www.amazon.it/dp/B0FXMJ82HK",
-      "immagine": "https://m.media-amazon.com/images/I/41AM6kNWQLL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 31.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 31.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico; sotto il minimo dei 30 giorni (34,99€).",
-      "trovata_il": "2026-12-01T18:22:53+01:00"
     }
   ]
 }
