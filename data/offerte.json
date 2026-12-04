@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T05:08:54+01:00",
+  "aggiornato": "2026-12-04T05:42:14+01:00",
   "offerte": [
+    {
+      "id": "B0CV81MCRL",
+      "titolo": "Kenwood Duo Prep CHP80.000SI, Tritatutto e Macinino 2-in-1, 800W, Argento",
+      "url": "https://www.amazon.it/dp/B0CV81MCRL",
+      "immagine": "https://m.media-amazon.com/images/I/41HOO6NMxrL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 44.75,
+      "prezzo_abituale": 74.9,
+      "minimo_storico": 42.54,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (42,54€ su CamelCamelCamel, media Amazon 51,12€); -40% sul listino 74,90€, venduto da Amazon",
+      "trovata_il": "2026-12-04T05:42:14+01:00"
+    },
     {
       "id": "B0F3JM95S4",
       "titolo": "Set da due Controller Joy-Con Rosso-Blu per Nintendo Switch 2",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 89,98€ su CamelCamelCamel).",
       "trovata_il": "2026-12-01T22:04:48+01:00"
-    },
-    {
-      "id": "B0C3838D3H",
-      "titolo": "Beats Studio Buds+ Auricolari, 36 ore - Trasparente",
-      "url": "https://www.amazon.it/dp/B0C3838D3H",
-      "immagine": "https://m.media-amazon.com/images/I/41-Tmt6c8iL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89,
-      "prezzo_abituale": 199.95,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 55,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (79,99€); media Amazon ~143€.",
-      "trovata_il": "2026-12-01T21:50:26+01:00"
     }
   ]
 }
