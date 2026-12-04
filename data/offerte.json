@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T11:04:50+01:00",
+  "aggiornato": "2026-12-04T12:20:06+01:00",
   "offerte": [
+    {
+      "id": "B0G6KMGPL2",
+      "titolo": "Google Pixel Buds 2a auricolari wireless con cancellazione attiva del rumore",
+      "url": "https://www.amazon.it/dp/B0G6KMGPL2",
+      "immagine": "https://m.media-amazon.com/images/I/31-7Uwc8w1L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.99,
+      "prezzo_abituale": 133.85,
+      "minimo_storico": 93.6,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico: 99,99€ venduto da Amazon (minimo 93,60€, media 133,85€ su CamelCamelCamel; listino 149€)",
+      "trovata_il": "2026-12-04T12:20:06+01:00"
+    },
     {
       "id": "B0FSSB8R6J",
       "titolo": "JBL Endurance Peak 4 auricolari sportivi open-ear, Nero/Lime",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico: 1699€ venduto da Amazon (TracciaPrezzo, 205 rilevazioni dal 10/2024, max 2249€).",
-      "trovata_il": "2026-12-02T04:40:09+01:00"
-    },
-    {
-      "id": "B0DZCBYCNY",
-      "titolo": "Insta360 X5 videocamera 8K 360° sensori da 1/1.28\"",
-      "url": "https://www.amazon.it/dp/B0DZCBYCNY",
-      "immagine": "https://m.media-amazon.com/images/I/31uyA3xVxVL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 439.0,
-      "prezzo_abituale": 579.62,
-      "minimo_storico": 439.0,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico: 439€ (TracciaPrezzo, 649 rilevazioni dal 07/2025; media 30gg 568€).",
       "trovata_il": "2026-12-02T04:40:09+01:00"
     }
   ]
