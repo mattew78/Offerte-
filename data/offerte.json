@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T02:51:27+01:00",
+  "aggiornato": "2026-12-04T03:06:34+01:00",
   "offerte": [
+    {
+      "id": "B0D9895N55",
+      "titolo": "EA SPORTS FC 25 Standard Edition PS5",
+      "url": "https://www.amazon.it/dp/B0D9895N55",
+      "immagine": "https://m.media-amazon.com/images/I/51rs8jsR6OL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 13.4,
+      "prezzo_abituale": 27.36,
+      "minimo_storico": 16.46,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (prec. 16,46€ feb 2026, media 27,36€ CamelCamelCamel); edizione 2025, già uscito FC 26",
+      "trovata_il": "2026-12-04T03:06:34+01:00"
+    },
     {
       "id": "B0FP2KDJJ7",
       "titolo": "CORSAIR VOID v2 MAX Wireless Bluetooth Cuffia Gaming per Xbox – Carbonio",
@@ -2984,21 +2999,6 @@
       "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
       "nota": "Minimo storico secondo scontiamolo; minimo degli ultimi 30 giorni su Amazon 44,99 €; venduto da UGREEN, spedito da Amazon.",
       "trovata_il": "2026-12-01T20:37:12+01:00"
-    },
-    {
-      "id": "B0HF6FY9H6",
-      "titolo": "Sony ULT FIELD 1 - Altoparlante Bluetooth portatile wireless IP67, Blu",
-      "url": "https://www.amazon.it/dp/B0HF6FY9H6",
-      "immagine": "https://m.media-amazon.com/images/I/31l08O7JrtL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.9,
-      "prezzo_abituale": 139.0,
-      "minimo_storico": 59.9,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Variante blu tornata a 59,90 € (alle 20:0x era a 120,68 €), pari al minimo già visto per le altre colorazioni; venduto da Amazon, listino 139 €.",
-      "trovata_il": "2026-12-01T20:23:50+01:00"
     }
   ]
 }
