@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T21:33:19+01:00",
+  "aggiornato": "2026-12-04T22:23:10+01:00",
   "offerte": [
+    {
+      "id": "B0821GZLF1",
+      "titolo": "Need for Speed: Payback Edition | Xbox One - Codice download",
+      "url": "https://www.amazon.it/dp/B0821GZLF1",
+      "immagine": "https://m.media-amazon.com/images/I/71DST2GHD3L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 6.03,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 6.03,
+      "sconto_percentuale": 80,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU",
+      "nota": "Codice digitale a -80%, promo EA su Amazon (non un errore di prezzo)",
+      "trovata_il": "2026-12-04T22:23:10+01:00"
+    },
     {
       "id": "B09Y2MYL5C",
       "titolo": "Sony WH-1000XM5 Cuffie wireless con cancellazione del rumore",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel: precedente 91,19€, media 131,26€); listino 139,99€; venduto da Amazon",
-      "trovata_il": "2026-12-02T12:16:57+01:00"
-    },
-    {
-      "id": "B0GXL9RP6S",
-      "titolo": "Meta AI Glasses Adventurer Large, Nero, lenti marroni (camera 12MP, video 3K)",
-      "url": "https://www.amazon.it/dp/B0GXL9RP6S",
-      "immagine": "https://m.media-amazon.com/images/I/516RdnUBmbL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 262,
-      "prezzo_abituale": 309,
-      "minimo_storico": 262,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Camel: finora sempre 309€); venduto da Amazon",
       "trovata_il": "2026-12-02T12:16:57+01:00"
     }
   ]
