@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-04T14:08:45+01:00",
+  "aggiornato": "2026-12-04T14:30:52+01:00",
   "offerte": [
+    {
+      "id": "B0D2HZQ1L3",
+      "titolo": "OtterBox React Folio cover per Samsung Galaxy Tab A9+, Nero",
+      "url": "https://www.amazon.it/dp/B0D2HZQ1L3",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.29,
+      "prezzo_abituale": 32.35,
+      "minimo_storico": 14.29,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-56% sul prezzo più basso degli ultimi 30 giorni (32,35€), venduto da Amazon",
+      "trovata_il": "2026-12-04T14:30:52+01:00"
+    },
     {
       "id": "B0CLDM18CY",
       "titolo": "Bissell CrossWave HF2 3845N lavapavimenti e aspirapolvere con filo",
@@ -2984,21 +2998,6 @@
       "venditore": "Amazon Media EU",
       "nota": "Minimo storico (TracciaPrezzo: min 64,50€, media 12 mesi 108€, max 145,52€); -56% mostrato da Amazon; venduto da Amazon",
       "trovata_il": "2026-12-02T06:41:33+01:00"
-    },
-    {
-      "id": "B0GR57BRHF",
-      "titolo": "Govee RGBIC Lampada da Terra LED smart (Alexa, Matter, 16 Mln colori), Dorato",
-      "url": "https://www.amazon.it/dp/B0GR57BRHF",
-      "immagine": "https://m.media-amazon.com/images/I/41xoJx0SeoL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 53.99,
-      "prezzo_abituale": 89.99,
-      "minimo_storico": 53.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Govee EU (spedito da Amazon)",
-      "nota": "-40% e pari al minimo storico (CamelCamelCamel: min 53,99€, media 76,79€); venduto da Govee EU, spedito da Amazon",
-      "trovata_il": "2026-12-02T06:39:25+01:00"
     }
   ]
 }
