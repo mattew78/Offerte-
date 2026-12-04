@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T09:54:26+01:00",
+  "aggiornato": "2026-12-04T10:19:06+01:00",
   "offerte": [
+    {
+      "id": "B0BFRWYBJ1",
+      "titolo": "Kirby’s Return to Dream Land Deluxe - Nintendo Switch, Ed. Italiana",
+      "url": "https://www.amazon.it/dp/B0BFRWYBJ1",
+      "immagine": "https://m.media-amazon.com/images/I/51LkNb6FMYL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 28.9,
+      "prezzo_abituale": 56.54,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 28,90€ venduto e spedito da Amazon (prima 34,99€, media 56,54€ su CamelCamelCamel)",
+      "trovata_il": "2026-12-04T10:19:06+01:00"
+    },
     {
       "id": "B0D9WT1S2T",
       "titolo": "Oura Ring 4 Silver, misura 10, anello smart",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon Media EU S.à.r.l.",
       "nota": "-50% rispetto al prezzo più basso degli ultimi 30 giorni mostrato da Amazon (69,99 €); codice digitale venduto da Amazon.",
-      "trovata_il": "2026-12-02T02:37:07+01:00"
-    },
-    {
-      "id": "B0FQWBM2LN",
-      "titolo": "Hyrule Warriors: L'era dell'esilio - Nintendo Switch 2, Ed. Italiana",
-      "url": "https://www.amazon.it/dp/B0FQWBM2LN",
-      "immagine": "https://m.media-amazon.com/images/I/51T2vrzGHZL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 47.99,
-      "prezzo_abituale": 73.85,
-      "minimo_storico": 47.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo CamelCamelCamel di 57 €; venduto da Amazon.",
       "trovata_il": "2026-12-02T02:37:07+01:00"
     }
   ]
