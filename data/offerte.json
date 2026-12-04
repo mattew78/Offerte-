@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T12:31:42+01:00",
+  "aggiornato": "2026-12-04T12:53:49+01:00",
   "offerte": [
+    {
+      "id": "B0GT9C354C",
+      "titolo": "HUAWEI WATCH FIT 5 smartwatch AMOLED 1,82\", Bianco",
+      "url": "https://www.amazon.it/dp/B0GT9C354C",
+      "immagine": "https://m.media-amazon.com/images/I/314u9+-zmDL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 90.9,
+      "prezzo_abituale": 199,
+      "minimo_storico": 90.9,
+      "sconto_percentuale": 54,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 90,90€ venduto da Amazon, -54% sul prezzo di lancio 199€ (CamelCamelCamel 199€ a maggio)",
+      "trovata_il": "2026-12-04T12:53:49+01:00"
+    },
     {
       "id": "B0BD43SMHD",
       "titolo": "Kenwood MultiPro Go FDP22.130GY robot tritatutto e tagliaverdure",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), -48% sulla media 90gg di 59,45€; offerta a tempo, venduto e spedito da Amazon",
       "trovata_il": "2026-12-02T06:08:54+01:00"
-    },
-    {
-      "id": "B0GMGT447Q",
-      "titolo": "roborock Qrevo Edge 2 robot aspirapolvere lavapavimenti 25.000Pa, nero",
-      "url": "https://www.amazon.it/dp/B0GMGT447Q",
-      "immagine": "https://m.media-amazon.com/images/I/41k0T7qnqVL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 479.99,
-      "prezzo_abituale": 786.27,
-      "minimo_storico": 479.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Roborock Official EU (spedito da Amazon)",
-      "nota": "Minimo storico: 479,99€ (TracciaPrezzo dal 10/2026, media 695€); Amazon indica minimo 30gg 786,27€.",
-      "trovata_il": "2026-12-02T05:09:02+01:00"
     }
   ]
 }
