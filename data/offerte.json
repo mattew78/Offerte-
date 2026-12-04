@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T21:09:23+01:00",
+  "aggiornato": "2026-12-04T21:33:19+01:00",
   "offerte": [
+    {
+      "id": "B09Y2MYL5C",
+      "titolo": "Sony WH-1000XM5 Cuffie wireless con cancellazione del rumore",
+      "url": "https://www.amazon.it/dp/B09Y2MYL5C",
+      "immagine": "https://m.media-amazon.com/images/I/61fxPWFu6aL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 179,
+      "prezzo_abituale": 242.72,
+      "minimo_storico": 179,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 218,01€), listino 299€",
+      "trovata_il": "2026-12-04T21:33:19+01:00"
+    },
     {
       "id": "B0HFXHBK8T",
       "titolo": "Haier M90 Smart TV Mini LED 55\", 4K, Dolby Vision, 144Hz, Google TV",
@@ -195,21 +210,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: sotto i 74,99€ del Black Friday (CamelCamelCamel). Stesso prezzo anche in altri colori",
       "trovata_il": "2026-12-04T16:40:48+01:00"
-    },
-    {
-      "id": "B09Y2MYL5C",
-      "titolo": "Sony WH-1000XM5 cuffie Bluetooth con cancellazione del rumore",
-      "url": "https://www.amazon.it/dp/B09Y2MYL5C",
-      "immagine": "https://m.media-amazon.com/images/I/61rD5WjzVqL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 197.99,
-      "prezzo_abituale": 243,
-      "minimo_storico": 197.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima mai sotto 218,01€ su Amazon (media 243€ su CamelCamelCamel)",
-      "trovata_il": "2026-12-04T16:17:45+01:00"
     },
     {
       "id": "B07RYKZ6NK",
