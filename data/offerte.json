@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T15:06:38+01:00",
+  "aggiornato": "2026-12-04T15:25:28+01:00",
   "offerte": [
+    {
+      "id": "B0FJM47NB2",
+      "titolo": "Belkin BoostCharge Pro caricatore GaN USB-C 100W, 3 porte",
+      "url": "https://www.amazon.it/dp/B0FJM47NB2",
+      "immagine": "https://m.media-amazon.com/images/I/51tyH8w1-hL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.9,
+      "prezzo_abituale": 53.61,
+      "minimo_storico": 19.9,
+      "sconto_percentuale": 63,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima mai sotto 44,99€ su Amazon (media 53,61€ su CamelCamelCamel). Potrebbe sparire presto",
+      "trovata_il": "2026-12-04T15:25:28+01:00"
+    },
     {
       "id": "B0HFXMYKBX",
       "titolo": "Haier S85 Smart TV QLED 65\" 4K Dolby Vision Google TV",
@@ -2981,21 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Cinturino originale Samsung: 18,29€ contro 42,69€ di ottobre (Camel), listino 54,90€ (-67%); segnalato come errore di prezzo sui canali Telegram",
-      "trovata_il": "2026-12-02T08:21:59+01:00"
-    },
-    {
-      "id": "B0DQ8TPYZC",
-      "titolo": "Girmi AP25 Vibra-Clean Battimaterassi 300 W, 12 kPa, lampada UV, filtro HEPA",
-      "url": "https://www.amazon.it/dp/B0DQ8TPYZC",
-      "immagine": "https://m.media-amazon.com/images/I/61euezdziLL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 34.99,
-      "prezzo_abituale": 59.9,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato (Camel ultimo prezzo noto 39,90€); -42% sul prezzo abituale 59,90€; venduto da Amazon",
       "trovata_il": "2026-12-02T08:21:59+01:00"
     }
   ]
