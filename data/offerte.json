@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T01:36:15+01:00",
+  "aggiornato": "2026-12-04T01:50:32+01:00",
   "offerte": [
+    {
+      "id": "B0BLM4S8SZ",
+      "titolo": "Philips 3000 Ferro da Stiro Verticale a Vapore Pieghevole, 20 g/min, 1000W",
+      "url": "https://www.amazon.it/dp/B0BLM4S8SZ",
+      "immagine": "https://m.media-amazon.com/images/I/31hdnNxeOqL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 24.64,
+      "prezzo_abituale": 36.51,
+      "minimo_storico": 24.22,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (24,22€ TracciaPrezzo), media 30 giorni 36,51€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:50:32+01:00"
+    },
+    {
+      "id": "B0BS41731X",
+      "titolo": "Philips 7000 Ferro da Stiro a Vapore, 2800 W, Colpo Vapore 250g",
+      "url": "https://www.amazon.it/dp/B0BS41731X",
+      "immagine": "https://m.media-amazon.com/images/I/41qarv2XxUL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.99,
+      "prezzo_abituale": 72.12,
+      "minimo_storico": 49.0,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (49€ TracciaPrezzo), media 30 giorni 72,12€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:50:32+01:00"
+    },
     {
       "id": "B0D796JN27",
       "titolo": "Logitech G G29 Driving Force volante da corsa e pedali + leva del cambio Driving Force Shifter, PS5, PS4, PC",
@@ -2968,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo: 69€ contro 79€ del minimo precedente (CamelCamelCamel, media 91€); venduto da Amazon.",
-      "trovata_il": "2026-12-01T19:25:42+01:00"
-    },
-    {
-      "id": "B0GH7FBQ7M",
-      "titolo": "Final Fantasy VII Remake Intergrade NSW2",
-      "url": "https://www.amazon.it/dp/B0GH7FBQ7M",
-      "immagine": "https://m.media-amazon.com/images/I/41mPDrKnvjL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.97,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 24.97,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo per la versione Switch 2: prima 29,99€ (Camel, media 42,53€); venduto da Amazon.",
-      "trovata_il": "2026-12-01T19:25:42+01:00"
-    },
-    {
-      "id": "B0F67D75JV",
-      "titolo": "Sonic x Shadow Generations - Nintendo Switch 2",
-      "url": "https://www.amazon.it/dp/B0F67D75JV",
-      "immagine": "https://m.media-amazon.com/images/I/51DHBJIzakL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.97,
-      "prezzo_abituale": 44.99,
-      "minimo_storico": 24.97,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-44% rispetto al minimo degli ultimi 30 giorni indicato da Amazon (44,99€); venduto da Amazon.",
       "trovata_il": "2026-12-01T19:25:42+01:00"
     }
   ]
