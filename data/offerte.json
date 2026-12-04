@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T16:40:48+01:00",
+  "aggiornato": "2026-12-04T17:04:31+01:00",
   "offerte": [
+    {
+      "id": "B0FLF3PW3M",
+      "titolo": "OtterBox Symmetry Clear MagSafe cover per iPhone 17, Stardust",
+      "url": "https://www.amazon.it/dp/B0FLF3PW3M",
+      "immagine": "https://m.media-amazon.com/images/I/71AupNn8l9L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 28.69,
+      "prezzo_abituale": 39.53,
+      "minimo_storico": 28.69,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Scontiamolo (listino 44,99€, -36%); ultimo prezzo Amazon su CamelCamelCamel 39,53€",
+      "trovata_il": "2026-12-04T17:04:31+01:00"
+    },
     {
       "id": "B0CS4RTC64",
       "titolo": "Belkin BoostCharge caricabatteria doppio da auto 42W (USB-C PPS 30W + USB-A)",
@@ -2981,21 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Camel: sempre 499€ finora); venduto e spedito da Amazon",
-      "trovata_il": "2026-12-02T09:47:48+01:00"
-    },
-    {
-      "id": "B09FL1RJT4",
-      "titolo": "TECLAST M50T Tablet 10\" Android 16, 32GB+128GB, WiFi 6, 7000mAh",
-      "url": "https://www.amazon.it/dp/B09FL1RJT4",
-      "immagine": "https://m.media-amazon.com/images/I/71NDiy8tPZL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 94,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": 94,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Teclast Shop (spedito da Amazon)",
-      "nota": "Minimo storico segnalato da Scontiamolo; venduto dallo store ufficiale Teclast, spedito da Amazon",
       "trovata_il": "2026-12-02T09:47:48+01:00"
     }
   ]
