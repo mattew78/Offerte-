@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T02:13:18+01:00",
+  "aggiornato": "2026-12-04T02:25:02+01:00",
   "offerte": [
+    {
+      "id": "B00F0B5IV0",
+      "titolo": "Bestway 67002-5 Materasso matrimoniale gonfiabile 191x137x22 cm",
+      "url": "https://www.amazon.it/dp/B00F0B5IV0",
+      "immagine": "https://m.media-amazon.com/images/I/610hBdpvJFL._AC_SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 13.9,
+      "prezzo_abituale": 20.39,
+      "minimo_storico": 12.9,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (12,90€ TracciaPrezzo), minimo 30gg 19,11€; segnalato come errore ma listino 31,42€ gonfiato; venduto da Amazon",
+      "trovata_il": "2026-12-04T02:25:02+01:00"
+    },
     {
       "id": "B0GCMTDZW1",
       "titolo": "Oral-B iO 2, 2 Spazzolini Elettrici, 2 Testine di Ricambio, Nero e Verde",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Variante blu tornata a 59,90 € (alle 20:0x era a 120,68 €), pari al minimo già visto per le altre colorazioni; venduto da Amazon, listino 139 €.",
       "trovata_il": "2026-12-01T20:23:50+01:00"
-    },
-    {
-      "id": "B0H5JSL19S",
-      "titolo": "Samsung Galaxy Watch9 44mm LTE Silver (versione italiana)",
-      "url": "https://www.amazon.it/dp/B0H5JSL19S",
-      "immagine": "https://m.media-amazon.com/images/I/41V02wd4JFL._AC_SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 369.35,
-      "prezzo_abituale": 489.0,
-      "minimo_storico": 369.35,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Amazon (segnalato da Tuttoandroid), sotto il prezzo della Black Week; venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T19:40:01+01:00"
     }
   ]
 }
