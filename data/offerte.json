@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T05:07:15+01:00",
+  "aggiornato": "2026-12-04T05:08:54+01:00",
   "offerte": [
+    {
+      "id": "B0F3JM95S4",
+      "titolo": "Set da due Controller Joy-Con Rosso-Blu per Nintendo Switch 2",
+      "url": "https://www.amazon.it/dp/B0F3JM95S4",
+      "immagine": "https://m.media-amazon.com/images/I/61dtKIypP0L.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 69.99,
+      "prezzo_abituale": 78.7,
+      "minimo_storico": 68.99,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A 1€ dal minimo storico, venduto e spedito da Amazon: CamelCamelCamel min 68,99€ (ott 2025), media 78,70€ (-11%; listino 79,90€)",
+      "trovata_il": "2026-12-04T05:08:54+01:00"
+    },
     {
       "id": "B0FQG97MKK",
       "titolo": "Apple iPhone Air 256 GB - Celeste",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (79,99€); media Amazon ~143€.",
-      "trovata_il": "2026-12-01T21:50:26+01:00"
-    },
-    {
-      "id": "B0D2BK8ZRG",
-      "titolo": "HyperX Clutch Tanto Mini, controller cablato USB-C con licenza Xbox",
-      "url": "https://www.amazon.it/dp/B0D2BK8ZRG",
-      "immagine": "https://m.media-amazon.com/images/I/315ZMtSZ+ML._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 39.9,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Metà prezzo, venduto e spedito da Amazon.",
       "trovata_il": "2026-12-01T21:50:26+01:00"
     }
   ]
