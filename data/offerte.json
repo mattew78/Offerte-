@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T03:06:34+01:00",
+  "aggiornato": "2026-12-04T03:07:39+01:00",
   "offerte": [
+    {
+      "id": "B0FC32RHDJ",
+      "titolo": "Final Fantasy Tactics - The Ivalice Chronicles Nintendo Switch",
+      "url": "https://www.amazon.it/dp/B0FC32RHDJ",
+      "immagine": "https://m.media-amazon.com/images/I/51MO3ogUzaL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.97,
+      "prezzo_abituale": 57.31,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (prec. 39,99€, media 57,31€ CamelCamelCamel); include upgrade gratuito Switch 2; spedizione in 1-4 settimane",
+      "trovata_il": "2026-12-04T03:07:39+01:00"
+    },
     {
       "id": "B0D9895N55",
       "titolo": "EA SPORTS FC 25 Standard Edition PS5",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (79,99 €); ieri a 117,66 €, minimo degli ultimi 30 giorni 96,26 €; venduto da Amazon.",
-      "trovata_il": "2026-12-01T20:37:12+01:00"
-    },
-    {
-      "id": "B0CR6J2HCK",
-      "titolo": "UGREEN Revodok Pro 308 Hub USB-C 8 in 1 Docking Station Triplo Display",
-      "url": "https://www.amazon.it/dp/B0CR6J2HCK",
-      "immagine": "https://m.media-amazon.com/images/I/41C+uOWUjSL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 38.98,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 38.98,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico secondo scontiamolo; minimo degli ultimi 30 giorni su Amazon 44,99 €; venduto da UGREEN, spedito da Amazon.",
       "trovata_il": "2026-12-01T20:37:12+01:00"
     }
   ]
