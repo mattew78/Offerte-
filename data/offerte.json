@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T03:54:20+01:00",
+  "aggiornato": "2026-12-04T04:23:18+01:00",
   "offerte": [
+    {
+      "id": "B0BV38K45H",
+      "titolo": "Fujifilm instax mini 12 Lilac Purple, Macchina Fotografica Istantanea",
+      "url": "https://www.amazon.it/dp/B0BV38K45H",
+      "immagine": "https://m.media-amazon.com/images/I/51KGTrh8j8L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 53.9,
+      "prezzo_abituale": 82.92,
+      "minimo_storico": 67.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto e spedito da Amazon: CamelCamelCamel min 67,99€, media 82,92€ (-35%; -46% sul listino 99,99€). Spedizione in 1-2 mesi",
+      "trovata_il": "2026-12-04T04:23:18+01:00"
+    },
     {
       "id": "B0FVG8DZFG",
       "titolo": "LG UltraFine evo 32U990A Monitor 32\" 6K Thunderbolt 5 per Mac e Creatività",
@@ -2984,21 +2999,6 @@
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Store ufficiale Insta360, spedizione Amazon.",
       "trovata_il": "2026-12-01T21:50:26+01:00"
-    },
-    {
-      "id": "B0H6GGGWNK",
-      "titolo": "Trust Velora Lettore Smart Card eID/DNIe 4.0/CIE, USB-C e USB-A",
-      "url": "https://www.amazon.it/dp/B0H6GGGWNK",
-      "immagine": "https://m.media-amazon.com/images/I/41l9yZLP0lL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 8.99,
-      "prezzo_abituale": 14.99,
-      "minimo_storico": 8.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Lettore CIE/smart card a 8,99 € venduto e spedito da Amazon (listino 14,99 €): -40%, segnalato come minimo storico.",
-      "trovata_il": "2026-12-01T21:36:53+01:00"
     }
   ]
 }
