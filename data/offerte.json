@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T02:42:43+01:00",
+  "aggiornato": "2026-12-04T02:51:27+01:00",
   "offerte": [
+    {
+      "id": "B0FP2KDJJ7",
+      "titolo": "CORSAIR VOID v2 MAX Wireless Bluetooth Cuffia Gaming per Xbox – Carbonio",
+      "url": "https://www.amazon.it/dp/B0FP2KDJJ7",
+      "immagine": "https://m.media-amazon.com/images/I/31+VRK28flL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 99.99,
+      "prezzo_abituale": 127.99,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 109,99€ CamelCamelCamel, media 127,99€), listino 139,99€; offerta a tempo, venduto da Amazon",
+      "trovata_il": "2026-12-04T02:51:27+01:00"
+    },
     {
       "id": "B0GCMTDZW1",
       "titolo": "Oral-B iO 2, 2 Spazzolini Elettrici, 2 Testine di Ricambio, Nero e Verde",
