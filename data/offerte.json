@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T16:17:45+01:00",
+  "aggiornato": "2026-12-04T16:40:48+01:00",
   "offerte": [
+    {
+      "id": "B0CS4RTC64",
+      "titolo": "Belkin BoostCharge caricabatteria doppio da auto 42W (USB-C PPS 30W + USB-A)",
+      "url": "https://www.amazon.it/dp/B0CS4RTC64",
+      "immagine": "https://m.media-amazon.com/images/I/51-Y6FfowfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.99,
+      "prezzo_abituale": 27.16,
+      "minimo_storico": 11.99,
+      "sconto_percentuale": 52,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (11,99€ a giugno 2026), -52% sulla media Amazon di 27,16€",
+      "trovata_il": "2026-12-04T16:40:48+01:00"
+    },
+    {
+      "id": "B0FMGZD7FR",
+      "titolo": "JBL Grip speaker Bluetooth compatto IP68, Viola",
+      "url": "https://www.amazon.it/dp/B0FMGZD7FR",
+      "immagine": "https://m.media-amazon.com/images/I/71moyaNS3dL._AC_SL1441_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 68.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 68.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: sotto i 74,99€ del Black Friday (CamelCamelCamel). Stesso prezzo anche in altri colori",
+      "trovata_il": "2026-12-04T16:40:48+01:00"
+    },
     {
       "id": "B09Y2MYL5C",
       "titolo": "Sony WH-1000XM5 cuffie Bluetooth con cancellazione del rumore",
@@ -2967,36 +2997,6 @@
       "venditore": "Teclast Shop (spedito da Amazon)",
       "nota": "Minimo storico segnalato da Scontiamolo; venduto dallo store ufficiale Teclast, spedito da Amazon",
       "trovata_il": "2026-12-02T09:47:48+01:00"
-    },
-    {
-      "id": "B0HJ9XRKGR",
-      "titolo": "Apple Watch Series 12 GPS 42 mm Smartwatch",
-      "url": "https://www.amazon.it/dp/B0HJ9XRKGR",
-      "immagine": "https://m.media-amazon.com/images/I/71g7vjemCjL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 389,
-      "prezzo_abituale": 459,
-      "minimo_storico": 389,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Camel: 389€ dal 28/11, mai più basso); listino 459€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-02T09:24:29+01:00"
-    },
-    {
-      "id": "B0DM6PVLLK",
-      "titolo": "Belkin SoundForm Mini - Cuffie wireless per bambini con microfono, 30 ore di autonomia",
-      "url": "https://www.amazon.it/dp/B0DM6PVLLK",
-      "immagine": "https://m.media-amazon.com/images/I/61cmZWfi0EL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.9,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 6.9,
-      "sconto_percentuale": 77,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: 6,90€ contro listino 29,99€ e 17,99€ di prezzo Amazon recente (Camel); venduto da Amazon, potrebbe sparire a breve",
-      "trovata_il": "2026-12-02T08:39:12+01:00"
     }
   ]
 }
