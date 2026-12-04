@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T03:20:59+01:00",
+  "aggiornato": "2026-12-04T03:22:04+01:00",
   "offerte": [
+    {
+      "id": "B0FV943PBQ",
+      "titolo": "MY HERO ACADEMIA: All's Justice PS5",
+      "url": "https://www.amazon.it/dp/B0FV943PBQ",
+      "immagine": "https://m.media-amazon.com/images/I/51Mg5pojcSL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.97,
+      "prezzo_abituale": 49.99,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo venduto da Amazon (CamelCamelCamel: Amazon 49,99€, terzi min 56,71€); uscito feb 2026; spedizione in 1-2 mesi",
+      "trovata_il": "2026-12-04T03:22:04+01:00"
+    },
     {
       "id": "B0G58PLNYG",
       "titolo": "Samsung Magnet Wireless Charger 25W Qi2, Dark Gray",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 64,99 € su CamelCamelCamel, media 83,74 €); venduto da Amazon.",
-      "trovata_il": "2026-12-01T20:37:12+01:00"
-    },
-    {
-      "id": "B0DQWYGX7M",
-      "titolo": "Braun Serie 7 Regolabarba Uomo, 7 Accessori, Custodia BT7525 Grigio",
-      "url": "https://www.amazon.it/dp/B0DQWYGX7M",
-      "immagine": "https://m.media-amazon.com/images/I/71uty6fyWgL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 54.99,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": 54.95,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Praticamente al minimo storico (54,95 €); minimo degli ultimi 30 giorni 83,52 €, ieri a 109,99 €; venduto da Amazon.",
       "trovata_il": "2026-12-01T20:37:12+01:00"
     }
   ]
