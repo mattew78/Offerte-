@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T10:33:30+01:00",
+  "aggiornato": "2026-12-04T10:47:16+01:00",
   "offerte": [
+    {
+      "id": "B07VRZZXR5",
+      "titolo": "Whirlpool MWP 101 W forno a microonde 20 L, 700 W",
+      "url": "https://www.amazon.it/dp/B07VRZZXR5",
+      "immagine": "https://m.media-amazon.com/images/I/21Rg--2anBL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.9,
+      "prezzo_abituale": 109.63,
+      "minimo_storico": 64.9,
+      "sconto_percentuale": 64,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: 39,90€ venduto da Amazon, mai sceso sotto 64,90€ (media 109,63€ su CamelCamelCamel). Potrebbe sparire presto.",
+      "trovata_il": "2026-12-04T10:47:16+01:00"
+    },
     {
       "id": "B0BXLJN2QC",
       "titolo": "Sonos Era 100 smart speaker Wi-Fi, Bluetooth, Alexa",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 21,99€ venduto da Amazon, sotto il precedente minimo di 23,90€ (TracciaPrezzo, 346 rilevazioni dal 2023).",
       "trovata_il": "2026-12-02T04:12:55+01:00"
-    },
-    {
-      "id": "B0GM1GRB7M",
-      "titolo": "Hisense 65E6ST Smart TV 65\" Direct LED Ultra HD 4K HDR10",
-      "url": "https://www.amazon.it/dp/B0GM1GRB7M",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399.0,
-      "prezzo_abituale": 749.0,
-      "minimo_storico": 399.0,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sceso ancora: 399€ (era 406€ nella segnalazione precedente), nuovo minimo rilevato; venduto da Amazon.",
-      "trovata_il": "2026-12-02T03:35:59+01:00"
     }
   ]
 }
