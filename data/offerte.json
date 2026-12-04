@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T01:23:57+01:00",
+  "aggiornato": "2026-12-04T01:25:15+01:00",
   "offerte": [
+    {
+      "id": "B0GWNBTJVT",
+      "titolo": "LG OLED evo AI 48 pollici Serie C6 2026 Smart TV 4K OLED48C64LA",
+      "url": "https://www.amazon.it/dp/B0GWNBTJVT",
+      "immagine": "https://m.media-amazon.com/images/I/41JGNDjx5pL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 849.0,
+      "prezzo_abituale": 966.96,
+      "minimo_storico": 849.0,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico TracciaPrezzo (849€), media 30 giorni 967€, massimo 1.038,90€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:25:15+01:00"
+    },
+    {
+      "id": "B0DHHG7P99",
+      "titolo": "Rowenta X-Clean 10, lavapavimenti senza fili, autonomia 60 minuti, GZ75",
+      "url": "https://www.amazon.it/dp/B0DHHG7P99",
+      "immagine": "https://m.media-amazon.com/images/I/31kHlOIYkjL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 359.99,
+      "prezzo_abituale": 416.21,
+      "minimo_storico": 349.99,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (349,99€, +3%), media 30 giorni 416€, media storica 449€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:25:15+01:00"
+    },
     {
       "id": "B0HGGL3M5N",
       "titolo": "Apple Mac mini con chip Apple M5 Pro - Argento, CPU 15 core e GPU 16 core",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: 175€ contro 199€ del minimo precedente (CamelCamelCamel, novembre); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-01T19:02:12+01:00"
-    },
-    {
-      "id": "B0FKNK6MXS",
-      "titolo": "CRONOS: The New Dawn PS5",
-      "url": "https://www.amazon.it/dp/B0FKNK6MXS",
-      "immagine": "https://m.media-amazon.com/images/I/417hrAXvmLL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.97,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 29.97,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 39,28€ secondo CamelCamelCamel); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T18:52:12+01:00"
-    },
-    {
-      "id": "B0CV15FP74",
-      "titolo": "Playstation 5 Stellar Blade",
-      "url": "https://www.amazon.it/dp/B0CV15FP74",
-      "immagine": "https://m.media-amazon.com/images/I/51lgyzXT5hL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 80.99,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico; minimo 30 giorni 54,87€ (-27%). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T18:52:12+01:00"
     }
   ]
 }
