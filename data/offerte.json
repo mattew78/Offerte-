@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T20:53:55+01:00",
+  "aggiornato": "2026-12-04T21:09:23+01:00",
   "offerte": [
+    {
+      "id": "B0HFXHBK8T",
+      "titolo": "Haier M90 Smart TV Mini LED 55\", 4K, Dolby Vision, 144Hz, Google TV",
+      "url": "https://www.amazon.it/dp/B0HFXHBK8T",
+      "immagine": "https://m.media-amazon.com/images/I/71-xJbH9mCL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 500,
+      "prezzo_abituale": 555,
+      "minimo_storico": 499,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "non verificato (anche iCOM)",
+      "nota": "A 1€ dal minimo storico (499€ a novembre); listino 1099€",
+      "trovata_il": "2026-12-04T21:09:23+01:00"
+    },
     {
       "id": "B0DJC9563Z",
       "titolo": "Horizon Zero Dawn Remastered Edition (PS5)",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Camel: finora sempre 309€); venduto da Amazon",
       "trovata_il": "2026-12-02T12:16:57+01:00"
-    },
-    {
-      "id": "B0GWN5NDL7",
-      "titolo": "LG QNED AI MiniLED 50\" Serie QNED7EB 2026 Smart TV 4K - 50QNED7EB3C",
-      "url": "https://www.amazon.it/dp/B0GWN5NDL7",
-      "immagine": "https://m.media-amazon.com/images/I/81P0SmMaHrL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 388.99,
-      "prezzo_abituale": 499,
-      "minimo_storico": 388.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Camel: finora 499€; TracciaPrezzo 'di solito 549€'); venduto da Amazon",
-      "trovata_il": "2026-12-02T11:53:57+01:00"
     }
   ]
 }
