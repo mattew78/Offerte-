@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T17:21:29+01:00",
+  "aggiornato": "2026-12-04T18:07:23+01:00",
   "offerte": [
+    {
+      "id": "B0100055LI",
+      "titolo": "Logitech Z533 sistema altoparlanti 2.1 con subwoofer, 120W",
+      "url": "https://www.amazon.it/dp/B0100055LI",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 78.9,
+      "prezzo_abituale": 145,
+      "minimo_storico": 78.9,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon, nuovo minimo storico (prima 91,59€ a ottobre)",
+      "trovata_il": "2026-12-04T18:07:23+01:00"
+    },
     {
       "id": "B0H7RCJKW9",
       "titolo": "EA SPORTS FC 27 Edizione Standard PlayStation 4 (disco, italiano)",
@@ -2982,21 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (Camel: min 104,01€, media 134,48€); listino 149€; venduto da Amazon",
       "trovata_il": "2026-12-02T10:49:33+01:00"
-    },
-    {
-      "id": "B07W4DGLY6",
-      "titolo": "Logitech MX Anywhere 3S Mouse Wireless Compatto (Grafite)",
-      "url": "https://www.amazon.it/dp/B07W4DGLY6",
-      "immagine": "https://m.media-amazon.com/images/I/61dYSaNVRaL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 53.17,
-      "prezzo_abituale": 68.22,
-      "minimo_storico": 48.79,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (Camel: min 48,79€, media 68,22€); listino 89,99€; venduto da Amazon",
-      "trovata_il": "2026-12-02T10:23:10+01:00"
     }
   ]
 }
