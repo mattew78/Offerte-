@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T01:25:15+01:00",
+  "aggiornato": "2026-12-04T01:33:18+01:00",
   "offerte": [
+    {
+      "id": "B0FH9SJJ5K",
+      "titolo": "ECOVACS WINBOT W2S OMNI Robot Lavavetri con Stazione Multifunzione",
+      "url": "https://www.amazon.it/dp/B0FH9SJJ5K",
+      "immagine": "https://m.media-amazon.com/images/I/611YKRFTeIL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 362.0,
+      "prezzo_abituale": 506.62,
+      "minimo_storico": 361.66,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (361,66€ CamelCamelCamel), media storica 507€, listino 599€ (-40%); venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:33:18+01:00"
+    },
     {
       "id": "B0GWNBTJVT",
       "titolo": "LG OLED evo AI 48 pollici Serie C6 2026 Smart TV 4K OLED48C64LA",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "TV 2026 a 599€: listino 1399€, unico prezzo tracciato da Camel 849€ (luglio); probabile minimo storico. Venduto da Amazon.",
       "trovata_il": "2026-12-01T19:25:42+01:00"
-    },
-    {
-      "id": "B0GJT26L7Z",
-      "titolo": "Dyson PencilWash Lavapavimenti ultrasottile e leggera, autonomia 30 min",
-      "url": "https://www.amazon.it/dp/B0GJT26L7Z",
-      "immagine": "https://m.media-amazon.com/images/I/21w9g4wY-KL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 175.0,
-      "prezzo_abituale": 349.0,
-      "minimo_storico": 175.0,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: 175€ contro 199€ del minimo precedente (CamelCamelCamel, novembre); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T19:02:12+01:00"
     }
   ]
 }
