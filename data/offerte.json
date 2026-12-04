@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T00:50:42+01:00",
+  "aggiornato": "2026-12-04T01:14:00+01:00",
   "offerte": [
+    {
+      "id": "B0C92MHTGC",
+      "titolo": "Ring Spioncino digitale con videocamera (Door View Cam), videocitofono senza fili HD 1080p",
+      "url": "https://www.amazon.it/dp/B0C92MHTGC",
+      "immagine": "https://m.media-amazon.com/images/I/41bB6SKMEcL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 107.17,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (49,99€), prezzo medio 107,17€, listino 129,99€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:14:00+01:00"
+    },
     {
       "id": "B0DFJGKW2L",
       "titolo": "XIAOMI X20 Pro Robot aspirapolvere con lavaggio, aspirazione 7000 Pa",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico; sotto il minimo dei 30 giorni (24,90€).",
       "trovata_il": "2026-12-01T17:52:11+01:00"
-    },
-    {
-      "id": "B07SR2KZLQ",
-      "titolo": "Electrolux Serie 500 Forno da Incasso SteamBake 72 L, EOD5H40X",
-      "url": "https://www.amazon.it/dp/B07SR2KZLQ",
-      "immagine": "https://m.media-amazon.com/images/I/61nOfQ+GG-L._AC_SL1200_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 329,
-      "prezzo_abituale": 372.38,
-      "minimo_storico": 329,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 332€); minimo 30 giorni 349€. Listino 739,99€ non realistico.",
-      "trovata_il": "2026-12-01T16:23:18+01:00"
     }
   ]
 }
