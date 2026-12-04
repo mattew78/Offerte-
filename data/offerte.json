@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-04T03:34:49+01:00",
+  "aggiornato": "2026-12-04T03:36:16+01:00",
   "offerte": [
+    {
+      "id": "B0CCRV3XTC",
+      "titolo": "Soundcore di Anker AeroFit Pro Cuffie Bluetooth Open Ear, LDAC, IPX5, Bianco",
+      "url": "https://www.amazon.it/dp/B0CCRV3XTC",
+      "immagine": "https://m.media-amazon.com/images/I/61LJOEXTTxL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 64.99,
+      "prezzo_abituale": 160.01,
+      "minimo_storico": 104.31,
+      "sconto_percentuale": 59,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: CamelCamelCamel min Amazon 104,31€, media 160€, listino 169,99€ (-62% sul listino). Venduto dallo store ufficiale Anker",
+      "trovata_il": "2026-12-04T03:36:16+01:00"
+    },
+    {
+      "id": "B0FR6HZLPQ",
+      "titolo": "DRAGON QUEST VII Reimagined PS5",
+      "url": "https://www.amazon.it/dp/B0FR6HZLPQ",
+      "immagine": "https://m.media-amazon.com/images/I/81OScWM4JKL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.96,
+      "prezzo_abituale": 64.99,
+      "minimo_storico": 48.44,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (Camel: min 48,44€, media 64,99€, lancio 69,99€); uscito nel 2026",
+      "trovata_il": "2026-12-04T03:36:16+01:00"
+    },
+    {
+      "id": "B08TJZCL5Q",
+      "titolo": "Razer Orochi V2 Mouse Gaming Wireless (HyperSpeed + Bluetooth), Nero",
+      "url": "https://www.amazon.it/dp/B08TJZCL5Q",
+      "immagine": "https://m.media-amazon.com/images/I/61XW967KaoL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39.99,
+      "prezzo_abituale": 68.42,
+      "minimo_storico": 29.66,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Realtime Distribution (spedito da Amazon)",
+      "nota": "Sotto il minimo Amazon (41,99€) e -42% sulla media Amazon 68,42€ (Camel); minimo assoluto terzi 29,66€ nel 2022. Listino 84,99€",
+      "trovata_il": "2026-12-04T03:36:16+01:00"
+    },
     {
       "id": "B0FVXM4X4J",
       "titolo": "Belkin BoostCharge Pro Caricatore USB C 2 Porte 67W GaN",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 25,99 € venduto e spedito da Amazon (prima segnalato a 27,99 €), da 49,99 €.",
       "trovata_il": "2026-12-01T21:25:19+01:00"
-    },
-    {
-      "id": "B0G3QF1GGW",
-      "titolo": "CORSAIR IRONCLAW Wireless SE (2026) Mouse da gioco 26.000 DPI, 10 pulsanti programmabili, nero",
-      "url": "https://www.amazon.it/dp/B0G3QF1GGW",
-      "immagine": "https://m.media-amazon.com/images/I/31K0tdCKeLL.png",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 64.99,
-      "prezzo_abituale": 89.99,
-      "minimo_storico": 64.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 64,99 € venduto e spedito da Amazon, da 89,99 € di listino (104 € da terzi ad aprile).",
-      "trovata_il": "2026-12-01T21:25:19+01:00"
-    },
-    {
-      "id": "B0GS5NVZZY",
-      "titolo": "ECOVACS DEEBOT T30e OMNI Robot aspirapolvere lavapavimenti 25.000 Pa, ZeroTangle 3.0, stazione OMNI, bianco",
-      "url": "https://www.amazon.it/dp/B0GS5NVZZY",
-      "immagine": "https://m.media-amazon.com/images/I/61SoCKAyjwL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 248.99,
-      "prezzo_abituale": 399.0,
-      "minimo_storico": 248.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
-      "nota": "Offerta a tempo: al minimo storico noto (249 € a ottobre), da 399 € di listino/prezzo abituale.",
-      "trovata_il": "2026-12-01T21:10:01+01:00"
-    },
-    {
-      "id": "B0B2PV3VCP",
-      "titolo": "JBL Reflect Aero Cuffie In-Ear True Wireless con cancellazione adattiva del rumore, IP68, Blu",
-      "url": "https://www.amazon.it/dp/B0B2PV3VCP",
-      "immagine": "https://m.media-amazon.com/images/I/31wuiDZ+ZdL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 56.19,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 56.19,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon (Amazon UK)",
-      "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 88,99 € (media 122,77 €); venduto da Amazon UK.",
-      "trovata_il": "2026-12-01T20:37:12+01:00"
     }
   ]
 }
