@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T04:23:18+01:00",
+  "aggiornato": "2026-12-04T04:32:20+01:00",
   "offerte": [
+    {
+      "id": "B0B8X5H53X",
+      "titolo": "Epson WorkForce WF-2930DWF Stampante Multifunzione A4 Wi-Fi con Fax, ADF e Fronte/Retro",
+      "url": "https://www.amazon.it/dp/B0B8X5H53X",
+      "immagine": "https://m.media-amazon.com/images/I/71g4VBxu7ZL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 67.48,
+      "prezzo_abituale": 79.04,
+      "minimo_storico": 64.75,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico venduto da Amazon: CamelCamelCamel min 64,75€ (feb 2025), media 79,04€ (-15%; -39% sul listino 109,99€)",
+      "trovata_il": "2026-12-04T04:32:20+01:00"
+    },
     {
       "id": "B0BV38K45H",
       "titolo": "Fujifilm instax mini 12 Lilac Purple, Macchina Fotografica Istantanea",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo dei 30 giorni, -57% sul prezzo Apple.",
-      "trovata_il": "2026-12-01T21:50:26+01:00"
-    },
-    {
-      "id": "B0FZL955RL",
-      "titolo": "Insta360 Ace Pro 2 - Lente per primi piani",
-      "url": "https://www.amazon.it/dp/B0FZL955RL",
-      "immagine": "https://m.media-amazon.com/images/I/31GtTsCpJ5L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 67,
-      "prezzo_abituale": 143,
-      "minimo_storico": null,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Store ufficiale Insta360, spedizione Amazon.",
       "trovata_il": "2026-12-01T21:50:26+01:00"
     }
   ]
