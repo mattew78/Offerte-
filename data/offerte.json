@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T18:39:13+01:00",
+  "aggiornato": "2026-12-04T19:31:05+01:00",
   "offerte": [
+    {
+      "id": "B0GZKY262Y",
+      "titolo": "Sony BRAVIA 2 II 65\" 4K Smart TV Google TV, Dolby Atmos (65S20M2, 2026)",
+      "url": "https://www.amazon.it/dp/B0GZKY262Y",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 664,
+      "prezzo_abituale": 949,
+      "minimo_storico": 664,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon, nuovo minimo storico (prima 679€ a novembre)",
+      "trovata_il": "2026-12-04T19:31:05+01:00"
+    },
     {
       "id": "B00009KH63",
       "titolo": "Kensington Trackball Expert Mouse con cavo, ambidestro, sfera 55 mm",
@@ -2982,21 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel: precedente 53,19€, media 68,66€); listino 79,99€; venduto da Amazon",
       "trovata_il": "2026-12-02T11:08:10+01:00"
-    },
-    {
-      "id": "B07W6GVS5C",
-      "titolo": "Logitech G213 Prodigy Tastiera Gaming cablata RGB, layout italiano QWERTY, Nero",
-      "url": "https://www.amazon.it/dp/B07W6GVS5C",
-      "immagine": "https://m.media-amazon.com/images/I/61+nBbVYSsL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 33.74,
-      "prezzo_abituale": 45.6,
-      "minimo_storico": 33.74,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Camel: precedente 34,99€, media 45,60€); prezzo più basso degli ultimi 30 giorni secondo Selecta; venduto da Amazon",
-      "trovata_il": "2026-12-02T10:49:33+01:00"
     }
   ]
 }
