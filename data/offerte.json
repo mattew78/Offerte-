@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-04T14:30:52+01:00",
+  "aggiornato": "2026-12-04T15:06:38+01:00",
   "offerte": [
+    {
+      "id": "B0HFXMYKBX",
+      "titolo": "Haier S85 Smart TV QLED 65\" 4K Dolby Vision Google TV",
+      "url": "https://www.amazon.it/dp/B0HFXMYKBX",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 449.9,
+      "prezzo_abituale": 499,
+      "minimo_storico": 449.9,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (segnalato da HDblog): era stabile a 499€ su Amazon dal 2/12; il barrato 949€ è gonfiato",
+      "trovata_il": "2026-12-04T15:06:38+01:00"
+    },
     {
       "id": "B0D2HZQ1L3",
       "titolo": "OtterBox React Folio cover per Samsung Galaxy Tab A9+, Nero",
@@ -2983,21 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato (Camel ultimo prezzo noto 39,90€); -42% sul prezzo abituale 59,90€; venduto da Amazon",
       "trovata_il": "2026-12-02T08:21:59+01:00"
-    },
-    {
-      "id": "B07NLL3DVC",
-      "titolo": "Adobe Lightroom incl. Lightroom Classic 1TB | 1 Anno | PC/Mac | Download Digitale",
-      "url": "https://www.amazon.it/dp/B07NLL3DVC",
-      "immagine": "https://m.media-amazon.com/images/I/416nJxDKQiL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 64.5,
-      "prezzo_abituale": 145.52,
-      "minimo_storico": 64.5,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Minimo storico (TracciaPrezzo: min 64,50€, media 12 mesi 108€, max 145,52€); -56% mostrato da Amazon; venduto da Amazon",
-      "trovata_il": "2026-12-02T06:41:33+01:00"
     }
   ]
 }
