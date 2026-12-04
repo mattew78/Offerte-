@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T18:07:23+01:00",
+  "aggiornato": "2026-12-04T18:39:13+01:00",
   "offerte": [
+    {
+      "id": "B00009KH63",
+      "titolo": "Kensington Trackball Expert Mouse con cavo, ambidestro, sfera 55 mm",
+      "url": "https://www.amazon.it/dp/B00009KH63",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.57,
+      "prezzo_abituale": 114.99,
+      "minimo_storico": 79.57,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon, minimo storico (in precedenza non sotto 89€)",
+      "trovata_il": "2026-12-04T18:39:13+01:00"
+    },
     {
       "id": "B0100055LI",
       "titolo": "Logitech Z533 sistema altoparlanti 2.1 con subwoofer, 120W",
@@ -2981,21 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel: precedente 34,99€, media 45,60€); prezzo più basso degli ultimi 30 giorni secondo Selecta; venduto da Amazon",
-      "trovata_il": "2026-12-02T10:49:33+01:00"
-    },
-    {
-      "id": "B0D3J7CKFR",
-      "titolo": "Apple Pencil Pro",
-      "url": "https://www.amazon.it/dp/B0D3J7CKFR",
-      "immagine": "https://m.media-amazon.com/images/I/411fbNBnJAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 134.48,
-      "minimo_storico": 104.01,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (Camel: min 104,01€, media 134,48€); listino 149€; venduto da Amazon",
       "trovata_il": "2026-12-02T10:49:33+01:00"
     }
   ]
