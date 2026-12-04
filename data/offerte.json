@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T03:36:16+01:00",
+  "aggiornato": "2026-12-04T03:54:20+01:00",
   "offerte": [
+    {
+      "id": "B0FVG8DZFG",
+      "titolo": "LG UltraFine evo 32U990A Monitor 32\" 6K Thunderbolt 5 per Mac e Creatività",
+      "url": "https://www.amazon.it/dp/B0FVG8DZFG",
+      "immagine": "https://m.media-amazon.com/images/I/71sASafK+EL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1124.25,
+      "prezzo_abituale": 1538.26,
+      "minimo_storico": 1319.22,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon: CamelCamelCamel min 1.319,22€, media 1.538,26€ (-27%)",
+      "trovata_il": "2026-12-04T03:54:20+01:00"
+    },
     {
       "id": "B0CCRV3XTC",
       "titolo": "Soundcore di Anker AeroFit Pro Cuffie Bluetooth Open Ear, LDAC, IPX5, Bianco",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Lettore CIE/smart card a 8,99 € venduto e spedito da Amazon (listino 14,99 €): -40%, segnalato come minimo storico.",
       "trovata_il": "2026-12-01T21:36:53+01:00"
-    },
-    {
-      "id": "B0DQ5X2D8H",
-      "titolo": "Split Fiction PS5 | Videogiochi | Italiano",
-      "url": "https://www.amazon.it/dp/B0DQ5X2D8H",
-      "immagine": "https://m.media-amazon.com/images/I/51WxDz7LMZL._AC_SL1000_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 25.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 25.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 25,99 € venduto e spedito da Amazon (prima segnalato a 27,99 €), da 49,99 €.",
-      "trovata_il": "2026-12-01T21:25:19+01:00"
     }
   ]
 }
