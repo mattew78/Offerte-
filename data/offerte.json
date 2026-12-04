@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T05:53:35+01:00",
+  "aggiornato": "2026-12-04T07:14:02+01:00",
   "offerte": [
+    {
+      "id": "B0BCWRMWR1",
+      "titolo": "Electrolux Serie 600 Piano Cottura a Gas 75 cm 5 Fuochi, EGG75372K",
+      "url": "https://www.amazon.it/dp/B0BCWRMWR1",
+      "immagine": "https://m.media-amazon.com/images/I/71XzS3PvOCL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 200.0,
+      "prezzo_abituale": 320.96,
+      "minimo_storico": 293.02,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 200€ contro il precedente 293,02€ (TracciaPrezzo, media 30gg 320,96€); -43% sul listino 349€, venduto da Amazon",
+      "trovata_il": "2026-12-04T07:14:02+01:00"
+    },
+    {
+      "id": "B0F2LK6WH7",
+      "titolo": "Canon EOS R50 V mirrorless vlog 24,2MP + obiettivo RF-S 14-30mm",
+      "url": "https://www.amazon.it/dp/B0F2LK6WH7",
+      "immagine": "https://m.media-amazon.com/images/I/71xHoKnL-KL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 674.84,
+      "prezzo_abituale": 903.08,
+      "minimo_storico": 776.22,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Genialpix",
+      "nota": "Nuovo minimo storico (prima 776,22€, media 30gg 903€ su TracciaPrezzo); -36% sul listino 1049,99€. Venduto e spedito da Genialpix, prezzo che oscilla",
+      "trovata_il": "2026-12-04T07:14:02+01:00"
+    },
     {
       "id": "B0DJBV2671",
       "titolo": "Canon PIXMA TR4756i Stampante Multifunzione WiFi con Stampa Fax Copia",
@@ -2969,36 +2999,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "-67% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (599,99 €); prodotto nuovo, storico Keepa/Camel non disponibile.",
       "trovata_il": "2026-12-02T00:55:40+01:00"
-    },
-    {
-      "id": "B0GZ4G8JL9",
-      "titolo": "Star Wars: Galactic Racer Deluxe Edition (PS5)",
-      "url": "https://www.amazon.it/dp/B0GZ4G8JL9",
-      "immagine": null,
-      "categoria": "Videogiochi e console",
-      "prezzo": 46.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 46.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, -41% indicato da Amazon; Deluxe con steelbook.",
-      "trovata_il": "2026-12-01T23:22:21+01:00"
-    },
-    {
-      "id": "B087GL3HY8",
-      "titolo": "Spontex Easy System Max+ lavapavimenti, mop piatto in microfibra con strizzatura integrata",
-      "url": "https://www.amazon.it/dp/B087GL3HY8",
-      "immagine": "https://m.media-amazon.com/images/I/31oIwsm2rvL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 15.78,
-      "prezzo_abituale": 23.9,
-      "minimo_storico": 15.78,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato, venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T22:17:27+01:00"
     }
   ]
 }
