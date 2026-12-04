@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T19:31:46+01:00",
+  "aggiornato": "2026-12-04T20:37:50+01:00",
   "offerte": [
+    {
+      "id": "B0FQPCGZMX",
+      "titolo": "Lefant M3 Max Robot Aspirapolvere Lavapavimenti con Mappatura 20.000Pa",
+      "url": "https://www.amazon.it/dp/B0FQPCGZMX",
+      "immagine": "https://m.media-amazon.com/images/I/71qDSU1JSzL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 229.99,
+      "prezzo_abituale": 799.99,
+      "minimo_storico": 229.99,
+      "sconto_percentuale": 71,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Minimo storico: stabile a 799,99€ per mesi (min 30gg Amazon 799,99€), offerta a tempo",
+      "trovata_il": "2026-12-04T20:37:50+01:00"
+    },
+    {
+      "id": "B0FDQRXJ4Z",
+      "titolo": "Lefant M2L Plus Robot Aspirapolvere Lavapavimenti con Mappatura, 6000 Pa, svuotamento automatico",
+      "url": "https://www.amazon.it/dp/B0FDQRXJ4Z",
+      "immagine": "https://m.media-amazon.com/images/I/71-n4dr+boL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 179.99,
+      "prezzo_abituale": 599.99,
+      "minimo_storico": 179.99,
+      "sconto_percentuale": 70,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Nuovo minimo (a ottobre 189,99€); min 30gg Amazon 599,99€",
+      "trovata_il": "2026-12-04T20:37:50+01:00"
+    },
     {
       "id": "B0GZKY262Y",
       "titolo": "Sony BRAVIA 2 II 65\" 4K Smart TV Google TV, Dolby Atmos (65S20M2, 2026)",
@@ -2968,35 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Camel: finora sempre 34,99€); venduto da Amazon",
       "trovata_il": "2026-12-02T11:18:15+01:00"
-    },
-    {
-      "id": "B0D3WLV9Q1",
-      "titolo": "Insta360 GO 3S 128GB Nero Notte - Action cam 4K magnetica per vlog",
-      "url": "https://www.amazon.it/dp/B0D3WLV9Q1",
-      "immagine": "https://m.media-amazon.com/images/I/71LY8Or+yuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 259,
-      "prezzo_abituale": 356.47,
-      "minimo_storico": 259,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU",
-      "nota": "Nuovo minimo storico (Camel: precedente 279€, media 356,47€); store ufficiale Insta360",
-      "trovata_il": "2026-12-02T11:18:15+01:00"
-    },
-    {
-      "id": "B0FMXSTSMR",
-      "titolo": "TomTom Segnalatore Autovelox per auto – fissi e mobili, senza abbonamento",
-      "url": "https://www.amazon.it/dp/B0FMXSTSMR",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 46.91,
-      "prezzo_abituale": 68.66,
-      "minimo_storico": 46.91,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Camel: precedente 53,19€, media 68,66€); listino 79,99€; venduto da Amazon",
-      "trovata_il": "2026-12-02T11:08:10+01:00"
     }
   ]
 }
