@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T05:42:14+01:00",
+  "aggiornato": "2026-12-04T05:53:35+01:00",
   "offerte": [
+    {
+      "id": "B0DJBV2671",
+      "titolo": "Canon PIXMA TR4756i Stampante Multifunzione WiFi con Stampa Fax Copia",
+      "url": "https://www.amazon.it/dp/B0DJBV2671",
+      "immagine": "https://m.media-amazon.com/images/I/21AzmJQxLZL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 84.99,
+      "minimo_storico": 47.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (47,99€ su CamelCamelCamel, media Amazon 53,63€); -41% sul listino 84,99€, venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T05:53:35+01:00"
+    },
     {
       "id": "B0CV81MCRL",
       "titolo": "Kenwood Duo Prep CHP80.000SI, Tritatutto e Macinino 2-in-1, 800W, Argento",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato, venduto e spedito da Amazon.",
       "trovata_il": "2026-12-01T22:17:27+01:00"
-    },
-    {
-      "id": "B0FCS8JWLQ",
-      "titolo": "Moulinex Easy Fry Silence EZ5521, friggitrice ad aria silenziosa 5L, bianca",
-      "url": "https://www.amazon.it/dp/B0FCS8JWLQ",
-      "immagine": "https://m.media-amazon.com/images/I/41ExBky8vQL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.99,
-      "prezzo_abituale": 98.66,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 89,98€ su CamelCamelCamel).",
-      "trovata_il": "2026-12-01T22:04:48+01:00"
     }
   ]
 }
