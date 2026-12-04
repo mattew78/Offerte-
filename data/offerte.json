@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T15:25:28+01:00",
+  "aggiornato": "2026-12-04T16:09:14+01:00",
   "offerte": [
+    {
+      "id": "B07RYKZ6NK",
+      "titolo": "Kensington supporto monitor da scrivania ergonomico fino a 32\" e 20 kg",
+      "url": "https://www.amazon.it/dp/B07RYKZ6NK",
+      "immagine": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 21.99,
+      "prezzo_abituale": 35.53,
+      "minimo_storico": 21.9,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A un passo dal minimo storico Amazon (21,90€ a settembre 2024), -38% sul prezzo abituale",
+      "trovata_il": "2026-12-04T16:09:14+01:00"
+    },
     {
       "id": "B0FJM47NB2",
       "titolo": "Belkin BoostCharge Pro caricatore GaN USB-C 100W, 3 porte",
@@ -2981,21 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel: min precedente 16,12€, media 32,56€); -60% sul prezzo mediano mostrato da Amazon; venduto da Amazon, può finire presto",
-      "trovata_il": "2026-12-02T08:21:59+01:00"
-    },
-    {
-      "id": "B0FBGNP8SX",
-      "titolo": "Samsung Sport Band cinturino in gomma (S/M) per Galaxy Watch8 / Watch8 Classic, Graphite",
-      "url": "https://www.amazon.it/dp/B0FBGNP8SX",
-      "immagine": "https://m.media-amazon.com/images/I/51DRLZpomDL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 18.29,
-      "prezzo_abituale": 42.69,
-      "minimo_storico": 18.29,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cinturino originale Samsung: 18,29€ contro 42,69€ di ottobre (Camel), listino 54,90€ (-67%); segnalato come errore di prezzo sui canali Telegram",
       "trovata_il": "2026-12-02T08:21:59+01:00"
     }
   ]
