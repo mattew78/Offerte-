@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T03:07:39+01:00",
+  "aggiornato": "2026-12-04T03:20:59+01:00",
   "offerte": [
+    {
+      "id": "B0G58PLNYG",
+      "titolo": "Samsung Magnet Wireless Charger 25W Qi2, Dark Gray",
+      "url": "https://www.amazon.it/dp/B0G58PLNYG",
+      "immagine": "https://m.media-amazon.com/images/I/71tVb33nXqL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 27.99,
+      "prezzo_abituale": 35.96,
+      "minimo_storico": 27.99,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico venduto da Amazon (CamelCamelCamel: min 27,99€, media 35,96€, listino 49,90€); caricatore magnetico Qi2 25W con cavo 1,5 m",
+      "trovata_il": "2026-12-04T03:20:59+01:00"
+    },
     {
       "id": "B0FC32RHDJ",
       "titolo": "Final Fantasy Tactics - The Ivalice Chronicles Nintendo Switch",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Praticamente al minimo storico (54,95 €); minimo degli ultimi 30 giorni 83,52 €, ieri a 109,99 €; venduto da Amazon.",
-      "trovata_il": "2026-12-01T20:37:12+01:00"
-    },
-    {
-      "id": "B0DQWFQ51G",
-      "titolo": "Braun Rasoio Elettrico Barba e Capelli Serie 7, Accessori AIO7585 Grigio",
-      "url": "https://www.amazon.it/dp/B0DQWFQ51G",
-      "immagine": "https://m.media-amazon.com/images/I/81+NrBVJGuL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.99,
-      "prezzo_abituale": 139.99,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (79,99 €); ieri a 117,66 €, minimo degli ultimi 30 giorni 96,26 €; venduto da Amazon.",
       "trovata_il": "2026-12-01T20:37:12+01:00"
     }
   ]
