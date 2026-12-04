@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T03:22:04+01:00",
+  "aggiornato": "2026-12-04T03:34:49+01:00",
   "offerte": [
+    {
+      "id": "B0FVXM4X4J",
+      "titolo": "Belkin BoostCharge Pro Caricatore USB C 2 Porte 67W GaN",
+      "url": "https://www.amazon.it/dp/B0FVXM4X4J",
+      "immagine": "https://m.media-amazon.com/images/I/51YocoGaq0L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 7.49,
+      "prezzo_abituale": 21.99,
+      "minimo_storico": 7.49,
+      "sconto_percentuale": 66,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a 7,49€ (abituale ~22€, Camel 19,99€ a marzo): nuovo minimo storico, -66%. Prezzo anomalo, può sparire presto",
+      "trovata_il": "2026-12-04T03:34:49+01:00"
+    },
     {
       "id": "B0FV943PBQ",
       "titolo": "MY HERO ACADEMIA: All's Justice PS5",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon (Amazon UK)",
       "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 88,99 € (media 122,77 €); venduto da Amazon UK.",
-      "trovata_il": "2026-12-01T20:37:12+01:00"
-    },
-    {
-      "id": "B0F9X7H8W6",
-      "titolo": "Braun Serie 5 Rasoio Elettrico Barba, 52-N1000si, Nero",
-      "url": "https://www.amazon.it/dp/B0F9X7H8W6",
-      "immagine": "https://m.media-amazon.com/images/I/41UZANpbV2L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.89,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 59.89,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 64,99 € su CamelCamelCamel, media 83,74 €); venduto da Amazon.",
       "trovata_il": "2026-12-01T20:37:12+01:00"
     }
   ]
