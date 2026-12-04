@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T04:32:20+01:00",
+  "aggiornato": "2026-12-04T05:07:15+01:00",
   "offerte": [
+    {
+      "id": "B0FQG97MKK",
+      "titolo": "Apple iPhone Air 256 GB - Celeste",
+      "url": "https://www.amazon.it/dp/B0FQG97MKK",
+      "immagine": "https://m.media-amazon.com/images/I/31oFZPUN78L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 829.0,
+      "prezzo_abituale": 936.63,
+      "minimo_storico": 876.49,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto e spedito da Amazon: CamelCamelCamel min 876,49€ (giu 2026), media 936,63€ (-11%; -33% sul listino 1.239€)",
+      "trovata_il": "2026-12-04T05:07:15+01:00"
+    },
     {
       "id": "B0B8X5H53X",
       "titolo": "Epson WorkForce WF-2930DWF Stampante Multifunzione A4 Wi-Fi con Fax, ADF e Fronte/Retro",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Metà prezzo, venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T21:50:26+01:00"
-    },
-    {
-      "id": "B0FQFFRPSH",
-      "titolo": "Apple Custodia MagSafe in tessuto TechWoven per iPhone 17 Pro - Viola",
-      "url": "https://www.amazon.it/dp/B0FQFFRPSH",
-      "immagine": "https://m.media-amazon.com/images/I/41PMGA3gD4L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.9,
-      "prezzo_abituale": 69,
-      "minimo_storico": 29.9,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo dei 30 giorni, -57% sul prezzo Apple.",
       "trovata_il": "2026-12-01T21:50:26+01:00"
     }
   ]
