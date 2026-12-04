@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T08:56:11+01:00",
+  "aggiornato": "2026-12-04T09:54:26+01:00",
   "offerte": [
+    {
+      "id": "B0D9WT1S2T",
+      "titolo": "Oura Ring 4 Silver, misura 10, anello smart",
+      "url": "https://www.amazon.it/dp/B0D9WT1S2T",
+      "immagine": "https://m.media-amazon.com/images/I/41tPnnYIx+L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 343.02,
+      "minimo_storico": 229.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 199€ venduto da Amazon (prima 229,99€, media 343€ su CamelCamelCamel); -47% sul listino 379€",
+      "trovata_il": "2026-12-04T09:54:26+01:00"
+    },
     {
       "id": "B0BV6JGPTG",
       "titolo": "Fujifilm instax mini 12 Mint Green, fotocamera istantanea",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente minimo CamelCamelCamel di 57 €; venduto da Amazon.",
-      "trovata_il": "2026-12-02T02:37:07+01:00"
-    },
-    {
-      "id": "B0D9KKXDZL",
-      "titolo": "Ariston DEOS EVO 12 - Deumidificatore Portatile 12L, ambienti fino a 35 m²",
-      "url": "https://www.amazon.it/dp/B0D9KKXDZL",
-      "immagine": "https://m.media-amazon.com/images/I/314EucGYCVL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.9,
-      "prezzo_abituale": 164.85,
-      "minimo_storico": 99.9,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo CamelCamelCamel di 103,49 € (media 164,85 €); venduto da Amazon.",
       "trovata_il": "2026-12-02T02:37:07+01:00"
     }
   ]
