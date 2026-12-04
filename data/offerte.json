@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T01:50:32+01:00",
+  "aggiornato": "2026-12-04T02:13:18+01:00",
   "offerte": [
+    {
+      "id": "B0GCMTDZW1",
+      "titolo": "Oral-B iO 2, 2 Spazzolini Elettrici, 2 Testine di Ricambio, Nero e Verde",
+      "url": "https://www.amazon.it/dp/B0GCMTDZW1",
+      "immagine": "https://m.media-amazon.com/images/I/5104k3rTFPL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 68.49,
+      "prezzo_abituale": 102.79,
+      "minimo_storico": 68.49,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (CamelCamelCamel), media 102,79€; confezione doppia, venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T02:13:18+01:00"
+    },
+    {
+      "id": "B0F1G7MJBK",
+      "titolo": "Oral-B iO 5 Spazzolino Elettrico, 1 Testina di Ricambio, Custodia, Nero",
+      "url": "https://www.amazon.it/dp/B0F1G7MJBK",
+      "immagine": "https://m.media-amazon.com/images/I/51f2T4mqx8L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 98.68,
+      "prezzo_abituale": 103.13,
+      "minimo_storico": 99.86,
+      "sconto_percentuale": 4,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 99,86€ CamelCamelCamel), listino 229,99€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T02:13:18+01:00"
+    },
     {
       "id": "B0BLM4S8SZ",
       "titolo": "Philips 3000 Ferro da Stiro Verticale a Vapore Pieghevole, 20 g/min, 1000W",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico su Amazon (segnalato da Tuttoandroid), sotto il prezzo della Black Week; venduto e spedito da Amazon.",
       "trovata_il": "2026-12-01T19:40:01+01:00"
-    },
-    {
-      "id": "B09NQ459K3",
-      "titolo": "Samsung caricabatterie Fast Charging 15W USB-C con cavo, nero",
-      "url": "https://www.amazon.it/dp/B09NQ459K3",
-      "immagine": "https://m.media-amazon.com/images/I/31u+vvUm9uL._AC_SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 8.99,
-      "prezzo_abituale": 19.9,
-      "minimo_storico": 8.99,
-      "sconto_percentuale": 55,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (segnalato da Tuttoandroid): -55% sul listino di 19,90 €; venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-01T19:40:01+01:00"
-    },
-    {
-      "id": "B0FJY2C7LR",
-      "titolo": "Samsung Galaxy Buds3 FE, Auricolari Wireless [Versione Italiana]",
-      "url": "https://www.amazon.it/dp/B0FJY2C7LR",
-      "immagine": "https://m.media-amazon.com/images/I/31pSYrgG5kL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.0,
-      "prezzo_abituale": 149.0,
-      "minimo_storico": 69.0,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: 69€ contro 79€ del minimo precedente (CamelCamelCamel, media 91€); venduto da Amazon.",
-      "trovata_il": "2026-12-01T19:25:42+01:00"
     }
   ]
 }
