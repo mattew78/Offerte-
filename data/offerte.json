@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T01:33:18+01:00",
+  "aggiornato": "2026-12-04T01:36:15+01:00",
   "offerte": [
+    {
+      "id": "B0D796JN27",
+      "titolo": "Logitech G G29 Driving Force volante da corsa e pedali + leva del cambio Driving Force Shifter, PS5, PS4, PC",
+      "url": "https://www.amazon.it/dp/B0D796JN27",
+      "immagine": "https://m.media-amazon.com/images/I/413zcGlvzsL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 212.49,
+      "prezzo_abituale": 246.49,
+      "minimo_storico": 211.27,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Bundle volante + cambio vicino al minimo storico (211,27€ TracciaPrezzo; sotto il minimo Camel 217,49€), media storica 246€; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-04T01:36:15+01:00"
+    },
     {
       "id": "B0FH9SJJ5K",
       "titolo": "ECOVACS WINBOT W2S OMNI Robot Lavavetri con Stazione Multifunzione",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-44% rispetto al minimo degli ultimi 30 giorni indicato da Amazon (44,99€); venduto da Amazon.",
-      "trovata_il": "2026-12-01T19:25:42+01:00"
-    },
-    {
-      "id": "B0GWMW2FLR",
-      "titolo": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B",
-      "url": "https://www.amazon.it/dp/B0GWMW2FLR",
-      "immagine": "https://m.media-amazon.com/images/I/51ok9qXOULL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 599.0,
-      "prezzo_abituale": 1399.0,
-      "minimo_storico": 599.0,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "TV 2026 a 599€: listino 1399€, unico prezzo tracciato da Camel 849€ (luglio); probabile minimo storico. Venduto da Amazon.",
       "trovata_il": "2026-12-01T19:25:42+01:00"
     }
   ]
