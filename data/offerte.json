@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-04T10:47:16+01:00",
+  "aggiornato": "2026-12-04T11:04:50+01:00",
   "offerte": [
+    {
+      "id": "B0FSSB8R6J",
+      "titolo": "JBL Endurance Peak 4 auricolari sportivi open-ear, Nero/Lime",
+      "url": "https://www.amazon.it/dp/B0FSSB8R6J",
+      "immagine": "https://m.media-amazon.com/images/I/31DoyBf9mDL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 79,99€ venduto da Amazon (96,89€ il 26/11, listino 129,99€)",
+      "trovata_il": "2026-12-04T11:04:50+01:00"
+    },
+    {
+      "id": "B093346F69",
+      "titolo": "Belkin custodia per AirTag con laccetto (Secure Holder)",
+      "url": "https://www.amazon.it/dp/B093346F69",
+      "immagine": "https://m.media-amazon.com/images/I/31xJxJd-fRL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 7.99,
+      "prezzo_abituale": 10.71,
+      "minimo_storico": 6.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico: 7,99€ venduto da Amazon (minimo 6,99€, media 10,71€ su CamelCamelCamel; listino 13,99€)",
+      "trovata_il": "2026-12-04T11:04:50+01:00"
+    },
     {
       "id": "B07VRZZXR5",
       "titolo": "Whirlpool MWP 101 W forno a microonde 20 L, 700 W",
@@ -2969,36 +2999,6 @@
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Minimo storico: 439€ (TracciaPrezzo, 649 rilevazioni dal 07/2025; media 30gg 568€).",
       "trovata_il": "2026-12-02T04:40:09+01:00"
-    },
-    {
-      "id": "B0DYDV1KDM",
-      "titolo": "Microsoft Surface Pro Copilot+ PC 12\" Snapdragon X Plus 16GB",
-      "url": "https://www.amazon.it/dp/B0DYDV1KDM",
-      "immagine": "https://m.media-amazon.com/images/I/31yguUyS9AL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 749.0,
-      "prezzo_abituale": 892.99,
-      "minimo_storico": 749.0,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 749€ venduto da Amazon (TracciaPrezzo dal 07/2026, range 749-999€).",
-      "trovata_il": "2026-12-02T04:40:09+01:00"
-    },
-    {
-      "id": "B00ET01FR4",
-      "titolo": "Canon PG-545XL FINE Cartuccia Nera Alta Capacità Originale",
-      "url": "https://www.amazon.it/dp/B00ET01FR4",
-      "immagine": "https://m.media-amazon.com/images/I/31F6Dxoaw3L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 21.99,
-      "prezzo_abituale": 23.9,
-      "minimo_storico": 21.99,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 21,99€ venduto da Amazon, sotto il precedente minimo di 23,90€ (TracciaPrezzo, 346 rilevazioni dal 2023).",
-      "trovata_il": "2026-12-02T04:12:55+01:00"
     }
   ]
 }
