@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T12:20:06+01:00",
+  "aggiornato": "2026-12-04T12:31:42+01:00",
   "offerte": [
+    {
+      "id": "B0BD43SMHD",
+      "titolo": "Kenwood MultiPro Go FDP22.130GY robot tritatutto e tagliaverdure",
+      "url": "https://www.amazon.it/dp/B0BD43SMHD",
+      "immagine": "https://m.media-amazon.com/images/I/41w1xHZtcxL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.9,
+      "prezzo_abituale": 58.91,
+      "minimo_storico": 50,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 49,90€ venduto da Amazon (prima 50€, media 54,18€ su CamelCamelCamel; listino 89,90€)",
+      "trovata_il": "2026-12-04T12:31:42+01:00"
+    },
     {
       "id": "B0G6KMGPL2",
       "titolo": "Google Pixel Buds 2a auricolari wireless con cancellazione attiva del rumore",
@@ -2984,21 +2999,6 @@
       "venditore": "Roborock Official EU (spedito da Amazon)",
       "nota": "Minimo storico: 479,99€ (TracciaPrezzo dal 10/2026, media 695€); Amazon indica minimo 30gg 786,27€.",
       "trovata_il": "2026-12-02T05:09:02+01:00"
-    },
-    {
-      "id": "B0CGF8NNSW",
-      "titolo": "Sony Alpha 7CII fotocamera mirrorless full-frame compatta 33 MP",
-      "url": "https://www.amazon.it/dp/B0CGF8NNSW",
-      "immagine": "https://m.media-amazon.com/images/I/41nV9TBDNTL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1699.0,
-      "prezzo_abituale": 2099.0,
-      "minimo_storico": 1699.0,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 1699€ venduto da Amazon (TracciaPrezzo, 205 rilevazioni dal 10/2024, max 2249€).",
-      "trovata_il": "2026-12-02T04:40:09+01:00"
     }
   ]
 }
