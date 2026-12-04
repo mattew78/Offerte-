@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-04T10:19:06+01:00",
+  "aggiornato": "2026-12-04T10:33:30+01:00",
   "offerte": [
+    {
+      "id": "B0BXLJN2QC",
+      "titolo": "Sonos Era 100 smart speaker Wi-Fi, Bluetooth, Alexa",
+      "url": "https://www.amazon.it/dp/B0BXLJN2QC",
+      "immagine": "https://m.media-amazon.com/images/I/21e1g60MthL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 189,
+      "prezzo_abituale": 229,
+      "minimo_storico": 187.68,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico: 189€ venduto da Amazon (minimo 187,68€, media 215€ su CamelCamelCamel)",
+      "trovata_il": "2026-12-04T10:33:30+01:00"
+    },
     {
       "id": "B0BFRWYBJ1",
       "titolo": "Kirby’s Return to Dream Land Deluxe - Nintendo Switch, Ed. Italiana",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Sceso ancora: 399€ (era 406€ nella segnalazione precedente), nuovo minimo rilevato; venduto da Amazon.",
       "trovata_il": "2026-12-02T03:35:59+01:00"
-    },
-    {
-      "id": "B0H8XYQXWB",
-      "titolo": "EA SPORTS FC 27 Edizione Standard PC | Codice EA App",
-      "url": "https://www.amazon.it/dp/B0H8XYQXWB",
-      "immagine": "https://m.media-amazon.com/images/I/51i0a6wfdHL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 34.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "-50% rispetto al prezzo più basso degli ultimi 30 giorni mostrato da Amazon (69,99 €); codice digitale venduto da Amazon.",
-      "trovata_il": "2026-12-02T02:37:07+01:00"
     }
   ]
 }
