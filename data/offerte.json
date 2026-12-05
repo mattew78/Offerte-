@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-05T05:48:10+01:00",
+  "aggiornato": "2026-12-05T06:10:13+01:00",
   "offerte": [
+    {
+      "id": "B0FXX6XRQ6",
+      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo, 23.000Pa",
+      "url": "https://www.amazon.it/dp/B0FXX6XRQ6",
+      "immagine": "https://m.media-amazon.com/images/I/71Ol93zwUhL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 279.99,
+      "prezzo_abituale": 399.96,
+      "minimo_storico": 299.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Nuovo minimo: sotto i 299,99€ già segnalati, -30% sul listino 399,96€",
+      "trovata_il": "2026-12-05T06:10:13+01:00"
+    },
+    {
+      "id": "B0FJYGZR6G",
+      "titolo": "Belkin ScreenForce TemperedGlass pellicola protettiva fotocamera iPhone 17",
+      "url": "https://www.amazon.it/dp/B0FJYGZR6G",
+      "immagine": "https://m.media-amazon.com/images/I/61KXLcbVkyL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 10.99,
+      "prezzo_abituale": 19.99,
+      "minimo_storico": 10.99,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -45% sul prezzo abituale di 19,99€, venduto da Amazon",
+      "trovata_il": "2026-12-05T06:10:13+01:00"
+    },
     {
       "id": "B0DTJ32GDM",
       "titolo": "Hisense HAF1600D Friggitrice ad Aria 5,2 Litri, 10 programmi automatici",
@@ -2280,21 +2310,6 @@
       "trovata_il": "2026-12-02T18:54:51+01:00"
     },
     {
-      "id": "B0FXX6XRQ6",
-      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo, 23.000Pa, autosvuotamento",
-      "url": "https://www.amazon.it/dp/B0FXX6XRQ6",
-      "immagine": "https://m.media-amazon.com/images/I/71Ol93zwUhL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.99,
-      "prezzo_abituale": 599.98,
-      "minimo_storico": 599.98,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Offerta a tempo: -50% sul minimo storico CamelCamelCamel (599,98€), oggi era a 399,95€; minimo 30gg Amazon 999,99€ (gonfiato). Venditore ufficiale, spedito da Amazon",
-      "trovata_il": "2026-12-02T18:39:38+01:00"
-    },
-    {
       "id": "B0HHBL2V5C",
       "titolo": "Fitbit Edge di Google, fitness tracker (cassa nero opaco/cinturino nero ossidiana)",
       "url": "https://www.amazon.it/dp/B0HHBL2V5C",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (Camel 58€; media 65,15€); listino 79,99€; venduto da Amazon",
       "trovata_il": "2026-12-02T13:23:15+01:00"
-    },
-    {
-      "id": "B0F2J9BVCF",
-      "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina di Ricambio, Custodia, Nero",
-      "url": "https://www.amazon.it/dp/B0F2J9BVCF",
-      "immagine": "https://m.media-amazon.com/images/I/81-4+6BfD3L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.99,
-      "prezzo_abituale": 76.82,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 44,99€); -48% sul prezzo più basso degli ultimi 30 giorni (76,82€); venduto da Amazon",
-      "trovata_il": "2026-12-02T13:13:28+01:00"
     }
   ]
 }
