@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T14:55:26+01:00",
+  "aggiornato": "2026-12-05T15:47:58+01:00",
   "offerte": [
+    {
+      "id": "B086PKMZ21",
+      "titolo": "Razer BlackShark V2 X cuffie gaming cablate, driver TriForce 50 mm, 7.1",
+      "url": "https://www.amazon.it/dp/B086PKMZ21",
+      "immagine": "https://m.media-amazon.com/images/I/415kF5Qpw4L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.9,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 39.9,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (tecnofferte), sotto i 39,99€ già segnalati il 28/11; venduto e spedito da Amazon",
+      "trovata_il": "2026-12-05T15:47:58+01:00"
+    },
     {
       "id": "B0CM28TPBY",
       "titolo": "Samsung Odyssey G5 S32CG554 monitor gaming curvo 32\" WQHD 165 Hz",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo Camel di 34,90€ (ott 2025); -24% sulla media Camel 39,39€, -50% sul listino 59,99€",
       "trovata_il": "2026-12-02T14:39:43+01:00"
-    },
-    {
-      "id": "B07XHFKF8T",
-      "titolo": "Elden Ring - Xbox",
-      "url": "https://www.amazon.it/dp/B07XHFKF8T",
-      "immagine": "https://m.media-amazon.com/images/I/41NYdKYUdyL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.97,
-      "prezzo_abituale": 44.7,
-      "minimo_storico": 19.97,
-      "sconto_percentuale": 55,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 28,49€ Camel, nov 2025); -55% sulla media Camel 44,70€, -51% sul listino 40,97€",
-      "trovata_il": "2026-12-02T14:25:19+01:00"
     }
   ]
 }
