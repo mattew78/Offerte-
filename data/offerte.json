@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T20:56:03+01:00",
+  "aggiornato": "2026-12-05T21:52:44+01:00",
   "offerte": [
+    {
+      "id": "B0D6MZL2XW",
+      "titolo": "Philips Termoventilatore serie 3000, 2000W, rotazione 45°, app",
+      "url": "https://www.amazon.it/dp/B0D6MZL2XW",
+      "immagine": "https://m.media-amazon.com/images/I/71iIgeq0HOL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.99,
+      "prezzo_abituale": 70.07,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 54,99€ su CamelCamelCamel, media 70€); venduto e spedito da Amazon",
+      "trovata_il": "2026-12-05T21:52:44+01:00"
+    },
     {
       "id": "B0D4B5CC7Y",
       "titolo": "Samsung Galaxy Watch Ultra smartwatch Galaxy AI",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-31% sul prezzo più basso degli ultimi 30 giorni (4.899€) mostrato da Amazon: nuovo minimo per questo modello (Camel senza storico)",
-      "trovata_il": "2026-12-02T14:55:19+01:00"
-    },
-    {
-      "id": "B0H37B3PFK",
-      "titolo": "ASUS ROG Strix G16 G615LP 16\" 300Hz, Intel Core Ultra 7, RTX 5070, 16GB RAM, 1TB SSD",
-      "url": "https://www.amazon.it/dp/B0H37B3PFK",
-      "immagine": "https://m.media-amazon.com/images/I/71kMlJgH9RL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1949.0,
-      "prezzo_abituale": 2799.0,
-      "minimo_storico": 1949.0,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-30% sul prezzo più basso degli ultimi 30 giorni (2.799€) mostrato da Amazon: nuovo minimo per questo modello (Camel senza storico)",
       "trovata_il": "2026-12-02T14:55:19+01:00"
     }
   ]
