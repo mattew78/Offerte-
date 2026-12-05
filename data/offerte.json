@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T09:10:13+01:00",
+  "aggiornato": "2026-12-05T09:23:33+01:00",
   "offerte": [
+    {
+      "id": "B0DJFJFFKG",
+      "titolo": "Belkin BoostCharge Power Bank 10000mAh con cavo USB-C integrato, 20W, blu",
+      "url": "https://www.amazon.it/dp/B0DJFJFFKG",
+      "immagine": "https://m.media-amazon.com/images/I/511Rg05S8xL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 17.99,
+      "prezzo_abituale": 21.11,
+      "minimo_storico": 16.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (16,99€); prezzo medio Camel 21,11€, listino 29,99€",
+      "trovata_il": "2026-12-05T09:23:33+01:00"
+    },
     {
       "id": "B076NHXL1M",
       "titolo": "Fellowes Professional Series 8043701 braccio doppio per monitor con base",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "A un passo dal minimo storico (59,91€ Camel, mag 2026); -57% sul listino 139,99€, -31% sulla media Camel 87,48€; min30 80€",
       "trovata_il": "2026-12-02T13:38:23+01:00"
-    },
-    {
-      "id": "B0DKTXTS4Z",
-      "titolo": "Lowepro ProTactic BP 350 AW III Zaino Professionale per Fotocamera, 17L",
-      "url": "https://www.amazon.it/dp/B0DKTXTS4Z",
-      "immagine": "https://m.media-amazon.com/images/I/41fzsvrTGOL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 107.28,
-      "prezzo_abituale": 218.03,
-      "minimo_storico": 107.28,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 130,35€ Camel); -51% sul prezzo medio Camel 218€, -62% sul listino 279,99€; min30 Amazon 135,32€",
-      "trovata_il": "2026-12-02T13:36:47+01:00"
     }
   ]
 }
