@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T14:06:13+01:00",
+  "aggiornato": "2026-12-05T14:55:26+01:00",
   "offerte": [
+    {
+      "id": "B0CM28TPBY",
+      "titolo": "Samsung Odyssey G5 S32CG554 monitor gaming curvo 32\" WQHD 165 Hz",
+      "url": "https://www.amazon.it/dp/B0CM28TPBY",
+      "immagine": "https://m.media-amazon.com/images/I/41mMVL9xflL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 176,
+      "prezzo_abituale": 214.17,
+      "minimo_storico": 179.55,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (precedente 179,55€ a giugno, Camel); media 217€",
+      "trovata_il": "2026-12-05T14:55:26+01:00"
+    },
     {
       "id": "B0GWN2MYKY",
       "titolo": "LG NANO AI UHD 75 pollici NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 28,49€ Camel, nov 2025); -55% sulla media Camel 44,70€, -51% sul listino 40,97€",
-      "trovata_il": "2026-12-02T14:25:19+01:00"
-    },
-    {
-      "id": "B000957U90",
-      "titolo": "Leifheit Boccola a Terra per Stendibiancheria, 50 mm, in Calcestruzzo",
-      "url": "https://www.amazon.it/dp/B000957U90",
-      "immagine": "https://m.media-amazon.com/images/I/31uPlCJK3lL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 9.49,
-      "prezzo_abituale": 17.85,
-      "minimo_storico": 7.66,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-47% sul minimo dei 30 giorni (17,85€) e -38% sulla media Camel 15,29€; minimo storico 7,66€ (2018)",
       "trovata_il": "2026-12-02T14:25:19+01:00"
     }
   ]
