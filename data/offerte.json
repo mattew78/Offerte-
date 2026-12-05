@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T17:42:35+01:00",
+  "aggiornato": "2026-12-05T17:54:34+01:00",
   "offerte": [
+    {
+      "id": "B0GQVMK26H",
+      "titolo": "Apple Tracolla - Rosa chiaro",
+      "url": "https://www.amazon.it/dp/B0GQVMK26H",
+      "immagine": "https://m.media-amazon.com/images/I/51s46dcGJHL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 21.84,
+      "prezzo_abituale": 69,
+      "minimo_storico": 21.84,
+      "sconto_percentuale": 68,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico, -68% sul prezzo Apple di 69€; venduta e spedita da Amazon, potrebbe esaurirsi presto",
+      "trovata_il": "2026-12-05T17:54:34+01:00"
+    },
     {
       "id": "B0HDDNF2XV",
       "titolo": "HP 305XL Tricromia, cartuccia inchiostro originale alta capacità",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo Camel di 606,61€ (giu 2026) e sotto i 566,39€ già segnalati il 28/11; -20% sulla media Camel, -45% sul listino 999€",
-      "trovata_il": "2026-12-02T14:39:43+01:00"
-    },
-    {
-      "id": "B0H5X7KKVH",
-      "titolo": "ASUS All-in-One VM670GA 27\" FHD, AMD Ryzen AI 5 430, 16GB RAM",
-      "url": "https://www.amazon.it/dp/B0H5X7KKVH",
-      "immagine": "https://m.media-amazon.com/images/I/71iVXtWCZwL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 799.0,
-      "prezzo_abituale": 1249.0,
-      "minimo_storico": 799.0,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-36% sul prezzo più basso degli ultimi 30 giorni (1.249€) mostrato da Amazon: nuovo minimo per questo modello 2026 (Camel senza storico)",
       "trovata_il": "2026-12-02T14:39:43+01:00"
     }
   ]
