@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-05T15:47:58+01:00",
+  "aggiornato": "2026-12-05T17:42:35+01:00",
   "offerte": [
+    {
+      "id": "B0HDDNF2XV",
+      "titolo": "HP 305XL Tricromia, cartuccia inchiostro originale alta capacità",
+      "url": "https://www.amazon.it/dp/B0HDDNF2XV",
+      "immagine": "https://m.media-amazon.com/images/I/71EYXJlpylL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 21.9,
+      "prezzo_abituale": 34.38,
+      "minimo_storico": 21.9,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 24,68€ su CamelCamelCamel); venduto e spedito da Amazon",
+      "trovata_il": "2026-12-05T17:42:35+01:00"
+    },
+    {
+      "id": "B0FKNK6MXS",
+      "titolo": "CRONOS: The New Dawn PS5",
+      "url": "https://www.amazon.it/dp/B0FKNK6MXS",
+      "immagine": "https://m.media-amazon.com/images/I/81YhyqlvMIL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 25.99,
+      "prezzo_abituale": 54.18,
+      "minimo_storico": 25.99,
+      "sconto_percentuale": 52,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Minimo storico: Amazon non è mai sceso sotto 39,28€ (media 54,18€); venduto da Prezzo Bomba",
+      "trovata_il": "2026-12-05T17:42:35+01:00"
+    },
     {
       "id": "B086PKMZ21",
       "titolo": "Razer BlackShark V2 X cuffie gaming cablate, driver TriForce 50 mm, 7.1",
@@ -2967,36 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-36% sul prezzo più basso degli ultimi 30 giorni (1.249€) mostrato da Amazon: nuovo minimo per questo modello 2026 (Camel senza storico)",
-      "trovata_il": "2026-12-02T14:39:43+01:00"
-    },
-    {
-      "id": "B0CF5Y218J",
-      "titolo": "NESCAFÉ DOLCE GUSTO Genio S by KRUPS - Macchina automatica per capsule, antracite",
-      "url": "https://www.amazon.it/dp/B0CF5Y218J",
-      "immagine": "https://m.media-amazon.com/images/I/61RE4JUvvYL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 78.12,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Camel (59,99€, dal 01/12/2026); -23% sulla media Camel 78,12€, listino 79,98€",
-      "trovata_il": "2026-12-02T14:39:43+01:00"
-    },
-    {
-      "id": "B0D2BJTX1L",
-      "titolo": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Senza Filo 2,4 GHz, RGB, 12000 DPI",
-      "url": "https://www.amazon.it/dp/B0D2BJTX1L",
-      "immagine": "https://m.media-amazon.com/images/I/31DL0itJvgL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.9,
-      "prezzo_abituale": 39.39,
-      "minimo_storico": 29.9,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo Camel di 34,90€ (ott 2025); -24% sulla media Camel 39,39€, -50% sul listino 59,99€",
       "trovata_il": "2026-12-02T14:39:43+01:00"
     }
   ]
