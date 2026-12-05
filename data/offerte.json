@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T18:31:02+01:00",
+  "aggiornato": "2026-12-05T20:20:18+01:00",
   "offerte": [
+    {
+      "id": "B0GK2F8137",
+      "titolo": "Amazfit Active 3 Premium smartwatch GPS running 45 mm",
+      "url": "https://www.amazon.it/dp/B0GK2F8137",
+      "immagine": "https://m.media-amazon.com/images/I/61xpxjNb18L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 125,
+      "prezzo_abituale": 156.06,
+      "minimo_storico": 125,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 131,90€ su CamelCamelCamel, listino 169,90€); venduto e spedito da Amazon",
+      "trovata_il": "2026-12-05T20:20:18+01:00"
+    },
     {
       "id": "B0DBLP647C",
       "titolo": "Sony WH-1000XM5 cuffie Bluetooth con cancellazione del rumore",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (1.649,25€ TracciaPrezzo, +3%); -15% sulla media 2.008€, -43% sul prezzo Camel di luglio 2.999€",
-      "trovata_il": "2026-12-02T14:55:19+01:00"
-    },
-    {
-      "id": "B0FSD8HM9N",
-      "titolo": "Avatar: Frontiers of Pandora From the Ashes Edition (PS5)",
-      "url": "https://www.amazon.it/dp/B0FSD8HM9N",
-      "immagine": "https://m.media-amazon.com/images/I/81fJZdjcISL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.97,
-      "prezzo_abituale": 32.82,
-      "minimo_storico": 24.97,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 28,49€ Camel, giu 2026); -24% sulla media Camel 32,82€, -38% sul listino 39,99€",
       "trovata_il": "2026-12-02T14:55:19+01:00"
     }
   ]
