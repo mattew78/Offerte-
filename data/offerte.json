@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T05:33:55+01:00",
+  "aggiornato": "2026-12-05T05:48:10+01:00",
   "offerte": [
+    {
+      "id": "B0DTJ32GDM",
+      "titolo": "Hisense HAF1600D Friggitrice ad Aria 5,2 Litri, 10 programmi automatici",
+      "url": "https://www.amazon.it/dp/B0DTJ32GDM",
+      "immagine": "https://m.media-amazon.com/images/I/71pOw57u-kL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 61.99,
+      "prezzo_abituale": 109.65,
+      "minimo_storico": 64.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 64,99€), -43% sul prezzo mediano; venduto da Amazon",
+      "trovata_il": "2026-12-05T05:48:10+01:00"
+    },
     {
       "id": "B0FKNKGFLR",
       "titolo": "CRONOS: The New Dawn - Nintendo Switch 2",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 44,99€); -48% sul prezzo più basso degli ultimi 30 giorni (76,82€); venduto da Amazon",
-      "trovata_il": "2026-12-02T13:13:28+01:00"
-    },
-    {
-      "id": "B0HK7LZGQN",
-      "titolo": "Braun Series 3 Rasoio Elettrico Barba Wet&Dry",
-      "url": "https://www.amazon.it/dp/B0HK7LZGQN",
-      "immagine": "https://m.media-amazon.com/images/I/61lp1O+ef8L._AC_SL1024_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.98,
-      "prezzo_abituale": 84.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (84,99€, indicato da Amazon); storico Camel non ancora disponibile; venduto da Amazon",
       "trovata_il": "2026-12-02T13:13:28+01:00"
     }
   ]
