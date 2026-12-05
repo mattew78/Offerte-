@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T23:04:12+01:00",
+  "aggiornato": "2026-12-06T00:08:02+01:00",
   "offerte": [
+    {
+      "id": "B0FMJ68YLK",
+      "titolo": "Baseus EH10 NC - Cuffie Bluetooth con cancellazione ibrida -45 dB, Hi-Res LDAC, 80 ore",
+      "url": "https://www.amazon.it/dp/B0FMJ68YLK",
+      "immagine": "https://m.media-amazon.com/images/I/71EcftcRmhL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.98,
+      "prezzo_abituale": 52.49,
+      "minimo_storico": 19.98,
+      "sconto_percentuale": 62,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo segnalato da erroridiprezzo/SoloErrori: Amazon mostra 52,49€ come prezzo più basso degli ultimi 30 giorni. Venduto e spedito da Amazon, potrebbe sparire presto",
+      "trovata_il": "2026-12-06T00:08:02+01:00"
+    },
     {
       "id": "B0DDM25KYZ",
       "titolo": "OtterBox Cover Defender XT MagSafe per iPhone 16 Pro, Trasparente/Marrone",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (CamelCamelCamel): -31% sul listino 249€, -17% sulla media 206,51€",
       "trovata_il": "2026-12-02T15:25:50+01:00"
-    },
-    {
-      "id": "B0DZ2YC2VG",
-      "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti 24.000 Pa, svuotamento automatico, lavaggio termico",
-      "url": "https://www.amazon.it/dp/B0DZ2YC2VG",
-      "immagine": "https://m.media-amazon.com/images/I/51c5DcAtF8L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 899.29,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 665€ (Camel, giu 2026); -45% sulla media Camel 899€, -29% su 699€ (TracciaPrezzo)",
-      "trovata_il": "2026-12-02T15:09:10+01:00"
     }
   ]
 }
