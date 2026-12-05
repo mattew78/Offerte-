@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T06:10:13+01:00",
+  "aggiornato": "2026-12-05T07:08:31+01:00",
   "offerte": [
+    {
+      "id": "B0FKT5LQXK",
+      "titolo": "Persona 3 Reload - Nintendo Switch 2",
+      "url": "https://www.amazon.it/dp/B0FKT5LQXK",
+      "immagine": "https://m.media-amazon.com/images/I/81RzrO-kLWL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 25.97,
+      "prezzo_abituale": 61.24,
+      "minimo_storico": 33.99,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (prima 33,99€); prezzo medio Camel 61,24€",
+      "trovata_il": "2026-12-05T07:08:31+01:00"
+    },
     {
       "id": "B0FXX6XRQ6",
       "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo, 23.000Pa",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 69,99€; media Camel 97,48€); -42% sul listino 119,99€; venduto da Amazon",
-      "trovata_il": "2026-12-02T13:23:15+01:00"
-    },
-    {
-      "id": "B0FJS57295",
-      "titolo": "Philips Head Shaver Pro Serie 5000 Rasoio testa 360° HS5980/15",
-      "url": "https://www.amazon.it/dp/B0FJS57295",
-      "immagine": "https://m.media-amazon.com/images/I/41GM0DC-ihL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 58.0,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 58.0,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (Camel 58€; media 65,15€); listino 79,99€; venduto da Amazon",
       "trovata_il": "2026-12-02T13:23:15+01:00"
     }
   ]
