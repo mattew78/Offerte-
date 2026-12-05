@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T13:54:56+01:00",
+  "aggiornato": "2026-12-05T14:06:13+01:00",
   "offerte": [
+    {
+      "id": "B0GWN2MYKY",
+      "titolo": "LG NANO AI UHD 75 pollici NU8E 2026 Smart TV 4K - 75NU8E0B3LA",
+      "url": "https://www.amazon.it/dp/B0GWN2MYKY",
+      "immagine": "https://m.media-amazon.com/images/I/81E-BUcubdL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 604,
+      "prezzo_abituale": 785,
+      "minimo_storico": 604,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso degli ultimi 30 giorni (Selecta); listino 999€ (-40%), Camel 785€ a giugno",
+      "trovata_il": "2026-12-05T14:06:13+01:00"
+    },
     {
       "id": "B09Y2LL45F",
       "titolo": "Sony WH-1000XM5 cuffie Bluetooth con cancellazione del rumore, Nero",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "-47% sul minimo dei 30 giorni (17,85€) e -38% sulla media Camel 15,29€; minimo storico 7,66€ (2018)",
       "trovata_il": "2026-12-02T14:25:19+01:00"
-    },
-    {
-      "id": "B0GXWTH75T",
-      "titolo": "iRobot Roomba Max 775 Combo robot aspirapolvere lavapavimenti, 30.000 Pa, nero",
-      "url": "https://www.amazon.it/dp/B0GXWTH75T",
-      "immagine": "https://m.media-amazon.com/images/I/31Up-ssG-6L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 529.0,
-      "prezzo_abituale": 757.66,
-      "minimo_storico": 529.0,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 699€ Camel); -30% sulla media Camel 757,66€, -41% sul listino 899€",
-      "trovata_il": "2026-12-02T14:06:52+01:00"
     }
   ]
 }
