@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-05T10:46:42+01:00",
+  "aggiornato": "2026-12-05T11:23:40+01:00",
   "offerte": [
+    {
+      "id": "B0GSS2Q1HR",
+      "titolo": "Apple AirPods Max 2 cuffie wireless over-ear con cancellazione attiva del rumore, Azzurro",
+      "url": "https://www.amazon.it/dp/B0GSS2Q1HR",
+      "immagine": "https://m.media-amazon.com/images/I/71623IQYikL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 519,
+      "prezzo_abituale": 563.83,
+      "minimo_storico": 529,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 529€); prezzo medio Camel 563,83€",
+      "trovata_il": "2026-12-05T11:23:40+01:00"
+    },
+    {
+      "id": "B0GKFTSVNN",
+      "titolo": "Motorola moto g57 5G 8/256GB",
+      "url": "https://www.amazon.it/dp/B0GKFTSVNN",
+      "immagine": "https://m.media-amazon.com/images/I/81uBkYZwRJL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 195.02,
+      "prezzo_abituale": 254.9,
+      "minimo_storico": 229.9,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 229,90€); prezzo medio Camel 254,90€",
+      "trovata_il": "2026-12-05T11:23:40+01:00"
+    },
+    {
+      "id": "B0B3MSFMWN",
+      "titolo": "Thrustmaster T128 volante da corsa Force Feedback e pedaliera - PS5/PS4/PC",
+      "url": "https://www.amazon.it/dp/B0B3MSFMWN",
+      "immagine": "https://m.media-amazon.com/images/I/81qJLljsYyL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 130,
+      "prezzo_abituale": 163.33,
+      "minimo_storico": 126.81,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (126,81€); prezzo medio Camel 163,33€",
+      "trovata_il": "2026-12-05T11:23:40+01:00"
+    },
     {
       "id": "B0GWMTYLTG",
       "titolo": "LG QNED evo AI MiniLED 100 pollici QNED87B 2026 Smart TV 4K - 100QNED87B6",
@@ -2953,51 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico (89,99€ Camel, lug 2026); -31% sul listino 129,99€, -16% sulla media Camel; min30 99,99€",
       "trovata_il": "2026-12-02T14:06:52+01:00"
-    },
-    {
-      "id": "B0F9X92FQH",
-      "titolo": "Braun Serie 5 Rasoio Elettrico Barba, Wet&Dry, 1 Accessorio, 52-B1200si, Blu",
-      "url": "https://www.amazon.it/dp/B0F9X92FQH",
-      "immagine": "https://m.media-amazon.com/images/I/813jx4Y7AFL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.99,
-      "prezzo_abituale": 105.24,
-      "minimo_storico": 69.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 79,95€ Camel); -33% sulla media Camel 105,24€, -39% sul listino 114,99€; min30 87,89€",
-      "trovata_il": "2026-12-02T13:50:53+01:00"
-    },
-    {
-      "id": "B0H1YH41XZ",
-      "titolo": "Braun NEVO Rasoio Elettrico Barba, Custodia da Viaggio, NEVO11005C, Argento",
-      "url": "https://www.amazon.it/dp/B0H1YH41XZ",
-      "immagine": "https://m.media-amazon.com/images/I/41JhI5ZlLmL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 449.97,
-      "prezzo_abituale": 563.32,
-      "minimo_storico": 449.97,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prima 449,98€ Camel); -43% sul listino 789,99€, -20% sulla media Camel 563,32€; min30 543,51€",
-      "trovata_il": "2026-12-02T13:50:53+01:00"
-    },
-    {
-      "id": "B0GS64JBHY",
-      "titolo": "ECOVACS DEEBOT T30e OMNI Robot Aspirapolvere Lavapavimenti 25000 Pa",
-      "url": "https://www.amazon.it/dp/B0GS64JBHY",
-      "immagine": "https://m.media-amazon.com/images/I/41zN6FhT38L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 249.0,
-      "prezzo_abituale": 399.0,
-      "minimo_storico": 249.0,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso rilevato (Camel: ultimo 299€); -38% sul listino 399€; min30 Amazon 299€",
-      "trovata_il": "2026-12-02T13:50:53+01:00"
     }
   ]
 }
