@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-05T00:06:02+01:00",
+  "aggiornato": "2026-12-05T05:33:55+01:00",
   "offerte": [
+    {
+      "id": "B0FKNKGFLR",
+      "titolo": "CRONOS: The New Dawn - Nintendo Switch 2",
+      "url": "https://www.amazon.it/dp/B0FKNKGFLR",
+      "immagine": "https://m.media-amazon.com/images/I/81oykJwepOL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 28.49,
+      "prezzo_abituale": 47.92,
+      "minimo_storico": 37.49,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Nuovo minimo storico: -41% sul prezzo mediano (47,92€); il minimo precedente su Camel era 37,49€",
+      "trovata_il": "2026-12-05T05:33:55+01:00"
+    },
+    {
+      "id": "B07PM2CVV1",
+      "titolo": "Melitta Macchina da caffè con filtro e caraffa Thermos, Nero",
+      "url": "https://www.amazon.it/dp/B07PM2CVV1",
+      "immagine": "https://m.media-amazon.com/images/I/71HDZ5LuuKL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 23.61,
+      "prezzo_abituale": 40.41,
+      "minimo_storico": null,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-42% sul prezzo mediano (40,41€), venduto e spedito da Amazon",
+      "trovata_il": "2026-12-05T05:33:55+01:00"
+    },
     {
       "id": "B0H9MMYZM1",
       "titolo": "ASUS ROG Strix G16 G615LR 16\" 300Hz, Intel Core Ultra 9 290HX Plus, RTX 5070 Ti, 16GB, 1TB SSD",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (84,99€, indicato da Amazon); storico Camel non ancora disponibile; venduto da Amazon",
       "trovata_il": "2026-12-02T13:13:28+01:00"
-    },
-    {
-      "id": "B0GH23296C",
-      "titolo": "LG GBBSJ10EPY Frigorifero Combinato 333L, Larghezza 60cm, Classe E",
-      "url": "https://www.amazon.it/dp/B0GH23296C",
-      "immagine": "https://m.media-amazon.com/images/I/51ynwx8giaL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 389.1,
-      "prezzo_abituale": 499,
-      "minimo_storico": 389.1,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso rilevato (Camel: 519€ ad agosto; mediano Amazon 499€); modelli gemelli a 514-517€; venduto da Amazon",
-      "trovata_il": "2026-12-02T13:13:28+01:00"
-    },
-    {
-      "id": "B0DL6KSW78",
-      "titolo": "Apple Magic Mouse (USB-C), Bluetooth, ricaricabile, bianco, superficie Multi-Touch",
-      "url": "https://www.amazon.it/dp/B0DL6KSW78",
-      "immagine": "https://m.media-amazon.com/images/I/51utTTF3AYL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 74.76,
-      "minimo_storico": 59.83,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A 16 centesimi dal minimo storico (59,83€ a giugno 2026); media Camel 74,76€, listino 85€; venduto da Amazon",
-      "trovata_il": "2026-12-02T13:10:34+01:00"
     }
   ]
 }
