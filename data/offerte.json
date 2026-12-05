@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T20:20:18+01:00",
+  "aggiornato": "2026-12-05T20:56:03+01:00",
   "offerte": [
+    {
+      "id": "B0D4B5CC7Y",
+      "titolo": "Samsung Galaxy Watch Ultra smartwatch Galaxy AI",
+      "url": "https://www.amazon.it/dp/B0D4B5CC7Y",
+      "immagine": "https://m.media-amazon.com/images/I/71Cv8roCeuL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399.9,
+      "prezzo_abituale": 569.93,
+      "minimo_storico": 399.9,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "schlueter-mobile (spedito da Amazon)",
+      "nota": "Pari al minimo storico su Amazon.it (CamelCamelCamel); sotto il minimo di Amazon diretto (438€)",
+      "trovata_il": "2026-12-05T20:56:03+01:00"
+    },
     {
       "id": "B0GK2F8137",
       "titolo": "Amazfit Active 3 Premium smartwatch GPS running 45 mm",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-30% sul prezzo più basso degli ultimi 30 giorni (2.799€) mostrato da Amazon: nuovo minimo per questo modello (Camel senza storico)",
-      "trovata_il": "2026-12-02T14:55:19+01:00"
-    },
-    {
-      "id": "B0GWMW9BM4",
-      "titolo": "LG OLED AI 77 Pollici, Serie B6E 2026 Smart TV 4K - OLED77B6ELC",
-      "url": "https://www.amazon.it/dp/B0GWMW9BM4",
-      "immagine": "https://m.media-amazon.com/images/I/71Lg+XNcC2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1698.0,
-      "prezzo_abituale": 2008.22,
-      "minimo_storico": 1649.25,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (1.649,25€ TracciaPrezzo, +3%); -15% sulla media 2.008€, -43% sul prezzo Camel di luglio 2.999€",
       "trovata_il": "2026-12-02T14:55:19+01:00"
     }
   ]
