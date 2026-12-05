@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T21:52:44+01:00",
+  "aggiornato": "2026-12-05T23:04:12+01:00",
   "offerte": [
+    {
+      "id": "B0DDM25KYZ",
+      "titolo": "OtterBox Cover Defender XT MagSafe per iPhone 16 Pro, Trasparente/Marrone",
+      "url": "https://www.amazon.it/dp/B0DDM25KYZ",
+      "immagine": "https://m.media-amazon.com/images/I/61BfnN+gFeL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18.69,
+      "prezzo_abituale": 49.83,
+      "minimo_storico": 18.69,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico; Amazon la vendeva a 49,83€ (CamelCamelCamel), listino 54,99€. Venduta e spedita da Amazon",
+      "trovata_il": "2026-12-05T23:04:12+01:00"
+    },
     {
       "id": "B0D6MZL2XW",
       "titolo": "Philips Termoventilatore serie 3000, 2000W, rotazione 45°, app",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima 665€ (Camel, giu 2026); -45% sulla media Camel 899€, -29% su 699€ (TracciaPrezzo)",
       "trovata_il": "2026-12-02T15:09:10+01:00"
-    },
-    {
-      "id": "B0H9MK3Q1K",
-      "titolo": "ASUS ROG Strix G16 G615LW 16\" 300Hz, Intel Core Ultra 9 290HX Plus, RTX 5080, 32GB RAM, 2TB SSD",
-      "url": "https://www.amazon.it/dp/B0H9MK3Q1K",
-      "immagine": "https://m.media-amazon.com/images/I/81GEZgthygL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 3399.0,
-      "prezzo_abituale": 4899.0,
-      "minimo_storico": 3399.0,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-31% sul prezzo più basso degli ultimi 30 giorni (4.899€) mostrato da Amazon: nuovo minimo per questo modello (Camel senza storico)",
-      "trovata_il": "2026-12-02T14:55:19+01:00"
     }
   ]
 }
