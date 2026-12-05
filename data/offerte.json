@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T09:23:33+01:00",
+  "aggiornato": "2026-12-05T10:06:20+01:00",
   "offerte": [
+    {
+      "id": "B0GJD62M6N",
+      "titolo": "Lenovo Yoga Pro 27UD-10 monitor 27\" 4K QD-OLED 120Hz, USB4 140W, webcam 4K",
+      "url": "https://www.amazon.it/dp/B0GJD62M6N",
+      "immagine": "https://m.media-amazon.com/images/I/71K3HyCsiIL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 910.52,
+      "prezzo_abituale": 1499,
+      "minimo_storico": null,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Segnalato come minimo storico; prezzo più basso in Italia (idealo da 1.000,99€), listino 1.499€",
+      "trovata_il": "2026-12-05T10:06:20+01:00"
+    },
     {
       "id": "B0DJFJFFKG",
       "titolo": "Belkin BoostCharge Power Bank 10000mAh con cavo USB-C integrato, 20W, blu",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 119,89€ Camel); -45% sul listino 249,99€, media Camel 148,85€; min30 152,67€",
-      "trovata_il": "2026-12-02T13:38:23+01:00"
-    },
-    {
-      "id": "B0F2J8X7HZ",
-      "titolo": "Oral-B iO 3 Spazzolino Elettrico, 1 Testina, Custodia, Dentifricio, Nero",
-      "url": "https://www.amazon.it/dp/B0F2J8X7HZ",
-      "immagine": "https://m.media-amazon.com/images/I/41k1u1Rjt+L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.98,
-      "prezzo_abituale": 87.48,
-      "minimo_storico": 59.91,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico (59,91€ Camel, mag 2026); -57% sul listino 139,99€, -31% sulla media Camel 87,48€; min30 80€",
       "trovata_il": "2026-12-02T13:38:23+01:00"
     }
   ]
