@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T17:54:34+01:00",
+  "aggiornato": "2026-12-05T18:31:02+01:00",
   "offerte": [
+    {
+      "id": "B0DBLP647C",
+      "titolo": "Sony WH-1000XM5 cuffie Bluetooth con cancellazione del rumore",
+      "url": "https://www.amazon.it/dp/B0DBLP647C",
+      "immagine": "https://m.media-amazon.com/images/I/51FvhumQETL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 179,
+      "prezzo_abituale": 299,
+      "minimo_storico": 179,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico per questa variante (prima 229€ su CamelCamelCamel); venduto e spedito da Amazon",
+      "trovata_il": "2026-12-05T18:31:02+01:00"
+    },
     {
       "id": "B0GQVMK26H",
       "titolo": "Apple Tracolla - Rosa chiaro",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 28,49€ Camel, giu 2026); -24% sulla media Camel 32,82€, -38% sul listino 39,99€",
       "trovata_il": "2026-12-02T14:55:19+01:00"
-    },
-    {
-      "id": "B0GWN2ZF85",
-      "titolo": "LG QNED evo AI MiniLED 55 Pollici, QNED86B 2026 Smart TV 4K - 55QNED86B6B",
-      "url": "https://www.amazon.it/dp/B0GWN2ZF85",
-      "immagine": "https://m.media-amazon.com/images/I/41YVsx1EmmL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 549.0,
-      "prezzo_abituale": 682.03,
-      "minimo_storico": 549.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo Camel di 606,61€ (giu 2026) e sotto i 566,39€ già segnalati il 28/11; -20% sulla media Camel, -45% sul listino 999€",
-      "trovata_il": "2026-12-02T14:39:43+01:00"
     }
   ]
 }
