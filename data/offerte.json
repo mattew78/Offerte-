@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-05T10:31:05+01:00",
+  "aggiornato": "2026-12-05T10:46:42+01:00",
   "offerte": [
+    {
+      "id": "B0GWMTYLTG",
+      "titolo": "LG QNED evo AI MiniLED 100 pollici QNED87B 2026 Smart TV 4K - 100QNED87B6",
+      "url": "https://www.amazon.it/dp/B0GWMTYLTG",
+      "immagine": "https://m.media-amazon.com/images/I/81bnZAUrbPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1813.51,
+      "prezzo_abituale": 2350.55,
+      "minimo_storico": 1985,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 1.985€); prezzo medio Camel 2.350€",
+      "trovata_il": "2026-12-05T10:46:42+01:00"
+    },
+    {
+      "id": "B0GWN6L3JG",
+      "titolo": "LG Mini RGB 50 pollici MRGB87 2026 Smart TV 4K - 50MRGB87B6B",
+      "url": "https://www.amazon.it/dp/B0GWN6L3JG",
+      "immagine": "https://m.media-amazon.com/images/I/81HLGaRyYEL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 649,
+      "prezzo_abituale": 733,
+      "minimo_storico": 649,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (649€); prezzo medio Camel 733€, listino 1.199€",
+      "trovata_il": "2026-12-05T10:46:42+01:00"
+    },
     {
       "id": "B0DG8WY6MX",
       "titolo": "CORSAIR VIRTUOSO MAX WIRELESS cuffie gaming Bluetooth, Dolby Atmos, Silver",
@@ -2967,36 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Prezzo più basso rilevato (Camel: ultimo 299€); -38% sul listino 399€; min30 Amazon 299€",
-      "trovata_il": "2026-12-02T13:50:53+01:00"
-    },
-    {
-      "id": "B07W6JNYXV",
-      "titolo": "Logitech G PRO X SUPERLIGHT 2 - mouse gaming wireless",
-      "url": "https://www.amazon.it/dp/B07W6JNYXV",
-      "immagine": "https://m.media-amazon.com/images/I/21n2pxkU6YL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 94.0,
-      "prezzo_abituale": 121.35,
-      "minimo_storico": 88.29,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (88,29€ Camel, giu 2026); -44% sul listino 169€, -23% sulla media Camel 121,35€",
-      "trovata_il": "2026-12-02T13:50:53+01:00"
-    },
-    {
-      "id": "B0H8BJLD9R",
-      "titolo": "EA SPORTS FC 27 Standard Edition | Xbox & Windows 10 - Codice download",
-      "url": "https://www.amazon.it/dp/B0H8BJLD9R",
-      "immagine": "https://m.media-amazon.com/images/I/51HS0mQNGrL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 37.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 37.99,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "-53% sul prezzo di lancio 79,99€; sotto il min30 Amazon 39,99€ (codice digitale)",
       "trovata_il": "2026-12-02T13:50:53+01:00"
     }
   ]
