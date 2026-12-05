@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T07:08:31+01:00",
+  "aggiornato": "2026-12-05T08:33:21+01:00",
   "offerte": [
+    {
+      "id": "B0DLWWKDX9",
+      "titolo": "Resident Evil 7 Gold Edition - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0DLWWKDX9",
+      "immagine": "https://m.media-amazon.com/images/I/71aqjk63WuL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 17.97,
+      "prezzo_abituale": 28.74,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (prima 19,99€); prezzo medio Camel 28,74€",
+      "trovata_il": "2026-12-05T08:33:21+01:00"
+    },
     {
       "id": "B0FKT5LQXK",
       "titolo": "Persona 3 Reload - Nintendo Switch 2",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Pari al minimo storico (Camel 119,98€, set 2026); -60% sul prezzo medio Camel (296€). Il min30 Amazon di 399,99€ è probabilmente gonfiato",
-      "trovata_il": "2026-12-02T13:23:15+01:00"
-    },
-    {
-      "id": "B0FJS72Z6H",
-      "titolo": "Philips Head Shaver Pro Serie 7000 Rasoio testa 360° HS7980/15",
-      "url": "https://www.amazon.it/dp/B0FJS72Z6H",
-      "immagine": "https://m.media-amazon.com/images/I/41aaJDRRXYL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.9,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": 69.9,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 69,99€; media Camel 97,48€); -42% sul listino 119,99€; venduto da Amazon",
       "trovata_il": "2026-12-02T13:23:15+01:00"
     }
   ]
