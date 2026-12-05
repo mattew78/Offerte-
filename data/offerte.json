@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-05T11:23:40+01:00",
+  "aggiornato": "2026-12-05T13:54:56+01:00",
   "offerte": [
+    {
+      "id": "B09Y2LL45F",
+      "titolo": "Sony WH-1000XM5 cuffie Bluetooth con cancellazione del rumore, Nero",
+      "url": "https://www.amazon.it/dp/B09Y2LL45F",
+      "immagine": "https://m.media-amazon.com/images/I/61-rQj6wZnL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 179,
+      "prezzo_abituale": 233.77,
+      "minimo_storico": 179,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (179€, Camel); prezzo medio 233,77€",
+      "trovata_il": "2026-12-05T13:54:56+01:00"
+    },
     {
       "id": "B0GSS2Q1HR",
       "titolo": "Apple AirPods Max 2 cuffie wireless over-ear con cancellazione attiva del rumore, Azzurro",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 699€ Camel); -30% sulla media Camel 757,66€, -41% sul listino 899€",
-      "trovata_il": "2026-12-02T14:06:52+01:00"
-    },
-    {
-      "id": "B0F6YSQ3V8",
-      "titolo": "Moulinex Easy Fry Mega, Friggitrice ad Aria 7,5L/2kg per 8 Persone, EZ855B",
-      "url": "https://www.amazon.it/dp/B0F6YSQ3V8",
-      "immagine": "https://m.media-amazon.com/images/I/31Or+v01loL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 89.99,
-      "prezzo_abituale": 106.66,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico (89,99€ Camel, lug 2026); -31% sul listino 129,99€, -16% sulla media Camel; min30 99,99€",
       "trovata_il": "2026-12-02T14:06:52+01:00"
     }
   ]
