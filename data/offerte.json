@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T08:56:07+01:00",
+  "aggiornato": "2026-12-06T09:22:15+01:00",
   "offerte": [
+    {
+      "id": "B0B6WQ9RG7",
+      "titolo": "Google Fitbit Sense 2 Smartwatch con GPS integrato",
+      "url": "https://www.amazon.it/dp/B0B6WQ9RG7",
+      "immagine": "https://m.media-amazon.com/images/I/41LDY6vMzIL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 176.12,
+      "prezzo_abituale": 299.95,
+      "minimo_storico": 169,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo ribasso (il 28/11 era a 189€). Vicino al minimo storico di 169€; media Amazon 228€.",
+      "trovata_il": "2026-12-06T09:22:15+01:00"
+    },
     {
       "id": "B0GLP6NG12",
       "titolo": "JBL Live 680NC Cuffie On-Ear Wireless con Cancellazione del Rumore, Viola",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 299,99€ su CamelCamelCamel): -37% sulla media 426,51€, -21% sul minimo 30gg 342,50€, -50% sul listino 534,99€",
-      "trovata_il": "2026-12-02T16:20:22+01:00"
-    },
-    {
-      "id": "B0GLNQSF9C",
-      "titolo": "ECOVACS X12 PRO OMNI Robot Aspirapolvere Lavapavimenti 22000 Pa",
-      "url": "https://www.amazon.it/dp/B0GLNQSF9C",
-      "immagine": "https://m.media-amazon.com/images/I/41IT9jyvrwL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 599.0,
-      "prezzo_abituale": 967.75,
-      "minimo_storico": 599.0,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
-      "nota": "Venduto dallo store ufficiale Ecovacs: nuovo minimo (prima 699€, minimo 30gg Amazon 699€; CamelCamelCamel media 967,75€): -38%, -50% sul listino 1199€",
       "trovata_il": "2026-12-02T16:20:22+01:00"
     }
   ]
