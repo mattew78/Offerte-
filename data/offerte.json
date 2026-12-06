@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-06T18:53:58+01:00",
+  "aggiornato": "2026-12-06T20:05:53+01:00",
   "offerte": [
+    {
+      "id": "B0D87LPS7T",
+      "titolo": "Govee Lampada da Comodino LED RGBICWW, Lampada Touch da Tavolo 500lm",
+      "url": "https://www.amazon.it/dp/B0D87LPS7T",
+      "immagine": "https://m.media-amazon.com/images/I/61kbAvd1T-L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 41.99,
+      "prezzo_abituale": 67.24,
+      "minimo_storico": 41.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "Al minimo storico (CamelCamelCamel, media 67,24€); venduto da Govee EU, spedito da Amazon.",
+      "trovata_il": "2026-12-06T20:05:53+01:00"
+    },
+    {
+      "id": "B09TZMC8MZ",
+      "titolo": "Govee RGBIC Lampada da Terra LED, Piantana moderna",
+      "url": "https://www.amazon.it/dp/B09TZMC8MZ",
+      "immagine": "https://m.media-amazon.com/images/I/61L9ndulFWL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 53.99,
+      "prezzo_abituale": 81.99,
+      "minimo_storico": 53.99,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "Al minimo storico (CamelCamelCamel, media 81,99€); venduto da Govee EU, spedito da Amazon.",
+      "trovata_il": "2026-12-06T20:05:53+01:00"
+    },
     {
       "id": "B07TKXVQSC",
       "titolo": "God of War III Remastered HITS - PlayStation 4",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Novità appena uscita, primo sconto: 179,99€ con coupon 30€ in pagina = 149,99€, minimo dal lancio. Coupon segnalato anche su argento (B0HHBN1JB8) e oro (B0HHBJ1WKX); venduto da Amazon",
       "trovata_il": "2026-12-02T18:39:38+01:00"
-    },
-    {
-      "id": "B0GFNPY9RM",
-      "titolo": "instax mini Evo Cinema, 3-in-1 Fotocamera Ibrida, Videocamera e Stampante per Smartphone",
-      "url": "https://www.amazon.it/dp/B0GFNPY9RM",
-      "immagine": "https://m.media-amazon.com/images/I/81loEPSmURL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 198.98,
-      "prezzo_abituale": 299.99,
-      "minimo_storico": 198.98,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo in Italia: sotto i 299,99€ del miglior prezzo idealo pre-Black Friday, listino 389,99€ (-49%); venduto da Amazon",
-      "trovata_il": "2026-12-02T18:25:29+01:00"
-    },
-    {
-      "id": "B0CZ8G716J",
-      "titolo": "Soundcore di Anker Space One Pro, Cuffie Bluetooth Over Ear, ANC Adattiva",
-      "url": "https://www.amazon.it/dp/B0CZ8G716J",
-      "immagine": "https://m.media-amazon.com/images/I/31vam3+5EML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 115.99,
-      "prezzo_abituale": 155.29,
-      "minimo_storico": 119.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: sotto i 119,99€ di CamelCamelCamel, media 155,29€, listino 199,99€; venditore ufficiale Anker, spedito da Amazon",
-      "trovata_il": "2026-12-02T18:25:29+01:00"
     }
   ]
 }
