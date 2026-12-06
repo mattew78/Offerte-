@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T17:50:50+01:00",
+  "aggiornato": "2026-12-06T18:06:20+01:00",
   "offerte": [
+    {
+      "id": "B0052EH8OA",
+      "titolo": "Logitech M185 Mouse Wireless, 2,4 GHz con Mini Ricevitore USB, Grigio",
+      "url": "https://www.amazon.it/dp/B0052EH8OA",
+      "immagine": "https://m.media-amazon.com/images/I/51WN5aXZWIL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.49,
+      "prezzo_abituale": 18.2,
+      "minimo_storico": 6.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-48% sul prezzo medio Amazon (CamelCamelCamel 18,20€); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-06T18:06:20+01:00"
+    },
     {
       "id": "B0FKNK6MXS",
       "titolo": "CRONOS: The New Dawn PS5",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo Amazon CamelCamelCamel (217,55€), media 253,63€, listino 349€; venduto da Amazon",
-      "trovata_il": "2026-12-02T18:13:31+01:00"
-    },
-    {
-      "id": "B0DK9SYKP2",
-      "titolo": "Wahoo Fitness ELEMNT ACE Computer da Ciclismo",
-      "url": "https://www.amazon.it/dp/B0DK9SYKP2",
-      "immagine": "https://m.media-amazon.com/images/I/2141i8xkoKL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 349.99,
-      "prezzo_abituale": 399.99,
-      "minimo_storico": 349.99,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel: 399,99€ finora), listino 599€; venduto da Amazon",
       "trovata_il": "2026-12-02T18:13:31+01:00"
     }
   ]
