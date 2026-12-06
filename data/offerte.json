@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-06T13:10:33+01:00",
+  "aggiornato": "2026-12-06T13:37:18+01:00",
   "offerte": [
+    {
+      "id": "B0D6NBYJLV",
+      "titolo": "DRAGON BALL: Sparking! ZERO PS5",
+      "url": "https://www.amazon.it/dp/B0D6NBYJLV",
+      "immagine": "https://m.media-amazon.com/images/I/51qZfXHf5oL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 25.09,
+      "prezzo_abituale": 33.99,
+      "minimo_storico": 25.09,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Nuovo minimo storico (prima 36,22 € da Amazon); mediana Amazon 33,99 €.",
+      "trovata_il": "2026-12-06T13:37:18+01:00"
+    },
+    {
+      "id": "B0FT3V53WV",
+      "titolo": "CODE VEIN II PS5",
+      "url": "https://www.amazon.it/dp/B0FT3V53WV",
+      "immagine": "https://m.media-amazon.com/images/I/511pLluchqL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 28.47,
+      "prezzo_abituale": 55.67,
+      "minimo_storico": 28.47,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Nuovo minimo storico, sotto i 29,97 € già visti; media Amazon circa 55,67 €.",
+      "trovata_il": "2026-12-06T13:37:18+01:00"
+    },
     {
       "id": "B0HDCDS583",
       "titolo": "Dreame ToastControl TA60 Tostapane smart con display touch 5,3\", sollevamento motorizzato",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon (CamelCamelCamel 60,99€), media 72,64€, listino 113,88€; venduto da Amazon",
       "trovata_il": "2026-12-02T17:57:25+01:00"
-    },
-    {
-      "id": "B0H9MFBQ7M",
-      "titolo": "ASUS ROG Strix G16 G614PW Notebook gaming 16\" IPS 300Hz, AMD Ryzen 9",
-      "url": "https://www.amazon.it/dp/B0H9MFBQ7M",
-      "immagine": "https://m.media-amazon.com/images/I/71p9UqfNrCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 3299.0,
-      "prezzo_abituale": 4699.0,
-      "minimo_storico": 3299.0,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso degli ultimi 30 giorni secondo Amazon era 4699€: oggi 3299€ venduto da Amazon (-30%), minimo da quando è in vendita",
-      "trovata_il": "2026-12-02T17:41:42+01:00"
-    },
-    {
-      "id": "B07XDT2Z6Y",
-      "titolo": "Severin Montalatte a Induzione 700 ml, 3 Programmi, Spuma 700",
-      "url": "https://www.amazon.it/dp/B07XDT2Z6Y",
-      "immagine": "https://m.media-amazon.com/images/I/31wS1EQ81HL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 74.99,
-      "prezzo_abituale": 102.83,
-      "minimo_storico": 74.99,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel 74,99€), media 102,83€, massimo 164,35€; venduto da Amazon",
-      "trovata_il": "2026-12-02T17:41:42+01:00"
     }
   ]
 }
