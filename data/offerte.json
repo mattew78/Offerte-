@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T20:35:12+01:00",
+  "aggiornato": "2026-12-06T21:06:27+01:00",
   "offerte": [
+    {
+      "id": "B0FKR4TPKV",
+      "titolo": "Oura Ring 4 Ceramic Petal - Misura 15",
+      "url": "https://www.amazon.it/dp/B0FKR4TPKV",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229,
+      "prezzo_abituale": 300,
+      "minimo_storico": 229,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon al minimo storico (229€ invece di 300€); stesso prezzo già visto su altre varianti Ceramic.",
+      "trovata_il": "2026-12-06T21:06:27+01:00"
+    },
     {
       "id": "B0FMRKWHGF",
       "titolo": "Insta360 X5 Pack Essential Bianco - Videocamera 8K 360°",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Nuovo minimo storico: 439€ contro una media 30gg di 585€ (TracciaPrezzo), venditore ufficiale con spedizione Amazon",
-      "trovata_il": "2026-12-02T19:37:49+01:00"
-    },
-    {
-      "id": "B0HBNXNSKZ",
-      "titolo": "Google Pixel 11 Pro - Verde oliva, 256GB + Pixel Buds Pro 2 - Grigio Verde",
-      "url": "https://www.amazon.it/dp/B0HBNXNSKZ",
-      "immagine": "https://m.media-amazon.com/images/I/31P0SND19wL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1049.89,
-      "prezzo_abituale": 1130.18,
-      "minimo_storico": 1047.39,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Pixel 11 Pro + Buds Pro 2 a 2,50€ dal minimo storico, venduto da Amazon; listino 1.448€ (-27%)",
       "trovata_il": "2026-12-02T19:37:49+01:00"
     }
   ]
