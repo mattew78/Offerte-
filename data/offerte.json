@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-06T07:50:24+01:00",
+  "aggiornato": "2026-12-06T08:40:03+01:00",
   "offerte": [
+    {
+      "id": "B0DFYHN2PF",
+      "titolo": "LEGO Harry Potter Collection (PS5)",
+      "url": "https://www.amazon.it/dp/B0DFYHN2PF",
+      "immagine": "https://m.media-amazon.com/images/I/51K8AMgA2jL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.9,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 19.9,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 19,99€, media 27,62€ su CamelCamelCamel). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-06T08:40:03+01:00"
+    },
+    {
+      "id": "B0CVGZBYBQ",
+      "titolo": "GXTrust Rhox Soundbar PC RGB 12W, Nero/Grigio",
+      "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
+      "immagine": "https://m.media-amazon.com/images/I/31o4Q0RH3pL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 24,99€, media 36,75€ su CamelCamelCamel).",
+      "trovata_il": "2026-12-06T08:40:03+01:00"
+    },
     {
       "id": "B0GJD62M6N",
       "titolo": "Lenovo Yoga Pro 27UD-10 monitor 27\" 4K QD-OLED 120Hz, USB4 140W, webcam 4K",
@@ -2265,21 +2295,6 @@
       "trovata_il": "2026-12-03T05:25:41+01:00"
     },
     {
-      "id": "B0CVGZBYBQ",
-      "titolo": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio",
-      "url": "https://www.amazon.it/dp/B0CVGZBYBQ",
-      "immagine": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 36.75,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon: 23,99€ contro il precedente minimo di 24,99€ e una media di 36,75€ (CamelCamelCamel)",
-      "trovata_il": "2026-12-03T04:45:52+01:00"
-    },
-    {
       "id": "B0H4S8BVGL",
       "titolo": "F1 25 2026 Season Edition | Xbox Series X|S - Codice download",
       "url": "https://www.amazon.it/dp/B0H4S8BVGL",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon a 30,50€ contro i 59,99€ registrati da CamelCamelCamel: -49%; versione con codice nella confezione",
       "trovata_il": "2026-12-02T16:06:02+01:00"
-    },
-    {
-      "id": "B0BGPRJHJJ",
-      "titolo": "CORSAIR KATAR ELITE WIRELESS Mouse da Gioco FPS Ultraleggero – Nero",
-      "url": "https://www.amazon.it/dp/B0BGPRJHJJ",
-      "immagine": "https://m.media-amazon.com/images/I/31Jraq+spQL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 69.37,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 54,99€ su CamelCamelCamel): -28% sulla media 69,37€, -38% sul listino 79,99€",
-      "trovata_il": "2026-12-02T16:04:53+01:00"
     }
   ]
 }
