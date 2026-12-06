@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T03:18:53+01:00",
+  "aggiornato": "2026-12-06T04:02:22+01:00",
   "offerte": [
+    {
+      "id": "B09V1WDDPQ",
+      "titolo": "Gran Turismo 7 Standard Edition PS5 + volante Logitech G29 Driving Force",
+      "url": "https://www.amazon.it/dp/B09V1WDDPQ",
+      "immagine": "https://m.media-amazon.com/images/I/71i6evy+8tL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 215.72,
+      "prezzo_abituale": 254.43,
+      "minimo_storico": 215.72,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico del bundle (prec. 224,40€ su CamelCamelCamel, media 254,43€).",
+      "trovata_il": "2026-12-06T04:02:22+01:00"
+    },
     {
       "id": "B09T7DX1HC",
       "titolo": "Elden Ring - PlayStation 5",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 54,99€ su CamelCamelCamel): -28% sulla media 69,37€, -38% sul listino 79,99€",
       "trovata_il": "2026-12-02T16:04:53+01:00"
-    },
-    {
-      "id": "B0FBGMWQJG",
-      "titolo": "Samsung Fabric Band Cinturino in tessuto (M/L) per Galaxy Watch8 | Watch8 Classic, Mint",
-      "url": "https://www.amazon.it/dp/B0FBGMWQJG",
-      "immagine": "https://m.media-amazon.com/images/I/21jQhs1mNPL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 16.79,
-      "prezzo_abituale": 30.81,
-      "minimo_storico": 16.79,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 19,60€ su CamelCamelCamel): -45% sulla media 30,81€, -69% sul listino 54,90€",
-      "trovata_il": "2026-12-02T15:53:37+01:00"
     }
   ]
 }
