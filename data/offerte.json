@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T13:37:18+01:00",
+  "aggiornato": "2026-12-06T14:16:06+01:00",
   "offerte": [
+    {
+      "id": "B0FNWFMRWB",
+      "titolo": "Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8 cm Anti-Groviglio",
+      "url": "https://www.amazon.it/dp/B0FNWFMRWB",
+      "immagine": "https://m.media-amazon.com/images/I/41VhpD3yUnL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.99,
+      "prezzo_abituale": 199.99,
+      "minimo_storico": 119.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (119,99 € ad agosto); mediana 199,99 €.",
+      "trovata_il": "2026-12-06T14:16:06+01:00"
+    },
     {
       "id": "B0D6NBYJLV",
       "titolo": "DRAGON BALL: Sparking! ZERO PS5",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon (CamelCamelCamel 159€), media 191,59€, listino 299€; venduto da Amazon",
       "trovata_il": "2026-12-02T18:13:31+01:00"
-    },
-    {
-      "id": "B07PKWCP3F",
-      "titolo": "Kenwood KAH359GL Accessorio Frullatore in vetro Thermoresist 1,6L per impastatrici planetarie",
-      "url": "https://www.amazon.it/dp/B07PKWCP3F",
-      "immagine": "https://m.media-amazon.com/images/I/41oEiVdidSL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 62.05,
-      "prezzo_abituale": 72.64,
-      "minimo_storico": 60.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon (CamelCamelCamel 60,99€), media 72,64€, listino 113,88€; venduto da Amazon",
-      "trovata_il": "2026-12-02T17:57:25+01:00"
     }
   ]
 }
