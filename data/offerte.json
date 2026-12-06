@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T16:56:32+01:00",
+  "aggiornato": "2026-12-06T17:50:50+01:00",
   "offerte": [
+    {
+      "id": "B0FKNK6MXS",
+      "titolo": "CRONOS: The New Dawn PS5",
+      "url": "https://www.amazon.it/dp/B0FKNK6MXS",
+      "immagine": "https://m.media-amazon.com/images/I/81YhyqlvMIL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 25.9,
+      "prezzo_abituale": 54.18,
+      "minimo_storico": 25.9,
+      "sconto_percentuale": 52,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico, ora venduto e spedito da Amazon (ieri 25,99€ da Prezzo Bomba); media 54,18€.",
+      "trovata_il": "2026-12-06T17:50:50+01:00"
+    },
     {
       "id": "B0HCZ6VR7K",
       "titolo": "HUAWEI WATCH 6 46 mm Smartwatch, eSIM, NFC, Nero",
@@ -404,21 +419,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 24,68€ su CamelCamelCamel); venduto e spedito da Amazon",
-      "trovata_il": "2026-12-05T17:42:35+01:00"
-    },
-    {
-      "id": "B0FKNK6MXS",
-      "titolo": "CRONOS: The New Dawn PS5",
-      "url": "https://www.amazon.it/dp/B0FKNK6MXS",
-      "immagine": "https://m.media-amazon.com/images/I/81YhyqlvMIL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 25.99,
-      "prezzo_abituale": 54.18,
-      "minimo_storico": 25.99,
-      "sconto_percentuale": 52,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Minimo storico: Amazon non è mai sceso sotto 39,28€ (media 54,18€); venduto da Prezzo Bomba",
       "trovata_il": "2026-12-05T17:42:35+01:00"
     },
     {
