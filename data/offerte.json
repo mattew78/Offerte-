@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T18:06:20+01:00",
+  "aggiornato": "2026-12-06T18:53:58+01:00",
   "offerte": [
+    {
+      "id": "B07TKXVQSC",
+      "titolo": "God of War III Remastered HITS - PlayStation 4",
+      "url": "https://www.amazon.it/dp/B07TKXVQSC",
+      "immagine": "https://m.media-amazon.com/images/I/91n3JhX7d1L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 9.99,
+      "prezzo_abituale": 18.65,
+      "minimo_storico": 7.71,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-46% sul prezzo medio Amazon (CamelCamelCamel 18,65€); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-06T18:53:58+01:00"
+    },
     {
       "id": "B0052EH8OA",
       "titolo": "Logitech M185 Mouse Wireless, 2,4 GHz con Mini Ricevitore USB, Grigio",
@@ -2983,21 +2998,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico: sotto i 119,99€ di CamelCamelCamel, media 155,29€, listino 199,99€; venditore ufficiale Anker, spedito da Amazon",
       "trovata_il": "2026-12-02T18:25:29+01:00"
-    },
-    {
-      "id": "B0GL28FZHH",
-      "titolo": "MOVA M50 Aspirapolvere Lavapavimenti, Powered by dreame",
-      "url": "https://www.amazon.it/dp/B0GL28FZHH",
-      "immagine": "https://m.media-amazon.com/images/I/31MB49Y6h8L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 169.0,
-      "prezzo_abituale": 253.63,
-      "minimo_storico": 217.55,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo Amazon CamelCamelCamel (217,55€), media 253,63€, listino 349€; venduto da Amazon",
-      "trovata_il": "2026-12-02T18:13:31+01:00"
     }
   ]
 }
