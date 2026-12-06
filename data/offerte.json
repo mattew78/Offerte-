@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T12:55:35+01:00",
+  "aggiornato": "2026-12-06T13:10:33+01:00",
   "offerte": [
+    {
+      "id": "B0HDCDS583",
+      "titolo": "Dreame ToastControl TA60 Tostapane smart con display touch 5,3\", sollevamento motorizzato",
+      "url": "https://www.amazon.it/dp/B0HDCDS583",
+      "immagine": "https://m.media-amazon.com/images/I/61QsEHDy3KL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89,
+      "prezzo_abituale": 189.99,
+      "minimo_storico": 89,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-53% rispetto al prezzo mediano Amazon (189,99€). Prodotto nuovo, senza storico Camel. Venduto da Amazon.",
+      "trovata_il": "2026-12-06T13:10:33+01:00"
+    },
     {
       "id": "B09T3NQNJ1",
       "titolo": "Rowenta Powersteam VR8315 Ferro da stiro con caldaia",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (CamelCamelCamel 74,99€), media 102,83€, massimo 164,35€; venduto da Amazon",
       "trovata_il": "2026-12-02T17:41:42+01:00"
-    },
-    {
-      "id": "B0CD7LH5FW",
-      "titolo": "Polti Coffea S15W, Macchina per Caffè Espresso  a Cialde E.S.E. da 44 mm",
-      "url": "https://www.amazon.it/dp/B0CD7LH5FW",
-      "immagine": "https://m.media-amazon.com/images/I/41JXOXYs1mL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 94.04,
-      "prezzo_abituale": 125.17,
-      "minimo_storico": 94.04,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo Amazon di 99€ (CamelCamelCamel), media 125,17€; listino 139€",
-      "trovata_il": "2026-12-02T17:23:31+01:00"
     }
   ]
 }
