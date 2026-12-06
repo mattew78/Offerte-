@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T00:08:02+01:00",
+  "aggiornato": "2026-12-06T01:33:56+01:00",
   "offerte": [
+    {
+      "id": "B07D3FH46K",
+      "titolo": "Amazon Basics Termoventilatore oscillante in ceramica 1800 W con termostato regolabile, nero",
+      "url": "https://www.amazon.it/dp/B07D3FH46K",
+      "immagine": "https://m.media-amazon.com/images/I/81LV02uA3vL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 13.97,
+      "prezzo_abituale": 35.12,
+      "minimo_storico": 13.97,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo ribasso (era 14,24€ il 2/12); prezzo mediano 35,12€ secondo Amazon. Venduto e spedito da Amazon",
+      "trovata_il": "2026-12-06T01:33:56+01:00"
+    },
     {
       "id": "B0FMJ68YLK",
       "titolo": "Baseus EH10 NC - Cuffie Bluetooth con cancellazione ibrida -45 dB, Hi-Res LDAC, 80 ore",
@@ -2983,21 +2998,6 @@
       "venditore": "PWARE",
       "nota": "Nuovo minimo storico (prima 52,99€ terzi / 62€ Amazon su CamelCamelCamel): -43% sul prezzo mediano 70,85€; venduto e spedito da PWARE, pochi pezzi",
       "trovata_il": "2026-12-02T15:32:43+01:00"
-    },
-    {
-      "id": "B0G6FZGZLM",
-      "titolo": "Samsung Galaxy Buds4 Pro Black, auricolari wireless con altoparlante a 2 vie [ver. italiana]",
-      "url": "https://www.amazon.it/dp/B0G6FZGZLM",
-      "immagine": "https://m.media-amazon.com/images/I/51vg-YSy-LL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 170.99,
-      "prezzo_abituale": 206.51,
-      "minimo_storico": 170.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel): -31% sul listino 249€, -17% sulla media 206,51€",
-      "trovata_il": "2026-12-02T15:25:50+01:00"
     }
   ]
 }
