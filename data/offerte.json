@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T23:40:29+01:00",
+  "aggiornato": "2026-12-07T00:22:25+01:00",
   "offerte": [
+    {
+      "id": "B0F6CXDXG1",
+      "titolo": "Hoover HW3 Aspirapolvere e Lavapavimenti Senza Fili",
+      "url": "https://www.amazon.it/dp/B0F6CXDXG1",
+      "immagine": "https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SY355_.jpg&quot;:[355,355],&quot;https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SY450_.jpg&quot;:[450,450],&quot;https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SX425_.jpg&quot;:[425,425],&quot;https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SX466_.jpg&quot;:[466,466],&quot;https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SX522_.jpg&quot;:[522,522],&quot;https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SX569_.jpg&quot;:[569,569],&quot;https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 279.99,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 64,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo segnalato da più canali: -64%, venduto da Amazon. Potrebbe sparire presto.",
+      "trovata_il": "2026-12-07T00:22:25+01:00"
+    },
     {
       "id": "B0GSXBQP7Y",
       "titolo": "EA Sports UFC 6 Standard Edition PlayStation 5",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico per l'iMac M6: 1.799€ venduto da Amazon, media 30gg 1.962€ (TracciaPrezzo)",
-      "trovata_il": "2026-12-02T19:50:19+01:00"
-    },
-    {
-      "id": "B0FHL3385S",
-      "titolo": "Google Pixel 10 Pro - Smartphone Android sbloccato con Gemini",
-      "url": "https://www.amazon.it/dp/B0FHL3385S",
-      "immagine": "https://m.media-amazon.com/images/I/318G3Bz69DL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 745.36,
-      "prezzo_abituale": 988.4,
-      "minimo_storico": 737.18,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A 1% dal minimo storico (737€), venduto da Amazon; media 90gg 988€, listino 1.199€",
       "trovata_il": "2026-12-02T19:50:19+01:00"
     }
   ]
