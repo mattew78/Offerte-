@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-06T11:03:32+01:00",
+  "aggiornato": "2026-12-06T11:33:48+01:00",
   "offerte": [
+    {
+      "id": "B0CCP2S4LC",
+      "titolo": "Ardes Friggisana Infinity ARFRYA05L - Friggitrice ad aria 8 litri",
+      "url": "https://www.amazon.it/dp/B0CCP2S4LC",
+      "immagine": "https://m.media-amazon.com/images/I/613z+Svw+CL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 52.8,
+      "prezzo_abituale": 78.96,
+      "minimo_storico": 52.8,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 55,99€; media Amazon 78,96€ su CamelCamelCamel). Venduto da Amazon.",
+      "trovata_il": "2026-12-06T11:33:48+01:00"
+    },
+    {
+      "id": "B0DM6CJM41",
+      "titolo": "Acer Nitro KG272UGbmiipfx Monitor Gaming 27\" WQHD IPS 120 Hz, 1ms VRB",
+      "url": "https://www.amazon.it/dp/B0DM6CJM41",
+      "immagine": "https://m.media-amazon.com/images/I/814UHCAqzhL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139.9,
+      "prezzo_abituale": 149.95,
+      "minimo_storico": 139.9,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (139,90€, media 149,95€ su CamelCamelCamel). Venduto da Amazon.",
+      "trovata_il": "2026-12-06T11:33:48+01:00"
+    },
+    {
+      "id": "B0CZRR9FWS",
+      "titolo": "Philips TAH4209WH Cuffie On-Ear wireless Bluetooth leggere, bianco",
+      "url": "https://www.amazon.it/dp/B0CZRR9FWS",
+      "immagine": "https://m.media-amazon.com/images/I/61o0-FW4cnL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18.99,
+      "prezzo_abituale": 23.17,
+      "minimo_storico": 18.49,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (18,49€; media Amazon 23,17€ su CamelCamelCamel). Listino 38,99€.",
+      "trovata_il": "2026-12-06T11:33:48+01:00"
+    },
     {
       "id": "B0GYS4LVH8",
       "titolo": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Black [Versione Italiana]",
@@ -2953,51 +2998,6 @@
       "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
       "nota": "Minimo storico: sotto il minimo precedente di 35,99€ (CamelCamelCamel, media 41,09€); venduto da UGREEN (ufficiale), spedito da Amazon",
       "trovata_il": "2026-12-02T17:23:31+01:00"
-    },
-    {
-      "id": "B016OHME1A",
-      "titolo": "Netatmo Wind Gauge - Anemometro Intelligente per Stazione Meteo Netatmo, NWA01-WW",
-      "url": "https://www.amazon.it/dp/B016OHME1A",
-      "immagine": "https://m.media-amazon.com/images/I/31DN4S-mDSL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.5,
-      "prezzo_abituale": 86.24,
-      "minimo_storico": 49.5,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo di 56,98€ (CamelCamelCamel), media 86,24€; listino 109,99€",
-      "trovata_il": "2026-12-02T17:23:31+01:00"
-    },
-    {
-      "id": "B0D35MQ16X",
-      "titolo": "Bissell CrossWave OmniFind Aspirapolvere Lavapavimenti Senza Fili 4006N",
-      "url": "https://www.amazon.it/dp/B0D35MQ16X",
-      "immagine": "https://m.media-amazon.com/images/I/31--ZL6PajL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 140.53,
-      "prezzo_abituale": 254.83,
-      "minimo_storico": 140.53,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo Amazon di 174€ (CamelCamelCamel), media 254,83€; listino 349,99€ (-60%)",
-      "trovata_il": "2026-12-02T17:11:28+01:00"
-    },
-    {
-      "id": "B0BH51NX1B",
-      "titolo": "Bissell CrossWave HF3 Aspirapolvere Lavapavimenti Senza Fili 3598N",
-      "url": "https://www.amazon.it/dp/B0BH51NX1B",
-      "immagine": "https://m.media-amazon.com/images/I/31JQHJz9CVL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 129.63,
-      "prezzo_abituale": 208.2,
-      "minimo_storico": 129.63,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo di 133,11€ (CamelCamelCamel), media 208,20€; listino 289,99€ (-55%)",
-      "trovata_il": "2026-12-02T17:11:28+01:00"
     }
   ]
 }
