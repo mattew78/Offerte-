@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-06T20:05:53+01:00",
+  "aggiornato": "2026-12-06T20:19:16+01:00",
   "offerte": [
+    {
+      "id": "B0GQDSSGNB",
+      "titolo": "Hisense 50E8S Smart TV 50\" ULED MiniLED 4K 144Hz HDR Dolby Vision",
+      "url": "https://www.amazon.it/dp/B0GQDSSGNB",
+      "immagine": "https://m.media-amazon.com/images/I/71JFXesaBiL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 428.99,
+      "prezzo_abituale": 549,
+      "minimo_storico": 426,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon, vicino al minimo storico (~426€ al Black Friday); Camel registra Amazon a 549€. Disponibilità in 1-2 mesi.",
+      "trovata_il": "2026-12-06T20:19:16+01:00"
+    },
+    {
+      "id": "B0F2H7HJF3",
+      "titolo": "Govee Torchiere Lampada da Terra LED RGBWWIC 3 zone",
+      "url": "https://www.amazon.it/dp/B0F2H7HJF3",
+      "immagine": "https://m.media-amazon.com/images/I/61OGuaaCeIL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 66.49,
+      "prezzo_abituale": 139.99,
+      "minimo_storico": 66.49,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "Nuovo minimo: sotto i 69,99€ già segnalati e i 76,99€ registrati da CamelCamelCamel.",
+      "trovata_il": "2026-12-06T20:19:16+01:00"
+    },
+    {
+      "id": "B0F32YZ4L2",
+      "titolo": "Govee Proiettore Stelle Soffitto LED RGBW",
+      "url": "https://www.amazon.it/dp/B0F32YZ4L2",
+      "immagine": "https://m.media-amazon.com/images/I/71O3IkVVVgL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Govee EU (spedito da Amazon)",
+      "nota": "-40% rispetto al prezzo abituale di 99,99€ (unico prezzo registrato da CamelCamelCamel): minimo rilevato.",
+      "trovata_il": "2026-12-06T20:19:16+01:00"
+    },
     {
       "id": "B0D87LPS7T",
       "titolo": "Govee Lampada da Comodino LED RGBICWW, Lampada Touch da Tavolo 500lm",
@@ -2953,51 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 1.296€ venduto da Amazon, sotto il minimo CamelCamelCamel (1.437€, ago 2026) e la media 1.791€; listino 2.499€ (-48%)",
       "trovata_il": "2026-12-02T19:03:25+01:00"
-    },
-    {
-      "id": "B08553PNYK",
-      "titolo": "Moulinex DD95HD InfinyForce Pro Powelix Mixer a Immersione 1200W",
-      "url": "https://www.amazon.it/dp/B08553PNYK",
-      "immagine": "https://m.media-amazon.com/images/I/31Ojj1r1UOL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 91.8,
-      "minimo_storico": 57.36,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Home & Cook - Italia (spedito da Amazon)",
-      "nota": "Vicino al minimo storico: 59,99€ contro media CamelCamelCamel 91,80€ e minimo assoluto 57,36€ (2022); pari al minimo venditori terzi. Listino 114,99€",
-      "trovata_il": "2026-12-02T18:56:12+01:00"
-    },
-    {
-      "id": "B08KV8KKTV",
-      "titolo": "Warner Bros Hogwarts Legacy - PS5",
-      "url": "https://www.amazon.it/dp/B08KV8KKTV",
-      "immagine": "https://m.media-amazon.com/images/I/41t865wkBfL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.97,
-      "prezzo_abituale": 20.49,
-      "minimo_storico": 18.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 16,97€ venduto e spedito da Amazon, sotto il precedente minimo CamelCamelCamel (18,99€, nov 2025) e il minimo 30gg Amazon (18,49€)",
-      "trovata_il": "2026-12-02T18:54:51+01:00"
-    },
-    {
-      "id": "B0HHBL2V5C",
-      "titolo": "Fitbit Edge di Google, fitness tracker (cassa nero opaco/cinturino nero ossidiana)",
-      "url": "https://www.amazon.it/dp/B0HHBL2V5C",
-      "immagine": "https://m.media-amazon.com/images/I/61U5XmKoFQL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.99,
-      "prezzo_abituale": 179.99,
-      "minimo_storico": 149.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Novità appena uscita, primo sconto: 179,99€ con coupon 30€ in pagina = 149,99€, minimo dal lancio. Coupon segnalato anche su argento (B0HHBN1JB8) e oro (B0HHBJ1WKX); venduto da Amazon",
-      "trovata_il": "2026-12-02T18:39:38+01:00"
     }
   ]
 }
