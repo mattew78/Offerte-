@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T11:33:48+01:00",
+  "aggiornato": "2026-12-06T12:55:35+01:00",
   "offerte": [
+    {
+      "id": "B09T3NQNJ1",
+      "titolo": "Rowenta Powersteam VR8315 Ferro da stiro con caldaia",
+      "url": "https://www.amazon.it/dp/B09T3NQNJ1",
+      "immagine": "https://m.media-amazon.com/images/I/41hQqIXxzUL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 96.6,
+      "prezzo_abituale": 142.32,
+      "minimo_storico": 96.6,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 109,99€; media Amazon 142,32€ su CamelCamelCamel). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-06T12:55:35+01:00"
+    },
     {
       "id": "B0CCP2S4LC",
       "titolo": "Ardes Friggisana Infinity ARFRYA05L - Friggitrice ad aria 8 litri",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo Amazon di 99€ (CamelCamelCamel), media 125,17€; listino 139€",
-      "trovata_il": "2026-12-02T17:23:31+01:00"
-    },
-    {
-      "id": "B0CQN1MC42",
-      "titolo": "UGREEN Nexode 100W Caricatore USB C Caricabatteria Multiporte GAN",
-      "url": "https://www.amazon.it/dp/B0CQN1MC42",
-      "immagine": "https://m.media-amazon.com/images/I/21PDXAE8v7L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.28,
-      "prezzo_abituale": 41.09,
-      "minimo_storico": 34.28,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico: sotto il minimo precedente di 35,99€ (CamelCamelCamel, media 41,09€); venduto da UGREEN (ufficiale), spedito da Amazon",
       "trovata_il": "2026-12-02T17:23:31+01:00"
     }
   ]
