@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T10:52:14+01:00",
+  "aggiornato": "2026-12-06T11:03:32+01:00",
   "offerte": [
+    {
+      "id": "B0GYS4LVH8",
+      "titolo": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Black [Versione Italiana]",
+      "url": "https://www.amazon.it/dp/B0GYS4LVH8",
+      "immagine": "https://m.media-amazon.com/images/I/41fs08qyE2L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 250,
+      "prezzo_abituale": 389,
+      "minimo_storico": 250,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso rilevato (a giugno era a 299€ su CamelCamelCamel). Venduto da Amazon.",
+      "trovata_il": "2026-12-06T11:03:32+01:00"
+    },
     {
       "id": "B0FJGBYK8B",
       "titolo": "Google Pixel Buds Pro 2 - Auricolari wireless con cancellazione attiva del rumore",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon: sotto il precedente minimo di 133,11€ (CamelCamelCamel), media 208,20€; listino 289,99€ (-55%)",
       "trovata_il": "2026-12-02T17:11:28+01:00"
-    },
-    {
-      "id": "B0GX9JNFGJ",
-      "titolo": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S",
-      "url": "https://www.amazon.it/dp/B0GX9JNFGJ",
-      "immagine": "https://m.media-amazon.com/images/I/41BRlin2SiL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 749.0,
-      "prezzo_abituale": 799.0,
-      "minimo_storico": 749.0,
-      "sconto_percentuale": 6,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "TV RGB MiniLED 2026 a 749€ venduto da Amazon: prezzo più basso tra 29 offerte su idealo (altrove 799-889€), prima 799€ su Amazon; -6% sul prezzo precedente Amazon 799€ (-50% sul consigliato 1499€, listino non indicativo). Segnalato come errore a 549€ alle 16:30, ora risalito",
-      "trovata_il": "2026-12-02T16:48:51+01:00"
     }
   ]
 }
