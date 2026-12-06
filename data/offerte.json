@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T20:19:16+01:00",
+  "aggiornato": "2026-12-06T20:35:12+01:00",
   "offerte": [
+    {
+      "id": "B0FMRKWHGF",
+      "titolo": "Insta360 X5 Pack Essential Bianco - Videocamera 8K 360°",
+      "url": "https://www.amazon.it/dp/B0FMRKWHGF",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 525,
+      "prezzo_abituale": 699.99,
+      "minimo_storico": 525,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
+      "nota": "Bundle Essential al minimo storico segnalato (525€ invece di 699,99€); venditore ufficiale con spedizione Amazon.",
+      "trovata_il": "2026-12-06T20:35:12+01:00"
+    },
     {
       "id": "B0GQDSSGNB",
       "titolo": "Hisense 50E8S Smart TV 50\" ULED MiniLED 4K 144Hz HDR Dolby Vision",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Bundle Pixel 11 Pro + Buds Pro 2 a 2,50€ dal minimo storico, venduto da Amazon; listino 1.448€ (-27%)",
       "trovata_il": "2026-12-02T19:37:49+01:00"
-    },
-    {
-      "id": "B0GWMTXL1G",
-      "titolo": "LG OLED evo AI 55 Pollici Serie G6S 2026 Smart TV 4K - OLED55G66LS",
-      "url": "https://www.amazon.it/dp/B0GWMTXL1G",
-      "immagine": "https://m.media-amazon.com/images/I/41JBgVbcWgL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1296.0,
-      "prezzo_abituale": 1791.12,
-      "minimo_storico": 1437.0,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 1.296€ venduto da Amazon, sotto il minimo CamelCamelCamel (1.437€, ago 2026) e la media 1.791€; listino 2.499€ (-48%)",
-      "trovata_il": "2026-12-02T19:03:25+01:00"
     }
   ]
 }
