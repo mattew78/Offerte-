@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T14:16:06+01:00",
+  "aggiornato": "2026-12-06T16:56:32+01:00",
   "offerte": [
+    {
+      "id": "B0HCZ6VR7K",
+      "titolo": "HUAWEI WATCH 6 46 mm Smartwatch, eSIM, NFC, Nero",
+      "url": "https://www.amazon.it/dp/B0HCZ6VR7K",
+      "immagine": "https://m.media-amazon.com/images/I/41dKSfaXG0L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 359,
+      "prezzo_abituale": 439,
+      "minimo_storico": 359,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico su Amazon (segnalato da TuttoAndroid); listino/mediana 439 €.",
+      "trovata_il": "2026-12-06T16:56:32+01:00"
+    },
     {
       "id": "B0FNWFMRWB",
       "titolo": "Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8 cm Anti-Groviglio",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Amazon (CamelCamelCamel: 399,99€ finora), listino 599€; venduto da Amazon",
-      "trovata_il": "2026-12-02T18:13:31+01:00"
-    },
-    {
-      "id": "B0F8QSLQLK",
-      "titolo": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione",
-      "url": "https://www.amazon.it/dp/B0F8QSLQLK",
-      "immagine": "https://m.media-amazon.com/images/I/31q1RYlZJML._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 159.99,
-      "prezzo_abituale": 191.59,
-      "minimo_storico": 159.0,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon (CamelCamelCamel 159€), media 191,59€, listino 299€; venduto da Amazon",
       "trovata_il": "2026-12-02T18:13:31+01:00"
     }
   ]
