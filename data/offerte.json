@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T01:33:56+01:00",
+  "aggiornato": "2026-12-06T03:18:53+01:00",
   "offerte": [
+    {
+      "id": "B09T7DX1HC",
+      "titolo": "Elden Ring - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B09T7DX1HC",
+      "immagine": "https://m.media-amazon.com/images/I/81YykkgYcIL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 18.47,
+      "prezzo_abituale": 31.79,
+      "minimo_storico": 18.47,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 19,97€ su CamelCamelCamel, media 31,57€).",
+      "trovata_il": "2026-12-06T03:18:53+01:00"
+    },
     {
       "id": "B07D3FH46K",
       "titolo": "Amazon Basics Termoventilatore oscillante in ceramica 1800 W con termostato regolabile, nero",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 19,60€ su CamelCamelCamel): -45% sulla media 30,81€, -69% sul listino 54,90€",
       "trovata_il": "2026-12-02T15:53:37+01:00"
-    },
-    {
-      "id": "B0DG2HGDNN",
-      "titolo": "Sharkoon VK2 Full Tower Nero, case ATX con 2 ventole da 120 mm",
-      "url": "https://www.amazon.it/dp/B0DG2HGDNN",
-      "immagine": "https://m.media-amazon.com/images/I/41w-bhij1DL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 40.16,
-      "prezzo_abituale": 70.85,
-      "minimo_storico": 40.16,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "PWARE",
-      "nota": "Nuovo minimo storico (prima 52,99€ terzi / 62€ Amazon su CamelCamelCamel): -43% sul prezzo mediano 70,85€; venduto e spedito da PWARE, pochi pezzi",
-      "trovata_il": "2026-12-02T15:32:43+01:00"
     }
   ]
 }
