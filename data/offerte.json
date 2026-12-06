@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T08:40:03+01:00",
+  "aggiornato": "2026-12-06T08:56:07+01:00",
   "offerte": [
+    {
+      "id": "B0GLP6NG12",
+      "titolo": "JBL Live 680NC Cuffie On-Ear Wireless con Cancellazione del Rumore, Viola",
+      "url": "https://www.amazon.it/dp/B0GLP6NG12",
+      "immagine": "https://m.media-amazon.com/images/I/61pe-uDz4EL._AC_SX679_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 102.99,
+      "prezzo_abituale": 149.99,
+      "minimo_storico": 102.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: a novembre era a 128,99€ (CamelCamelCamel). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-06T08:56:07+01:00"
+    },
     {
       "id": "B0DFYHN2PF",
       "titolo": "LEGO Harry Potter Collection (PS5)",
@@ -2983,21 +2998,6 @@
       "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
       "nota": "Venduto dallo store ufficiale Ecovacs: nuovo minimo (prima 699€, minimo 30gg Amazon 699€; CamelCamelCamel media 967,75€): -38%, -50% sul listino 1199€",
       "trovata_il": "2026-12-02T16:20:22+01:00"
-    },
-    {
-      "id": "B0GL34PLT6",
-      "titolo": "The Elder Scrolls V: Skyrim Anniversary Edition - Nintendo Switch 2 [codice nella confezione]",
-      "url": "https://www.amazon.it/dp/B0GL34PLT6",
-      "immagine": "https://m.media-amazon.com/images/I/41R2OcN4KcL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 30.5,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 30.5,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon a 30,50€ contro i 59,99€ registrati da CamelCamelCamel: -49%; versione con codice nella confezione",
-      "trovata_il": "2026-12-02T16:06:02+01:00"
     }
   ]
 }
