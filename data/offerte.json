@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T22:37:19+01:00",
+  "aggiornato": "2026-12-06T23:40:29+01:00",
   "offerte": [
+    {
+      "id": "B0GSXBQP7Y",
+      "titolo": "EA Sports UFC 6 Standard Edition PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0GSXBQP7Y",
+      "immagine": "https://m.media-amazon.com/images/I/81svzGfWXEL._AC_SX679_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 45.9,
+      "prezzo_abituale": 79.88,
+      "minimo_storico": 45.9,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a -43% sul prezzo di lancio (79,88€); prezzo più basso visto finora.",
+      "trovata_il": "2026-12-06T23:40:29+01:00"
+    },
     {
       "id": "B0FQFP4WW8",
       "titolo": "Apple Custodia MagSafe in tessuto TechWoven per iPhone 17 Pro - Verde",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "A 1% dal minimo storico (737€), venduto da Amazon; media 90gg 988€, listino 1.199€",
       "trovata_il": "2026-12-02T19:50:19+01:00"
-    },
-    {
-      "id": "B0H62T8RPM",
-      "titolo": "Google Pixel 11 Pro – Smartphone Android sbloccato - Nero ossidiana, 256GB",
-      "url": "https://www.amazon.it/dp/B0H62T8RPM",
-      "immagine": "https://m.media-amazon.com/images/I/31EJ73xvLNL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 879.0,
-      "prezzo_abituale": 935.47,
-      "minimo_storico": 879.0,
-      "sconto_percentuale": 6,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (TracciaPrezzo): 879€ venduto da Amazon, media 30gg 935€, massimo 1.199€",
-      "trovata_il": "2026-12-02T19:37:49+01:00"
     }
   ]
 }
