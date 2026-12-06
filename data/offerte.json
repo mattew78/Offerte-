@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-06T04:02:22+01:00",
+  "aggiornato": "2026-12-06T07:50:24+01:00",
   "offerte": [
+    {
+      "id": "B0GJD62M6N",
+      "titolo": "Lenovo Yoga Pro 27UD-10 monitor 27\" 4K QD-OLED 120Hz, USB4 140W, webcam 4K",
+      "url": "https://www.amazon.it/dp/B0GJD62M6N",
+      "immagine": "https://m.media-amazon.com/images/I/71K3HyCsiIL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 866.14,
+      "prezzo_abituale": 1499,
+      "minimo_storico": 866.14,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo ribasso: il 5/12 era a 910,52€. Venduto da Amazon, listino 1.499€.",
+      "trovata_il": "2026-12-06T07:50:24+01:00"
+    },
     {
       "id": "B09V1WDDPQ",
       "titolo": "Gran Turismo 7 Standard Edition PS5 + volante Logitech G29 Driving Force",
@@ -330,21 +345,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (169,99€); prezzo medio Camel 290,22€",
       "trovata_il": "2026-12-05T10:31:05+01:00"
-    },
-    {
-      "id": "B0GJD62M6N",
-      "titolo": "Lenovo Yoga Pro 27UD-10 monitor 27\" 4K QD-OLED 120Hz, USB4 140W, webcam 4K",
-      "url": "https://www.amazon.it/dp/B0GJD62M6N",
-      "immagine": "https://m.media-amazon.com/images/I/71K3HyCsiIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 910.52,
-      "prezzo_abituale": 1499,
-      "minimo_storico": null,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Segnalato come minimo storico; prezzo più basso in Italia (idealo da 1.000,99€), listino 1.499€",
-      "trovata_il": "2026-12-05T10:06:20+01:00"
     },
     {
       "id": "B0DJFJFFKG",
