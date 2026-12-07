@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T04:01:34+01:00",
+  "aggiornato": "2026-12-07T07:53:44+01:00",
   "offerte": [
+    {
+      "id": "B0F45BLD1H",
+      "titolo": "XIAOMI TV F Pro 75\" (190 cm) 4K UHD QLED Smart TV Fire TV, 120Hz Game Boost",
+      "url": "https://www.amazon.it/dp/B0F45BLD1H",
+      "immagine": "https://m.media-amazon.com/images/I/71jFpWHltjL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 499,
+      "prezzo_abituale": 599,
+      "minimo_storico": 499,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "TV QLED 75\" Xiaomi al minimo storico Amazon (499 € come a giugno 2026, media CamelCamelCamel 568 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-07T07:53:44+01:00"
+    },
     {
       "id": "B0H8P33WPJ",
       "titolo": "Samsung Silicone Magnet Case per Galaxy S26 FE, Pink",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico dal 01/12 (TracciaPrezzo, range 1.499-1.639€), venduto da Amazon; MediaWorld 1.548,99€",
       "trovata_il": "2026-12-02T20:08:06+01:00"
-    },
-    {
-      "id": "B0FKQSPH3N",
-      "titolo": "Oura Ring 4 Ceramic Tide - Misura 9",
-      "url": "https://www.amazon.it/dp/B0FKQSPH3N",
-      "immagine": "https://m.media-amazon.com/images/I/41Pig-XoRAL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 229.0,
-      "prezzo_abituale": 278.63,
-      "minimo_storico": 229.0,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (TracciaPrezzo), venduto da Amazon; minimo 30gg Amazon 278,63€, media 30gg 282€",
-      "trovata_il": "2026-12-02T19:51:10+01:00"
     }
   ]
 }
