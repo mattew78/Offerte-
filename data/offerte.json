@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T10:25:02+01:00",
+  "aggiornato": "2026-12-07T11:47:01+01:00",
   "offerte": [
+    {
+      "id": "B0DK5F58HW",
+      "titolo": "Anker caricatore USB C 140W adattatore GaN rapido a 4 porte",
+      "url": "https://www.amazon.it/dp/B0DK5F58HW",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 89.99,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (59,99€ già visto a nov 2025, media Camel 78€).",
+      "trovata_il": "2026-12-07T11:47:01+01:00"
+    },
     {
       "id": "B0DB2HLSS9",
       "titolo": "Logitech MX Ergo S mouse trackball wireless avanzato",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon a 27,99€: calo reale (minimo 30 giorni 35,90€), sotto ogni prezzo registrato da CamelCamelCamel (min 44,99€); -54% sul listino 60,99€",
       "trovata_il": "2026-12-02T21:41:58+01:00"
-    },
-    {
-      "id": "B0CVYD9HB4",
-      "titolo": "Elgato Key Light Neo con supporto monitor - Luce da studio per videochiamate e streaming",
-      "url": "https://www.amazon.it/dp/B0CVYD9HB4",
-      "immagine": "https://m.media-amazon.com/images/I/31XLXlsRaSL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 56.3,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduta e spedita da Amazon a 59,99€ (-40% sul listino 99,99€, di solito 69,99€): vicino al minimo storico di 56,30€ (luglio 2026)",
-      "trovata_il": "2026-12-02T21:23:03+01:00"
     }
   ]
 }
