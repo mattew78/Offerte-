@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T07:53:44+01:00",
+  "aggiornato": "2026-12-07T08:06:10+01:00",
   "offerte": [
+    {
+      "id": "B0D4MDBTKD",
+      "titolo": "Belkin SoundForm Nano 2 Auricolari Wireless per Bambini con Microfono - Bianco",
+      "url": "https://www.amazon.it/dp/B0D4MDBTKD",
+      "immagine": "https://m.media-amazon.com/images/I/5197nzDMSRL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 17.99,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Auricolari Bluetooth per bambini (volume limitato) a -40% sul prezzo abituale Amazon di 29,99 €, segnalati come minimo storico. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-07T08:06:10+01:00"
+    },
     {
       "id": "B0F45BLD1H",
       "titolo": "XIAOMI TV F Pro 75\" (190 cm) 4K UHD QLED Smart TV Fire TV, 120Hz Game Boost",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (TracciaPrezzo, dal 01/12): prima sempre tra 1.935€ e 2.079€; venduto da Amazon, MediaWorld a 2.079€",
-      "trovata_il": "2026-12-02T20:08:06+01:00"
-    },
-    {
-      "id": "B0HJBBZZQZ",
-      "titolo": "Apple iPhone 18 Pro Max 256 GB - Nero",
-      "url": "https://www.amazon.it/dp/B0HJBBZZQZ",
-      "immagine": "https://m.media-amazon.com/images/I/31IyND98y4L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1499.0,
-      "prezzo_abituale": 1623.0,
-      "minimo_storico": 1499.0,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico dal 01/12 (TracciaPrezzo, range 1.499-1.639€), venduto da Amazon; MediaWorld 1.548,99€",
       "trovata_il": "2026-12-02T20:08:06+01:00"
     }
   ]
