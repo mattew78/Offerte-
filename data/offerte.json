@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T16:09:21+01:00",
+  "aggiornato": "2026-12-07T16:26:27+01:00",
   "offerte": [
+    {
+      "id": "B0C6KFZC9Z",
+      "titolo": "Soundcore di Anker Space One, cuffie Bluetooth over-ear con ANC adattiva",
+      "url": "https://www.amazon.it/dp/B0C6KFZC9Z",
+      "immagine": "https://m.media-amazon.com/images/I/31RagWqV0VL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 62.99,
+      "prezzo_abituale": 76.27,
+      "minimo_storico": 62.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (prima 65,99€, media Camel 76€). Listino 99,99€.",
+      "trovata_il": "2026-12-07T16:26:27+01:00"
+    },
     {
       "id": "B0FHK4PCHX",
       "titolo": "Baseus Eli Sport2 cuffie open ear sport, 45h, IPX7, Bluetooth 6.0",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (50,80€); vicino al minimo storico di 27,99€ (Camel), media 57,87€.",
-      "trovata_il": "2026-12-03T09:08:56+01:00"
-    },
-    {
-      "id": "B0FG2J9ZNM",
-      "titolo": "Duracell Plus AAA batterie alcaline, confezione da 20",
-      "url": "https://www.amazon.it/dp/B0FG2J9ZNM",
-      "immagine": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.99,
-      "prezzo_abituale": 20.57,
-      "minimo_storico": 14.69,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico (14,69€, Camel); -27% sul minimo dei 30 giorni (20,57€).",
       "trovata_il": "2026-12-03T09:08:56+01:00"
     }
   ]
