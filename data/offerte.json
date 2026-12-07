@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T12:54:14+01:00",
+  "aggiornato": "2026-12-07T13:20:54+01:00",
   "offerte": [
+    {
+      "id": "B0D3VKDQSN",
+      "titolo": "moto buds auricolari wireless ANC 50dB Dolby Atmos, PANTONE Starlight Blue",
+      "url": "https://www.amazon.it/dp/B0D3VKDQSN",
+      "immagine": "https://m.media-amazon.com/images/I/61fs7sV2iML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.9,
+      "prezzo_abituale": 57.79,
+      "minimo_storico": 22.9,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico assoluto: prima il minimo Amazon era 53,21€ (media Camel 57,79€). Listino 52,49€.",
+      "trovata_il": "2026-12-07T13:20:54+01:00"
+    },
     {
       "id": "B07F9V8HMS",
       "titolo": "Totò Piccinni Albero di Natale NOEL folto realistico 150 cm, Verde, con borsone e scatola",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "226,60€ venduto da Amazon: nuovo minimo storico, sotto il precedente minimo CamelCamelCamel (227,51€, giu 2026; media 267,84€, listino 379€)",
       "trovata_il": "2026-12-02T23:52:07+01:00"
-    },
-    {
-      "id": "B0F548N1C2",
-      "titolo": "Lefant M330 Pro Robot Aspirapolvere Lavapavimenti 5000Pa, Laser dToF, Grigio",
-      "url": "https://www.amazon.it/dp/B0F548N1C2",
-      "immagine": "https://m.media-amazon.com/images/I/71WYcqkYuqL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 139.99,
-      "prezzo_abituale": 419.99,
-      "minimo_storico": 139.98,
-      "sconto_percentuale": 67,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "139,99€: -67% sul minimo 30gg Amazon (419,99€), pari al minimo storico CamelCamelCamel (139,98€, media 289€). Venduto dal marchio, spedito da Amazon",
-      "trovata_il": "2026-12-02T23:38:26+01:00"
     }
   ]
 }
