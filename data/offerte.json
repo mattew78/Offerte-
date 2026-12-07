@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T12:18:58+01:00",
+  "aggiornato": "2026-12-07T12:32:43+01:00",
   "offerte": [
+    {
+      "id": "B0F6YV2C32",
+      "titolo": "Ninja Dual Zone MAX, Friggitrice ad Aria da 9,5 L, 6 Funzioni, Beige/Oro",
+      "url": "https://www.amazon.it/dp/B0F6YV2C32",
+      "immagine": "https://m.media-amazon.com/images/I/7104lq1KKSL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 159.99,
+      "prezzo_abituale": 229.99,
+      "minimo_storico": 149.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (149,99€ a giugno 2026, media Camel 201€).",
+      "trovata_il": "2026-12-07T12:32:43+01:00"
+    },
     {
       "id": "B0B59V9SVM",
       "titolo": "Girmi BL03 Bollitore Pieghevole da viaggio in Silicone, 0,6 L, 600 W",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "22,99€ venduto e spedito da Amazon: minimo storico (sotto il minimo CamelCamelCamel di 32,49€ e il minimo 30gg Amazon di 28,06€). Prezzo abituale 42,99€",
       "trovata_il": "2026-12-02T23:07:43+01:00"
-    },
-    {
-      "id": "B0HS2RCCQS",
-      "titolo": "HOMCOM Scarpiera Ingresso 4 Livelli in Bambù per 16 Paia, Color Legno",
-      "url": "https://www.amazon.it/dp/B0HS2RCCQS",
-      "immagine": "https://m.media-amazon.com/images/I/81cn0CH0WdL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 64.56,
-      "prezzo_abituale": 75.95,
-      "minimo_storico": 64.56,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "AOSOM (store ufficiale HOMCOM)",
-      "nota": "64,56€, sotto il minimo dei 30 giorni di Amazon (75,95€): minimo storico (segnalato da Erroreofferte). Spedizione gratuita",
-      "trovata_il": "2026-12-02T22:25:38+01:00"
     }
   ]
 }
