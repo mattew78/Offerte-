@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-07T16:56:38+01:00",
+  "aggiornato": "2026-12-07T17:37:02+01:00",
   "offerte": [
+    {
+      "id": "B0C8187TV9",
+      "titolo": "Marvel's Spider-Man 2 - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0C8187TV9",
+      "immagine": "https://m.media-amazon.com/images/I/81qBiCSoegL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 34.99,
+      "prezzo_abituale": 57.07,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 39,90€ (media Camel 57€).",
+      "trovata_il": "2026-12-07T17:37:02+01:00"
+    },
+    {
+      "id": "B0HBR9SZ58",
+      "titolo": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
+      "url": "https://www.amazon.it/dp/B0HBR9SZ58",
+      "immagine": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 39,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico, sotto il minimo degli ultimi 30 giorni (45€). Listino 59,99€.",
+      "trovata_il": "2026-12-07T17:37:02+01:00"
+    },
     {
       "id": "B0DSJ5ZH8F",
       "titolo": "UGREEN Docking Station Hub USB-C con supporto per Mac Mini M4",
@@ -2968,36 +2998,6 @@
       "venditore": "bracketsales123 (spedito da Amazon)",
       "nota": "Nuovo minimo storico: 34,90€ (prima 38,67€ su Camel, media 46,69€, listino 49,99€); spedito da Amazon.",
       "trovata_il": "2026-12-03T09:24:19+01:00"
-    },
-    {
-      "id": "B0FBH34TNZ",
-      "titolo": "Samsung Galaxy Watch8 (Dark Gray, BT, 44mm), Galaxy AI",
-      "url": "https://www.amazon.it/dp/B0FBH34TNZ",
-      "immagine": "https://m.media-amazon.com/images/I/4176mlb76ZL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 229.99,
-      "prezzo_abituale": 278.75,
-      "minimo_storico": 227.04,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico (227,04€, Camel); venduto e spedito da Amazon, media 278,75€, listino 359€.",
-      "trovata_il": "2026-12-03T09:13:11+01:00"
-    },
-    {
-      "id": "B08DMT3N6S",
-      "titolo": "Hisense DH3S902BWCCA Asciugatrice a Pompa di Calore 9 kg, A+++, WiFi",
-      "url": "https://www.amazon.it/dp/B08DMT3N6S",
-      "immagine": "https://m.media-amazon.com/images/I/81fsMnIVQKL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 449.9,
-      "prezzo_abituale": 510.94,
-      "minimo_storico": 473.76,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 449,90€ venduto da Amazon, sotto il precedente minimo di 473,76€ (CamelCamelCamel, media 510,94€).",
-      "trovata_il": "2026-12-03T09:08:56+01:00"
     }
   ]
 }
