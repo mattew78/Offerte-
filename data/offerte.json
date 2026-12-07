@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T00:22:25+01:00",
+  "aggiornato": "2026-12-07T03:03:09+01:00",
   "offerte": [
+    {
+      "id": "B09MZG2ZCZ",
+      "titolo": "Music Sound Auricolari Fullcolor In-Ear con filo e microfono, jack 3,5 mm - Nero",
+      "url": "https://www.amazon.it/dp/B09MZG2ZCZ",
+      "immagine": "https://m.media-amazon.com/images/I/71dGLB8JC9L._AC_SX425_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 5.99,
+      "prezzo_abituale": 8.9,
+      "minimo_storico": 5.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: CamelCamelCamel registra solo 8,90€ come prezzo Amazon. Venduto da Amazon, ultimo pezzo disponibile.",
+      "trovata_il": "2026-12-07T03:03:09+01:00"
+    },
     {
       "id": "B0F6CXDXG1",
       "titolo": "Hoover HW3 Aspirapolvere e Lavapavimenti Senza Fili",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (TracciaPrezzo): 1.489€ venduto da Amazon, media 30gg 1.780€, massimo 2.149€",
-      "trovata_il": "2026-12-02T19:50:19+01:00"
-    },
-    {
-      "id": "B0HPGNBC37",
-      "titolo": "Apple iMac 24\", computer desktop all-in-one con chip M6 - Argento",
-      "url": "https://www.amazon.it/dp/B0HPGNBC37",
-      "immagine": "https://m.media-amazon.com/images/I/31Uu72P2IwL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1799.0,
-      "prezzo_abituale": 1961.73,
-      "minimo_storico": 1799.0,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per l'iMac M6: 1.799€ venduto da Amazon, media 30gg 1.962€ (TracciaPrezzo)",
       "trovata_il": "2026-12-02T19:50:19+01:00"
     }
   ]
