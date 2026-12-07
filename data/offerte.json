@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T16:26:27+01:00",
+  "aggiornato": "2026-12-07T16:37:36+01:00",
   "offerte": [
+    {
+      "id": "B0F5GRCTLT",
+      "titolo": "SteelSeries Arctis Nova 3P Wireless, cuffie gaming multipiattaforma",
+      "url": "https://www.amazon.it/dp/B0F5GRCTLT",
+      "immagine": "https://m.media-amazon.com/images/I/41rL7-h6H1L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 69.99,
+      "prezzo_abituale": 90,
+      "minimo_storico": 69.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 79,99€, media Camel 90€). Listino 109,99€.",
+      "trovata_il": "2026-12-07T16:37:36+01:00"
+    },
     {
       "id": "B0C6KFZC9Z",
       "titolo": "Soundcore di Anker Space One, cuffie Bluetooth over-ear con ANC adattiva",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 64,96€ da Amazon (prima 69,99€, min 30gg 69,99€; media Camel 80,63€, listino 124,99€).",
-      "trovata_il": "2026-12-03T09:08:56+01:00"
-    },
-    {
-      "id": "B0DWNFPTB6",
-      "titolo": "Swiffer Dry Ricariche Microfibra Catturapolvere, 216 panni, Giga Pack",
-      "url": "https://www.amazon.it/dp/B0DWNFPTB6",
-      "immagine": "https://m.media-amazon.com/images/I/71TmABFb5eL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.97,
-      "prezzo_abituale": 50.8,
-      "minimo_storico": 27.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul prezzo più basso degli ultimi 30 giorni (50,80€); vicino al minimo storico di 27,99€ (Camel), media 57,87€.",
       "trovata_il": "2026-12-03T09:08:56+01:00"
     }
   ]
