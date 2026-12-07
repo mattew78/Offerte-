@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-07T15:56:37+01:00",
+  "aggiornato": "2026-12-07T16:09:21+01:00",
   "offerte": [
+    {
+      "id": "B0FHK4PCHX",
+      "titolo": "Baseus Eli Sport2 cuffie open ear sport, 45h, IPX7, Bluetooth 6.0",
+      "url": "https://www.amazon.it/dp/B0FHK4PCHX",
+      "immagine": "https://m.media-amazon.com/images/I/31OEcaLZk2L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.74,
+      "prezzo_abituale": 66.19,
+      "minimo_storico": 23.74,
+      "sconto_percentuale": 64,
+      "tipo": "offerta",
+      "venditore": "Baseus Brand Store (spedito da Amazon)",
+      "nota": "Store ufficiale Baseus. Camel lo registrava a 66,19€ (nov 2025); listino 69,99€. Storico scarso.",
+      "trovata_il": "2026-12-07T16:09:21+01:00"
+    },
+    {
+      "id": "B0F3CMVVK8",
+      "titolo": "Amazon Basics Mocio lavapavimenti a spruzzo con 3 panni lavabili",
+      "url": "https://www.amazon.it/dp/B0F3CMVVK8",
+      "immagine": "https://m.media-amazon.com/images/I/41DnG8rtmNL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.29,
+      "prezzo_abituale": 21.25,
+      "minimo_storico": 15.29,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 16,45€, media Camel 21,25€).",
+      "trovata_il": "2026-12-07T16:09:21+01:00"
+    },
+    {
+      "id": "B0DKKL9152",
+      "titolo": "Philips Airfryer 5000 friggitrice ad aria doppio cestello 9L con vapore",
+      "url": "https://www.amazon.it/dp/B0DKKL9152",
+      "immagine": "https://m.media-amazon.com/images/I/41YbRPzKodL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 179.99,
+      "prezzo_abituale": 243.98,
+      "minimo_storico": 163.9,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (163,90€), media Camel 244€. Listino 269,99€.",
+      "trovata_il": "2026-12-07T16:09:21+01:00"
+    },
     {
       "id": "B0H637BSQR",
       "titolo": "Trust Yeddi Tappetino Mouse con Poggiapolsi Ergonomico per Ufficio, Nero",
@@ -2953,51 +2998,6 @@
       "venditore": "Amazon",
       "nota": "A un passo dal minimo storico (14,69€, Camel); -27% sul minimo dei 30 giorni (20,57€).",
       "trovata_il": "2026-12-03T09:08:56+01:00"
-    },
-    {
-      "id": "B01M5DGZBN",
-      "titolo": "Manfrotto MPMXPROA4 Monopiede Xpro Over, Alluminio, 4 Sezioni",
-      "url": "https://www.amazon.it/dp/B01M5DGZBN",
-      "immagine": "https://m.media-amazon.com/images/I/418eSOS-RFL._SS850.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 67.19,
-      "prezzo_abituale": 88.4,
-      "minimo_storico": 60.99,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon a 67,19€ (-49% sul listino 131,99€; media Amazon 88,40€): vicino al minimo storico di 60,99€ (Black Friday, CamelCamelCamel)",
-      "trovata_il": "2026-12-03T07:53:57+01:00"
-    },
-    {
-      "id": "B0HF47DNBR",
-      "titolo": "STRONG Powerline WiFi AV600 con Presa Passante, 300 Mbps, Kit",
-      "url": "https://www.amazon.it/dp/B0HF47DNBR",
-      "immagine": "https://m.media-amazon.com/images/I/51AZE0f2rPL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon a 59,99€ invece di 79,99€: segnalato come minimo storico (nessuno storico Camel per questo ASIN)",
-      "trovata_il": "2026-12-03T05:33:54+01:00"
-    },
-    {
-      "id": "B0D97XZFN8",
-      "titolo": "Hama Tappetino per mouse in alluminio, argento",
-      "url": "https://www.amazon.it/dp/B0D97XZFN8",
-      "immagine": "https://m.media-amazon.com/images/I/51pmHHIyhgL._AC_SL1100_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 8.49,
-      "prezzo_abituale": 20.05,
-      "minimo_storico": 8.49,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon a 8,49€: sotto gli unici 9,99€ Amazon registrati da Camel (gen 2025), terzi a 29,74€. Segnalato come errore su Telegram, ma sembra solo un buon minimo",
-      "trovata_il": "2026-12-03T05:25:41+01:00"
     }
   ]
 }
