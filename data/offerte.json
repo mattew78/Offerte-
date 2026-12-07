@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T10:06:30+01:00",
+  "aggiornato": "2026-12-07T10:25:02+01:00",
   "offerte": [
+    {
+      "id": "B0DB2HLSS9",
+      "titolo": "Logitech MX Ergo S mouse trackball wireless avanzato",
+      "url": "https://www.amazon.it/dp/B0DB2HLSS9",
+      "immagine": "https://m.media-amazon.com/images/I/61Xsc-lNsXL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 101.31,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Trackball Logitech al minimo storico: 59,99 € contro una media di 101,31 € (CamelCamelCamel); -40% sul listino di 99,99 €.",
+      "trovata_il": "2026-12-07T10:25:02+01:00"
+    },
     {
       "id": "B0FXX69KTG",
       "titolo": "Hisense RS3P558NEFE Frigorifero Side by Side 544 litri, Total No Frost, Motore Inverter, Classe E, Nero",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduta e spedita da Amazon a 59,99€ (-40% sul listino 99,99€, di solito 69,99€): vicino al minimo storico di 56,30€ (luglio 2026)",
       "trovata_il": "2026-12-02T21:23:03+01:00"
-    },
-    {
-      "id": "B0CBBPCSRN",
-      "titolo": "Razer Huntsman Mini (switch ottici viola) - Tastiera gaming 60%, layout italiano, nera",
-      "url": "https://www.amazon.it/dp/B0CBBPCSRN",
-      "immagine": "https://m.media-amazon.com/images/I/41s24yhCpeL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 78.99,
-      "prezzo_abituale": 96.11,
-      "minimo_storico": 78.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduta da Amazon a 78,99€: sotto il minimo registrato da CamelCamelCamel (86,47€, media 96,11€); listino 129,99€",
-      "trovata_il": "2026-12-02T21:11:57+01:00"
     }
   ]
 }
