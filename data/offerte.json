@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T08:55:47+01:00",
+  "aggiornato": "2026-12-07T09:52:18+01:00",
   "offerte": [
+    {
+      "id": "B0C2S2J7JP",
+      "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Nero, con Accesso Anticipato ad Alexa+",
+      "url": "https://www.amazon.it/dp/B0C2S2J7JP",
+      "immagine": "https://m.media-amazon.com/images/I/71JwhL4aD+L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.99,
+      "prezzo_abituale": 76.72,
+      "minimo_storico": 44.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 44,99 € contro il precedente minimo di 49,90 € (CamelCamelCamel, media 76,72 €). -10% sul minimo degli ultimi 30 giorni. Venduto da Amazon.",
+      "trovata_il": "2026-12-07T09:52:18+01:00"
+    },
     {
       "id": "B0CXSPR2HY",
       "titolo": "cellularline Mag Speaker - Speaker Bluetooth magnetico 3W, 12 ore, per iPhone 12+ e smartphone magnetici - Nero",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduta da Amazon a 59,99€: è il prezzo più basso trovato in Italia (altrove 77-111€, Yeppon 97,99€). Il listino da 149,90€ è gonfiato",
       "trovata_il": "2026-12-02T20:38:42+01:00"
-    },
-    {
-      "id": "B0FJG3NRSD",
-      "titolo": "DREAME H15 Pro FoamWash Aspirapolvere Lavapavimenti, Pulizia Mirata",
-      "url": "https://www.amazon.it/dp/B0FJG3NRSD",
-      "immagine": "https://m.media-amazon.com/images/I/31zqlQGHPIL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 349.99,
-      "prezzo_abituale": 579.21,
-      "minimo_storico": 349.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 409€ (giu 2026, CamelCamelCamel), media 579€; listino 599€. Venduto da Amazon",
-      "trovata_il": "2026-12-02T20:23:33+01:00"
     }
   ]
 }
