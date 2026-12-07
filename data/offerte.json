@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T12:09:00+01:00",
+  "aggiornato": "2026-12-07T12:18:58+01:00",
   "offerte": [
+    {
+      "id": "B0B59V9SVM",
+      "titolo": "Girmi BL03 Bollitore Pieghevole da viaggio in Silicone, 0,6 L, 600 W",
+      "url": "https://www.amazon.it/dp/B0B59V9SVM",
+      "immagine": "https://m.media-amazon.com/images/I/61T+P8VzXuL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.9,
+      "prezzo_abituale": 31.9,
+      "minimo_storico": 19.9,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 22,50€ a marzo 2026, media Camel 27,56€).",
+      "trovata_il": "2026-12-07T12:18:58+01:00"
+    },
     {
       "id": "B00187DV14",
       "titolo": "FoodSaver V2860 Macchina Sottovuoto per Alimenti Secchi/Umidi, Sigillatura Automatica",
@@ -2983,21 +2998,6 @@
       "venditore": "AOSOM (store ufficiale HOMCOM)",
       "nota": "64,56€, sotto il minimo dei 30 giorni di Amazon (75,95€): minimo storico (segnalato da Erroreofferte). Spedizione gratuita",
       "trovata_il": "2026-12-02T22:25:38+01:00"
-    },
-    {
-      "id": "B0722JC9PJ",
-      "titolo": "Razer Goliathus Mobile Stealth Edition - Tappetino per mouse da gioco, nero",
-      "url": "https://www.amazon.it/dp/B0722JC9PJ",
-      "immagine": "https://m.media-amazon.com/images/I/31bqa66iF6L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.7,
-      "prezzo_abituale": 18.16,
-      "minimo_storico": 13.7,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon a 13,70€: minimo storico (segnalato da Scontiamolo), sotto il minimo dei 30 giorni (14,71€)",
-      "trovata_il": "2026-12-02T22:11:28+01:00"
     }
   ]
 }
