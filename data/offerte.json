@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T16:37:36+01:00",
+  "aggiornato": "2026-12-07T16:56:38+01:00",
   "offerte": [
+    {
+      "id": "B0DSJ5ZH8F",
+      "titolo": "UGREEN Docking Station Hub USB-C con supporto per Mac Mini M4",
+      "url": "https://www.amazon.it/dp/B0DSJ5ZH8F",
+      "immagine": "https://m.media-amazon.com/images/I/31qCory5lgL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 75.09,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "UGREEN (spedito da Amazon)",
+      "nota": "Al minimo storico (59,99€), media Camel 75€. Listino 99,99€.",
+      "trovata_il": "2026-12-07T16:56:38+01:00"
+    },
     {
       "id": "B0F5GRCTLT",
       "titolo": "SteelSeries Arctis Nova 3P Wireless, cuffie gaming multipiattaforma",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 449,90€ venduto da Amazon, sotto il precedente minimo di 473,76€ (CamelCamelCamel, media 510,94€).",
-      "trovata_il": "2026-12-03T09:08:56+01:00"
-    },
-    {
-      "id": "B0DCGGCRHQ",
-      "titolo": "Philips Sonicare 5500 spazzolino elettrico sonico HX7110/01",
-      "url": "https://www.amazon.it/dp/B0DCGGCRHQ",
-      "immagine": "https://m.media-amazon.com/images/I/71ZPi0nO62L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 64.96,
-      "prezzo_abituale": 80.63,
-      "minimo_storico": 69.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 64,96€ da Amazon (prima 69,99€, min 30gg 69,99€; media Camel 80,63€, listino 124,99€).",
       "trovata_il": "2026-12-03T09:08:56+01:00"
     }
   ]
