@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T14:11:12+01:00",
+  "aggiornato": "2026-12-07T15:35:00+01:00",
   "offerte": [
+    {
+      "id": "B09T97B5F8",
+      "titolo": "ASUS ZenWiFi BD4 Mesh WiFi 7, 2 pezzi, 3600 Mbps, due porte 2,5G, Bianco",
+      "url": "https://www.amazon.it/dp/B09T97B5F8",
+      "immagine": "https://m.media-amazon.com/images/I/21OJURNZUfL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 113.2,
+      "prezzo_abituale": 201.25,
+      "minimo_storico": 113.2,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 179€, media Camel 201€). Listino 229€.",
+      "trovata_il": "2026-12-07T15:35:00+01:00"
+    },
     {
       "id": "B0FP2KH5FP",
       "titolo": "Ninja CREAMi Deluxe, gelatiera con 10 programmi e 2 vasetti",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon Media EU",
       "nota": "Codice digitale venduto da Amazon a 35,99€ invece di 59,99€ (-40%); nessuno storico Amazon su Camel, terzi a 59,99€",
       "trovata_il": "2026-12-03T04:39:20+01:00"
-    },
-    {
-      "id": "B0GWN8FYTQ",
-      "titolo": "LG OLED evo AI 55 Pollici, Serie C6 2026 Smart TV 4K - OLED55C64LA",
-      "url": "https://www.amazon.it/dp/B0GWN8FYTQ",
-      "immagine": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 999.0,
-      "prezzo_abituale": 1899.0,
-      "minimo_storico": 999.0,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon a 999€ (listino 1899€): 100€ sotto i 1099,99€ già segnalati il 29/11, probabile nuovo minimo",
-      "trovata_il": "2026-12-03T04:23:03+01:00"
     }
   ]
 }
