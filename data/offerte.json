@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T15:35:00+01:00",
+  "aggiornato": "2026-12-07T15:56:37+01:00",
   "offerte": [
+    {
+      "id": "B0H637BSQR",
+      "titolo": "Trust Yeddi Tappetino Mouse con Poggiapolsi Ergonomico per Ufficio, Nero",
+      "url": "https://www.amazon.it/dp/B0H637BSQR",
+      "immagine": "https://m.media-amazon.com/images/I/71EdnrSo6nL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 5.99,
+      "prezzo_abituale": 9.99,
+      "minimo_storico": 5.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico, -40% sul prezzo abituale di 9,99€.",
+      "trovata_il": "2026-12-07T15:56:37+01:00"
+    },
     {
       "id": "B09T97B5F8",
       "titolo": "ASUS ZenWiFi BD4 Mesh WiFi 7, 2 pezzi, 3600 Mbps, due porte 2,5G, Bianco",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon a 8,49€: sotto gli unici 9,99€ Amazon registrati da Camel (gen 2025), terzi a 29,74€. Segnalato come errore su Telegram, ma sembra solo un buon minimo",
       "trovata_il": "2026-12-03T05:25:41+01:00"
-    },
-    {
-      "id": "B0H4S8BVGL",
-      "titolo": "F1 25 2026 Season Edition | Xbox Series X|S - Codice download",
-      "url": "https://www.amazon.it/dp/B0H4S8BVGL",
-      "immagine": "https://m.media-amazon.com/images/I/71wrWO2KTWL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 35.99,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 35.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Codice digitale venduto da Amazon a 35,99€ invece di 59,99€ (-40%); nessuno storico Amazon su Camel, terzi a 59,99€",
-      "trovata_il": "2026-12-03T04:39:20+01:00"
     }
   ]
 }
