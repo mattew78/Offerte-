@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-07T13:20:54+01:00",
+  "aggiornato": "2026-12-07T13:35:10+01:00",
   "offerte": [
+    {
+      "id": "B0DGHM5N6V",
+      "titolo": "Apple Custodia MagSafe in silicone per iPhone 16 - Fucsia",
+      "url": "https://www.amazon.it/dp/B0DGHM5N6V",
+      "immagine": "https://m.media-amazon.com/images/I/612CAYz3p2L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 59,
+      "minimo_storico": null,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Custodia originale Apple a metà del prezzo consigliato (59€).",
+      "trovata_il": "2026-12-07T13:35:10+01:00"
+    },
+    {
+      "id": "B0HBRCX8L8",
+      "titolo": "Sony WH-CH730N Cuffie Wireless con Cancellazione Rumore - Bianco esclusivo",
+      "url": "https://www.amazon.it/dp/B0HBRCX8L8",
+      "immagine": "https://m.media-amazon.com/images/I/61cTfTeulML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 89,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Tecnofferte (modello nuovo, prima 119,99€ su Camel).",
+      "trovata_il": "2026-12-07T13:35:10+01:00"
+    },
     {
       "id": "B0D3VKDQSN",
       "titolo": "moto buds auricolari wireless ANC 50dB Dolby Atmos, PANTONE Starlight Blue",
@@ -2968,36 +2998,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Offerta a tempo a 125,97€: sotto i 139,99€ abituali delle altre versioni M330 Plus, probabile minimo. Il -69% sul 'minimo 30gg' di 399,99€ è gonfiato",
       "trovata_il": "2026-12-03T03:39:50+01:00"
-    },
-    {
-      "id": "B0HMSHBMLZ",
-      "titolo": "Battlefield 6 Game of the Year Edition PC | Codice EA App",
-      "url": "https://www.amazon.it/dp/B0HMSHBMLZ",
-      "immagine": "https://m.media-amazon.com/images/I/71UBVcoxqSL._AC_SL1200_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 54.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Codice digitale GOTY venduto da Amazon a 54,99€ invece di 99,99€ (-45%), stesso prezzo dello store EA; nessuno storico Keepa/Camel per il nuovo ASIN",
-      "trovata_il": "2026-12-03T03:19:04+01:00"
-    },
-    {
-      "id": "B0FBH27WGW",
-      "titolo": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana]",
-      "url": "https://www.amazon.it/dp/B0FBH27WGW",
-      "immagine": "https://m.media-amazon.com/images/I/4176mlb76ZL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 226.6,
-      "prezzo_abituale": 267.84,
-      "minimo_storico": 227.51,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "226,60€ venduto da Amazon: nuovo minimo storico, sotto il precedente minimo CamelCamelCamel (227,51€, giu 2026; media 267,84€, listino 379€)",
-      "trovata_il": "2026-12-02T23:52:07+01:00"
     }
   ]
 }
