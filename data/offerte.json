@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T12:32:43+01:00",
+  "aggiornato": "2026-12-07T12:54:14+01:00",
   "offerte": [
+    {
+      "id": "B07F9V8HMS",
+      "titolo": "Totò Piccinni Albero di Natale NOEL folto realistico 150 cm, Verde, con borsone e scatola",
+      "url": "https://www.amazon.it/dp/B07F9V8HMS",
+      "immagine": "https://m.media-amazon.com/images/I/819mU2etqiL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 26.98,
+      "prezzo_abituale": 49.99,
+      "minimo_storico": 26.98,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Magazzini Totò Piccinni",
+      "nota": "Nuovo minimo storico (prima 27,99€, media Camel 52€). Venduto dal negozio ufficiale del marchio.",
+      "trovata_il": "2026-12-07T12:54:14+01:00"
+    },
     {
       "id": "B0F6YV2C32",
       "titolo": "Ninja Dual Zone MAX, Friggitrice ad Aria da 9,5 L, 6 Funzioni, Beige/Oro",
@@ -2983,21 +2998,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "139,99€: -67% sul minimo 30gg Amazon (419,99€), pari al minimo storico CamelCamelCamel (139,98€, media 289€). Venduto dal marchio, spedito da Amazon",
       "trovata_il": "2026-12-02T23:38:26+01:00"
-    },
-    {
-      "id": "B0FVG6J273",
-      "titolo": "Yakuza 0 Director’s Cut",
-      "url": "https://www.amazon.it/dp/B0FVG6J273",
-      "immagine": "https://m.media-amazon.com/images/I/51UT9M6QueL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 22.99,
-      "prezzo_abituale": 42.99,
-      "minimo_storico": 22.99,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "22,99€ venduto e spedito da Amazon: minimo storico (sotto il minimo CamelCamelCamel di 32,49€ e il minimo 30gg Amazon di 28,06€). Prezzo abituale 42,99€",
-      "trovata_il": "2026-12-02T23:07:43+01:00"
     }
   ]
 }
