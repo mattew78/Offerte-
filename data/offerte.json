@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-07T09:52:18+01:00",
+  "aggiornato": "2026-12-07T10:06:30+01:00",
   "offerte": [
+    {
+      "id": "B0FXX69KTG",
+      "titolo": "Hisense RS3P558NEFE Frigorifero Side by Side 544 litri, Total No Frost, Motore Inverter, Classe E, Nero",
+      "url": "https://www.amazon.it/dp/B0FXX69KTG",
+      "immagine": "https://m.media-amazon.com/images/I/61MaCE5Su5L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 649,
+      "prezzo_abituale": 829,
+      "minimo_storico": 649,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Frigorifero side by side da 544 L segnalato al minimo storico: 649 € contro un listino di 829 €. CamelCamelCamel registrava 719 € a giugno. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-07T10:06:30+01:00"
+    },
     {
       "id": "B0C2S2J7JP",
       "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Nero, con Accesso Anticipato ad Alexa+",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduta da Amazon a 78,99€: sotto il minimo registrato da CamelCamelCamel (86,47€, media 96,11€); listino 129,99€",
       "trovata_il": "2026-12-02T21:11:57+01:00"
-    },
-    {
-      "id": "B0FCCB583S",
-      "titolo": "SEVERIN Friggitrice ad Aria Dual Zone 8 L (2x4 L), 2600 W, display touch - FR 2463",
-      "url": "https://www.amazon.it/dp/B0FCCB583S",
-      "immagine": "https://m.media-amazon.com/images/I/515c+AsZadL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 97.99,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduta da Amazon a 59,99€: è il prezzo più basso trovato in Italia (altrove 77-111€, Yeppon 97,99€). Il listino da 149,90€ è gonfiato",
-      "trovata_il": "2026-12-02T20:38:42+01:00"
     }
   ]
 }
