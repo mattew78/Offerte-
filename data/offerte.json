@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T22:10:29+01:00",
+  "aggiornato": "2026-12-08T22:34:24+01:00",
   "offerte": [
+    {
+      "id": "B0FSGN86M9",
+      "titolo": "JBL Tune 530BT cuffie on-ear wireless Bluetooth, nero",
+      "url": "https://www.amazon.it/dp/B0FSGN86M9",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 38.99,
+      "prezzo_abituale": 49.02,
+      "minimo_storico": 38.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima mai sotto 44,99€ (Camel); listino 59,99€ (-35%).",
+      "trovata_il": "2026-12-08T22:34:24+01:00"
+    },
     {
       "id": "B0H1CYLHXX",
       "titolo": "POCO X8 Pro smartphone 12+512GB",
@@ -2981,21 +2996,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (49,99€), prezzo medio 107,17€, listino 129,99€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:14:00+01:00"
-    },
-    {
-      "id": "B0DFJGKW2L",
-      "titolo": "XIAOMI X20 Pro Robot aspirapolvere con lavaggio, aspirazione 7000 Pa",
-      "url": "https://www.amazon.it/dp/B0DFJGKW2L",
-      "immagine": "https://m.media-amazon.com/images/I/31P42hurRLL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.99,
-      "prezzo_abituale": 420.89,
-      "minimo_storico": 349.0,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 349€, media 420,89€), venduto da Amazon",
-      "trovata_il": "2026-12-04T00:50:42+01:00"
     }
   ]
 }
