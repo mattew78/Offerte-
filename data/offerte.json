@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T22:34:24+01:00",
+  "aggiornato": "2026-12-08T22:46:24+01:00",
   "offerte": [
+    {
+      "id": "B0CRT1VB6F",
+      "titolo": "Soundcore di Anker Sport X20, cuffie Bluetooth in-ear sport con ANC, IP68",
+      "url": "https://www.amazon.it/dp/B0CRT1VB6F",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 55.99,
+      "prezzo_abituale": 74.9,
+      "minimo_storico": 55.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (Camel), media 74,90€; listino 99,99€ (-44%).",
+      "trovata_il": "2026-12-08T22:46:24+01:00"
+    },
     {
       "id": "B0FSGN86M9",
       "titolo": "JBL Tune 530BT cuffie on-ear wireless Bluetooth, nero",
@@ -2981,21 +2996,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (1.690,71€, luglio 2026), media 12 mesi 1.958€, di solito 2.239€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:21:00+01:00"
-    },
-    {
-      "id": "B0C92MHTGC",
-      "titolo": "Ring Spioncino digitale con videocamera (Door View Cam), videocitofono senza fili HD 1080p",
-      "url": "https://www.amazon.it/dp/B0C92MHTGC",
-      "immagine": "https://m.media-amazon.com/images/I/41bB6SKMEcL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 107.17,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (49,99€), prezzo medio 107,17€, listino 129,99€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:14:00+01:00"
     }
   ]
 }
