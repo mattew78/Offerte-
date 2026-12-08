@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T00:05:36+01:00",
+  "aggiornato": "2026-12-09T00:50:21+01:00",
   "offerte": [
+    {
+      "id": "B0DLGCN35N",
+      "titolo": "soundcore di Anker AeroClip, cuffie Bluetooth open ear clip-on",
+      "url": "https://www.amazon.it/dp/B0DLGCN35N",
+      "immagine": "https://m.media-amazon.com/images/I/21U3LKC1JuL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 78.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 78.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT, spedito da Amazon",
+      "nota": "Nuovo minimo storico: prima 84,99€ (Camel, terzi) e 116,60€ da Amazon; media 129,99€.",
+      "trovata_il": "2026-12-09T00:50:21+01:00"
+    },
     {
       "id": "B07MC6D6NZ",
       "titolo": "Edifier T5s subwoofer attivo 8 pollici 70 W",
@@ -2980,21 +2995,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico TracciaPrezzo (1.302,03€), media 30 giorni 1.402€, massimo 1.494€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:23:57+01:00"
-    },
-    {
-      "id": "B0FH21TM4L",
-      "titolo": "Insta360 GO Ultra Pack Creator Bianco - Mini action cam 4K",
-      "url": "https://www.amazon.it/dp/B0FH21TM4L",
-      "immagine": "https://m.media-amazon.com/images/I/31jwVRue64L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 379.0,
-      "prezzo_abituale": 424.08,
-      "minimo_storico": 379.0,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Al minimo storico (379€), di solito 479€, media 12 mesi 424€; venduto dallo store ufficiale Insta360 e spedito da Amazon",
       "trovata_il": "2026-12-04T01:23:57+01:00"
     }
   ]
