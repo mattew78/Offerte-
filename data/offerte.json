@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T20:06:52+01:00",
+  "aggiornato": "2026-12-08T20:19:41+01:00",
   "offerte": [
+    {
+      "id": "B09LHBHXCC",
+      "titolo": "ASUS ROG RYUJIN III 360 ARGB EXTREME dissipatore AIO a liquido, Nero",
+      "url": "https://www.amazon.it/dp/B09LHBHXCC",
+      "immagine": "https://m.media-amazon.com/images/I/71g17w8PO7L._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 247.99,
+      "prezzo_abituale": 382.31,
+      "minimo_storico": 247.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 328,14€ su Amazon secondo Camel), media 382,31€.",
+      "trovata_il": "2026-12-08T20:19:41+01:00"
+    },
     {
       "id": "B07W4DHRYQ",
       "titolo": "Logitech Brio 300 webcam Full HD con otturatore privacy - Bianco",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Cine Sud srl",
       "nota": "Nuovo minimo storico (prima 15,90€ Amazon e 16,18€ il 02/12). Venduto da Cine Sud.",
-      "trovata_il": "2026-12-03T22:24:48+01:00"
-    },
-    {
-      "id": "B08HGHX8HR",
-      "titolo": "ASUS ROG Delta II cuffie gaming wireless, nere",
-      "url": "https://www.amazon.it/dp/B08HGHX8HR",
-      "immagine": "https://m.media-amazon.com/images/I/71HtKX2N0PL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 159.9,
-      "prezzo_abituale": 231.85,
-      "minimo_storico": 149.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (149,99€); media Camel 231,85€, listino 259,90€.",
       "trovata_il": "2026-12-03T22:24:48+01:00"
     }
   ]
