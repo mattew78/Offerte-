@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T19:21:56+01:00",
+  "aggiornato": "2026-12-08T20:06:52+01:00",
   "offerte": [
+    {
+      "id": "B07W4DHRYQ",
+      "titolo": "Logitech Brio 300 webcam Full HD con otturatore privacy - Bianco",
+      "url": "https://www.amazon.it/dp/B07W4DHRYQ",
+      "immagine": "https://m.media-amazon.com/images/I/51nJjNRoNLL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 28.49,
+      "prezzo_abituale": 53.27,
+      "minimo_storico": 28.49,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 40,69€ secondo Camel), media 53,27€; -52% sui 59,99€ recenti.",
+      "trovata_il": "2026-12-08T20:06:52+01:00"
+    },
+    {
+      "id": "B0F1V3N383",
+      "titolo": "Logitech Brio 4K webcam per videochiamate",
+      "url": "https://www.amazon.it/dp/B0F1V3N383",
+      "immagine": "https://m.media-amazon.com/images/I/51KIsAkiqqL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 90.24,
+      "prezzo_abituale": 132.99,
+      "minimo_storico": 90.24,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 99,99€ secondo Camel), media 132,99€.",
+      "trovata_il": "2026-12-08T20:06:52+01:00"
+    },
     {
       "id": "B0GSS73FLQ",
       "titolo": "Ninja MAX PRO friggitrice ad aria formato famiglia, 6 funzioni, Beige/Oro",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (149,99€); media Camel 231,85€, listino 259,90€.",
       "trovata_il": "2026-12-03T22:24:48+01:00"
-    },
-    {
-      "id": "B0FHBCYH5N",
-      "titolo": "Samsung Caricabatteria Super Fast Charging 45W con cavo USB-C",
-      "url": "https://www.amazon.it/dp/B0FHBCYH5N",
-      "immagine": "https://m.media-amazon.com/images/I/51rNL7ZHu0L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 25.84,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (media Camel 25,84€; listino 54,90€).",
-      "trovata_il": "2026-12-03T22:02:41+01:00"
-    },
-    {
-      "id": "B0FR9DHN1W",
-      "titolo": "Mario Tennis Fever - Nintendo Switch 2 - Ed. Italiana",
-      "url": "https://www.amazon.it/dp/B0FR9DHN1W",
-      "immagine": "https://m.media-amazon.com/images/I/81NuMsrcHyL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 47.99,
-      "prezzo_abituale": 69.17,
-      "minimo_storico": 47.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 49,49€ il 22/06; media Camel 69,17€, listino 79,99€).",
-      "trovata_il": "2026-12-03T21:55:34+01:00"
     }
   ]
 }
