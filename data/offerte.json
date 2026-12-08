@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T15:56:23+01:00",
+  "aggiornato": "2026-12-08T16:07:11+01:00",
   "offerte": [
+    {
+      "id": "B0FDQTRVSZ",
+      "titolo": "Tapo C660 KIT telecamera WiFi esterna 4K 8MP a energia solare, 360°, batteria 10000mAh",
+      "url": "https://www.amazon.it/dp/B0FDQTRVSZ",
+      "immagine": "https://m.media-amazon.com/images/I/41STW1L-OSL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 128.99,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima il più basso era 119,99€ (Camel), media 129€.",
+      "trovata_il": "2026-12-08T16:07:11+01:00"
+    },
     {
       "id": "B09T935X38",
       "titolo": "Sennheiser MOMENTUM True Wireless 3 - auricolari Bluetooth con ANC adattiva, nere",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "-46% sul prezzo ufficiale Samsung di 89,90€. Prodotto nuovo, senza storico prezzi.",
       "trovata_il": "2026-12-03T13:03:44+01:00"
-    },
-    {
-      "id": "B07W7KV3SR",
-      "titolo": "Ultimate Ears WONDERBOOM PLAY altoparlante Bluetooth portatile impermeabile, Nero",
-      "url": "https://www.amazon.it/dp/B07W7KV3SR",
-      "immagine": "https://m.media-amazon.com/images/I/81lM1oCBRKL._AC_SX679_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 35.99,
-      "prezzo_abituale": 63.53,
-      "minimo_storico": 35.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 47,99€ a settembre, media 63,53€ su CamelCamelCamel). Listino 59,99€.",
-      "trovata_il": "2026-12-03T12:54:16+01:00"
     }
   ]
 }
