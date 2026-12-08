@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T22:46:24+01:00",
+  "aggiornato": "2026-12-08T23:15:58+01:00",
   "offerte": [
+    {
+      "id": "B0DZJ848RQ",
+      "titolo": "Verbatim cavo USB-C a USB-C 60W magnetico 120 cm, blu",
+      "url": "https://www.amazon.it/dp/B0DZJ848RQ",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.9,
+      "prezzo_abituale": 19.96,
+      "minimo_storico": 11.9,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico; a ottobre era 19,96€ da terzi (Camel).",
+      "trovata_il": "2026-12-08T23:15:58+01:00"
+    },
     {
       "id": "B0CRT1VB6F",
       "titolo": "Soundcore di Anker Sport X20, cuffie Bluetooth in-ear sport con ANC, IP68",
@@ -2980,21 +2995,6 @@
       "tipo": "offerta",
       "venditore": "Tineco (spedito da Amazon)",
       "nota": "Al minimo storico (298,99€ secondo TracciaPrezzo), media 12 mesi 378,77€, massimo 499€; venduto da Tineco e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:21:00+01:00"
-    },
-    {
-      "id": "B0BLJNVXK4",
-      "titolo": "Canon EOS R6 Mark II Mirrorless Full Frame 24,2MP, Stabilizzazione 8 Stop (solo corpo)",
-      "url": "https://www.amazon.it/dp/B0BLJNVXK4",
-      "immagine": "https://m.media-amazon.com/images/I/31qdpGeNQCL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1699.0,
-      "prezzo_abituale": 1958.3,
-      "minimo_storico": 1690.71,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (1.690,71€, luglio 2026), media 12 mesi 1.958€, di solito 2.239€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:21:00+01:00"
     }
   ]
