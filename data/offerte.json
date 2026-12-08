@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T20:52:40+01:00",
+  "aggiornato": "2026-12-08T21:07:15+01:00",
   "offerte": [
+    {
+      "id": "B0BG8H6B3T",
+      "titolo": "Philips asciugacapelli Serie 3000 ionico 2100 W, blu scuro",
+      "url": "https://www.amazon.it/dp/B0BG8H6B3T",
+      "immagine": "https://m.media-amazon.com/images/I/71GrwP-KfPL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 22.76,
+      "prezzo_abituale": 26.6,
+      "minimo_storico": 22.47,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 22,47€ (Camel), media 26,60€; listino 44,99€ (-49%).",
+      "trovata_il": "2026-12-08T21:07:15+01:00"
+    },
     {
       "id": "B0FLB2LRM3",
       "titolo": "Nuovo Amazon Alexa Tablet 8, 4 GB RAM, 64 GB, display 8,7\"",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Kit Ring Doorbell Pro cablato + Chime a meno della metà del listino (264,98€); dispositivo Amazon, nessuno storico Camel.",
       "trovata_il": "2026-12-03T23:06:03+01:00"
-    },
-    {
-      "id": "B0FC31HQD4",
-      "titolo": "Final Fantasy Tactics - The Ivalice Chronicles - PS5",
-      "url": "https://www.amazon.it/dp/B0FC31HQD4",
-      "immagine": "https://m.media-amazon.com/images/I/91MiUyod3BL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.97,
-      "prezzo_abituale": 52.56,
-      "minimo_storico": 29.97,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 39,99€; media Camel 52,56€).",
-      "trovata_il": "2026-12-03T22:50:57+01:00"
     }
   ]
 }
