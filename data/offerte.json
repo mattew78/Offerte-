@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T16:40:08+01:00",
+  "aggiornato": "2026-12-08T16:48:16+01:00",
   "offerte": [
+    {
+      "id": "B0FQW6D63L",
+      "titolo": "MERCUSYS MS105GS-M2 switch 5 porte 2,5 Gbps, case in metallo",
+      "url": "https://www.amazon.it/dp/B0FQW6D63L",
+      "immagine": "https://m.media-amazon.com/images/I/2114YSeUnpL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 38.51,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico di 29,99€ (Camel), media 38,51€. Listino 44,99€ (-33%).",
+      "trovata_il": "2026-12-08T16:48:16+01:00"
+    },
     {
       "id": "B0GWMY3R9W",
       "titolo": "LG OLED evo AI 42 pollici Serie C6 2026 Smart TV 4K - OLED42C64LA",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Tuttoandroid. Sconto calcolato sul listino di 329€; il prezzo precedente su Amazon era 195,79€.",
       "trovata_il": "2026-12-03T13:53:31+01:00"
-    },
-    {
-      "id": "B0DFHNV7TK",
-      "titolo": "CORSAIR FRAME 4000D RS ARGB case modulare Mid-Tower ATX, Nero",
-      "url": "https://www.amazon.it/dp/B0DFHNV7TK",
-      "immagine": "https://m.media-amazon.com/images/I/81A2RcBaIwL._AC_SX679_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 86.5,
-      "prezzo_abituale": 112.3,
-      "minimo_storico": 86.5,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 89,90€, media 112,30€ su CamelCamelCamel). Listino 119,90€.",
-      "trovata_il": "2026-12-03T13:32:17+01:00"
     }
   ]
 }
