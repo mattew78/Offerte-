@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T19:08:54+01:00",
+  "aggiornato": "2026-12-08T19:21:56+01:00",
   "offerte": [
+    {
+      "id": "B0GSS73FLQ",
+      "titolo": "Ninja MAX PRO friggitrice ad aria formato famiglia, 6 funzioni, Beige/Oro",
+      "url": "https://www.amazon.it/dp/B0GSS73FLQ",
+      "immagine": "https://m.media-amazon.com/images/I/61JEN9cSmfL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 149.99,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico; 149,99€ il prezzo Amazon registrato da Camel. Consegna 21-28 dicembre, poche unità.",
+      "trovata_il": "2026-12-08T19:21:56+01:00"
+    },
+    {
+      "id": "B0F5FDQZH3",
+      "titolo": "Amazon Kids Tablet 11 (ultimo modello), schermo 2,5K da 11\"",
+      "url": "https://www.amazon.it/dp/B0F5FDQZH3",
+      "immagine": "https://m.media-amazon.com/images/I/71Oxx9+U4SL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.99,
+      "prezzo_abituale": 329.99,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-39% sul prezzo pieno Amazon di 329,99€, come il prezzo più basso visto finora per i Tablet 11.",
+      "trovata_il": "2026-12-08T19:21:56+01:00"
+    },
     {
       "id": "B0H762BFXJ",
       "titolo": "Lenovo IdeaPad Slim 3 15\" Snapdragon X, 8GB RAM, 256GB SSD, Windows 11",
@@ -2967,36 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 49,49€ il 22/06; media Camel 69,17€, listino 79,99€).",
-      "trovata_il": "2026-12-03T21:55:34+01:00"
-    },
-    {
-      "id": "B0F94GQ5H4",
-      "titolo": "Mafia: Terra Madre - PS5",
-      "url": "https://www.amazon.it/dp/B0F94GQ5H4",
-      "immagine": "https://m.media-amazon.com/images/I/81tQ+Wb2JIL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 28.99,
-      "prezzo_abituale": 44.26,
-      "minimo_storico": 28.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Minimo storico (Amazon minimo 29,90€; media Camel 44,26€). Venduto da Prezzo Bomba.",
-      "trovata_il": "2026-12-03T21:55:34+01:00"
-    },
-    {
-      "id": "B0G6LBP8JM",
-      "titolo": "LEGO Batman: L'eredità del Cavaliere Oscuro - PS5",
-      "url": "https://www.amazon.it/dp/B0G6LBP8JM",
-      "immagine": "https://m.media-amazon.com/images/I/81JORsfZXdL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 67.87,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Minimo storico, sotto i 40,97€ del 29/11 (media Camel 67,87€). Venduto da Prezzo Bomba.",
       "trovata_il": "2026-12-03T21:55:34+01:00"
     }
   ]
