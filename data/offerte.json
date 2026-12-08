@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T17:19:49+01:00",
+  "aggiornato": "2026-12-08T17:33:46+01:00",
   "offerte": [
+    {
+      "id": "B0CQXG17RL",
+      "titolo": "Soundcore di Anker P40i, auricolari Bluetooth con cancellazione del rumore",
+      "url": "https://www.amazon.it/dp/B0CQXG17RL",
+      "immagine": "https://m.media-amazon.com/images/I/31qijH4oIIL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 37.99,
+      "prezzo_abituale": 49.7,
+      "minimo_storico": 37.99,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: prima il più basso era 38,99€ (Camel), media 49,70€. Listino 59,99€ (-37%).",
+      "trovata_il": "2026-12-08T17:33:46+01:00"
+    },
+    {
+      "id": "B09B33C5VB",
+      "titolo": "ASUS TUF Gaming VG27AQ5FZ monitor gaming 27\" QHD Fast IPS 220Hz",
+      "url": "https://www.amazon.it/dp/B09B33C5VB",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 169,
+      "prezzo_abituale": 199,
+      "minimo_storico": 169,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Scontiamolo; prezzo abituale 199€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-08T17:33:46+01:00"
+    },
     {
       "id": "B07W8P4PDD",
       "titolo": "Logitech Lift Left mouse ergonomico verticale per mancini, wireless/Bluetooth",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Offerta lampo: -25% sul minimo degli ultimi 30 giorni (458€), prezzo più basso rilevato (di solito ~450€).",
       "trovata_il": "2026-12-03T16:23:06+01:00"
-    },
-    {
-      "id": "B0H3W5V1TN",
-      "titolo": "CONTROL Resonant - PS5 (esclusiva Amazon)",
-      "url": "https://www.amazon.it/dp/B0H3W5V1TN",
-      "immagine": "https://m.media-amazon.com/images/I/71rJPRhUDlL._AC_SX679_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 49.56,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 49.56,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo fino alle 23:59: è il primo sconto e il minimo storico (prima sempre 59,99€).",
-      "trovata_il": "2026-12-03T15:11:00+01:00"
-    },
-    {
-      "id": "B0BWSRLXXC",
-      "titolo": "HyperX Clutch Gladiate controller cablato USB-C con licenza Xbox",
-      "url": "https://www.amazon.it/dp/B0BWSRLXXC",
-      "immagine": "https://m.media-amazon.com/images/I/71+FEk3X5oL._AC_SX679_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 37.96,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 24,99€, media 37,96€ su CamelCamelCamel).",
-      "trovata_il": "2026-12-03T14:55:02+01:00"
     }
   ]
 }
