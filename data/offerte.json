@@ -1,6 +1,49 @@
 {
-  "aggiornato": "2026-12-08T21:07:15+01:00",
+  "aggiornato": "2026-12-08T21:25:48+01:00",
   "offerte": [
+    {
+      "id": "B0HSP6338Z",
+      "titolo": "DREAME BioKnead robot da cucina, 12 velocità",
+      "url": "https://www.amazon.it/dp/B0HSP6338Z",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 399,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Metà prezzo: Amazon lo vendeva a 399€ il 2 dicembre (Camel). Minimo storico, poche unità.",
+      "trovata_il": "2026-12-08T21:25:48+01:00"
+    },
+    {
+      "id": "B0GWN1QVKV",
+      "titolo": "Samsung 48\" OLED 4K QE48S92HAEXZT Smart TV 2026",
+      "url": "https://www.amazon.it/dp/B0GWN1QVKV",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 899,
+      "prezzo_abituale": 1011.45,
+      "minimo_storico": 899,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 900€ secondo Camel), media 1.011€, listino 1.499€ (-40%).",
+      "trovata_il": "2026-12-08T21:25:48+01:00"
+    },
+    {
+      "id": "B07W6J6TG5",
+      "titolo": "Logitech G G335 cuffia gaming cablata con microfono flip-to-mute",
+      "url": "https://www.amazon.it/dp/B07W6J6TG5",
+      "immagine": "https://m.media-amazon.com/images/I/71QEWj+ioXS._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 33.19,
+      "prezzo_abituale": 42.17,
+      "minimo_storico": 33.19,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 33,59€ secondo Camel), media 42,17€, listino 59,99€ (-45%).",
+      "trovata_il": "2026-12-08T21:25:48+01:00"
+    },
     {
       "id": "B0BG8H6B3T",
       "titolo": "Philips asciugacapelli Serie 3000 ionico 2100 W, blu scuro",
@@ -2953,51 +2996,6 @@
       "venditore": "Prezzo Bomba",
       "nota": "Vicino al minimo storico (28€); di listino costava 70,99€",
       "trovata_il": "2026-12-04T00:03:36+01:00"
-    },
-    {
-      "id": "B0GSG1W777",
-      "titolo": "Redkey W13SE aspirapolvere lavapavimenti senza fili, 23 kPa, 75 min",
-      "url": "https://www.amazon.it/dp/B0GSG1W777",
-      "immagine": "https://m.media-amazon.com/images/I/71r44yJAAjL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99,
-      "prezzo_abituale": 183.32,
-      "minimo_storico": 99,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 169,99€ (media Camel 183,32€), venduto da Amazon.",
-      "trovata_il": "2026-12-03T23:39:40+01:00"
-    },
-    {
-      "id": "B0FJY1CCQW",
-      "titolo": "Battlefield 6 Standard Edition - Xbox Series X",
-      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
-      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.19,
-      "prezzo_abituale": 46.66,
-      "minimo_storico": 19.19,
-      "sconto_percentuale": 59,
-      "tipo": "offerta",
-      "venditore": "Zanetti Shop",
-      "nota": "Nuovo minimo storico (prima 19,99€ il 02/12; Amazon minimo 20,60€). Venduto da Zanetti Shop.",
-      "trovata_il": "2026-12-03T23:25:21+01:00"
-    },
-    {
-      "id": "B0FQCDWGV7",
-      "titolo": "Ring Wired Video Doorbell Pro + Chime (3ª gen.)",
-      "url": "https://www.amazon.it/dp/B0FQCDWGV7",
-      "immagine": "https://m.media-amazon.com/images/I/81LgiInTIwL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 119.99,
-      "prezzo_abituale": 264.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 55,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Kit Ring Doorbell Pro cablato + Chime a meno della metà del listino (264,98€); dispositivo Amazon, nessuno storico Camel.",
-      "trovata_il": "2026-12-03T23:06:03+01:00"
     }
   ]
 }
