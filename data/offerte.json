@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T21:34:41+01:00",
+  "aggiornato": "2026-12-08T21:48:19+01:00",
   "offerte": [
+    {
+      "id": "B0CWH4ND6V",
+      "titolo": "Belkin BoostCharge caricatore USB-C 67W a 3 porte, ricarica rapida da muro",
+      "url": "https://www.amazon.it/dp/B0CWH4ND6V",
+      "immagine": "https://m.media-amazon.com/images/I/51QSAWZAcrL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.99,
+      "prezzo_abituale": 34.3,
+      "minimo_storico": 20.33,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 20,33€ (Camel), media 34,30€; listino 44,99€ (-49%).",
+      "trovata_il": "2026-12-08T21:48:19+01:00"
+    },
+    {
+      "id": "B0GR739P7S",
+      "titolo": "Hisense 58E6ST Smart TV 58\" Direct LED 4K HDR10",
+      "url": "https://www.amazon.it/dp/B0GR739P7S",
+      "immagine": "https://m.media-amazon.com/images/I/71B2y75PtmL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 339,
+      "prezzo_abituale": 399,
+      "minimo_storico": 339,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (prima 349€ secondo Camel), listino 399€.",
+      "trovata_il": "2026-12-08T21:48:19+01:00"
+    },
     {
       "id": "B092CM6L1T",
       "titolo": "Rowenta SF1810 Express Style piastra per capelli",
@@ -2966,36 +2996,6 @@
       "venditore": "Prezzo Bomba",
       "nota": "Vicino al minimo storico (32,77€), più basso della segnalazione precedente (36,99€)",
       "trovata_il": "2026-12-04T00:34:00+01:00"
-    },
-    {
-      "id": "B0D989SVB6",
-      "titolo": "EA SPORTS FC 25 Standard Edition - Xbox Series X|S / Xbox One",
-      "url": "https://www.amazon.it/dp/B0D989SVB6",
-      "immagine": "https://m.media-amazon.com/images/I/81awjbCjpHL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 4.99,
-      "prezzo_abituale": 19.07,
-      "minimo_storico": 4.99,
-      "sconto_percentuale": 74,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico (4,99€), venduto da Amazon",
-      "trovata_il": "2026-12-04T00:19:10+01:00"
-    },
-    {
-      "id": "B07XFH66NZ",
-      "titolo": "Elden Ring - PlayStation 4",
-      "url": "https://www.amazon.it/dp/B07XFH66NZ",
-      "immagine": "https://m.media-amazon.com/images/I/71IiOYCXxeL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 18.47,
-      "prezzo_abituale": 35.78,
-      "minimo_storico": 18.47,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Nuovo minimo storico, ancora più basso della segnalazione precedente (19,97€)",
-      "trovata_il": "2026-12-04T00:03:36+01:00"
     }
   ]
 }
