@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T21:48:19+01:00",
+  "aggiornato": "2026-12-08T22:10:29+01:00",
   "offerte": [
+    {
+      "id": "B0H1CYLHXX",
+      "titolo": "POCO X8 Pro smartphone 12+512GB",
+      "url": "https://www.amazon.it/dp/B0H1CYLHXX",
+      "immagine": "https://m.media-amazon.com/images/I/71n+aLW95-L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 429.9,
+      "prezzo_abituale": 529.9,
+      "minimo_storico": 429.9,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato su Telegram; listino 529,90€.",
+      "trovata_il": "2026-12-08T22:10:29+01:00"
+    },
+    {
+      "id": "B0GT3VFN84",
+      "titolo": "DWARFLAB Dwarf Mini smart telescopio ultra-portatile",
+      "url": "https://www.amazon.it/dp/B0GT3VFN84",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 349.7,
+      "prezzo_abituale": 427.39,
+      "minimo_storico": 349.7,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "DWARF LAB (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: prima mai sotto 409€ (Camel), media 427€.",
+      "trovata_il": "2026-12-08T22:10:29+01:00"
+    },
     {
       "id": "B0CWH4ND6V",
       "titolo": "Belkin BoostCharge caricatore USB-C 67W a 3 porte, ricarica rapida da muro",
@@ -2966,36 +2996,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 349€, media 420,89€), venduto da Amazon",
       "trovata_il": "2026-12-04T00:50:42+01:00"
-    },
-    {
-      "id": "B0D1VN2VB7",
-      "titolo": "Marshall Major V Cuffie Wireless Bluetooth, nero",
-      "url": "https://www.amazon.it/dp/B0D1VN2VB7",
-      "immagine": "https://m.media-amazon.com/images/I/51K8eJaYsKL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 74.5,
-      "prezzo_abituale": 92.45,
-      "minimo_storico": 75.97,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Nuovo minimo storico (prima 75,97€, minimo Amazon Camel 77,99€)",
-      "trovata_il": "2026-12-04T00:50:42+01:00"
-    },
-    {
-      "id": "B09GSRBNH5",
-      "titolo": "Gran Turismo 7 - Standard Edition - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B09GSRBNH5",
-      "immagine": "https://m.media-amazon.com/images/I/81y0MS5YKiL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 35.5,
-      "prezzo_abituale": 50.11,
-      "minimo_storico": 32.77,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Vicino al minimo storico (32,77€), più basso della segnalazione precedente (36,99€)",
-      "trovata_il": "2026-12-04T00:34:00+01:00"
     }
   ]
 }
