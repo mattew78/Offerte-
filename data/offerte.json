@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T21:25:48+01:00",
+  "aggiornato": "2026-12-08T21:34:41+01:00",
   "offerte": [
+    {
+      "id": "B092CM6L1T",
+      "titolo": "Rowenta SF1810 Express Style piastra per capelli",
+      "url": "https://www.amazon.it/dp/B092CM6L1T",
+      "immagine": "https://m.media-amazon.com/images/I/61QJUi367dL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 17.09,
+      "prezzo_abituale": 18.99,
+      "minimo_storico": 16.99,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A un passo dal minimo storico di 16,99€ (Camel); listino 29,99€ (-43%).",
+      "trovata_il": "2026-12-08T21:34:41+01:00"
+    },
     {
       "id": "B0HSP6338Z",
       "titolo": "DREAME BioKnead robot da cucina, 12 velocità",
@@ -2980,21 +2995,6 @@
       "tipo": "offerta",
       "venditore": "Prezzo Bomba",
       "nota": "Nuovo minimo storico, ancora più basso della segnalazione precedente (19,97€)",
-      "trovata_il": "2026-12-04T00:03:36+01:00"
-    },
-    {
-      "id": "B09GSQ11YY",
-      "titolo": "Gran Turismo 7 - Standard Edition - PlayStation 4",
-      "url": "https://www.amazon.it/dp/B09GSQ11YY",
-      "immagine": "https://m.media-amazon.com/images/I/81hH-IYfVIL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 28.49,
-      "prezzo_abituale": 42.24,
-      "minimo_storico": 28,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Vicino al minimo storico (28€); di listino costava 70,99€",
       "trovata_il": "2026-12-04T00:03:36+01:00"
     }
   ]
