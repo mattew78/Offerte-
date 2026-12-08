@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T18:55:06+01:00",
+  "aggiornato": "2026-12-08T19:08:54+01:00",
   "offerte": [
+    {
+      "id": "B0H762BFXJ",
+      "titolo": "Lenovo IdeaPad Slim 3 15\" Snapdragon X, 8GB RAM, 256GB SSD, Windows 11",
+      "url": "https://www.amazon.it/dp/B0H762BFXJ",
+      "immagine": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 459,
+      "prezzo_abituale": 799,
+      "minimo_storico": 459,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-43% rispetto ai 799€ registrati da Camel su Amazon ad agosto; prezzo più basso tracciato.",
+      "trovata_il": "2026-12-08T19:08:54+01:00"
+    },
     {
       "id": "B0C7CMS8CS",
       "titolo": "Prince of Persia: The Lost Crown (PS5)",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Prezzo Bomba",
       "nota": "Minimo storico, sotto i 40,97€ del 29/11 (media Camel 67,87€). Venduto da Prezzo Bomba.",
-      "trovata_il": "2026-12-03T21:55:34+01:00"
-    },
-    {
-      "id": "B0G6LCFT5L",
-      "titolo": "LEGO Batman: L'eredità del Cavaliere Oscuro - Nintendo Switch 2",
-      "url": "https://www.amazon.it/dp/B0G6LCFT5L",
-      "immagine": "https://m.media-amazon.com/images/I/71hbNnrVxPL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Minimo storico, sotto i 40,97€ del 29/11 (listino 69,99€). Venduto da Prezzo Bomba.",
       "trovata_il": "2026-12-03T21:55:34+01:00"
     }
   ]
