@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T17:47:03+01:00",
+  "aggiornato": "2026-12-08T18:25:16+01:00",
   "offerte": [
+    {
+      "id": "B0FDVZ3TQW",
+      "titolo": "Anker alimentatore USB-C 70W a 3 porte PIQ 3.0 per MacBook e iPhone",
+      "url": "https://www.amazon.it/dp/B0FDVZ3TQW",
+      "immagine": "https://m.media-amazon.com/images/I/31D1U684e4L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 38.52,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Uguaglia il minimo storico di 29,99€ (Camel), media 38,52€. Listino 49,99€ (-40%).",
+      "trovata_il": "2026-12-08T18:25:16+01:00"
+    },
+    {
+      "id": "B0D1RB1L66",
+      "titolo": "Anker caricatore USB-C rapido 735 (Nano II 65W) a 3 porte",
+      "url": "https://www.amazon.it/dp/B0D1RB1L66",
+      "immagine": "https://m.media-amazon.com/images/I/21xn2A5bPcL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 20.99,
+      "prezzo_abituale": 28.72,
+      "minimo_storico": 20.99,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Uguaglia il minimo storico di 20,99€ (Camel), media 28,72€. Listino 31,99€ (-34%).",
+      "trovata_il": "2026-12-08T18:25:16+01:00"
+    },
     {
       "id": "B0GM1NJDDK",
       "titolo": "Hisense 43E7DS Smart TV 43\" QLED 4K HDR Dolby Vision IQ",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (prodotto nuovo; minimo 30 giorni 1.599,90€).",
       "trovata_il": "2026-12-03T20:04:50+01:00"
-    },
-    {
-      "id": "B0GHSNQKXX",
-      "titolo": "Google Fitbit Air - Activity tracker senza schermo, fitness e battito cardiaco",
-      "url": "https://www.amazon.it/dp/B0GHSNQKXX",
-      "immagine": "https://m.media-amazon.com/images/I/815S1p23YiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 76.9,
-      "prezzo_abituale": 110.4,
-      "minimo_storico": 76.9,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 84,99€; media Camel 110,40€).",
-      "trovata_il": "2026-12-03T19:21:40+01:00"
-    },
-    {
-      "id": "B0H1RFST3R",
-      "titolo": "OPPO Reno16 F 5G 8+256GB, 6500mAh, 120Hz, 50MP, IP68, Purple Black",
-      "url": "https://www.amazon.it/dp/B0H1RFST3R",
-      "immagine": "https://m.media-amazon.com/images/I/613qUv9lL9L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399,
-      "prezzo_abituale": 699,
-      "minimo_storico": 399,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (TuttoAndroid); lancio 699€, listino Amazon 499€.",
-      "trovata_il": "2026-12-03T18:47:52+01:00"
     }
   ]
 }
