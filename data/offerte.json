@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T16:48:16+01:00",
+  "aggiornato": "2026-12-08T17:03:11+01:00",
   "offerte": [
+    {
+      "id": "B07XYY6Q34",
+      "titolo": "Anker cavo da USB-C a Lightning in nylon, certificato MFi",
+      "url": "https://www.amazon.it/dp/B07XYY6Q34",
+      "immagine": "https://m.media-amazon.com/images/I/31rhTW4mkwL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.99,
+      "prezzo_abituale": 16.95,
+      "minimo_storico": 13.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT",
+      "nota": "Uguaglia il minimo storico di 13,99€ (Camel), media 16,95€. Listino 18,99€ (-26%).",
+      "trovata_il": "2026-12-08T17:03:11+01:00"
+    },
     {
       "id": "B0FQW6D63L",
       "titolo": "MERCUSYS MS105GS-M2 switch 5 porte 2,5 Gbps, case in metallo",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 32,99€, media 49,04€ su CamelCamelCamel); il 26/11 costava 48,70€.",
       "trovata_il": "2026-12-03T14:25:21+01:00"
-    },
-    {
-      "id": "B0GVK9DCZJ",
-      "titolo": "OPPO Watch X2 Mini smartwatch 1,32\" AMOLED, Nebula Black",
-      "url": "https://www.amazon.it/dp/B0GVK9DCZJ",
-      "immagine": "https://m.media-amazon.com/images/I/71KiomSBn5L._AC_SX679_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 176.21,
-      "prezzo_abituale": 195.79,
-      "minimo_storico": 176.21,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Tuttoandroid. Sconto calcolato sul listino di 329€; il prezzo precedente su Amazon era 195,79€.",
-      "trovata_il": "2026-12-03T13:53:31+01:00"
     }
   ]
 }
