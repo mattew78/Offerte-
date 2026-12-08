@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T20:19:41+01:00",
+  "aggiornato": "2026-12-08T20:40:16+01:00",
   "offerte": [
+    {
+      "id": "B0FLF5LQVQ",
+      "titolo": "Cuisinart FlexPrep robot da cucina 1,1 L",
+      "url": "https://www.amazon.it/dp/B0FLF5LQVQ",
+      "immagine": "https://m.media-amazon.com/images/I/71AFHMEXyZL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 43.9,
+      "prezzo_abituale": 69.63,
+      "minimo_storico": 43.9,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 44,90€ secondo Camel), media 69,63€, listino 79,90€ (-45%).",
+      "trovata_il": "2026-12-08T20:40:16+01:00"
+    },
+    {
+      "id": "B0FB8Z8NF9",
+      "titolo": "Tenda Nova ME3 Pro 7 sistema WiFi 7 Mesh BE3600 (3 unità)",
+      "url": "https://www.amazon.it/dp/B0FB8Z8NF9",
+      "immagine": "https://m.media-amazon.com/images/I/71j+rzo-1VL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 161.55,
+      "prezzo_abituale": 199,
+      "minimo_storico": 161.55,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 179€ secondo Camel), prezzo abituale 199€.",
+      "trovata_il": "2026-12-08T20:40:16+01:00"
+    },
     {
       "id": "B09LHBHXCC",
       "titolo": "ASUS ROG RYUJIN III 360 ARGB EXTREME dissipatore AIO a liquido, Nero",
@@ -2968,36 +2998,6 @@
       "venditore": "Prezzo Bomba",
       "nota": "Minimo storico (Amazon minimo 41,62€; listino 79,99€). Venduto da Prezzo Bomba.",
       "trovata_il": "2026-12-03T22:50:57+01:00"
-    },
-    {
-      "id": "B0F5BN2K5V",
-      "titolo": "Beurer BF 990 bilancia impedenziometrica smart Wi-Fi/Bluetooth",
-      "url": "https://www.amazon.it/dp/B0F5BN2K5V",
-      "immagine": "https://m.media-amazon.com/images/I/71V3F8Z8boL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.9,
-      "prezzo_abituale": 91.86,
-      "minimo_storico": 69.9,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prima 69,99€; media Camel 91,86€, listino 119,99€).",
-      "trovata_il": "2026-12-03T22:40:16+01:00"
-    },
-    {
-      "id": "B0FGK33DCX",
-      "titolo": "EA SPORTS FC 26 Standard Edition - Xbox Series X / Xbox One (disco)",
-      "url": "https://www.amazon.it/dp/B0FGK33DCX",
-      "immagine": "https://m.media-amazon.com/images/I/81w-urbj8ZL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 14.77,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 14.77,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Cine Sud srl",
-      "nota": "Nuovo minimo storico (prima 15,90€ Amazon e 16,18€ il 02/12). Venduto da Cine Sud.",
-      "trovata_il": "2026-12-03T22:24:48+01:00"
     }
   ]
 }
