@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T20:40:16+01:00",
+  "aggiornato": "2026-12-08T20:52:40+01:00",
   "offerte": [
+    {
+      "id": "B0FLB2LRM3",
+      "titolo": "Nuovo Amazon Alexa Tablet 8, 4 GB RAM, 64 GB, display 8,7\"",
+      "url": "https://www.amazon.it/dp/B0FLB2LRM3",
+      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 114,
+      "prezzo_abituale": 229.99,
+      "minimo_storico": 114,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-50% sul prezzo pieno di 229,99€; minimo storico (114,99€ al Black Friday secondo Camel).",
+      "trovata_il": "2026-12-08T20:52:40+01:00"
+    },
     {
       "id": "B0FLF5LQVQ",
       "titolo": "Cuisinart FlexPrep robot da cucina 1,1 L",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 39,99€; media Camel 52,56€).",
-      "trovata_il": "2026-12-03T22:50:57+01:00"
-    },
-    {
-      "id": "B0D6NYS7L2",
-      "titolo": "Metal Gear Solid Delta: Snake Eater D1 Edition - PS5",
-      "url": "https://www.amazon.it/dp/B0D6NYS7L2",
-      "immagine": "https://m.media-amazon.com/images/I/81V363Ib+XL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 46.47,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Minimo storico (Amazon minimo 41,62€; listino 79,99€). Venduto da Prezzo Bomba.",
       "trovata_il": "2026-12-03T22:50:57+01:00"
     }
   ]
