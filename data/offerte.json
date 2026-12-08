@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T17:33:46+01:00",
+  "aggiornato": "2026-12-08T17:47:03+01:00",
   "offerte": [
+    {
+      "id": "B0GM1NJDDK",
+      "titolo": "Hisense 43E7DS Smart TV 43\" QLED 4K HDR Dolby Vision IQ",
+      "url": "https://www.amazon.it/dp/B0GM1NJDDK",
+      "immagine": "https://m.media-amazon.com/images/I/4147C0qrlnL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 253.89,
+      "prezzo_abituale": 278.9,
+      "minimo_storico": 246,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 246€ (Camel), media 278,90€. Listino 339€ (-25%).",
+      "trovata_il": "2026-12-08T17:47:03+01:00"
+    },
+    {
+      "id": "B0FP57QQVF",
+      "titolo": "HUAWEI MatePad 12 X 2025 tablet 12\" 2.8K 144Hz PaperMatte, 12+256GB, WiFi 7",
+      "url": "https://www.amazon.it/dp/B0FP57QQVF",
+      "immagine": "https://m.media-amazon.com/images/I/41vZzXRfP-L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 489,
+      "prezzo_abituale": 549,
+      "minimo_storico": 489,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Scontiamolo; Camel lo registrava a 549€.",
+      "trovata_il": "2026-12-08T17:47:03+01:00"
+    },
     {
       "id": "B0CQXG17RL",
       "titolo": "Soundcore di Anker P40i, auricolari Bluetooth con cancellazione del rumore",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (TuttoAndroid); lancio 699€, listino Amazon 499€.",
       "trovata_il": "2026-12-03T18:47:52+01:00"
-    },
-    {
-      "id": "B0HHF1PXPH",
-      "titolo": "Trust GXT Rayne II cuffie gaming doppio wireless PC/PS5/Switch, Nero",
-      "url": "https://www.amazon.it/dp/B0HHF1PXPH",
-      "immagine": "",
-      "categoria": "Videogiochi e console",
-      "prezzo": 28.49,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 28.49,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prodotto nuovo, minimo 30 giorni 29,99€).",
-      "trovata_il": "2026-12-03T16:46:46+01:00"
-    },
-    {
-      "id": "B0DR9FFSF8",
-      "titolo": "Canon PIXMA PRO-200S stampante fotografica A3+ 8 colori",
-      "url": "https://www.amazon.it/dp/B0DR9FFSF8",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 344.91,
-      "prezzo_abituale": 458.0,
-      "minimo_storico": 344.91,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta lampo: -25% sul minimo degli ultimi 30 giorni (458€), prezzo più basso rilevato (di solito ~450€).",
-      "trovata_il": "2026-12-03T16:23:06+01:00"
     }
   ]
 }
