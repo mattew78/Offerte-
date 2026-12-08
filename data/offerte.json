@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T16:07:11+01:00",
+  "aggiornato": "2026-12-08T16:40:08+01:00",
   "offerte": [
+    {
+      "id": "B0GWMY3R9W",
+      "titolo": "LG OLED evo AI 42 pollici Serie C6 2026 Smart TV 4K - OLED42C64LA",
+      "url": "https://www.amazon.it/dp/B0GWMY3R9W",
+      "immagine": "https://m.media-amazon.com/images/I/41a+KMIeRxL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 759,
+      "prezzo_abituale": 1177.43,
+      "minimo_storico": 759,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima Amazon era sceso al massimo a 901€ (Camel), media 1.177€. Listino 1.399€ (-46%).",
+      "trovata_il": "2026-12-08T16:40:08+01:00"
+    },
+    {
+      "id": "B0D31C567W",
+      "titolo": "Soundcore di Anker V20i, cuffie Bluetooth open-ear con ganci rotanti",
+      "url": "https://www.amazon.it/dp/B0D31C567W",
+      "immagine": "https://m.media-amazon.com/images/I/31VIC6NVrlL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 25.99,
+      "prezzo_abituale": 31.72,
+      "minimo_storico": 25.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Uguaglia il minimo storico di 25,99€ (Camel). Listino 39,99€.",
+      "trovata_il": "2026-12-08T16:40:08+01:00"
+    },
     {
       "id": "B0FDQTRVSZ",
       "titolo": "Tapo C660 KIT telecamera WiFi esterna 4K 8MP a energia solare, 360°, batteria 10000mAh",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 89,90€, media 112,30€ su CamelCamelCamel). Listino 119,90€.",
       "trovata_il": "2026-12-03T13:32:17+01:00"
-    },
-    {
-      "id": "B0CWS5461M",
-      "titolo": "Turtle Beach Recon 70 cuffie gaming con cavo per Xbox, PC, PS5",
-      "url": "https://www.amazon.it/dp/B0CWS5461M",
-      "immagine": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SX679_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.99,
-      "prezzo_abituale": 36.12,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (24,99€, CamelCamelCamel). Minimo 30 giorni 34,99€.",
-      "trovata_il": "2026-12-03T13:03:44+01:00"
-    },
-    {
-      "id": "B0H2D5C6MS",
-      "titolo": "Samsung Marine Band per Galaxy Watch Ultra 2 / Watch Ultra, Blue",
-      "url": "https://www.amazon.it/dp/B0H2D5C6MS",
-      "immagine": "https://m.media-amazon.com/images/I/61hCH1DIxfL._AC_SX679_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 48.38,
-      "prezzo_abituale": 89.9,
-      "minimo_storico": 48.38,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-46% sul prezzo ufficiale Samsung di 89,90€. Prodotto nuovo, senza storico prezzi.",
-      "trovata_il": "2026-12-03T13:03:44+01:00"
     }
   ]
 }
