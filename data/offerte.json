@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-08T23:15:58+01:00",
+  "aggiornato": "2026-12-09T00:05:36+01:00",
   "offerte": [
+    {
+      "id": "B07MC6D6NZ",
+      "titolo": "Edifier T5s subwoofer attivo 8 pollici 70 W",
+      "url": "https://www.amazon.it/dp/B07MC6D6NZ",
+      "immagine": "https://m.media-amazon.com/images/I/51-nM20TreL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 94.95,
+      "prezzo_abituale": 122.1,
+      "minimo_storico": 94.95,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Spedito da Amazon",
+      "nota": "Nuovo minimo storico: prima 97,49€ (Camel), media 122€; listino 149,99€ (-37%).",
+      "trovata_il": "2026-12-09T00:05:36+01:00"
+    },
     {
       "id": "B0DZJ848RQ",
       "titolo": "Verbatim cavo USB-C a USB-C 60W magnetico 120 cm, blu",
@@ -2981,21 +2996,6 @@
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Al minimo storico (379€), di solito 479€, media 12 mesi 424€; venduto dallo store ufficiale Insta360 e spedito da Amazon",
       "trovata_il": "2026-12-04T01:23:57+01:00"
-    },
-    {
-      "id": "B0FLHZTWVR",
-      "titolo": "Tineco Floor ONE S6 Stretch Steam Lavapavimenti a Vapore Con Fili, 18.000Pa",
-      "url": "https://www.amazon.it/dp/B0FLHZTWVR",
-      "immagine": "https://m.media-amazon.com/images/I/41Tm2DCJVrL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.0,
-      "prezzo_abituale": 378.77,
-      "minimo_storico": 298.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Tineco (spedito da Amazon)",
-      "nota": "Al minimo storico (298,99€ secondo TracciaPrezzo), media 12 mesi 378,77€, massimo 499€; venduto da Tineco e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:21:00+01:00"
     }
   ]
 }
