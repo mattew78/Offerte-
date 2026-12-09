@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T13:52:55+01:00",
+  "aggiornato": "2026-12-09T14:04:45+01:00",
   "offerte": [
+    {
+      "id": "B093CC7XJQ",
+      "titolo": "Pile Duracell AA Plus, confezione da 20",
+      "url": "https://www.amazon.it/dp/B093CC7XJQ",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 18.19,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (14,99€ su CamelCamelCamel, media 18,19€): 0,75€ a pila.",
+      "trovata_il": "2026-12-09T14:04:45+01:00"
+    },
     {
       "id": "B0DC75RHK8",
       "titolo": "Logitech POP ICON COMBO, kit mouse e tastiera Bluetooth, ITA QWERTY",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 199€ venduto da Amazon (prima 229,99€, media 343€ su CamelCamelCamel); -47% sul listino 379€",
       "trovata_il": "2026-12-04T09:54:26+01:00"
-    },
-    {
-      "id": "B0BV6JGPTG",
-      "titolo": "Fujifilm instax mini 12 Mint Green, fotocamera istantanea",
-      "url": "https://www.amazon.it/dp/B0BV6JGPTG",
-      "immagine": "https://m.media-amazon.com/images/I/319H2ND8zBL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 53.9,
-      "prezzo_abituale": 78.25,
-      "minimo_storico": 64.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 53,90€ venduto da Amazon (prima 64,99€, media 78,25€ su CamelCamelCamel)",
-      "trovata_il": "2026-12-04T08:56:11+01:00"
     }
   ]
 }
