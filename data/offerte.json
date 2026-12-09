@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T19:18:34+01:00",
+  "aggiornato": "2026-12-09T19:32:58+01:00",
   "offerte": [
+    {
+      "id": "B0CVYLY7TG",
+      "titolo": "Canon EOS R100 + RF-S 18-45mm IS STM + borsa + scheda SD 64GB",
+      "url": "https://www.amazon.it/dp/B0CVYLY7TG",
+      "immagine": "https://m.media-amazon.com/images/I/312oOmKzZdL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 489.99,
+      "prezzo_abituale": 559,
+      "minimo_storico": 499,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente 499€ (CamelCamelCamel), prezzo mediano 559€.",
+      "trovata_il": "2026-12-09T19:32:58+01:00"
+    },
     {
       "id": "B0GL2CSWHG",
       "titolo": "Ninja CRISPi PRO friggitrice ad aria in vetro XL, 5 funzioni, bianco",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon, nuovo minimo storico (prima 91,59€ a ottobre)",
       "trovata_il": "2026-12-04T18:07:23+01:00"
-    },
-    {
-      "id": "B0H7RCJKW9",
-      "titolo": "EA SPORTS FC 27 Edizione Standard PlayStation 4 (disco, italiano)",
-      "url": "https://www.amazon.it/dp/B0H7RCJKW9",
-      "immagine": "https://m.media-amazon.com/images/I/51Q-uf+egsL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 45.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 45.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon, -43% sul prezzo di lancio; stesso prezzo minimo rilevato da CamelCamelCamel",
-      "trovata_il": "2026-12-04T17:21:29+01:00"
     }
   ]
 }
