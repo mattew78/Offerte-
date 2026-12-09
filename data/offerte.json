@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T05:33:06+01:00",
+  "aggiornato": "2026-12-09T07:02:21+01:00",
   "offerte": [
+    {
+      "id": "B008F5MRFI",
+      "titolo": "Varta Longlife Power pile alcaline AA (LR6), confezione 8+4 (12 pile)",
+      "url": "https://www.amazon.it/dp/B008F5MRFI",
+      "immagine": "https://m.media-amazon.com/images/I/71qvNZ-3D3L._AC_SL1280_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 0.9,
+      "prezzo_abituale": 7.9,
+      "minimo_storico": 0.9,
+      "sconto_percentuale": 89,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: 12 pile Varta AA a 0,90€ invece di ~7-8€ (-89%), venduto e spedito da Amazon. Potrebbe sparire presto.",
+      "trovata_il": "2026-12-09T07:02:21+01:00"
+    },
     {
       "id": "B0FH9SJJ5K",
       "titolo": "ECOVACS WINBOT W2S OMNI robot lavavetri con stazione multifunzione",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (CamelCamelCamel), media 102,79€; confezione doppia, venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T02:13:18+01:00"
-    },
-    {
-      "id": "B0F1G7MJBK",
-      "titolo": "Oral-B iO 5 Spazzolino Elettrico, 1 Testina di Ricambio, Custodia, Nero",
-      "url": "https://www.amazon.it/dp/B0F1G7MJBK",
-      "immagine": "https://m.media-amazon.com/images/I/51f2T4mqx8L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 98.68,
-      "prezzo_abituale": 103.13,
-      "minimo_storico": 99.86,
-      "sconto_percentuale": 4,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 99,86€ CamelCamelCamel), listino 229,99€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T02:13:18+01:00"
     }
   ]
