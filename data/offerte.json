@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T18:39:30+01:00",
+  "aggiornato": "2026-12-09T18:52:35+01:00",
   "offerte": [
+    {
+      "id": "B0CGRXXPLZ",
+      "titolo": "MACOM Just Kitchen 884 forno pizza professionale 1700W, pietra refrattaria 32 cm, fino a 450°",
+      "url": "https://www.amazon.it/dp/B0CGRXXPLZ",
+      "immagine": "https://m.media-amazon.com/images/I/61xHBrmxB4L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 144.4,
+      "prezzo_abituale": 200.52,
+      "minimo_storico": 144.4,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (144,40€, CamelCamelCamel); media 200,52€, listino 259,99€ (-44%).",
+      "trovata_il": "2026-12-09T18:52:35+01:00"
+    },
     {
       "id": "B09GKLCP95",
       "titolo": "Manfrotto PIXI treppiede da tavolo per fotocamere CSC, DSLR, impugnatura video",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (11,99€ a giugno 2026), -52% sulla media Amazon di 27,16€",
-      "trovata_il": "2026-12-04T16:40:48+01:00"
-    },
-    {
-      "id": "B0FMGZD7FR",
-      "titolo": "JBL Grip speaker Bluetooth compatto IP68, Viola",
-      "url": "https://www.amazon.it/dp/B0FMGZD7FR",
-      "immagine": "https://m.media-amazon.com/images/I/71moyaNS3dL._AC_SL1441_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 68.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 68.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: sotto i 74,99€ del Black Friday (CamelCamelCamel). Stesso prezzo anche in altri colori",
       "trovata_il": "2026-12-04T16:40:48+01:00"
     }
   ]
