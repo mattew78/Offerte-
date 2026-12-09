@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-09T21:06:57+01:00",
+  "aggiornato": "2026-12-09T21:56:09+01:00",
   "offerte": [
+    {
+      "id": "B0F5B2D2YY",
+      "titolo": "CMF by Nothing Buds Pro 2 auricolari wireless ANC ibrida 50dB, grigio chiaro",
+      "url": "https://www.amazon.it/dp/B0F5B2D2YY",
+      "immagine": "https://m.media-amazon.com/images/I/312Gw-S4asL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.95,
+      "prezzo_abituale": 56.64,
+      "minimo_storico": 36.95,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (36,95€, CamelCamelCamel), media 56,64€; listino 64,95€ (-43%).",
+      "trovata_il": "2026-12-09T21:56:09+01:00"
+    },
+    {
+      "id": "B0FKN9R7P1",
+      "titolo": "Anker Soundcore Work × Typeless registratore vocale AI e dettatura, 8 GB, bianco",
+      "url": "https://www.amazon.it/dp/B0FKN9R7P1",
+      "immagine": "https://m.media-amazon.com/images/I/21f4oUe4W8L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 116.08,
+      "minimo_storico": 98.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Venditore terzo su Amazon.it (marca Anker)",
+      "nota": "Nuovo minimo storico: sotto il precedente 98,99€ (CamelCamelCamel), media 116,08€; listino 159,99€ (-44%).",
+      "trovata_il": "2026-12-09T21:56:09+01:00"
+    },
+    {
+      "id": "B0DK5FTVPK",
+      "titolo": "Anker caricatore USB-C 140W GaN compatto a 4 porte, nero",
+      "url": "https://www.amazon.it/dp/B0DK5FTVPK",
+      "immagine": "https://m.media-amazon.com/images/I/41roIawRc1L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 76.13,
+      "minimo_storico": 58.92,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT",
+      "nota": "Vicino al minimo storico di 58,92€ (CamelCamelCamel), media 76,13€; listino 89,99€.",
+      "trovata_il": "2026-12-09T21:56:09+01:00"
+    },
     {
       "id": "B09HHMTG9K",
       "titolo": "Baroni Home sedia gaming ergonomica con poggiatesta e supporto lombare",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "A un passo dal minimo storico (32,78€), media 63,47€",
       "trovata_il": "2026-12-04T20:53:55+01:00"
-    },
-    {
-      "id": "B0BX4H22WJ",
-      "titolo": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS PS5",
-      "url": "https://www.amazon.it/dp/B0BX4H22WJ",
-      "immagine": "https://m.media-amazon.com/images/I/81q1OG3x0+L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 15.9,
-      "prezzo_abituale": 28.31,
-      "minimo_storico": 15.9,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "EVERGAME (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (prima 18,49€ da Amazon)",
-      "trovata_il": "2026-12-04T20:53:55+01:00"
-    },
-    {
-      "id": "B0FQPCGZMX",
-      "titolo": "Lefant M3 Max Robot Aspirapolvere Lavapavimenti con Mappatura 20.000Pa",
-      "url": "https://www.amazon.it/dp/B0FQPCGZMX",
-      "immagine": "https://m.media-amazon.com/images/I/71qDSU1JSzL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 229.99,
-      "prezzo_abituale": 799.99,
-      "minimo_storico": 229.99,
-      "sconto_percentuale": 71,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Minimo storico: stabile a 799,99€ per mesi (min 30gg Amazon 799,99€), offerta a tempo",
-      "trovata_il": "2026-12-04T20:37:50+01:00"
-    },
-    {
-      "id": "B0FDQRXJ4Z",
-      "titolo": "Lefant M2L Plus Robot Aspirapolvere Lavapavimenti con Mappatura, 6000 Pa, svuotamento automatico",
-      "url": "https://www.amazon.it/dp/B0FDQRXJ4Z",
-      "immagine": "https://m.media-amazon.com/images/I/71-n4dr+boL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 179.99,
-      "prezzo_abituale": 599.99,
-      "minimo_storico": 179.99,
-      "sconto_percentuale": 70,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Nuovo minimo (a ottobre 189,99€); min 30gg Amazon 599,99€",
-      "trovata_il": "2026-12-04T20:37:50+01:00"
     }
   ]
 }
