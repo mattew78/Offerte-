@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T09:05:58+01:00",
+  "aggiornato": "2026-12-09T09:39:14+01:00",
   "offerte": [
+    {
+      "id": "B0DBLPBVVY",
+      "titolo": "Sony WF-C510 auricolari true wireless Bluetooth multipoint, Giallo",
+      "url": "https://www.amazon.it/dp/B0DBLPBVVY",
+      "immagine": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29,
+      "prezzo_abituale": 39.9,
+      "minimo_storico": 39,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico per il giallo: 29€ (prima 39€, Camel); prezzo recente 39,90€, listino 59,90€.",
+      "trovata_il": "2026-12-09T09:39:14+01:00"
+    },
+    {
+      "id": "B0DX2DSS25",
+      "titolo": "Girmi SB04 sbattitore elettrico 150W, 5 velocità e funzione Turbo",
+      "url": "https://www.amazon.it/dp/B0DX2DSS25",
+      "immagine": "https://m.media-amazon.com/images/I/41CBwTH3T6L._AC_SL1080_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 14.16,
+      "prezzo_abituale": 27.9,
+      "minimo_storico": 14.16,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (14,16€, Camel); prezzo recente 27,90€, media 22,09€.",
+      "trovata_il": "2026-12-09T09:39:14+01:00"
+    },
     {
       "id": "B0001JZVEK",
       "titolo": "D-Link switch 5 porte Gigabit 10/100/1000",
@@ -2963,36 +2993,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico: CamelCamelCamel min Amazon 104,31€, media 160€, listino 169,99€ (-62% sul listino). Venduto dallo store ufficiale Anker",
-      "trovata_il": "2026-12-04T03:36:16+01:00"
-    },
-    {
-      "id": "B0FR6HZLPQ",
-      "titolo": "DRAGON QUEST VII Reimagined PS5",
-      "url": "https://www.amazon.it/dp/B0FR6HZLPQ",
-      "immagine": "https://m.media-amazon.com/images/I/81OScWM4JKL.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.96,
-      "prezzo_abituale": 64.99,
-      "minimo_storico": 48.44,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (Camel: min 48,44€, media 64,99€, lancio 69,99€); uscito nel 2026",
-      "trovata_il": "2026-12-04T03:36:16+01:00"
-    },
-    {
-      "id": "B08TJZCL5Q",
-      "titolo": "Razer Orochi V2 Mouse Gaming Wireless (HyperSpeed + Bluetooth), Nero",
-      "url": "https://www.amazon.it/dp/B08TJZCL5Q",
-      "immagine": "https://m.media-amazon.com/images/I/61XW967KaoL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 68.42,
-      "minimo_storico": 29.66,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Realtime Distribution (spedito da Amazon)",
-      "nota": "Sotto il minimo Amazon (41,99€) e -42% sulla media Amazon 68,42€ (Camel); minimo assoluto terzi 29,66€ nel 2022. Listino 84,99€",
       "trovata_il": "2026-12-04T03:36:16+01:00"
     }
   ]
