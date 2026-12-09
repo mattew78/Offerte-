@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T12:55:36+01:00",
+  "aggiornato": "2026-12-09T13:03:26+01:00",
   "offerte": [
+    {
+      "id": "B0F82HR8QZ",
+      "titolo": "UGREEN FineTrack Smart Finder Localizzatore Supporto iOS 4 pezzi",
+      "url": "https://www.amazon.it/dp/B0F82HR8QZ",
+      "immagine": "https://m.media-amazon.com/images/I/61P-U5rHVRL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 28.31,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico: su CamelCamelCamel il minimo era 22,19€ (media 28,31€). 4 tracker compatibili con Dov'è di Apple.",
+      "trovata_il": "2026-12-09T13:03:26+01:00"
+    },
     {
       "id": "B0FYHX1MMS",
       "titolo": "Hisense Proiettore Laser 4K M2SE PRO",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 452€ venduto e spedito da Amazon (prima 479€ ad agosto, media 562,99€ su CamelCamelCamel); -30% sul listino 649€",
       "trovata_il": "2026-12-04T08:33:49+01:00"
-    },
-    {
-      "id": "B0B75H2R9G",
-      "titolo": "OtterBox Bumper Eclipse con vetro temperato integrato per Apple Watch Series 9/8/7 45mm, Verde Scuro",
-      "url": "https://www.amazon.it/dp/B0B75H2R9G",
-      "immagine": "https://m.media-amazon.com/images/I/41H669HgOIL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.49,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 7.79,
-      "sconto_percentuale": 78,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 6,49€ venduto e spedito da Amazon (prima minimo 7,79€ da terzi, prezzo Amazon 29,99€ su CamelCamelCamel)",
-      "trovata_il": "2026-12-04T07:40:22+01:00"
     }
   ]
 }
