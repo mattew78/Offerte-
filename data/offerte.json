@@ -13,7 +13,8 @@
       "tipo": "offerta",
       "venditore": "Lefant Robotics, spedito da Amazon",
       "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (199,99€); minimo storico 85,48€ a luglio (Camel).",
-      "trovata_il": "2026-12-09T01:36:40+01:00"
+      "trovata_il": "2026-12-09T01:36:40+01:00",
+      "immagine": "https://m.media-amazon.com/images/I/61pycZlJMkL._AC_SL1500_.jpg"
     },
     {
       "id": "B0H9WP9S24",
@@ -26,7 +27,8 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-42% sul prezzo più basso degli ultimi 30 giorni (518,22€); venduto da Amazon, storico Camel assente.",
-      "trovata_il": "2026-12-09T01:36:40+01:00"
+      "trovata_il": "2026-12-09T01:36:40+01:00",
+      "immagine": "https://m.media-amazon.com/images/I/71L1-G7K5tL._AC_SL1500_.jpg"
     },
     {
       "id": "B0DLGCN35N",
