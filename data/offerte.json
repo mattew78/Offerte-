@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T20:54:36+01:00",
+  "aggiornato": "2026-12-09T21:06:57+01:00",
   "offerte": [
+    {
+      "id": "B09HHMTG9K",
+      "titolo": "Baroni Home sedia gaming ergonomica con poggiatesta e supporto lombare",
+      "url": "https://www.amazon.it/dp/B09HHMTG9K",
+      "immagine": "https://m.media-amazon.com/images/I/31OlPG3qoDL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 61.39,
+      "prezzo_abituale": 95.95,
+      "minimo_storico": 64.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente 64,99€ (CamelCamelCamel), media 95,95€.",
+      "trovata_il": "2026-12-09T21:06:57+01:00"
+    },
+    {
+      "id": "B09LLRNGSD",
+      "titolo": "Anker 735 Nano II 65W caricatore USB-C GaN a 3 porte",
+      "url": "https://www.amazon.it/dp/B09LLRNGSD",
+      "immagine": "https://m.media-amazon.com/images/I/31bq13wE3SL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 24.75,
+      "minimo_storico": 19.94,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Vicino al minimo storico di 19,94€ (CamelCamelCamel), media 24,75€.",
+      "trovata_il": "2026-12-09T21:06:57+01:00"
+    },
     {
       "id": "B0BY2PKY5X",
       "titolo": "Amazon Basics scaffale modulare a 6 cubi con griglia metallica, 66 x 32 x 96,5 cm, nero",
@@ -2965,36 +2995,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Nuovo minimo (a ottobre 189,99€); min 30gg Amazon 599,99€",
       "trovata_il": "2026-12-04T20:37:50+01:00"
-    },
-    {
-      "id": "B0GZKY262Y",
-      "titolo": "Sony BRAVIA 2 II 65\" 4K Smart TV Google TV, Dolby Atmos (65S20M2, 2026)",
-      "url": "https://www.amazon.it/dp/B0GZKY262Y",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 664,
-      "prezzo_abituale": 949,
-      "minimo_storico": 664,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon, nuovo minimo storico (prima 679€ a novembre)",
-      "trovata_il": "2026-12-04T19:31:46+01:00"
-    },
-    {
-      "id": "B00009KH63",
-      "titolo": "Kensington Trackball Expert Mouse con cavo, ambidestro, sfera 55 mm",
-      "url": "https://www.amazon.it/dp/B00009KH63",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.57,
-      "prezzo_abituale": 114.99,
-      "minimo_storico": 79.57,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon, minimo storico (in precedenza non sotto 89€)",
-      "trovata_il": "2026-12-04T18:39:13+01:00"
     }
   ]
 }
