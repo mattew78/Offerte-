@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-09T17:55:19+01:00",
+  "aggiornato": "2026-12-09T18:39:30+01:00",
   "offerte": [
+    {
+      "id": "B09GKLCP95",
+      "titolo": "Manfrotto PIXI treppiede da tavolo per fotocamere CSC, DSLR, impugnatura video",
+      "url": "https://www.amazon.it/dp/B09GKLCP95",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 15.99,
+      "prezzo_abituale": 27.88,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-43% sul prezzo medio (27,88€), vicino al minimo storico di 14,99€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-09T18:39:30+01:00"
+    },
     {
       "id": "B0FKHGHJMR",
       "titolo": "Belkin UltraCharge caricatore wireless magnetico pieghevole 3 in 1 Qi2 25W",
@@ -2981,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: sotto i 74,99€ del Black Friday (CamelCamelCamel). Stesso prezzo anche in altri colori",
       "trovata_il": "2026-12-04T16:40:48+01:00"
-    },
-    {
-      "id": "B07RYKZ6NK",
-      "titolo": "Kensington supporto monitor da scrivania ergonomico fino a 32\" e 20 kg",
-      "url": "https://www.amazon.it/dp/B07RYKZ6NK",
-      "immagine": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 21.99,
-      "prezzo_abituale": 35.53,
-      "minimo_storico": 21.9,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico Amazon (21,90€ a settembre 2024), -38% sul prezzo abituale",
-      "trovata_il": "2026-12-04T16:09:14+01:00"
     }
   ]
 }
