@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T14:40:25+01:00",
+  "aggiornato": "2026-12-09T14:51:53+01:00",
   "offerte": [
+    {
+      "id": "B0BQLB596V",
+      "titolo": "RØDE Wireless ME Sistema Microfono Wireless Ultra-compatto 100m",
+      "url": "https://www.amazon.it/dp/B0BQLB596V",
+      "immagine": "https://m.media-amazon.com/images/I/61rwqXaKzfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 73.99,
+      "prezzo_abituale": 117.95,
+      "minimo_storico": 73.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 84,99€ (media 117,95€).",
+      "trovata_il": "2026-12-09T14:51:53+01:00"
+    },
     {
       "id": "B0HBVXWDRR",
       "titolo": "Smartphone TCL P80 Pro 5G, Fotocamera OIS 50MP, Display NXTPAPER, 512GB, Oro",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Probabile errore di prezzo: 39,90€ venduto da Amazon, mai sceso sotto 64,90€ (media 109,63€ su CamelCamelCamel). Potrebbe sparire presto.",
       "trovata_il": "2026-12-04T10:47:16+01:00"
-    },
-    {
-      "id": "B0BXLJN2QC",
-      "titolo": "Sonos Era 100 smart speaker Wi-Fi, Bluetooth, Alexa",
-      "url": "https://www.amazon.it/dp/B0BXLJN2QC",
-      "immagine": "https://m.media-amazon.com/images/I/21e1g60MthL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 189,
-      "prezzo_abituale": 229,
-      "minimo_storico": 187.68,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico: 189€ venduto da Amazon (minimo 187,68€, media 215€ su CamelCamelCamel)",
-      "trovata_il": "2026-12-04T10:33:30+01:00"
     }
   ]
 }
