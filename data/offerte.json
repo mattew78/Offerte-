@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T02:31:38+01:00",
+  "aggiornato": "2026-12-09T03:37:03+01:00",
   "offerte": [
+    {
+      "id": "B07GS6ZB7T",
+      "titolo": "Logitech G502 HERO mouse gaming",
+      "url": "https://www.amazon.it/dp/B07GS6ZB7T",
+      "immagine": "https://m.media-amazon.com/images/I/61drBproFZL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 32.99,
+      "prezzo_abituale": 38.48,
+      "minimo_storico": 29.63,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (29,63€ a giugno, Camel); media 38,48€, listino 59,99€ (-45%).",
+      "trovata_il": "2026-12-09T03:37:03+01:00"
+    },
     {
       "id": "B0H3C3HWKD",
       "titolo": "Marvel's Wolverine PS5",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (49€ TracciaPrezzo), media 30 giorni 72,12€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:50:32+01:00"
-    },
-    {
-      "id": "B0D796JN27",
-      "titolo": "Logitech G G29 Driving Force volante da corsa e pedali + leva del cambio Driving Force Shifter, PS5, PS4, PC",
-      "url": "https://www.amazon.it/dp/B0D796JN27",
-      "immagine": "https://m.media-amazon.com/images/I/413zcGlvzsL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 212.49,
-      "prezzo_abituale": 246.49,
-      "minimo_storico": 211.27,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle volante + cambio vicino al minimo storico (211,27€ TracciaPrezzo; sotto il minimo Camel 217,49€), media storica 246€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:36:15+01:00"
     }
   ]
 }
