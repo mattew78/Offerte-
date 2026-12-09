@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T10:01:30+01:00",
+  "aggiornato": "2026-12-09T10:38:11+01:00",
   "offerte": [
+    {
+      "id": "B0C6KJ3R71",
+      "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
+      "url": "https://www.amazon.it/dp/B0C6KJ3R71",
+      "immagine": "https://m.media-amazon.com/images/I/51IimIp3aEL._AC_SL1200_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 62.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 62.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Minimo storico: sotto il minimo di 65,99€ registrato su CamelCamelCamel.",
+      "trovata_il": "2026-12-09T10:38:11+01:00"
+    },
     {
       "id": "B0H86QZ484",
       "titolo": "Xiaomi Smart Band 11, Sport Tracker, Autonomia 21 Giorni, NFC, Rosa",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico venduto da Amazon: CamelCamelCamel min 64,75€ (feb 2025), media 79,04€ (-15%; -39% sul listino 109,99€)",
       "trovata_il": "2026-12-04T04:32:20+01:00"
-    },
-    {
-      "id": "B0BV38K45H",
-      "titolo": "Fujifilm instax mini 12 Lilac Purple, Macchina Fotografica Istantanea",
-      "url": "https://www.amazon.it/dp/B0BV38K45H",
-      "immagine": "https://m.media-amazon.com/images/I/51KGTrh8j8L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 53.9,
-      "prezzo_abituale": 82.92,
-      "minimo_storico": 67.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto e spedito da Amazon: CamelCamelCamel min 67,99€, media 82,92€ (-35%; -46% sul listino 99,99€). Spedizione in 1-2 mesi",
-      "trovata_il": "2026-12-04T04:23:18+01:00"
     }
   ]
 }
