@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T13:18:37+01:00",
+  "aggiornato": "2026-12-09T13:52:55+01:00",
   "offerte": [
+    {
+      "id": "B0DC75RHK8",
+      "titolo": "Logitech POP ICON COMBO, kit mouse e tastiera Bluetooth, ITA QWERTY",
+      "url": "https://www.amazon.it/dp/B0DC75RHK8",
+      "immagine": "https://m.media-amazon.com/images/I/61aUJ5-JVTL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.99,
+      "prezzo_abituale": 77.12,
+      "minimo_storico": 44.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 63,66€ (media 77,12€).",
+      "trovata_il": "2026-12-09T13:52:55+01:00"
+    },
+    {
+      "id": "B07M8GSLQB",
+      "titolo": "UGREEN Adattatore Ethernet USB C Gigabit 1000Mbps Thunderbolt 3 RJ45",
+      "url": "https://www.amazon.it/dp/B07M8GSLQB",
+      "immagine": "https://m.media-amazon.com/images/I/61IRPj5TgvL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.99,
+      "prezzo_abituale": 15.32,
+      "minimo_storico": 11.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Vicino al minimo storico (11,99€ su CamelCamelCamel), -35% sul listino di 19,99€.",
+      "trovata_il": "2026-12-09T13:52:55+01:00"
+    },
     {
       "id": "B07HCM573N",
       "titolo": "VARTA Pile AA, Confezione scorta da 100, Industrial Pro, alcaline, 1,5 V",
@@ -2963,36 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 53,90€ venduto da Amazon (prima 64,99€, media 78,25€ su CamelCamelCamel)",
-      "trovata_il": "2026-12-04T08:56:11+01:00"
-    },
-    {
-      "id": "B0FMGXH38Q",
-      "titolo": "JBL Grip Speaker Bluetooth compatto, Nero",
-      "url": "https://www.amazon.it/dp/B0FMGXH38Q",
-      "immagine": "https://m.media-amazon.com/images/I/41nvymJPlbL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 68.99,
-      "prezzo_abituale": 80.29,
-      "minimo_storico": 68.99,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (68,99€, media 80,29€ su CamelCamelCamel); -31% sul listino 99,99€",
-      "trovata_il": "2026-12-04T08:56:11+01:00"
-    },
-    {
-      "id": "B0C6V1J7ZL",
-      "titolo": "OtterBox Watch Bumper per Apple Watch Series 9/8/7 41mm, Trasparente",
-      "url": "https://www.amazon.it/dp/B0C6V1J7ZL",
-      "immagine": "https://m.media-amazon.com/images/I/31UhRgc83BL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.19,
-      "prezzo_abituale": 19.99,
-      "minimo_storico": 6.89,
-      "sconto_percentuale": 69,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 6,19€ venduto da Amazon (prima 6,89€ a giugno su CamelCamelCamel); listino 19,99€",
       "trovata_il": "2026-12-04T08:56:11+01:00"
     }
   ]
