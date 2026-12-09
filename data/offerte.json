@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T22:03:43+01:00",
+  "aggiornato": "2026-12-10T00:56:55+01:00",
   "offerte": [
+    {
+      "id": "B0FJMBBNGM",
+      "titolo": "UGREEN cavo DisplayPort 2.1 16K 60Hz / 8K 120Hz / 4K 240Hz, 3 m",
+      "url": "https://www.amazon.it/dp/B0FJMBBNGM",
+      "immagine": "https://m.media-amazon.com/images/I/41m9iEOEKaL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.29,
+      "prezzo_abituale": 19.99,
+      "minimo_storico": 13.29,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico segnalato (scontiamolo), prezzo verificato su Amazon.it; prima 15,99€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-10T00:56:55+01:00"
+    },
+    {
+      "id": "B0FQJ27VN2",
+      "titolo": "Anker cavo USB-C 240W ricarica rapida, 3 pezzi da 1,5 m, nylon bianco",
+      "url": "https://www.amazon.it/dp/B0FQJ27VN2",
+      "immagine": "https://m.media-amazon.com/images/I/81jvJLBh9WL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 16.99,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Minimo storico segnalato (scontiamolo), prezzo verificato su Amazon.it: 5€ a cavo.",
+      "trovata_il": "2026-12-10T00:56:55+01:00"
+    },
     {
       "id": "B078YR6PPL",
       "titolo": "elago Home Hub Mount supporto da parete per Apple iPad Mini/Air/Pro",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 218,01€), listino 299€",
       "trovata_il": "2026-12-04T21:33:19+01:00"
-    },
-    {
-      "id": "B0HFXHBK8T",
-      "titolo": "Haier M90 Smart TV Mini LED 55\", 4K, Dolby Vision, 144Hz, Google TV",
-      "url": "https://www.amazon.it/dp/B0HFXHBK8T",
-      "immagine": "https://m.media-amazon.com/images/I/71-xJbH9mCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 500,
-      "prezzo_abituale": 555,
-      "minimo_storico": 499,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "non verificato (anche iCOM)",
-      "nota": "A 1€ dal minimo storico (499€ a novembre); listino 1099€",
-      "trovata_il": "2026-12-04T21:09:23+01:00"
-    },
-    {
-      "id": "B0DJC9563Z",
-      "titolo": "Horizon Zero Dawn Remastered Edition (PS5)",
-      "url": "https://www.amazon.it/dp/B0DJC9563Z",
-      "immagine": "https://m.media-amazon.com/images/I/91xR7YjgyXL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 18.49,
-      "prezzo_abituale": 41.6,
-      "minimo_storico": 18.49,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 19,99€), media Amazon 41,60€",
-      "trovata_il": "2026-12-04T20:53:55+01:00"
     }
   ]
 }
