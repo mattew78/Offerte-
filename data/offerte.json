@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T13:03:26+01:00",
+  "aggiornato": "2026-12-09T13:18:37+01:00",
   "offerte": [
+    {
+      "id": "B07HCM573N",
+      "titolo": "VARTA Pile AA, Confezione scorta da 100, Industrial Pro, alcaline, 1,5 V",
+      "url": "https://www.amazon.it/dp/B07HCM573N",
+      "immagine": "https://m.media-amazon.com/images/I/81UoFsyttfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23,
+      "prezzo_abituale": 30.19,
+      "minimo_storico": 21.12,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (21,12€ su CamelCamelCamel): 0,23€ a pila, -42% sul prezzo di listino.",
+      "trovata_il": "2026-12-09T13:18:37+01:00"
+    },
     {
       "id": "B0F82HR8QZ",
       "titolo": "UGREEN FineTrack Smart Finder Localizzatore Supporto iOS 4 pezzi",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: 6,19€ venduto da Amazon (prima 6,89€ a giugno su CamelCamelCamel); listino 19,99€",
       "trovata_il": "2026-12-04T08:56:11+01:00"
-    },
-    {
-      "id": "B0GGCB1GRZ",
-      "titolo": "Google Pixel 10a 256GB Grigio nebbia",
-      "url": "https://www.amazon.it/dp/B0GGCB1GRZ",
-      "immagine": "https://m.media-amazon.com/images/I/31iBVnlEC1L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 452,
-      "prezzo_abituale": 562.99,
-      "minimo_storico": 479,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 452€ venduto e spedito da Amazon (prima 479€ ad agosto, media 562,99€ su CamelCamelCamel); -30% sul listino 649€",
-      "trovata_il": "2026-12-04T08:33:49+01:00"
     }
   ]
 }
