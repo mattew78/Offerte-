@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T08:07:36+01:00",
+  "aggiornato": "2026-12-09T08:20:16+01:00",
   "offerte": [
+    {
+      "id": "B0FQGPHDT7",
+      "titolo": "Apple iPhone Air 256 GB - Nero siderale",
+      "url": "https://www.amazon.it/dp/B0FQGPHDT7",
+      "immagine": "https://m.media-amazon.com/images/I/61l9SovyFUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 829,
+      "prezzo_abituale": 1022.39,
+      "minimo_storico": 853.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 829€ contro il precedente 853,99€ (Camel); media Amazon 1022€, listino 1339€ (-38%).",
+      "trovata_il": "2026-12-09T08:20:16+01:00"
+    },
     {
       "id": "B0FKHJNRCK",
       "titolo": "Lagostina Ingenio Pastel, set padelle antiaderenti 11 pezzi, color salvia",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon (prec. 39,99€, media 57,31€ CamelCamelCamel); include upgrade gratuito Switch 2; spedizione in 1-4 settimane",
       "trovata_il": "2026-12-04T03:07:39+01:00"
-    },
-    {
-      "id": "B0D9895N55",
-      "titolo": "EA SPORTS FC 25 Standard Edition PS5",
-      "url": "https://www.amazon.it/dp/B0D9895N55",
-      "immagine": "https://m.media-amazon.com/images/I/51rs8jsR6OL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 13.4,
-      "prezzo_abituale": 27.36,
-      "minimo_storico": 16.46,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (prec. 16,46€ feb 2026, media 27,36€ CamelCamelCamel); edizione 2025, già uscito FC 26",
-      "trovata_il": "2026-12-04T03:06:34+01:00"
     }
   ]
 }
