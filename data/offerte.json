@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T18:52:35+01:00",
+  "aggiornato": "2026-12-09T19:18:34+01:00",
   "offerte": [
+    {
+      "id": "B0GL2CSWHG",
+      "titolo": "Ninja CRISPi PRO friggitrice ad aria in vetro XL, 5 funzioni, bianco",
+      "url": "https://www.amazon.it/dp/B0GL2CSWHG",
+      "immagine": "https://m.media-amazon.com/images/I/41xA9yBCvsL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 189.49,
+      "prezzo_abituale": 244.79,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente 199,99€ (CamelCamelCamel), media 244,79€.",
+      "trovata_il": "2026-12-09T19:18:34+01:00"
+    },
+    {
+      "id": "B0DPPT99LJ",
+      "titolo": "Cosori Turbo Tower Pro friggitrice ad aria smart 10,8 L con Wi-Fi",
+      "url": "https://www.amazon.it/dp/B0DPPT99LJ",
+      "immagine": "https://m.media-amazon.com/images/I/41V8giEIybL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 229.97,
+      "prezzo_abituale": 277.2,
+      "minimo_storico": 229.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (229,99€ a giugno, CamelCamelCamel), media 277,20€.",
+      "trovata_il": "2026-12-09T19:18:34+01:00"
+    },
     {
       "id": "B0CGRXXPLZ",
       "titolo": "MACOM Just Kitchen 884 forno pizza professionale 1700W, pietra refrattaria 32 cm, fino a 450°",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon, -43% sul prezzo di lancio; stesso prezzo minimo rilevato da CamelCamelCamel",
       "trovata_il": "2026-12-04T17:21:29+01:00"
-    },
-    {
-      "id": "B0FLF3PW3M",
-      "titolo": "OtterBox Symmetry Clear MagSafe cover per iPhone 17, Stardust",
-      "url": "https://www.amazon.it/dp/B0FLF3PW3M",
-      "immagine": "https://m.media-amazon.com/images/I/71AupNn8l9L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 28.69,
-      "prezzo_abituale": 39.53,
-      "minimo_storico": 28.69,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Scontiamolo (listino 44,99€, -36%); ultimo prezzo Amazon su CamelCamelCamel 39,53€",
-      "trovata_il": "2026-12-04T17:04:31+01:00"
-    },
-    {
-      "id": "B0CS4RTC64",
-      "titolo": "Belkin BoostCharge caricabatteria doppio da auto 42W (USB-C PPS 30W + USB-A)",
-      "url": "https://www.amazon.it/dp/B0CS4RTC64",
-      "immagine": "https://m.media-amazon.com/images/I/51-Y6FfowfL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 12.99,
-      "prezzo_abituale": 27.16,
-      "minimo_storico": 11.99,
-      "sconto_percentuale": 52,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (11,99€ a giugno 2026), -52% sulla media Amazon di 27,16€",
-      "trovata_il": "2026-12-04T16:40:48+01:00"
     }
   ]
 }
