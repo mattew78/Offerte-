@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T07:35:38+01:00",
+  "aggiornato": "2026-12-09T08:07:36+01:00",
   "offerte": [
+    {
+      "id": "B0FKHJNRCK",
+      "titolo": "Lagostina Ingenio Pastel, set padelle antiaderenti 11 pezzi, color salvia",
+      "url": "https://www.amazon.it/dp/B0FKHJNRCK",
+      "immagine": "https://m.media-amazon.com/images/I/71iP5fNwtsL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 109.98,
+      "prezzo_abituale": 153.15,
+      "minimo_storico": 109.9,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (109,90€ a nov 2025, Camel); media Amazon 153,15€, listino 169,99€.",
+      "trovata_il": "2026-12-09T08:07:36+01:00"
+    },
     {
       "id": "B0F2J91B18",
       "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina di Ricambio",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon (prec. 16,46€ feb 2026, media 27,36€ CamelCamelCamel); edizione 2025, già uscito FC 26",
       "trovata_il": "2026-12-04T03:06:34+01:00"
-    },
-    {
-      "id": "B0FP2KDJJ7",
-      "titolo": "CORSAIR VOID v2 MAX Wireless Bluetooth Cuffia Gaming per Xbox – Carbonio",
-      "url": "https://www.amazon.it/dp/B0FP2KDJJ7",
-      "immagine": "https://m.media-amazon.com/images/I/31+VRK28flL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 99.99,
-      "prezzo_abituale": 127.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 109,99€ CamelCamelCamel, media 127,99€), listino 139,99€; offerta a tempo, venduto da Amazon",
-      "trovata_il": "2026-12-04T02:51:27+01:00"
     }
   ]
 }
