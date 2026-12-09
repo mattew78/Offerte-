@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T21:56:09+01:00",
+  "aggiornato": "2026-12-09T22:03:43+01:00",
   "offerte": [
+    {
+      "id": "B078YR6PPL",
+      "titolo": "elago Home Hub Mount supporto da parete per Apple iPad Mini/Air/Pro",
+      "url": "https://www.amazon.it/dp/B078YR6PPL",
+      "immagine": "https://m.media-amazon.com/images/I/41fDpQgIOdL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 15.4,
+      "prezzo_abituale": 22.33,
+      "minimo_storico": 17,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "elago IT ufficiale",
+      "nota": "Nuovo minimo storico: sotto il precedente 17,00€ (CamelCamelCamel), media 22,33€; listino 24,99€ (-38%).",
+      "trovata_il": "2026-12-09T22:03:43+01:00"
+    },
     {
       "id": "B0F5B2D2YY",
       "titolo": "CMF by Nothing Buds Pro 2 auricolari wireless ANC ibrida 50dB, grigio chiaro",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 19,99€), media Amazon 41,60€",
-      "trovata_il": "2026-12-04T20:53:55+01:00"
-    },
-    {
-      "id": "B0B3X2N4PR",
-      "titolo": "The Last of Us Parte I - Remake PS5",
-      "url": "https://www.amazon.it/dp/B0B3X2N4PR",
-      "immagine": "https://m.media-amazon.com/images/I/81Ui0CeByPL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 32.99,
-      "prezzo_abituale": 63.47,
-      "minimo_storico": 32.78,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico (32,78€), media 63,47€",
       "trovata_il": "2026-12-04T20:53:55+01:00"
     }
   ]
