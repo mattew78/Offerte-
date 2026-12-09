@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T12:19:33+01:00",
+  "aggiornato": "2026-12-09T12:36:09+01:00",
   "offerte": [
+    {
+      "id": "B0H9RZGYPH",
+      "titolo": "ECOVACS T90S OMNI Robot Aspirapolvere Lavapavimenti, OZMO Roller 30.000 Pa",
+      "url": "https://www.amazon.it/dp/B0H9RZGYPH",
+      "immagine": "https://m.media-amazon.com/images/I/61Dazfn9O-L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 449,
+      "prezzo_abituale": 474,
+      "minimo_storico": 449,
+      "sconto_percentuale": 5,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Minimo storico per questo modello: sotto il minimo degli ultimi 30 giorni (474€).",
+      "trovata_il": "2026-12-09T12:36:09+01:00"
+    },
+    {
+      "id": "B0DB1NG88R",
+      "titolo": "TCL NXTPAPER 14 Tablet 14\" 256GB, 8GB RAM",
+      "url": "https://www.amazon.it/dp/B0DB1NG88R",
+      "immagine": "https://m.media-amazon.com/images/I/61A80jY2qYL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 269,
+      "prezzo_abituale": 337.49,
+      "minimo_storico": 263.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (263,99€ su CamelCamelCamel), -20% rispetto al minimo dei 30 giorni.",
+      "trovata_il": "2026-12-09T12:36:09+01:00"
+    },
     {
       "id": "B0HBXHB1TQ",
       "titolo": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore, Nero",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 200€ contro il precedente 293,02€ (TracciaPrezzo, media 30gg 320,96€); -43% sul listino 349€, venduto da Amazon",
       "trovata_il": "2026-12-04T07:14:02+01:00"
-    },
-    {
-      "id": "B0F2LK6WH7",
-      "titolo": "Canon EOS R50 V mirrorless vlog 24,2MP + obiettivo RF-S 14-30mm",
-      "url": "https://www.amazon.it/dp/B0F2LK6WH7",
-      "immagine": "https://m.media-amazon.com/images/I/71xHoKnL-KL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 674.84,
-      "prezzo_abituale": 903.08,
-      "minimo_storico": 776.22,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Genialpix",
-      "nota": "Nuovo minimo storico (prima 776,22€, media 30gg 903€ su TracciaPrezzo); -36% sul listino 1049,99€. Venduto e spedito da Genialpix, prezzo che oscilla",
-      "trovata_il": "2026-12-04T07:14:02+01:00"
-    },
-    {
-      "id": "B0DJBV2671",
-      "titolo": "Canon PIXMA TR4756i Stampante Multifunzione WiFi con Stampa Fax Copia",
-      "url": "https://www.amazon.it/dp/B0DJBV2671",
-      "immagine": "https://m.media-amazon.com/images/I/21AzmJQxLZL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 84.99,
-      "minimo_storico": 47.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (47,99€ su CamelCamelCamel, media Amazon 53,63€); -41% sul listino 84,99€, venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T05:53:35+01:00"
     }
   ]
 }
