@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-09T01:52:32+01:00",
+  "aggiornato": "2026-12-09T02:25:11+01:00",
   "offerte": [
+    {
+      "id": "B0H957V6MQ",
+      "titolo": "Princess scopa elettrica senza fili, fino a 50 minuti, supporto a parete",
+      "url": "https://www.amazon.it/dp/B0H957V6MQ",
+      "immagine": "https://m.media-amazon.com/images/I/712DHlzN-HL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.99,
+      "prezzo_abituale": 199.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo abituale di 199,99€ (Camel, da settembre); venduto da Amazon.",
+      "trovata_il": "2026-12-09T02:25:11+01:00"
+    },
     {
       "id": "B0DF81ZT43",
       "titolo": "Until Dawn – PS5",
@@ -2980,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (361,66€ CamelCamelCamel), media storica 507€, listino 599€ (-40%); venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:33:18+01:00"
-    },
-    {
-      "id": "B0GWNBTJVT",
-      "titolo": "LG OLED evo AI 48 pollici Serie C6 2026 Smart TV 4K OLED48C64LA",
-      "url": "https://www.amazon.it/dp/B0GWNBTJVT",
-      "immagine": "https://m.media-amazon.com/images/I/41JGNDjx5pL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 849.0,
-      "prezzo_abituale": 966.96,
-      "minimo_storico": 849.0,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico TracciaPrezzo (849€), media 30 giorni 967€, massimo 1.038,90€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:25:15+01:00"
     }
   ]
 }
