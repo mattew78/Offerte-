@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T01:36:40+01:00",
+  "aggiornato": "2026-12-09T01:52:32+01:00",
   "offerte": [
+    {
+      "id": "B0DF81ZT43",
+      "titolo": "Until Dawn – PS5",
+      "url": "https://www.amazon.it/dp/B0DF81ZT43",
+      "immagine": "https://m.media-amazon.com/images/I/71oDl0DVdYL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 35.9,
+      "prezzo_abituale": 53.89,
+      "minimo_storico": 35.9,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 36,00€ (Camel); media 53,89€, listino 70,99€ (-49%).",
+      "trovata_il": "2026-12-09T01:52:32+01:00"
+    },
     {
       "id": "B0GF1WDV3V",
       "titolo": "Lefant M210P robot aspirapolvere ultra sottile 7,8 cm anti-groviglio",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico TracciaPrezzo (849€), media 30 giorni 967€, massimo 1.038,90€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:25:15+01:00"
-    },
-    {
-      "id": "B0DHHG7P99",
-      "titolo": "Rowenta X-Clean 10, lavapavimenti senza fili, autonomia 60 minuti, GZ75",
-      "url": "https://www.amazon.it/dp/B0DHHG7P99",
-      "immagine": "https://m.media-amazon.com/images/I/31kHlOIYkjL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 359.99,
-      "prezzo_abituale": 416.21,
-      "minimo_storico": 349.99,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (349,99€, +3%), media 30 giorni 416€, media storica 449€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:25:15+01:00"
     }
   ]
