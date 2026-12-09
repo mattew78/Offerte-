@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T16:24:39+01:00",
+  "aggiornato": "2026-12-09T17:10:29+01:00",
   "offerte": [
+    {
+      "id": "B0HBRFPTFB",
+      "titolo": "Sony WH-CH730N cuffie wireless con cancellazione del rumore, nero",
+      "url": "https://www.amazon.it/dp/B0HBRFPTFB",
+      "immagine": "https://m.media-amazon.com/images/I/61Tma4MAJ5L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 89,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: primo calo di prezzo per questo modello (CamelCamelCamel registra solo 119,99€); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-09T17:10:29+01:00"
+    },
     {
       "id": "B0DLGCHL8M",
       "titolo": "soundcore di Anker AeroClip, cuffie Bluetooth open-ear clip-on",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima il minimo Amazon era 136,78€ (CamelCamelCamel, media 173€)",
-      "trovata_il": "2026-12-04T14:08:45+01:00"
-    },
-    {
-      "id": "B0DDY4LY35",
-      "titolo": "Trust Liro soundbar PC 12W con illuminazione RGB, Nero",
-      "url": "https://www.amazon.it/dp/B0DDY4LY35",
-      "immagine": "https://m.media-amazon.com/images/I/713D2dsADUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.99,
-      "prezzo_abituale": 27.99,
-      "minimo_storico": 17.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima il minimo Amazon era 18,99€ (CamelCamelCamel)",
       "trovata_il": "2026-12-04T14:08:45+01:00"
     }
   ]
