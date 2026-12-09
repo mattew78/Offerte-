@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T08:20:16+01:00",
+  "aggiornato": "2026-12-09T08:34:56+01:00",
   "offerte": [
+    {
+      "id": "B09VCCQNJJ",
+      "titolo": "GLORIOUS GMMK PRO 75% tastiera meccanica (Nero) - US QWERTY",
+      "url": "https://www.amazon.it/dp/B09VCCQNJJ",
+      "immagine": "https://m.media-amazon.com/images/I/61loXUYUsWL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 84.78,
+      "prezzo_abituale": 104.99,
+      "minimo_storico": 104.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: 84,78€ contro 104,99€ (Camel, nov 2026); media 228€. Layout US.",
+      "trovata_il": "2026-12-09T08:34:56+01:00"
+    },
     {
       "id": "B0FQGPHDT7",
       "titolo": "Apple iPhone Air 256 GB - Nero siderale",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico venduto da Amazon (CamelCamelCamel: min 27,99€, media 35,96€, listino 49,90€); caricatore magnetico Qi2 25W con cavo 1,5 m",
       "trovata_il": "2026-12-04T03:20:59+01:00"
-    },
-    {
-      "id": "B0FC32RHDJ",
-      "titolo": "Final Fantasy Tactics - The Ivalice Chronicles Nintendo Switch",
-      "url": "https://www.amazon.it/dp/B0FC32RHDJ",
-      "immagine": "https://m.media-amazon.com/images/I/51MO3ogUzaL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.97,
-      "prezzo_abituale": 57.31,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (prec. 39,99€, media 57,31€ CamelCamelCamel); include upgrade gratuito Switch 2; spedizione in 1-4 settimane",
-      "trovata_il": "2026-12-04T03:07:39+01:00"
     }
   ]
 }
