@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T14:04:45+01:00",
+  "aggiornato": "2026-12-09T14:40:25+01:00",
   "offerte": [
+    {
+      "id": "B0HBVXWDRR",
+      "titolo": "Smartphone TCL P80 Pro 5G, Fotocamera OIS 50MP, Display NXTPAPER, 512GB, Oro",
+      "url": "https://www.amazon.it/dp/B0HBVXWDRR",
+      "immagine": "https://m.media-amazon.com/images/I/61sIHoTwnpL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399.99,
+      "prezzo_abituale": 499.99,
+      "minimo_storico": 399.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Primo calo di prezzo: minimo storico (prima sempre 499,99€ su CamelCamelCamel).",
+      "trovata_il": "2026-12-09T14:40:25+01:00"
+    },
+    {
+      "id": "B0CNGS6HDY",
+      "titolo": "Anker caricatore USB C 45W superveloce, cavi da 1,5m inclusi",
+      "url": "https://www.amazon.it/dp/B0CNGS6HDY",
+      "immagine": "https://m.media-amazon.com/images/I/51z9g2aOwKL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 17.03,
+      "minimo_storico": 13.99,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Vicino al minimo storico (13,99€ su CamelCamelCamel), -32% sul listino di 21,99€.",
+      "trovata_il": "2026-12-09T14:40:25+01:00"
+    },
     {
       "id": "B093CC7XJQ",
       "titolo": "Pile Duracell AA Plus, confezione da 20",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico: 189€ venduto da Amazon (minimo 187,68€, media 215€ su CamelCamelCamel)",
       "trovata_il": "2026-12-04T10:33:30+01:00"
-    },
-    {
-      "id": "B0BFRWYBJ1",
-      "titolo": "Kirby’s Return to Dream Land Deluxe - Nintendo Switch, Ed. Italiana",
-      "url": "https://www.amazon.it/dp/B0BFRWYBJ1",
-      "immagine": "https://m.media-amazon.com/images/I/51LkNb6FMYL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 28.9,
-      "prezzo_abituale": 56.54,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 28,90€ venduto e spedito da Amazon (prima 34,99€, media 56,54€ su CamelCamelCamel)",
-      "trovata_il": "2026-12-04T10:19:06+01:00"
-    },
-    {
-      "id": "B0D9WT1S2T",
-      "titolo": "Oura Ring 4 Silver, misura 10, anello smart",
-      "url": "https://www.amazon.it/dp/B0D9WT1S2T",
-      "immagine": "https://m.media-amazon.com/images/I/41tPnnYIx+L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199,
-      "prezzo_abituale": 343.02,
-      "minimo_storico": 229.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 199€ venduto da Amazon (prima 229,99€, media 343€ su CamelCamelCamel); -47% sul listino 379€",
-      "trovata_il": "2026-12-04T09:54:26+01:00"
     }
   ]
 }
