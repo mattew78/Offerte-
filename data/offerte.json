@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T04:47:04+01:00",
+  "aggiornato": "2026-12-09T05:33:06+01:00",
   "offerte": [
+    {
+      "id": "B0FH9SJJ5K",
+      "titolo": "ECOVACS WINBOT W2S OMNI robot lavavetri con stazione multifunzione",
+      "url": "https://www.amazon.it/dp/B0FH9SJJ5K",
+      "immagine": "https://m.media-amazon.com/images/I/611YKRFTeIL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 361.66,
+      "prezzo_abituale": 369,
+      "minimo_storico": 361.66,
+      "sconto_percentuale": 2,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (361,66€, Camel/TracciaPrezzo); prezzo recente 369€, listino 599€ (-40%).",
+      "trovata_il": "2026-12-09T05:33:06+01:00"
+    },
     {
       "id": "B0CN1LH5DQ",
       "titolo": "MSI MAG PANO M100L PZ case Micro-ATX con stand GPU e USB-C 20 Gbps",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prec. 99,86€ CamelCamelCamel), listino 229,99€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T02:13:18+01:00"
-    },
-    {
-      "id": "B0BLM4S8SZ",
-      "titolo": "Philips 3000 Ferro da Stiro Verticale a Vapore Pieghevole, 20 g/min, 1000W",
-      "url": "https://www.amazon.it/dp/B0BLM4S8SZ",
-      "immagine": "https://m.media-amazon.com/images/I/31hdnNxeOqL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 24.64,
-      "prezzo_abituale": 36.51,
-      "minimo_storico": 24.22,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (24,22€ TracciaPrezzo), media 30 giorni 36,51€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:50:32+01:00"
     }
   ]
 }
