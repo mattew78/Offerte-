@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T15:21:22+01:00",
+  "aggiornato": "2026-12-09T15:49:57+01:00",
   "offerte": [
+    {
+      "id": "B0GQDNVPQ4",
+      "titolo": "HOMCOM Credenza Cucina Alta con 4 Ante 60x30x170.5 cm Nero, mobile dispensa 5 ripiani regolabili",
+      "url": "https://www.amazon.it/dp/B0GQDNVPQ4",
+      "immagine": "https://m.media-amazon.com/images/I/71kERmQQhYL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 47.07,
+      "prezzo_abituale": 113.67,
+      "minimo_storico": 47.07,
+      "sconto_percentuale": 59,
+      "tipo": "offerta",
+      "venditore": "AOSOM (marchio ufficiale HOMCOM), spedito dal venditore",
+      "nota": "-59% sul prezzo più basso degli ultimi 30 giorni (113,67€); segnalato come possibile errore di prezzo dai canali Telegram, offerta a tempo.",
+      "trovata_il": "2026-12-09T15:49:57+01:00"
+    },
     {
       "id": "B072XPQ9PQ",
       "titolo": "Nikon D7500 + AF-S DX 18-140 f/3.5-5.6G, Fotocamera Reflex Digitale (Nital)",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico: 79,99€ venduto da Amazon (96,89€ il 26/11, listino 129,99€)",
-      "trovata_il": "2026-12-04T11:04:50+01:00"
-    },
-    {
-      "id": "B093346F69",
-      "titolo": "Belkin custodia per AirTag con laccetto (Secure Holder)",
-      "url": "https://www.amazon.it/dp/B093346F69",
-      "immagine": "https://m.media-amazon.com/images/I/31xJxJd-fRL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 7.99,
-      "prezzo_abituale": 10.71,
-      "minimo_storico": 6.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico: 7,99€ venduto da Amazon (minimo 6,99€, media 10,71€ su CamelCamelCamel; listino 13,99€)",
       "trovata_il": "2026-12-04T11:04:50+01:00"
     }
   ]
