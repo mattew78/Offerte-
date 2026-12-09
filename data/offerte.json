@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T16:07:26+01:00",
+  "aggiornato": "2026-12-09T16:24:39+01:00",
   "offerte": [
+    {
+      "id": "B0DLGCHL8M",
+      "titolo": "soundcore di Anker AeroClip, cuffie Bluetooth open-ear clip-on",
+      "url": "https://www.amazon.it/dp/B0DLGCHL8M",
+      "immagine": "https://m.media-amazon.com/images/I/51acEnw6vTL._AC_SL1354_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 78.99,
+      "prezzo_abituale": 121.11,
+      "minimo_storico": 78.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT, spedito da Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo era 84,99€ (venditori terzi) e 96,49€ (Amazon); prezzo medio Amazon 121€.",
+      "trovata_il": "2026-12-09T16:24:39+01:00"
+    },
     {
       "id": "B0H876SMVK",
       "titolo": "RayNeo GT Occhiali AR/XR, 201\" 120Hz MicroOLED, 3DoF nativa, Dolby Vision",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima il minimo Amazon era 18,99€ (CamelCamelCamel)",
       "trovata_il": "2026-12-04T14:08:45+01:00"
-    },
-    {
-      "id": "B0GT9C354C",
-      "titolo": "HUAWEI WATCH FIT 5 smartwatch AMOLED 1,82\", Bianco",
-      "url": "https://www.amazon.it/dp/B0GT9C354C",
-      "immagine": "https://m.media-amazon.com/images/I/314u9+-zmDL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 90.9,
-      "prezzo_abituale": 199,
-      "minimo_storico": 90.9,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 90,90€ venduto da Amazon, -54% sul prezzo di lancio 199€ (CamelCamelCamel 199€ a maggio)",
-      "trovata_il": "2026-12-04T12:53:49+01:00"
     }
   ]
 }
