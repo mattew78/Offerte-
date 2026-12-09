@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T10:48:33+01:00",
+  "aggiornato": "2026-12-09T11:36:20+01:00",
   "offerte": [
+    {
+      "id": "B0F995JNBZ",
+      "titolo": "DJI Mic 3 (1 TX + 1 RX), microfono lavalier wireless",
+      "url": "https://www.amazon.it/dp/B0F995JNBZ",
+      "immagine": "https://m.media-amazon.com/images/I/51ubB4+AyFL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 107.49,
+      "prezzo_abituale": 169,
+      "minimo_storico": 107.49,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon secondo CamelCamelCamel (107,49€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-09T11:36:20+01:00"
+    },
     {
       "id": "B0GS6C6FP1",
       "titolo": "Xiaomi 17T, Smartphone 12+256GB, Black, Teleobiettivo Leica 5x",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "A 1€ dal minimo storico, venduto e spedito da Amazon: CamelCamelCamel min 68,99€ (ott 2025), media 78,70€ (-11%; listino 79,90€)",
       "trovata_il": "2026-12-04T05:08:54+01:00"
-    },
-    {
-      "id": "B0FQG97MKK",
-      "titolo": "Apple iPhone Air 256 GB - Celeste",
-      "url": "https://www.amazon.it/dp/B0FQG97MKK",
-      "immagine": "https://m.media-amazon.com/images/I/31oFZPUN78L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 829.0,
-      "prezzo_abituale": 936.63,
-      "minimo_storico": 876.49,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto e spedito da Amazon: CamelCamelCamel min 876,49€ (giu 2026), media 936,63€ (-11%; -33% sul listino 1.239€)",
-      "trovata_il": "2026-12-04T05:07:15+01:00"
     }
   ]
 }
