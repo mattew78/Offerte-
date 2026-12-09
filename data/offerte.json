@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T15:51:33+01:00",
+  "aggiornato": "2026-12-09T16:07:26+01:00",
   "offerte": [
+    {
+      "id": "B0H876SMVK",
+      "titolo": "RayNeo GT Occhiali AR/XR, 201\" 120Hz MicroOLED, 3DoF nativa, Dolby Vision",
+      "url": "https://www.amazon.it/dp/B0H876SMVK",
+      "immagine": "https://m.media-amazon.com/images/I/51Z1mGYih8L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 279,
+      "prezzo_abituale": 469,
+      "minimo_storico": 279,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "RayNeo Direct (negozio ufficiale), spedito da Amazon",
+      "nota": "Minimo storico segnalato dai canali; -41% sul listino di 469€, offerta a tempo.",
+      "trovata_il": "2026-12-09T16:07:26+01:00"
+    },
+    {
+      "id": "B0H6XSZG7K",
+      "titolo": "Lenovo Yoga Slim 7i Aura Edition Copilot+ PC 14'' OLED, Intel Core Ultra 5 226V, 16GB RAM",
+      "url": "https://www.amazon.it/dp/B0H6XSZG7K",
+      "immagine": "https://m.media-amazon.com/images/I/71DjkAcBmVL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 979,
+      "prezzo_abituale": 1199,
+      "minimo_storico": 979,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 999€ su Amazon); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-09T16:07:26+01:00"
+    },
     {
       "id": "B0GRSY4LRQ",
       "titolo": "Smartphone realme 16 5G, 6GB+256GB, AMOLED 120Hz 6,57\", batteria 6550mAh",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: 90,90€ venduto da Amazon, -54% sul prezzo di lancio 199€ (CamelCamelCamel 199€ a maggio)",
       "trovata_il": "2026-12-04T12:53:49+01:00"
-    },
-    {
-      "id": "B0BD43SMHD",
-      "titolo": "Kenwood MultiPro Go FDP22.130GY robot tritatutto e tagliaverdure",
-      "url": "https://www.amazon.it/dp/B0BD43SMHD",
-      "immagine": "https://m.media-amazon.com/images/I/41w1xHZtcxL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.9,
-      "prezzo_abituale": 58.91,
-      "minimo_storico": 50,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 49,90€ venduto da Amazon (prima 50€, media 54,18€ su CamelCamelCamel; listino 89,90€)",
-      "trovata_il": "2026-12-04T12:31:42+01:00"
-    },
-    {
-      "id": "B0G6KMGPL2",
-      "titolo": "Google Pixel Buds 2a auricolari wireless con cancellazione attiva del rumore",
-      "url": "https://www.amazon.it/dp/B0G6KMGPL2",
-      "immagine": "https://m.media-amazon.com/images/I/31-7Uwc8w1L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.99,
-      "prezzo_abituale": 133.85,
-      "minimo_storico": 93.6,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico: 99,99€ venduto da Amazon (minimo 93,60€, media 133,85€ su CamelCamelCamel; listino 149€)",
-      "trovata_il": "2026-12-04T12:20:06+01:00"
     }
   ]
 }
