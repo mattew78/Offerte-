@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-09T08:34:56+01:00",
+  "aggiornato": "2026-12-09T08:53:28+01:00",
   "offerte": [
+    {
+      "id": "B09CD3G35R",
+      "titolo": "ASUS ROG Strix OLED XG27AQDMES, monitor gaming 26,5\" QHD QD-OLED",
+      "url": "https://www.amazon.it/dp/B09CD3G35R",
+      "immagine": "https://m.media-amazon.com/images/I/91K2zwGm0qL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 379,
+      "prezzo_abituale": 447.88,
+      "minimo_storico": 399,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 379€ contro 399€ (Camel); media Amazon 447,88€.",
+      "trovata_il": "2026-12-09T08:53:28+01:00"
+    },
+    {
+      "id": "B0D8WD78ND",
+      "titolo": "Fairy Platinum Plus pastiglie lavastoviglie tutto in uno, 150 caps, limone",
+      "url": "https://www.amazon.it/dp/B0D8WD78ND",
+      "immagine": "https://m.media-amazon.com/images/I/813QJuY3vZL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 26.99,
+      "prezzo_abituale": 54.72,
+      "minimo_storico": 28.99,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 28,99€); ieri 54,72€, media 45,66€ (Camel). 0,18€ a pastiglia.",
+      "trovata_il": "2026-12-09T08:53:28+01:00"
+    },
     {
       "id": "B09VCCQNJJ",
       "titolo": "GLORIOUS GMMK PRO 75% tastiera meccanica (Nero) - US QWERTY",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon a 7,49€ (abituale ~22€, Camel 19,99€ a marzo): nuovo minimo storico, -66%. Prezzo anomalo, può sparire presto",
       "trovata_il": "2026-12-04T03:34:49+01:00"
-    },
-    {
-      "id": "B0FV943PBQ",
-      "titolo": "MY HERO ACADEMIA: All's Justice PS5",
-      "url": "https://www.amazon.it/dp/B0FV943PBQ",
-      "immagine": "https://m.media-amazon.com/images/I/51Mg5pojcSL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.97,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo venduto da Amazon (CamelCamelCamel: Amazon 49,99€, terzi min 56,71€); uscito feb 2026; spedizione in 1-2 mesi",
-      "trovata_il": "2026-12-04T03:22:04+01:00"
-    },
-    {
-      "id": "B0G58PLNYG",
-      "titolo": "Samsung Magnet Wireless Charger 25W Qi2, Dark Gray",
-      "url": "https://www.amazon.it/dp/B0G58PLNYG",
-      "immagine": "https://m.media-amazon.com/images/I/71tVb33nXqL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 27.99,
-      "prezzo_abituale": 35.96,
-      "minimo_storico": 27.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico venduto da Amazon (CamelCamelCamel: min 27,99€, media 35,96€, listino 49,90€); caricatore magnetico Qi2 25W con cavo 1,5 m",
-      "trovata_il": "2026-12-04T03:20:59+01:00"
     }
   ]
 }
