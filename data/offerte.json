@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T14:51:53+01:00",
+  "aggiornato": "2026-12-09T15:21:22+01:00",
   "offerte": [
+    {
+      "id": "B072XPQ9PQ",
+      "titolo": "Nikon D7500 + AF-S DX 18-140 f/3.5-5.6G, Fotocamera Reflex Digitale (Nital)",
+      "url": "https://www.amazon.it/dp/B072XPQ9PQ",
+      "immagine": "https://m.media-amazon.com/images/I/81nLHohX5aL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 979,
+      "prezzo_abituale": 1270.75,
+      "minimo_storico": 950,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (950€ su CamelCamelCamel). Controlla che l'offerta a 979€ sia quella venduta da Amazon.",
+      "trovata_il": "2026-12-09T15:21:22+01:00"
+    },
     {
       "id": "B0BQLB596V",
       "titolo": "RØDE Wireless ME Sistema Microfono Wireless Ultra-compatto 100m",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico: 7,99€ venduto da Amazon (minimo 6,99€, media 10,71€ su CamelCamelCamel; listino 13,99€)",
       "trovata_il": "2026-12-04T11:04:50+01:00"
-    },
-    {
-      "id": "B07VRZZXR5",
-      "titolo": "Whirlpool MWP 101 W forno a microonde 20 L, 700 W",
-      "url": "https://www.amazon.it/dp/B07VRZZXR5",
-      "immagine": "https://m.media-amazon.com/images/I/21Rg--2anBL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.9,
-      "prezzo_abituale": 109.63,
-      "minimo_storico": 64.9,
-      "sconto_percentuale": 64,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: 39,90€ venduto da Amazon, mai sceso sotto 64,90€ (media 109,63€ su CamelCamelCamel). Potrebbe sparire presto.",
-      "trovata_il": "2026-12-04T10:47:16+01:00"
     }
   ]
 }
