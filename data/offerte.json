@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T10:38:11+01:00",
+  "aggiornato": "2026-12-09T10:48:33+01:00",
   "offerte": [
+    {
+      "id": "B0GS6C6FP1",
+      "titolo": "Xiaomi 17T, Smartphone 12+256GB, Black, Teleobiettivo Leica 5x",
+      "url": "https://www.amazon.it/dp/B0GS6C6FP1",
+      "immagine": "https://m.media-amazon.com/images/I/614vTTLb42L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 549.9,
+      "prezzo_abituale": 599.9,
+      "minimo_storico": 549.9,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico, pari al prezzo più basso degli ultimi 30 giorni. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-09T10:48:33+01:00"
+    },
     {
       "id": "B0C6KJ3R71",
       "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto e spedito da Amazon: CamelCamelCamel min 876,49€ (giu 2026), media 936,63€ (-11%; -33% sul listino 1.239€)",
       "trovata_il": "2026-12-04T05:07:15+01:00"
-    },
-    {
-      "id": "B0B8X5H53X",
-      "titolo": "Epson WorkForce WF-2930DWF Stampante Multifunzione A4 Wi-Fi con Fax, ADF e Fronte/Retro",
-      "url": "https://www.amazon.it/dp/B0B8X5H53X",
-      "immagine": "https://m.media-amazon.com/images/I/71g4VBxu7ZL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 67.48,
-      "prezzo_abituale": 79.04,
-      "minimo_storico": 64.75,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico venduto da Amazon: CamelCamelCamel min 64,75€ (feb 2025), media 79,04€ (-15%; -39% sul listino 109,99€)",
-      "trovata_il": "2026-12-04T04:32:20+01:00"
     }
   ]
 }
