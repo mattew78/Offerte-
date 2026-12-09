@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T07:02:21+01:00",
+  "aggiornato": "2026-12-09T07:35:38+01:00",
   "offerte": [
+    {
+      "id": "B0F2J91B18",
+      "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina di Ricambio",
+      "url": "https://www.amazon.it/dp/B0F2J91B18",
+      "immagine": "https://m.media-amazon.com/images/I/81HZSjdncoL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 69,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (39,99€, stesso prezzo delle altre varianti iO 2); listino 129,99€.",
+      "trovata_il": "2026-12-09T07:35:38+01:00"
+    },
     {
       "id": "B008F5MRFI",
       "titolo": "Varta Longlife Power pile alcaline AA (LR6), confezione 8+4 (12 pile)",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prec. 109,99€ CamelCamelCamel, media 127,99€), listino 139,99€; offerta a tempo, venduto da Amazon",
       "trovata_il": "2026-12-04T02:51:27+01:00"
-    },
-    {
-      "id": "B0GCMTDZW1",
-      "titolo": "Oral-B iO 2, 2 Spazzolini Elettrici, 2 Testine di Ricambio, Nero e Verde",
-      "url": "https://www.amazon.it/dp/B0GCMTDZW1",
-      "immagine": "https://m.media-amazon.com/images/I/5104k3rTFPL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 68.49,
-      "prezzo_abituale": 102.79,
-      "minimo_storico": 68.49,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (CamelCamelCamel), media 102,79€; confezione doppia, venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T02:13:18+01:00"
     }
   ]
 }
