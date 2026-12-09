@@ -1,6 +1,33 @@
 {
-  "aggiornato": "2026-12-09T00:50:21+01:00",
+  "aggiornato": "2026-12-09T01:36:40+01:00",
   "offerte": [
+    {
+      "id": "B0GF1WDV3V",
+      "titolo": "Lefant M210P robot aspirapolvere ultra sottile 7,8 cm anti-groviglio",
+      "url": "https://www.amazon.it/dp/B0GF1WDV3V",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 199.99,
+      "minimo_storico": 85.48,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics, spedito da Amazon",
+      "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (199,99€); minimo storico 85,48€ a luglio (Camel).",
+      "trovata_il": "2026-12-09T01:36:40+01:00"
+    },
+    {
+      "id": "B0H9WP9S24",
+      "titolo": "FAMIVAC R50 robot aspirapolvere lavapavimenti 20000 Pa antigroviglio",
+      "url": "https://www.amazon.it/dp/B0H9WP9S24",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.99,
+      "prezzo_abituale": 518.22,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-42% sul prezzo più basso degli ultimi 30 giorni (518,22€); venduto da Amazon, storico Camel assente.",
+      "trovata_il": "2026-12-09T01:36:40+01:00"
+    },
     {
       "id": "B0DLGCN35N",
       "titolo": "soundcore di Anker AeroClip, cuffie Bluetooth open ear clip-on",
@@ -2966,36 +2993,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (349,99€, +3%), media 30 giorni 416€, media storica 449€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:25:15+01:00"
-    },
-    {
-      "id": "B0HGGL3M5N",
-      "titolo": "Apple Mac mini con chip Apple M5 Pro - Argento, CPU 15 core e GPU 16 core",
-      "url": "https://www.amazon.it/dp/B0HGGL3M5N",
-      "immagine": "https://m.media-amazon.com/images/I/11dTI-4+epL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1799.49,
-      "prezzo_abituale": 1899.32,
-      "minimo_storico": 1799.0,
-      "sconto_percentuale": 5,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (1.799€ secondo TracciaPrezzo), media 90 giorni 1.899€, massimo 2.029€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:23:57+01:00"
-    },
-    {
-      "id": "B09BK26CMQ",
-      "titolo": "ASUS ROG Swift OLED PG32UCWM, monitor gaming 31,5\" WOLED 4K",
-      "url": "https://www.amazon.it/dp/B09BK26CMQ",
-      "immagine": "https://m.media-amazon.com/images/I/41RQYADnmeL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1302.03,
-      "prezzo_abituale": 1402.27,
-      "minimo_storico": 1302.03,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico TracciaPrezzo (1.302,03€), media 30 giorni 1.402€, massimo 1.494€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:23:57+01:00"
     }
   ]
 }
