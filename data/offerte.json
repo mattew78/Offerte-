@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T09:54:48+01:00",
+  "aggiornato": "2026-12-09T10:01:30+01:00",
   "offerte": [
+    {
+      "id": "B0H86QZ484",
+      "titolo": "Xiaomi Smart Band 11, Sport Tracker, Autonomia 21 Giorni, NFC, Rosa",
+      "url": "https://www.amazon.it/dp/B0H86QZ484",
+      "immagine": "https://m.media-amazon.com/images/I/61TQUkC4sWL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 67.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 67.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Xiaomi Official Store EU (spedito da Amazon)",
+      "nota": "Minimo storico per un modello appena uscito: è anche il prezzo più basso degli ultimi 30 giorni.",
+      "trovata_il": "2026-12-09T10:01:30+01:00"
+    },
     {
       "id": "B0FYHX1MMS",
       "titolo": "Hisense Proiettore Laser 4K M2SE PRO",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto e spedito da Amazon: CamelCamelCamel min 67,99€, media 82,92€ (-35%; -46% sul listino 99,99€). Spedizione in 1-2 mesi",
       "trovata_il": "2026-12-04T04:23:18+01:00"
-    },
-    {
-      "id": "B0FVG8DZFG",
-      "titolo": "LG UltraFine evo 32U990A Monitor 32\" 6K Thunderbolt 5 per Mac e Creatività",
-      "url": "https://www.amazon.it/dp/B0FVG8DZFG",
-      "immagine": "https://m.media-amazon.com/images/I/71sASafK+EL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1124.25,
-      "prezzo_abituale": 1538.26,
-      "minimo_storico": 1319.22,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon: CamelCamelCamel min 1.319,22€, media 1.538,26€ (-27%)",
-      "trovata_il": "2026-12-04T03:54:20+01:00"
     }
   ]
 }
