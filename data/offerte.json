@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T17:10:29+01:00",
+  "aggiornato": "2026-12-09T17:20:24+01:00",
   "offerte": [
+    {
+      "id": "B0G64WRJGG",
+      "titolo": "Ninja CREAMi Scoop & Swirl, gelatiera 13 programmi, 2 vasetti, beige/oro",
+      "url": "https://www.amazon.it/dp/B0G64WRJGG",
+      "immagine": "https://m.media-amazon.com/images/I/61SSJ7wDpHL._AC_SL1400_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 249.99,
+      "prezzo_abituale": 349.99,
+      "minimo_storico": 249.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico su CamelCamelCamel (249,99€, giugno 2026); prezzo medio 318€.",
+      "trovata_il": "2026-12-09T17:20:24+01:00"
+    },
     {
       "id": "B0HBRFPTFB",
       "titolo": "Sony WH-CH730N cuffie wireless con cancellazione del rumore, nero",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "-56% sul prezzo più basso degli ultimi 30 giorni (32,35€), venduto da Amazon",
       "trovata_il": "2026-12-04T14:30:52+01:00"
-    },
-    {
-      "id": "B0CLDM18CY",
-      "titolo": "Bissell CrossWave HF2 3845N lavapavimenti e aspirapolvere con filo",
-      "url": "https://www.amazon.it/dp/B0CLDM18CY",
-      "immagine": "https://m.media-amazon.com/images/I/51gCQZgdXmL._AC_SL1409_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 129.99,
-      "prezzo_abituale": 179.99,
-      "minimo_storico": 129.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima il minimo Amazon era 136,78€ (CamelCamelCamel, media 173€)",
-      "trovata_il": "2026-12-04T14:08:45+01:00"
     }
   ]
 }
