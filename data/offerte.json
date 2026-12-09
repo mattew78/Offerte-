@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-09T17:20:24+01:00",
+  "aggiornato": "2026-12-09T17:55:19+01:00",
   "offerte": [
+    {
+      "id": "B0FKHGHJMR",
+      "titolo": "Belkin UltraCharge caricatore wireless magnetico pieghevole 3 in 1 Qi2 25W",
+      "url": "https://www.amazon.it/dp/B0FKHGHJMR",
+      "immagine": "https://m.media-amazon.com/images/I/61cCnFuxuOL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 67.99,
+      "prezzo_abituale": 82.73,
+      "minimo_storico": 67.99,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 69,99€ su CamelCamelCamel); listino 89,99€.",
+      "trovata_il": "2026-12-09T17:55:19+01:00"
+    },
+    {
+      "id": "B0G1TK5G72",
+      "titolo": "ASUS ProArt Display PA278QGV, monitor professionale 27\" QHD IPS",
+      "url": "https://www.amazon.it/dp/B0G1TK5G72",
+      "immagine": "https://m.media-amazon.com/images/I/81iZHpTVJpL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 219,
+      "prezzo_abituale": 279,
+      "minimo_storico": 219,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato da tecnofferte; venduto e spedito da Amazon (in passato 292€ da terzi).",
+      "trovata_il": "2026-12-09T17:55:19+01:00"
+    },
+    {
+      "id": "B0C783YNW7",
+      "titolo": "DJI Osmo Action 4 Combo Standard, action cam 4K/120fps",
+      "url": "https://www.amazon.it/dp/B0C783YNW7",
+      "immagine": "https://m.media-amazon.com/images/I/61l2P9RV24L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 179,
+      "prezzo_abituale": 211.91,
+      "minimo_storico": 171.3,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (171,30€ a gennaio 2026); era 189€ il 7/12.",
+      "trovata_il": "2026-12-09T17:55:19+01:00"
+    },
     {
       "id": "B0G64WRJGG",
       "titolo": "Ninja CREAMi Scoop & Swirl, gelatiera 13 programmi, 2 vasetti, beige/oro",
@@ -2951,49 +2996,6 @@
       "venditore": "Amazon",
       "nota": "A un passo dal minimo storico Amazon (21,90€ a settembre 2024), -38% sul prezzo abituale",
       "trovata_il": "2026-12-04T16:09:14+01:00"
-    },
-    {
-      "id": "B0FJM47NB2",
-      "titolo": "Belkin BoostCharge Pro caricatore GaN USB-C 100W, 3 porte",
-      "url": "https://www.amazon.it/dp/B0FJM47NB2",
-      "immagine": "https://m.media-amazon.com/images/I/51tyH8w1-hL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.9,
-      "prezzo_abituale": 53.61,
-      "minimo_storico": 19.9,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima mai sotto 44,99€ su Amazon (media 53,61€ su CamelCamelCamel). Potrebbe sparire presto",
-      "trovata_il": "2026-12-04T15:25:28+01:00"
-    },
-    {
-      "id": "B0HFXMYKBX",
-      "titolo": "Haier S85 Smart TV QLED 65\" 4K Dolby Vision Google TV",
-      "url": "https://www.amazon.it/dp/B0HFXMYKBX",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 449.9,
-      "prezzo_abituale": 499,
-      "minimo_storico": 449.9,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (segnalato da HDblog): era stabile a 499€ su Amazon dal 2/12; il barrato 949€ è gonfiato",
-      "trovata_il": "2026-12-04T15:06:38+01:00"
-    },
-    {
-      "id": "B0D2HZQ1L3",
-      "titolo": "OtterBox React Folio cover per Samsung Galaxy Tab A9+, Nero",
-      "url": "https://www.amazon.it/dp/B0D2HZQ1L3",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.29,
-      "prezzo_abituale": 32.35,
-      "minimo_storico": 14.29,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-56% sul prezzo più basso degli ultimi 30 giorni (32,35€), venduto da Amazon",
-      "trovata_il": "2026-12-04T14:30:52+01:00"
     }
   ]
 }
