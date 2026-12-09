@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T15:49:57+01:00",
+  "aggiornato": "2026-12-09T15:51:33+01:00",
   "offerte": [
+    {
+      "id": "B0GRSY4LRQ",
+      "titolo": "Smartphone realme 16 5G, 6GB+256GB, AMOLED 120Hz 6,57\", batteria 6550mAh",
+      "url": "https://www.amazon.it/dp/B0GRSY4LRQ",
+      "immagine": "https://m.media-amazon.com/images/I/71qS0TkkT4L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 269.98,
+      "prezzo_abituale": 379.99,
+      "minimo_storico": 269.98,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Telefonino.net (prima 349,99€ su Amazon); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-09T15:51:33+01:00"
+    },
     {
       "id": "B0GQDNVPQ4",
       "titolo": "HOMCOM Credenza Cucina Alta con 4 Ante 60x30x170.5 cm Nero, mobile dispensa 5 ripiani regolabili",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico: 99,99€ venduto da Amazon (minimo 93,60€, media 133,85€ su CamelCamelCamel; listino 149€)",
       "trovata_il": "2026-12-04T12:20:06+01:00"
-    },
-    {
-      "id": "B0FSSB8R6J",
-      "titolo": "JBL Endurance Peak 4 auricolari sportivi open-ear, Nero/Lime",
-      "url": "https://www.amazon.it/dp/B0FSSB8R6J",
-      "immagine": "https://m.media-amazon.com/images/I/31DoyBf9mDL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.99,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 79,99€ venduto da Amazon (96,89€ il 26/11, listino 129,99€)",
-      "trovata_il": "2026-12-04T11:04:50+01:00"
     }
   ]
 }
