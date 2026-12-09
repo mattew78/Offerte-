@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T03:37:03+01:00",
+  "aggiornato": "2026-12-09T04:47:04+01:00",
   "offerte": [
+    {
+      "id": "B0CN1LH5DQ",
+      "titolo": "MSI MAG PANO M100L PZ case Micro-ATX con stand GPU e USB-C 20 Gbps",
+      "url": "https://www.amazon.it/dp/B0CN1LH5DQ",
+      "immagine": "https://m.media-amazon.com/images/I/71r9NrgYwPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.85,
+      "prezzo_abituale": 65.39,
+      "minimo_storico": 52.2,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente 52,20€ (Camel); media 65,39€, mediana Amazon 49,83€.",
+      "trovata_il": "2026-12-09T04:47:04+01:00"
+    },
     {
       "id": "B07GS6ZB7T",
       "titolo": "Logitech G502 HERO mouse gaming",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (24,22€ TracciaPrezzo), media 30 giorni 36,51€; venduto e spedito da Amazon",
-      "trovata_il": "2026-12-04T01:50:32+01:00"
-    },
-    {
-      "id": "B0BS41731X",
-      "titolo": "Philips 7000 Ferro da Stiro a Vapore, 2800 W, Colpo Vapore 250g",
-      "url": "https://www.amazon.it/dp/B0BS41731X",
-      "immagine": "https://m.media-amazon.com/images/I/41qarv2XxUL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.99,
-      "prezzo_abituale": 72.12,
-      "minimo_storico": 49.0,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (49€ TracciaPrezzo), media 30 giorni 72,12€; venduto e spedito da Amazon",
       "trovata_il": "2026-12-04T01:50:32+01:00"
     }
   ]
