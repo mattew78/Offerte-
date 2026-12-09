@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-09T08:53:28+01:00",
+  "aggiornato": "2026-12-09T09:05:58+01:00",
   "offerte": [
+    {
+      "id": "B0001JZVEK",
+      "titolo": "D-Link switch 5 porte Gigabit 10/100/1000",
+      "url": "https://www.amazon.it/dp/B0001JZVEK",
+      "immagine": "https://m.media-amazon.com/images/I/61nnm+Y1zML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 3.9,
+      "prezzo_abituale": 16.9,
+      "minimo_storico": 10.09,
+      "sconto_percentuale": 77,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: 3,90€ venduto e spedito da Amazon; prezzo recente 16,90€, minimo storico 10,09€ (Camel). Potrebbe sparire presto.",
+      "trovata_il": "2026-12-09T09:05:58+01:00"
+    },
     {
       "id": "B09CD3G35R",
       "titolo": "ASUS ROG Strix OLED XG27AQDMES, monitor gaming 26,5\" QHD QD-OLED",
@@ -2979,21 +2994,6 @@
       "venditore": "Realtime Distribution (spedito da Amazon)",
       "nota": "Sotto il minimo Amazon (41,99€) e -42% sulla media Amazon 68,42€ (Camel); minimo assoluto terzi 29,66€ nel 2022. Listino 84,99€",
       "trovata_il": "2026-12-04T03:36:16+01:00"
-    },
-    {
-      "id": "B0FVXM4X4J",
-      "titolo": "Belkin BoostCharge Pro Caricatore USB C 2 Porte 67W GaN",
-      "url": "https://www.amazon.it/dp/B0FVXM4X4J",
-      "immagine": "https://m.media-amazon.com/images/I/51YocoGaq0L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 7.49,
-      "prezzo_abituale": 21.99,
-      "minimo_storico": 7.49,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon a 7,49€ (abituale ~22€, Camel 19,99€ a marzo): nuovo minimo storico, -66%. Prezzo anomalo, può sparire presto",
-      "trovata_il": "2026-12-04T03:34:49+01:00"
     }
   ]
 }
