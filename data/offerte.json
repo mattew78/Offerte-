@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T11:54:19+01:00",
+  "aggiornato": "2026-12-10T12:25:05+01:00",
   "offerte": [
+    {
+      "id": "B09CMFKQJ2",
+      "titolo": "ASUS TUF Gaming B850M-PLUS WIFI7 scheda madre Micro ATX AM5",
+      "url": "https://www.amazon.it/dp/B09CMFKQJ2",
+      "immagine": "https://m.media-amazon.com/images/I/81kaerpxXYL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 143.99,
+      "prezzo_abituale": 254.58,
+      "minimo_storico": 143.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), -43% vs media 90 giorni 254,58€, listino 279€. Venduta da Amazon; consegna 28-29 dicembre.",
+      "trovata_il": "2026-12-10T12:25:05+01:00"
+    },
+    {
+      "id": "B0HBR8YSKG",
+      "titolo": "Sony WH-CH530 cuffie Bluetooth wireless bianche",
+      "url": "https://www.amazon.it/dp/B0HBR8YSKG",
+      "immagine": "https://m.media-amazon.com/images/I/61AOLGZ3efL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39.0,
+      "prezzo_abituale": 52.82,
+      "minimo_storico": 45.0,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 45€ (10/11, Prezzaffari), media 90 giorni 52,82€, listino 59,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T12:25:05+01:00"
+    },
     {
       "id": "B0CZ6XY78Y",
       "titolo": "OBSBOT Tiny 2 Lite Webcam 4K con tracciamento IA e PTZ",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Tornato disponibile al minimo storico (CamelCamelCamel): 4,99 € contro una media di 11,96 € e un massimo di 20,90 €. Venduto da Amazon.",
       "trovata_il": "2026-12-07T08:55:47+01:00"
-    },
-    {
-      "id": "B0FDWHS7JP",
-      "titolo": "Anker Caricatore USB C 70W, Adattatore di Alimentazione ad Alte Prestazioni",
-      "url": "https://www.amazon.it/dp/B0FDWHS7JP",
-      "immagine": "https://m.media-amazon.com/images/I/61lX+cbVFxL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT",
-      "nota": "Caricatore USB-C 70W al minimo storico (29,99 €, CamelCamelCamel; media 39,99 €), -40% sul listino. Venduto da AnkerDirect IT.",
-      "trovata_il": "2026-12-07T08:55:47+01:00"
-    },
-    {
-      "id": "B0D4MDBTKD",
-      "titolo": "Belkin SoundForm Nano 2 Auricolari Wireless per Bambini con Microfono - Bianco",
-      "url": "https://www.amazon.it/dp/B0D4MDBTKD",
-      "immagine": "https://m.media-amazon.com/images/I/5197nzDMSRL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.99,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 17.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Auricolari Bluetooth per bambini (volume limitato) a -40% sul prezzo abituale Amazon di 29,99 €, segnalati come minimo storico. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-07T08:06:10+01:00"
     }
   ]
 }
