@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T07:10:59+01:00",
+  "aggiornato": "2026-12-10T07:11:37+01:00",
   "offerte": [
+    {
+      "id": "B0FDGS8B5D",
+      "titolo": "Samsung Galaxy Watch Ultra 2025 (Titanium Blue, LTE, 47mm) Smartwatch Galaxy AI",
+      "url": "https://www.amazon.it/dp/B0FDGS8B5D",
+      "immagine": "https://m.media-amazon.com/images/I/41P4mBP4c7L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 343.6,
+      "prezzo_abituale": 473.58,
+      "minimo_storico": 339.32,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (339,32€ TracciaPrezzo; minimo Amazon Camel 374,93€): 343,60€ venduto da Amazon, media storica 473,58€.",
+      "trovata_il": "2026-12-10T07:11:37+01:00"
+    },
     {
       "id": "B0GV53XV7J",
       "titolo": "Ninja Double Stack XL, Friggitrice ad Aria Verticale 9,5L, Oro Chiaro, SL451EUSD",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon (prima 33,99€); prezzo medio Camel 61,24€",
       "trovata_il": "2026-12-05T07:08:31+01:00"
-    },
-    {
-      "id": "B0FXX6XRQ6",
-      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo, 23.000Pa",
-      "url": "https://www.amazon.it/dp/B0FXX6XRQ6",
-      "immagine": "https://m.media-amazon.com/images/I/71Ol93zwUhL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 279.99,
-      "prezzo_abituale": 399.96,
-      "minimo_storico": 299.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Nuovo minimo: sotto i 299,99€ già segnalati, -30% sul listino 399,96€",
-      "trovata_il": "2026-12-05T06:10:13+01:00"
     }
   ]
 }
