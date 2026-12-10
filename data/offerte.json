@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T10:37:09+01:00",
+  "aggiornato": "2026-12-10T10:49:49+01:00",
   "offerte": [
+    {
+      "id": "B09B1F74VQ",
+      "titolo": "Logitech G213 Prodigy Tastiera Gaming Cablata + Logitech G203 LIGHTSYNC Mouse Gaming RGB (bundle)",
+      "url": "https://www.amazon.it/dp/B09B1F74VQ",
+      "immagine": "https://m.media-amazon.com/images/I/31sWSkiz1KL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 56.98,
+      "prezzo_abituale": 68.6,
+      "minimo_storico": 54.97,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (Camel: min 54,97€ nel 2022, media 68,60€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T10:49:49+01:00"
+    },
+    {
+      "id": "B0FDWRGMM5",
+      "titolo": "Mova S2 Aspirapolvere Senza Fili 150 AW, 60 min, Powered by dreame",
+      "url": "https://www.amazon.it/dp/B0FDWRGMM5",
+      "immagine": "https://m.media-amazon.com/images/I/41xcWMsO2ML._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 98.99,
+      "prezzo_abituale": 199.0,
+      "minimo_storico": 98.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (sotto il min 30gg di 99€; listino 199€, -50%). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T10:49:49+01:00"
+    },
     {
       "id": "B0H448WZ71",
       "titolo": "Xiaomi TV Pro 55 pollici 2026, 4K UHD QLED Smart Fire TV, HDR10+ (L55MB-FPVEU)",
@@ -2965,36 +2995,6 @@
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Bundle Essential al minimo storico segnalato (525€ invece di 699,99€); venditore ufficiale con spedizione Amazon.",
       "trovata_il": "2026-12-06T20:35:12+01:00"
-    },
-    {
-      "id": "B0GQDSSGNB",
-      "titolo": "Hisense 50E8S Smart TV 50\" ULED MiniLED 4K 144Hz HDR Dolby Vision",
-      "url": "https://www.amazon.it/dp/B0GQDSSGNB",
-      "immagine": "https://m.media-amazon.com/images/I/71JFXesaBiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 428.99,
-      "prezzo_abituale": 549,
-      "minimo_storico": 426,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon, vicino al minimo storico (~426€ al Black Friday); Camel registra Amazon a 549€. Disponibilità in 1-2 mesi.",
-      "trovata_il": "2026-12-06T20:19:16+01:00"
-    },
-    {
-      "id": "B0F2H7HJF3",
-      "titolo": "Govee Torchiere Lampada da Terra LED RGBWWIC 3 zone",
-      "url": "https://www.amazon.it/dp/B0F2H7HJF3",
-      "immagine": "https://m.media-amazon.com/images/I/61OGuaaCeIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 66.49,
-      "prezzo_abituale": 139.99,
-      "minimo_storico": 66.49,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Govee EU (spedito da Amazon)",
-      "nota": "Nuovo minimo: sotto i 69,99€ già segnalati e i 76,99€ registrati da CamelCamelCamel.",
-      "trovata_il": "2026-12-06T20:19:16+01:00"
     }
   ]
 }
