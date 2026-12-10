@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T23:55:25+01:00",
+  "aggiornato": "2026-12-11T00:50:56+01:00",
   "offerte": [
+    {
+      "id": "B0F5FLXDXB",
+      "titolo": "Amazon Alexa Tablet 11, 8 GB RAM, 128 GB, schermo 2,5K da 11\"",
+      "url": "https://www.amazon.it/dp/B0F5FLXDXB",
+      "immagine": "https://m.media-amazon.com/images/I/71ZnLnXNUUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229,
+      "prezzo_abituale": 379.99,
+      "minimo_storico": 229,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo dei 30 giorni (229,99€); media 90 giorni 340,93€ (Prezzaffari).",
+      "trovata_il": "2026-12-11T00:50:56+01:00"
+    },
+    {
+      "id": "B09B2R276Z",
+      "titolo": "Echo Show 5 (ultimo modello), Azzurro",
+      "url": "https://www.amazon.it/dp/B09B2R276Z",
+      "immagine": "https://m.media-amazon.com/images/I/81dp5JOpnwL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 64.99,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 54,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-46% sul prezzo abituale di 119,99€; minimo 12 mesi 59,90€ (Prezzaffari).",
+      "trovata_il": "2026-12-11T00:50:56+01:00"
+    },
     {
       "id": "B0HBRDYN7F",
       "titolo": "Sony WH-CH730N cuffie wireless con cancellazione del rumore, blu",
@@ -2969,35 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente 52,20€ (Camel); media 65,39€, mediana Amazon 49,83€.",
       "trovata_il": "2026-12-09T04:47:04+01:00"
-    },
-    {
-      "id": "B07GS6ZB7T",
-      "titolo": "Logitech G502 HERO mouse gaming",
-      "url": "https://www.amazon.it/dp/B07GS6ZB7T",
-      "immagine": "https://m.media-amazon.com/images/I/61drBproFZL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 32.99,
-      "prezzo_abituale": 38.48,
-      "minimo_storico": 29.63,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (29,63€ a giugno, Camel); media 38,48€, listino 59,99€ (-45%).",
-      "trovata_il": "2026-12-09T03:37:03+01:00"
-    },
-    {
-      "id": "B0H957V6MQ",
-      "titolo": "Princess scopa elettrica senza fili, fino a 50 minuti, supporto a parete",
-      "url": "https://www.amazon.it/dp/B0H957V6MQ",
-      "immagine": "https://m.media-amazon.com/images/I/712DHlzN-HL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 119.99,
-      "prezzo_abituale": 199.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul prezzo abituale di 199,99€ (Camel, da settembre); venduto da Amazon.",
-      "trovata_il": "2026-12-09T02:25:11+01:00"
     }
   ]
 }
