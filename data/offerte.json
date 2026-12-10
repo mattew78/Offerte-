@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T13:36:27+01:00",
+  "aggiornato": "2026-12-10T13:55:25+01:00",
   "offerte": [
+    {
+      "id": "B09ZLS5L29",
+      "titolo": "SteelSeries Arctis Nova Pro Xbox - Cuffie gaming multi-sistema Hi-Res, GameDAC Gen 2",
+      "url": "https://www.amazon.it/dp/B09ZLS5L29",
+      "immagine": "https://m.media-amazon.com/images/I/717pEUGYffL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 142.49,
+      "prezzo_abituale": 197.08,
+      "minimo_storico": 142.49,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Torna al minimo storico (Prezzaffari, 142,49€ a fine novembre), -28% vs media 90 giorni 197,08€; listino 214,64€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T13:55:25+01:00"
+    },
+    {
+      "id": "B0H49GX54W",
+      "titolo": "Bose Lifestyle Ultra diffusore wireless TrueSpatial, AirPlay/Google Cast",
+      "url": "https://www.amazon.it/dp/B0H49GX54W",
+      "immagine": "https://m.media-amazon.com/images/I/81DYUJWBUoL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299.0,
+      "prezzo_abituale": 327.22,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico (Prezzaffari: prezzo più basso mai registrato), media 90 giorni 327,22€, RRP 349,95€. Venduto e spedito da Amazon; stesso prezzo anche in nero.",
+      "trovata_il": "2026-12-10T13:55:25+01:00"
+    },
     {
       "id": "B0HH7W387C",
       "titolo": "Lenovo IdeaPad Slim 3 15,6\" Notebook, AMD Ryzen 3, 8GB RAM, 256GB SSD, Windows 11",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico assoluto: prima il minimo Amazon era 53,21€ (media Camel 57,79€). Listino 52,49€.",
       "trovata_il": "2026-12-07T13:20:54+01:00"
-    },
-    {
-      "id": "B07F9V8HMS",
-      "titolo": "Totò Piccinni Albero di Natale NOEL folto realistico 150 cm, Verde, con borsone e scatola",
-      "url": "https://www.amazon.it/dp/B07F9V8HMS",
-      "immagine": "https://m.media-amazon.com/images/I/819mU2etqiL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 26.98,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 26.98,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Magazzini Totò Piccinni",
-      "nota": "Nuovo minimo storico (prima 27,99€, media Camel 52€). Venduto dal negozio ufficiale del marchio.",
-      "trovata_il": "2026-12-07T12:54:14+01:00"
-    },
-    {
-      "id": "B0F6YV2C32",
-      "titolo": "Ninja Dual Zone MAX, Friggitrice ad Aria da 9,5 L, 6 Funzioni, Beige/Oro",
-      "url": "https://www.amazon.it/dp/B0F6YV2C32",
-      "immagine": "https://m.media-amazon.com/images/I/7104lq1KKSL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 159.99,
-      "prezzo_abituale": 229.99,
-      "minimo_storico": 149.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (149,99€ a giugno 2026, media Camel 201€).",
-      "trovata_il": "2026-12-07T12:32:43+01:00"
     }
   ]
 }
