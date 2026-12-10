@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T14:40:10+01:00",
+  "aggiornato": "2026-12-10T15:09:11+01:00",
   "offerte": [
+    {
+      "id": "B0GZL6KZ7J",
+      "titolo": "Samsung Smart TV 50\" UE50U8090HUXZT Crystal UHD 4K (2026)",
+      "url": "https://www.amazon.it/dp/B0GZL6KZ7J",
+      "immagine": "https://m.media-amazon.com/images/I/41nP5t-o3pL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 324.49,
+      "prezzo_abituale": 371.98,
+      "minimo_storico": 324.49,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico: CamelCamelCamel min precedente 327€ (08/2026), media 371,98€. Venduto da Amazon.",
+      "trovata_il": "2026-12-10T15:09:11+01:00"
+    },
+    {
+      "id": "B09GJW3MXK",
+      "titolo": "SEVERIN Forno a Microonde 20 L 800W con fondo in ceramica - MW 7761",
+      "url": "https://www.amazon.it/dp/B09GJW3MXK",
+      "immagine": "https://m.media-amazon.com/images/I/71Fa1VIjScL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.56,
+      "prezzo_abituale": 78.99,
+      "minimo_storico": 58.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Vicino al minimo storico (58,99€ il 28/11/2026, CamelCamelCamel); media 78,99€. Venduto da Amazon.",
+      "trovata_il": "2026-12-10T15:09:11+01:00"
+    },
     {
       "id": "B0CPM34CNJ",
       "titolo": "TEKKEN 8 PS5 (edizione standard, disco)",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 179€, media Camel 201€). Listino 229€.",
       "trovata_il": "2026-12-07T15:35:00+01:00"
-    },
-    {
-      "id": "B0FP2KH5FP",
-      "titolo": "Ninja CREAMi Deluxe, gelatiera con 10 programmi e 2 vasetti",
-      "url": "https://www.amazon.it/dp/B0FP2KH5FP",
-      "immagine": "https://m.media-amazon.com/images/I/61jfMd5Xq2L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 179.99,
-      "prezzo_abituale": 252.94,
-      "minimo_storico": 179.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 199,99€, media Camel 253€). Listino 269,99€.",
-      "trovata_il": "2026-12-07T14:11:12+01:00"
-    },
-    {
-      "id": "B09Y226XHG",
-      "titolo": "Kenwood Titanium Chef Baker KVC65.001WH, impastatrice planetaria con bilancia, 5 L, 1200 W",
-      "url": "https://www.amazon.it/dp/B09Y226XHG",
-      "immagine": "https://m.media-amazon.com/images/I/71tIg+eBlEL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 314.43,
-      "prezzo_abituale": 439.87,
-      "minimo_storico": 309.64,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (309,64€), media Camel 440€.",
-      "trovata_il": "2026-12-07T14:11:12+01:00"
     }
   ]
 }
