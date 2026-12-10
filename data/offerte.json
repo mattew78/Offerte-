@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T12:56:16+01:00",
+  "aggiornato": "2026-12-10T12:57:31+01:00",
   "offerte": [
+    {
+      "id": "B0H8257F6C",
+      "titolo": "MOVA S70 Ultra Roller Robot Aspirapolvere Lavapavimenti 32.000 Pa HydroForce (Onyx)",
+      "url": "https://www.amazon.it/dp/B0H8257F6C",
+      "immagine": "https://m.media-amazon.com/images/I/71PdvaG-euL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 549.0,
+      "prezzo_abituale": 737.09,
+      "minimo_storico": 549.0,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (Prezzaffari), -26% vs media 90 giorni 737,09€. Disponibile, venduto su Amazon.it.",
+      "trovata_il": "2026-12-10T12:57:31+01:00"
+    },
+    {
+      "id": "B0HCC5GFNK",
+      "titolo": "MOVA E50 Ultra Robot Aspirapolvere 30.000 Pa con mocio estensibile e base autosvuotante (Nero)",
+      "url": "https://www.amazon.it/dp/B0HCC5GFNK",
+      "immagine": "https://m.media-amazon.com/images/I/6151BnTitIL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.0,
+      "prezzo_abituale": 390.26,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "MOVA_Official (spedito da Amazon)",
+      "nota": "Minimo storico (Prezzaffari), -23% vs media 90 giorni 390,26€. Venduto dallo store ufficiale MOVA, spedito da Amazon.",
+      "trovata_il": "2026-12-10T12:57:31+01:00"
+    },
+    {
+      "id": "B0GVG68LQK",
+      "titolo": "Sony INZONE H6 Air Cuffie Gaming Open-Back, 360 Spatial Sound, 199 g, PC/PS5 (Nero)",
+      "url": "https://www.amazon.it/dp/B0GVG68LQK",
+      "immagine": "https://m.media-amazon.com/images/I/61gUYp1ed1L.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 149.0,
+      "prezzo_abituale": 187.1,
+      "minimo_storico": 149.0,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), -20% vs media 90 giorni 187,10€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T12:57:31+01:00"
+    },
     {
       "id": "B0D9PPV1YY",
       "titolo": "Rowenta X-Pert 6.60 Allergy, Aspirapolvere Senza Fili RH6831 (Blu Notte), fino a 45 min",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Tecnofferte (modello 2026, storico Camel non disponibile).",
       "trovata_il": "2026-12-07T12:09:00+01:00"
-    },
-    {
-      "id": "B0DK5F58HW",
-      "titolo": "Anker caricatore USB C 140W adattatore GaN rapido a 4 porte",
-      "url": "https://www.amazon.it/dp/B0DK5F58HW",
-      "immagine": "https://m.media-amazon.com/images/I/61oxDFNeBCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 89.99,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Al minimo storico (59,99€ già visto a nov 2025, media Camel 78€).",
-      "trovata_il": "2026-12-07T11:47:01+01:00"
-    },
-    {
-      "id": "B0DB2HLSS9",
-      "titolo": "Logitech MX Ergo S mouse trackball wireless avanzato",
-      "url": "https://www.amazon.it/dp/B0DB2HLSS9",
-      "immagine": "https://m.media-amazon.com/images/I/61Xsc-lNsXL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 101.31,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Trackball Logitech al minimo storico: 59,99 € contro una media di 101,31 € (CamelCamelCamel); -40% sul listino di 99,99 €.",
-      "trovata_il": "2026-12-07T10:25:02+01:00"
-    },
-    {
-      "id": "B0FXX69KTG",
-      "titolo": "Hisense RS3P558NEFE Frigorifero Side by Side 544 litri, Total No Frost, Motore Inverter, Classe E, Nero",
-      "url": "https://www.amazon.it/dp/B0FXX69KTG",
-      "immagine": "https://m.media-amazon.com/images/I/61MaCE5Su5L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 649,
-      "prezzo_abituale": 829,
-      "minimo_storico": 649,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Frigorifero side by side da 544 L segnalato al minimo storico: 649 € contro un listino di 829 €. CamelCamelCamel registrava 719 € a giugno. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-07T10:06:30+01:00"
     }
   ]
 }
