@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T22:20:25+01:00",
+  "aggiornato": "2026-12-10T22:36:24+01:00",
   "offerte": [
+    {
+      "id": "B0GY4DVDWM",
+      "titolo": "Smartphone realme P4 Lite 4G, 4GB+256GB, display 6,8\" 120Hz, batteria 6600mAh",
+      "url": "https://www.amazon.it/dp/B0GY4DVDWM",
+      "immagine": "https://m.media-amazon.com/images/I/71QYOx2-7PL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 159.99,
+      "prezzo_abituale": 213.91,
+      "minimo_storico": 159.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 213,91€, listino 259,99€).",
+      "trovata_il": "2026-12-10T22:36:24+01:00"
+    },
     {
       "id": "B0CZ8T8PVC",
       "titolo": "Soundcore di Anker Boom 2 Plus cassa Bluetooth portatile IPX7",
@@ -2982,21 +2997,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Al minimo storico (Camel), media 74,90€; listino 99,99€ (-44%).",
       "trovata_il": "2026-12-08T22:46:24+01:00"
-    },
-    {
-      "id": "B0FSGN86M9",
-      "titolo": "JBL Tune 530BT cuffie on-ear wireless Bluetooth, nero",
-      "url": "https://www.amazon.it/dp/B0FSGN86M9",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 38.99,
-      "prezzo_abituale": 49.02,
-      "minimo_storico": 38.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima mai sotto 44,99€ (Camel); listino 59,99€ (-35%).",
-      "trovata_il": "2026-12-08T22:34:24+01:00"
     }
   ]
 }
