@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T18:41:28+01:00",
+  "aggiornato": "2026-12-10T18:53:54+01:00",
   "offerte": [
+    {
+      "id": "B0CV15FP74",
+      "titolo": "Stellar Blade - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0CV15FP74",
+      "immagine": "https://m.media-amazon.com/images/I/51lgyzXT5hL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 35.9,
+      "prezzo_abituale": 69.71,
+      "minimo_storico": 35.9,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 39,99€, media 69,71€).",
+      "trovata_il": "2026-12-10T18:53:54+01:00"
+    },
+    {
+      "id": "B0DQWJXSCL",
+      "titolo": "Braun Serie 7 rasoio elettrico corpo uomo BG7555 con 8 accessori",
+      "url": "https://www.amazon.it/dp/B0DQWJXSCL",
+      "immagine": "https://m.media-amazon.com/images/I/41e75nFLXzL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.99,
+      "prezzo_abituale": 94.8,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 69,99€, media 94,80€).",
+      "trovata_il": "2026-12-10T18:53:54+01:00"
+    },
+    {
+      "id": "B0DQWC5399",
+      "titolo": "Braun Serie 7 rasoio barba e capelli AIO7565 Blu",
+      "url": "https://www.amazon.it/dp/B0DQWC5399",
+      "immagine": "https://m.media-amazon.com/images/I/41kGLVg4nlL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.99,
+      "prezzo_abituale": 98.03,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel: media 98,03€).",
+      "trovata_il": "2026-12-10T18:53:54+01:00"
+    },
     {
       "id": "B07DD5YHMH",
       "titolo": "Anker 331 cavo USB-C intrecciato, confezione da 2",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Uguaglia il minimo storico di 29,90€ (Camel), media 49,72€. Poche unità disponibili.",
       "trovata_il": "2026-12-08T18:55:06+01:00"
-    },
-    {
-      "id": "B07W4DH5GL",
-      "titolo": "Logitech G G413 TKL SE tastiera meccanica gaming ITA",
-      "url": "https://www.amazon.it/dp/B07W4DH5GL",
-      "immagine": "https://m.media-amazon.com/images/I/61U-zlxQmWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 64.51,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Uguaglia il minimo storico di 39,99€ (Camel), media 64,51€. Consegna a gennaio.",
-      "trovata_il": "2026-12-08T18:55:06+01:00"
-    },
-    {
-      "id": "B07W7MQMDH",
-      "titolo": "Logitech G G413 SE tastiera meccanica gaming full size ITA",
-      "url": "https://www.amazon.it/dp/B07W7MQMDH",
-      "immagine": "https://m.media-amazon.com/images/I/61azkWctO7L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.59,
-      "prezzo_abituale": 55.45,
-      "minimo_storico": 42.69,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico di 42,69€ (Camel), media 55,45€, listino 79,99€ (-44%).",
-      "trovata_il": "2026-12-08T18:55:06+01:00"
-    },
-    {
-      "id": "B0FDVZ3TQW",
-      "titolo": "Anker alimentatore USB-C 70W a 3 porte PIQ 3.0 per MacBook e iPhone",
-      "url": "https://www.amazon.it/dp/B0FDVZ3TQW",
-      "immagine": "https://m.media-amazon.com/images/I/31D1U684e4L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 38.52,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Uguaglia il minimo storico di 29,99€ (Camel), media 38,52€. Listino 49,99€ (-40%).",
-      "trovata_il": "2026-12-08T18:25:16+01:00"
     }
   ]
 }
