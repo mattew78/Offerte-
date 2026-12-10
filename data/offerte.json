@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T15:38:29+01:00",
+  "aggiornato": "2026-12-10T16:06:41+01:00",
   "offerte": [
+    {
+      "id": "B0DHVWLCMW",
+      "titolo": "Princess Friggitrice ad Aria Slim, 8 L, 2000 W, per Tutta la Famiglia",
+      "url": "https://www.amazon.it/dp/B0DHVWLCMW",
+      "immagine": "https://m.media-amazon.com/images/I/31IsIH-KOvL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 54.99,
+      "prezzo_abituale": 86.25,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: min precedente 59,99€, media 86,25€); minimo 30 giorni Amazon 59,99€. Venduto da Amazon.",
+      "trovata_il": "2026-12-10T16:06:41+01:00"
+    },
+    {
+      "id": "B0H6XGHLZV",
+      "titolo": "POCO F9 Pro, Smartphone 12+512GB, Bianco, Batteria 6330mAh, HyperCharge100W",
+      "url": "https://www.amazon.it/dp/B0H6XGHLZV",
+      "immagine": "https://m.media-amazon.com/images/I/41XN0AuiuzL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 669.9,
+      "prezzo_abituale": 799.9,
+      "minimo_storico": 669.9,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (prima 799,90€ su CamelCamelCamel); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T16:06:41+01:00"
+    },
     {
       "id": "B0F5BPL6PW",
       "titolo": "Logitech H390, cuffia con microfono e cavo per PC/laptop, cancellazione del rumore, controlli sul cavo - Nero",
@@ -2964,36 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Baseus Brand Store (spedito da Amazon)",
       "nota": "Store ufficiale Baseus. Camel lo registrava a 66,19€ (nov 2025); listino 69,99€. Storico scarso.",
-      "trovata_il": "2026-12-07T16:09:21+01:00"
-    },
-    {
-      "id": "B0F3CMVVK8",
-      "titolo": "Amazon Basics Mocio lavapavimenti a spruzzo con 3 panni lavabili",
-      "url": "https://www.amazon.it/dp/B0F3CMVVK8",
-      "immagine": "https://m.media-amazon.com/images/I/41DnG8rtmNL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 15.29,
-      "prezzo_abituale": 21.25,
-      "minimo_storico": 15.29,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 16,45€, media Camel 21,25€).",
-      "trovata_il": "2026-12-07T16:09:21+01:00"
-    },
-    {
-      "id": "B0DKKL9152",
-      "titolo": "Philips Airfryer 5000 friggitrice ad aria doppio cestello 9L con vapore",
-      "url": "https://www.amazon.it/dp/B0DKKL9152",
-      "immagine": "https://m.media-amazon.com/images/I/41YbRPzKodL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 179.99,
-      "prezzo_abituale": 243.98,
-      "minimo_storico": 163.9,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (163,90€), media Camel 244€. Listino 269,99€.",
       "trovata_il": "2026-12-07T16:09:21+01:00"
     }
   ]
