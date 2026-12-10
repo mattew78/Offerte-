@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T09:20:33+01:00",
+  "aggiornato": "2026-12-10T09:36:42+01:00",
   "offerte": [
+    {
+      "id": "B0FNRGVFFN",
+      "titolo": "Lagostina Rosé, Set 3 Padelle Antiaderenti Ø 20/24/28 cm, Colore Oro Rosa, rivestimento Titanio, Thermo-Signal, induzione",
+      "url": "https://www.amazon.it/dp/B0FNRGVFFN",
+      "immagine": "https://m.media-amazon.com/images/I/512aozBDQEL._SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.99,
+      "prezzo_abituale": 69.67,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (TracciaPrezzo da 02/2026, max 109,03€; media 30gg 69,67€; Prezzaffari -36% vs media 90gg). Venduto da Amazon, consegna indicata 4 gennaio.",
+      "trovata_il": "2026-12-10T09:36:42+01:00"
+    },
+    {
+      "id": "B08CHFWHYV",
+      "titolo": "Severin Bollitore Elettrico in Vetro, 0,5 L, Filtro Anticalcare, 1100 W (WK 3472)",
+      "url": "https://www.amazon.it/dp/B08CHFWHYV",
+      "immagine": "https://m.media-amazon.com/images/I/51aHEyDGW7L._SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.99,
+      "prezzo_abituale": 28.05,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Prezzaffari (19,99€; media 30gg 28,05€, media 90gg 29,29€, max 90gg 35,84€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T09:36:42+01:00"
+    },
     {
       "id": "B0H2JXW744",
       "titolo": "Sony BRAVIA 7 II True RGB 55 Inch TV, 4K Smart TV (Google TV), RGB LED, XR Processor with ",
@@ -2965,36 +2995,6 @@
       "venditore": "Prezzo Bomba",
       "nota": "Nuovo minimo storico (prima 36,22 € da Amazon); mediana Amazon 33,99 €.",
       "trovata_il": "2026-12-06T13:37:18+01:00"
-    },
-    {
-      "id": "B0FT3V53WV",
-      "titolo": "CODE VEIN II PS5",
-      "url": "https://www.amazon.it/dp/B0FT3V53WV",
-      "immagine": "https://m.media-amazon.com/images/I/511pLluchqL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 28.47,
-      "prezzo_abituale": 55.67,
-      "minimo_storico": 28.47,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Nuovo minimo storico, sotto i 29,97 € già visti; media Amazon circa 55,67 €.",
-      "trovata_il": "2026-12-06T13:37:18+01:00"
-    },
-    {
-      "id": "B0HDCDS583",
-      "titolo": "Dreame ToastControl TA60 Tostapane smart con display touch 5,3\", sollevamento motorizzato",
-      "url": "https://www.amazon.it/dp/B0HDCDS583",
-      "immagine": "https://m.media-amazon.com/images/I/61QsEHDy3KL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 89,
-      "prezzo_abituale": 189.99,
-      "minimo_storico": 89,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-53% rispetto al prezzo mediano Amazon (189,99€). Prodotto nuovo, senza storico Camel. Venduto da Amazon.",
-      "trovata_il": "2026-12-06T13:10:33+01:00"
     }
   ]
 }
