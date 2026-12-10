@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T10:36:04+01:00",
+  "aggiornato": "2026-12-10T10:37:09+01:00",
   "offerte": [
+    {
+      "id": "B0H448WZ71",
+      "titolo": "Xiaomi TV Pro 55 pollici 2026, 4K UHD QLED Smart Fire TV, HDR10+ (L55MB-FPVEU)",
+      "url": "https://www.amazon.it/dp/B0H448WZ71",
+      "immagine": "https://m.media-amazon.com/images/I/71d06TUtrrL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 359.0,
+      "prezzo_abituale": 471.28,
+      "minimo_storico": 359.0,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90gg 471,28€; listino 569€, -37%). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T10:37:09+01:00"
+    },
+    {
+      "id": "B0FCDNWDGK",
+      "titolo": "ANNO 117 Pax Romana PS5",
+      "url": "https://www.amazon.it/dp/B0FCDNWDGK",
+      "immagine": "https://m.media-amazon.com/images/I/8183WD3pssL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 24.77,
+      "prezzo_abituale": 32.7,
+      "minimo_storico": 24.77,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90gg 32,70€; listino 39,99€, -38%). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T10:37:09+01:00"
+    },
     {
       "id": "B0FGD18XRL",
       "titolo": "TCL A1s Proiettore 4K compatibile, Google TV/Netflix integrato, 600 lumen ISO, Dolby Audio, HDR10, autofocus",
@@ -2965,36 +2995,6 @@
       "venditore": "Govee EU (spedito da Amazon)",
       "nota": "Nuovo minimo: sotto i 69,99€ già segnalati e i 76,99€ registrati da CamelCamelCamel.",
       "trovata_il": "2026-12-06T20:19:16+01:00"
-    },
-    {
-      "id": "B0F32YZ4L2",
-      "titolo": "Govee Proiettore Stelle Soffitto LED RGBW",
-      "url": "https://www.amazon.it/dp/B0F32YZ4L2",
-      "immagine": "https://m.media-amazon.com/images/I/71O3IkVVVgL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Govee EU (spedito da Amazon)",
-      "nota": "-40% rispetto al prezzo abituale di 99,99€ (unico prezzo registrato da CamelCamelCamel): minimo rilevato.",
-      "trovata_il": "2026-12-06T20:19:16+01:00"
-    },
-    {
-      "id": "B0D87LPS7T",
-      "titolo": "Govee Lampada da Comodino LED RGBICWW, Lampada Touch da Tavolo 500lm",
-      "url": "https://www.amazon.it/dp/B0D87LPS7T",
-      "immagine": "https://m.media-amazon.com/images/I/61kbAvd1T-L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 41.99,
-      "prezzo_abituale": 67.24,
-      "minimo_storico": 41.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Govee EU (spedito da Amazon)",
-      "nota": "Al minimo storico (CamelCamelCamel, media 67,24€); venduto da Govee EU, spedito da Amazon.",
-      "trovata_il": "2026-12-06T20:05:53+01:00"
     }
   ]
 }
