@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T16:06:41+01:00",
+  "aggiornato": "2026-12-10T16:25:19+01:00",
   "offerte": [
+    {
+      "id": "B0DZY2BZPB",
+      "titolo": "Bialetti Gioia, Macchina Caffè Espresso con 32 capsule incluse",
+      "url": "https://www.amazon.it/dp/B0DZY2BZPB",
+      "immagine": "https://m.media-amazon.com/images/I/41MJuzXxpNL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.9,
+      "prezzo_abituale": 66.11,
+      "minimo_storico": 49.9,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Al minimo storico (CamelCamelCamel: media 66,11€, massimo 79,90€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T16:25:19+01:00"
+    },
+    {
+      "id": "B0GHKWY3KT",
+      "titolo": "FAMIVAC FV2 Aspirapolvere con Filo 65 kPa/600W, scopa elettrica con spazzola per materassi",
+      "url": "https://www.amazon.it/dp/B0GHKWY3KT",
+      "immagine": "https://m.media-amazon.com/images/I/41oHWSvfagL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 102.99,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Al minimo storico (CamelCamelCamel: media 102,99€, massimo 127,99€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T16:25:19+01:00"
+    },
+    {
+      "id": "B0DKJSBR59",
+      "titolo": "Music Sound MAXI2, cuffie wireless around-ear Bluetooth 5.0, 22 ore di autonomia",
+      "url": "https://www.amazon.it/dp/B0DKJSBR59",
+      "immagine": "https://m.media-amazon.com/images/I/81LVpStqX8L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.99,
+      "prezzo_abituale": 17.62,
+      "minimo_storico": 12.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Al minimo storico (CamelCamelCamel: media 17,62€, listino 24,99€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T16:25:19+01:00"
+    },
     {
       "id": "B0DHVWLCMW",
       "titolo": "Princess Friggitrice ad Aria Slim, 8 L, 2000 W, per Tutta la Famiglia",
@@ -2950,51 +2995,6 @@
       "venditore": "UGREEN (spedito da Amazon)",
       "nota": "Al minimo storico (59,99€), media Camel 75€. Listino 99,99€.",
       "trovata_il": "2026-12-07T16:56:38+01:00"
-    },
-    {
-      "id": "B0F5GRCTLT",
-      "titolo": "SteelSeries Arctis Nova 3P Wireless, cuffie gaming multipiattaforma",
-      "url": "https://www.amazon.it/dp/B0F5GRCTLT",
-      "immagine": "https://m.media-amazon.com/images/I/41rL7-h6H1L._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 69.99,
-      "prezzo_abituale": 90,
-      "minimo_storico": 69.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 79,99€, media Camel 90€). Listino 109,99€.",
-      "trovata_il": "2026-12-07T16:37:36+01:00"
-    },
-    {
-      "id": "B0C6KFZC9Z",
-      "titolo": "Soundcore di Anker Space One, cuffie Bluetooth over-ear con ANC adattiva",
-      "url": "https://www.amazon.it/dp/B0C6KFZC9Z",
-      "immagine": "https://m.media-amazon.com/images/I/31RagWqV0VL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 62.99,
-      "prezzo_abituale": 76.27,
-      "minimo_storico": 62.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (prima 65,99€, media Camel 76€). Listino 99,99€.",
-      "trovata_il": "2026-12-07T16:26:27+01:00"
-    },
-    {
-      "id": "B0FHK4PCHX",
-      "titolo": "Baseus Eli Sport2 cuffie open ear sport, 45h, IPX7, Bluetooth 6.0",
-      "url": "https://www.amazon.it/dp/B0FHK4PCHX",
-      "immagine": "https://m.media-amazon.com/images/I/31OEcaLZk2L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.74,
-      "prezzo_abituale": 66.19,
-      "minimo_storico": 23.74,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Baseus Brand Store (spedito da Amazon)",
-      "nota": "Store ufficiale Baseus. Camel lo registrava a 66,19€ (nov 2025); listino 69,99€. Storico scarso.",
-      "trovata_il": "2026-12-07T16:09:21+01:00"
     }
   ]
 }
