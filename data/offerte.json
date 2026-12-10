@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T07:12:55+01:00",
+  "aggiornato": "2026-12-10T07:20:10+01:00",
   "offerte": [
+    {
+      "id": "B0H9S2WFHH",
+      "titolo": "ECOVACS T90S Pro OMNI Robot Aspirapolvere Lavapavimenti 40.000 Pa",
+      "url": "https://www.amazon.it/dp/B0H9S2WFHH",
+      "immagine": "https://m.media-amazon.com/images/I/41zuJhHWrvL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 499.0,
+      "prezzo_abituale": 799.0,
+      "minimo_storico": 499.0,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Minimo storico dal lancio (TracciaPrezzo: 799€ → 499€; Amazon indica 499€ come minimo 30 giorni). Venditore ufficiale, spedito da Amazon.",
+      "trovata_il": "2026-12-10T07:20:10+01:00"
+    },
+    {
+      "id": "B0DV9TVS5N",
+      "titolo": "iRobot Roomba Plus 405 Combo, robot aspirapolvere lavapavimenti, 7.000 Pa",
+      "url": "https://www.amazon.it/dp/B0DV9TVS5N",
+      "immagine": "https://m.media-amazon.com/images/I/41hdCs97BeL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 369.91,
+      "prezzo_abituale": 451.23,
+      "minimo_storico": 369.0,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Maxideals (spedito da Amazon)",
+      "nota": "A un passo dal minimo storico di 369€ (TracciaPrezzo; media 30 giorni 451€). Venduto da Maxideals, spedito da Amazon.",
+      "trovata_il": "2026-12-10T07:20:10+01:00"
+    },
     {
       "id": "B0GSH6FCBN",
       "titolo": "Amazon Fire TV Stick 4K (ultimo modello), streaming 4K, nuovo telecomando Fire TV, Wi-Fi 6",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (16,99€); prezzo medio Camel 21,11€, listino 29,99€",
       "trovata_il": "2026-12-05T09:23:33+01:00"
-    },
-    {
-      "id": "B076NHXL1M",
-      "titolo": "Fellowes Professional Series 8043701 braccio doppio per monitor con base",
-      "url": "https://www.amazon.it/dp/B076NHXL1M",
-      "immagine": "https://m.media-amazon.com/images/I/61vFejHC5zL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 35,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Metà del prezzo mediano Amazon (69,99€), venduto e spedito da Amazon",
-      "trovata_il": "2026-12-05T09:10:13+01:00"
-    },
-    {
-      "id": "B0DLWWKDX9",
-      "titolo": "Resident Evil 7 Gold Edition - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0DLWWKDX9",
-      "immagine": "https://m.media-amazon.com/images/I/71aqjk63WuL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 17.97,
-      "prezzo_abituale": 28.74,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (prima 19,99€); prezzo medio Camel 28,74€",
-      "trovata_il": "2026-12-05T08:33:21+01:00"
     }
   ]
 }
