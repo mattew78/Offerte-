@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T16:41:01+01:00",
+  "aggiornato": "2026-12-10T17:06:21+01:00",
   "offerte": [
+    {
+      "id": "B08KQJ7XGM",
+      "titolo": "BLUEAIR Mini Max Purificatore d'aria, rimuove il 99,97% di polvere, polline e fumo, silenzioso",
+      "url": "https://www.amazon.it/dp/B08KQJ7XGM",
+      "immagine": "https://m.media-amazon.com/images/I/31JtugXHcWL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 48.79,
+      "prezzo_abituale": 83.08,
+      "minimo_storico": 48.79,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 49,99€, media 83,08€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T17:06:21+01:00"
+    },
     {
       "id": "B07KPTB56T",
       "titolo": "Amazon Basics Bollitore elettrico in vetro, 1,7 l, 2200 W",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Metà prezzo a poche settimane dal lancio, 1€ sotto il prezzo già segnalato (114,99€).",
       "trovata_il": "2026-12-08T15:56:23+01:00"
-    },
-    {
-      "id": "B07Q7S7247",
-      "titolo": "Sennheiser HD 599 SE Refurbished - cuffie over-ear aperte",
-      "url": "https://www.amazon.it/dp/B07Q7S7247",
-      "immagine": "https://m.media-amazon.com/images/I/81cWWVMM8+L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 74.99,
-      "prezzo_abituale": 124.17,
-      "minimo_storico": 74.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ricondizionato venduto da Amazon, al minimo storico (74,99€). Media Camel 124€, minimo dei 30 giorni 91,91€.",
-      "trovata_il": "2026-12-07T17:54:31+01:00"
     }
   ]
 }
