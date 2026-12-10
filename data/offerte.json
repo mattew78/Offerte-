@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T05:49:32+01:00",
+  "aggiornato": "2026-12-10T06:54:12+01:00",
   "offerte": [
+    {
+      "id": "B0DS28MM88",
+      "titolo": "TOKIT 8-in-1 Frullatore Blender Pro Metallo 1400W, 2000 ml, display touch, 8 programmi",
+      "url": "https://www.amazon.it/dp/B0DS28MM88",
+      "immagine": "https://m.media-amazon.com/images/I/41ktAfgVVpL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 56.21,
+      "prezzo_abituale": 76.17,
+      "minimo_storico": 56.21,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (CamelCamelCamel, media 76€, massimo 110€ il 2/12); venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T06:54:12+01:00"
+    },
     {
       "id": "B0DZDXF47Q",
       "titolo": "Canon SELPHY CP1500 stampante fotografica portatile con kit carta",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "-42% sul prezzo mediano (40,41€), venduto e spedito da Amazon",
       "trovata_il": "2026-12-05T05:33:55+01:00"
-    },
-    {
-      "id": "B0H9MMYZM1",
-      "titolo": "ASUS ROG Strix G16 G615LR 16\" 300Hz, Intel Core Ultra 9 290HX Plus, RTX 5070 Ti, 16GB, 1TB SSD",
-      "url": "https://www.amazon.it/dp/B0H9MMYZM1",
-      "immagine": "https://m.media-amazon.com/images/I/81CKc8emhfL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 2449,
-      "prezzo_abituale": 3299,
-      "minimo_storico": null,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: -26% sul prezzo più basso degli ultimi 30 giorni (3.299€)",
-      "trovata_il": "2026-12-05T00:06:02+01:00"
     }
   ]
 }
