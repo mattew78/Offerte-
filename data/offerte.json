@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T13:55:25+01:00",
+  "aggiornato": "2026-12-10T14:11:47+01:00",
   "offerte": [
+    {
+      "id": "B01H6Y85SG",
+      "titolo": "Tristar WF-2195 piastra per waffle belgi 1000 W, piastre antiaderenti, termostato regolabile",
+      "url": "https://www.amazon.it/dp/B01H6Y85SG",
+      "immagine": "https://m.media-amazon.com/images/I/51dLoBlGbDL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 22.99,
+      "prezzo_abituale": 29.17,
+      "minimo_storico": 22.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico: CamelCamelCamel min Amazon 24,49€ (08/2025), media 29,17€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T14:11:47+01:00"
+    },
     {
       "id": "B09ZLS5L29",
       "titolo": "SteelSeries Arctis Nova Pro Xbox - Cuffie gaming multi-sistema Hi-Res, GameDAC Gen 2",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Tecnofferte (modello nuovo, prima 119,99€ su Camel).",
       "trovata_il": "2026-12-07T13:35:10+01:00"
-    },
-    {
-      "id": "B0D3VKDQSN",
-      "titolo": "moto buds auricolari wireless ANC 50dB Dolby Atmos, PANTONE Starlight Blue",
-      "url": "https://www.amazon.it/dp/B0D3VKDQSN",
-      "immagine": "https://m.media-amazon.com/images/I/61fs7sV2iML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 22.9,
-      "prezzo_abituale": 57.79,
-      "minimo_storico": 22.9,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico assoluto: prima il minimo Amazon era 53,21€ (media Camel 57,79€). Listino 52,49€.",
-      "trovata_il": "2026-12-07T13:20:54+01:00"
     }
   ]
 }
