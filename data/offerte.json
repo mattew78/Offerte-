@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T15:09:11+01:00",
+  "aggiornato": "2026-12-10T15:21:37+01:00",
   "offerte": [
+    {
+      "id": "B0GZPV9JS8",
+      "titolo": "TV Sony BRAVIA 3 II 55\" Smart TV 4K (Google TV) 55XR32M2, 120 Hz, Dolby Vision/Atmos (2026)",
+      "url": "https://www.amazon.it/dp/B0GZPV9JS8",
+      "immagine": "https://m.media-amazon.com/images/I/51mUsKpxB4L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 739.0,
+      "prezzo_abituale": 922.25,
+      "minimo_storico": 739.0,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (739€, Prezzaffari 16/11/2026); media 90 giorni 922,25€, listino 969€. Venduto da Amazon.",
+      "trovata_il": "2026-12-10T15:21:37+01:00"
+    },
     {
       "id": "B0GZL6KZ7J",
       "titolo": "Samsung Smart TV 50\" UE50U8090HUXZT Crystal UHD 4K (2026)",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico, -40% sul prezzo abituale di 9,99€.",
       "trovata_il": "2026-12-07T15:56:37+01:00"
-    },
-    {
-      "id": "B09T97B5F8",
-      "titolo": "ASUS ZenWiFi BD4 Mesh WiFi 7, 2 pezzi, 3600 Mbps, due porte 2,5G, Bianco",
-      "url": "https://www.amazon.it/dp/B09T97B5F8",
-      "immagine": "https://m.media-amazon.com/images/I/21OJURNZUfL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 113.2,
-      "prezzo_abituale": 201.25,
-      "minimo_storico": 113.2,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 179€, media Camel 201€). Listino 229€.",
-      "trovata_il": "2026-12-07T15:35:00+01:00"
     }
   ]
 }
