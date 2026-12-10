@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T04:39:18+01:00",
+  "aggiornato": "2026-12-10T05:49:32+01:00",
   "offerte": [
+    {
+      "id": "B0DZDXF47Q",
+      "titolo": "Canon SELPHY CP1500 stampante fotografica portatile con kit carta",
+      "url": "https://www.amazon.it/dp/B0DZDXF47Q",
+      "immagine": "https://m.media-amazon.com/images/I/31oirXhX1-L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 164.21,
+      "minimo_storico": 109,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (CamelCamelCamel, media 164€); consegna 4-7 gennaio.",
+      "trovata_il": "2026-12-10T05:49:32+01:00"
+    },
     {
       "id": "B0H4H1SZ8K",
       "titolo": "REDMI Note 17 5G smartphone 6+128GB, nero, batteria 7700 mAh",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: -26% sul prezzo più basso degli ultimi 30 giorni (3.299€)",
       "trovata_il": "2026-12-05T00:06:02+01:00"
-    },
-    {
-      "id": "B0HC745KDL",
-      "titolo": "ASUS Chromebook CX3402CVA 14\" FHD, Intel Core 3 100U, 8GB RAM, 128GB UFS, ChromeOS",
-      "url": "https://www.amazon.it/dp/B0HC745KDL",
-      "immagine": "https://m.media-amazon.com/images/I/61DQktlQXhL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399,
-      "prezzo_abituale": 592.82,
-      "minimo_storico": null,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: -33% sul prezzo più basso degli ultimi 30 giorni (592,82€)",
-      "trovata_il": "2026-12-04T23:35:03+01:00"
     }
   ]
 }
