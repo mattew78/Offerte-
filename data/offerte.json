@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T20:46:59+01:00",
+  "aggiornato": "2026-12-10T21:05:30+01:00",
   "offerte": [
+    {
+      "id": "B0FKHG4Z46",
+      "titolo": "Belkin UltraCharge caricatore wireless magnetico pieghevole 3 in 1 Qi2 25 W",
+      "url": "https://www.amazon.it/dp/B0FKHG4Z46",
+      "immagine": "https://m.media-amazon.com/images/I/31UTw0BsGyL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 67.99,
+      "prezzo_abituale": 86.43,
+      "minimo_storico": 67.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 69,99€, media 86,43€).",
+      "trovata_il": "2026-12-10T21:05:30+01:00"
+    },
     {
       "id": "B0DCBB2YTR",
       "titolo": "Anker Laptop Power Bank 25000 mAh, 3 porte USB-C 165 W",
@@ -2980,20 +2995,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Metà prezzo: Amazon lo vendeva a 399€ il 2 dicembre (Camel). Minimo storico, poche unità.",
-      "trovata_il": "2026-12-08T21:25:48+01:00"
-    },
-    {
-      "id": "B0GWN1QVKV",
-      "titolo": "Samsung 48\" OLED 4K QE48S92HAEXZT Smart TV 2026",
-      "url": "https://www.amazon.it/dp/B0GWN1QVKV",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 899,
-      "prezzo_abituale": 1011.45,
-      "minimo_storico": 899,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 900€ secondo Camel), media 1.011€, listino 1.499€ (-40%).",
       "trovata_il": "2026-12-08T21:25:48+01:00"
     }
   ]
