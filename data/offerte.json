@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T15:21:37+01:00",
+  "aggiornato": "2026-12-10T15:38:29+01:00",
   "offerte": [
+    {
+      "id": "B0F5BPL6PW",
+      "titolo": "Logitech H390, cuffia con microfono e cavo per PC/laptop, cancellazione del rumore, controlli sul cavo - Nero",
+      "url": "https://www.amazon.it/dp/B0F5BPL6PW",
+      "immagine": "https://m.media-amazon.com/images/I/31NRyCUbTgL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.94,
+      "prezzo_abituale": 36.95,
+      "minimo_storico": 19.94,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (CamelCamelCamel e Prezzaffari); media Camel 36,95€, media 90 giorni 35,25€, listino 53,99€. Venduto da Amazon.",
+      "trovata_il": "2026-12-10T15:38:29+01:00"
+    },
+    {
+      "id": "B0H3C3HWKD",
+      "titolo": "Marvel's Wolverine PS5",
+      "url": "https://www.amazon.it/dp/B0H3C3HWKD",
+      "immagine": "https://m.media-amazon.com/images/I/817RaiXm-CL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 45.99,
+      "prezzo_abituale": 64.35,
+      "minimo_storico": 45.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba (venditore terzo)",
+      "nota": "Nuovo minimo storico (prima 46,50€); media 90 giorni 64,35€ (Prezzaffari).",
+      "trovata_il": "2026-12-10T15:38:29+01:00"
+    },
     {
       "id": "B0GZPV9JS8",
       "titolo": "TV Sony BRAVIA 3 II 55\" Smart TV 4K (Google TV) 55XR32M2, 120 Hz, Dolby Vision/Atmos (2026)",
@@ -1259,21 +1289,6 @@
       "tipo": "offerta",
       "venditore": "Prezzo Bomba (venditore terzo)",
       "nota": "Minimo storico (Camel); Amazon diretto a 17,99€. -48% sulla media.",
-      "trovata_il": "2026-12-10T03:48:18+01:00"
-    },
-    {
-      "id": "B0H3C3HWKD",
-      "titolo": "Marvel's Wolverine PS5",
-      "url": "https://www.amazon.it/dp/B0H3C3HWKD",
-      "immagine": "https://m.media-amazon.com/images/I/817RaiXm-CL.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 46.5,
-      "prezzo_abituale": 57.51,
-      "minimo_storico": 46.5,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba (venditore terzo)",
-      "nota": "Nuovo minimo storico (prima 47,50€); Amazon diretto min 54,16€.",
       "trovata_il": "2026-12-10T03:48:18+01:00"
     },
     {
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (163,90€), media Camel 244€. Listino 269,99€.",
       "trovata_il": "2026-12-07T16:09:21+01:00"
-    },
-    {
-      "id": "B0H637BSQR",
-      "titolo": "Trust Yeddi Tappetino Mouse con Poggiapolsi Ergonomico per Ufficio, Nero",
-      "url": "https://www.amazon.it/dp/B0H637BSQR",
-      "immagine": "https://m.media-amazon.com/images/I/71EdnrSo6nL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 5.99,
-      "prezzo_abituale": 9.99,
-      "minimo_storico": 5.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, -40% sul prezzo abituale di 9,99€.",
-      "trovata_il": "2026-12-07T15:56:37+01:00"
     }
   ]
 }
