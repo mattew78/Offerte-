@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T10:20:14+01:00",
+  "aggiornato": "2026-12-10T10:36:04+01:00",
   "offerte": [
+    {
+      "id": "B0FGD18XRL",
+      "titolo": "TCL A1s Proiettore 4K compatibile, Google TV/Netflix integrato, 600 lumen ISO, Dolby Audio, HDR10, autofocus",
+      "url": "https://www.amazon.it/dp/B0FGD18XRL",
+      "immagine": "https://m.media-amazon.com/images/I/815LCYqQChL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299.99,
+      "prezzo_abituale": 379.01,
+      "minimo_storico": 299.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "TCL Projector Official (spedito da Amazon)",
+      "nota": "Al minimo storico (Prezzaffari: minimo 299,99€ il 19/11, media 90gg 379,01€, settimana scorsa 399,99€; listino 399,99€, -25%). Venduto da TCL ufficiale, spedito da Amazon.",
+      "trovata_il": "2026-12-10T10:36:04+01:00"
+    },
     {
       "id": "B0DC72VG9Q",
       "titolo": "Philips OneBlade Pro 360 QP6552/30 Regolabarba elettrico viso e corpo, 2 lame 360",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Govee EU (spedito da Amazon)",
       "nota": "Al minimo storico (CamelCamelCamel, media 67,24€); venduto da Govee EU, spedito da Amazon.",
-      "trovata_il": "2026-12-06T20:05:53+01:00"
-    },
-    {
-      "id": "B09TZMC8MZ",
-      "titolo": "Govee RGBIC Lampada da Terra LED, Piantana moderna",
-      "url": "https://www.amazon.it/dp/B09TZMC8MZ",
-      "immagine": "https://m.media-amazon.com/images/I/61L9ndulFWL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 53.99,
-      "prezzo_abituale": 81.99,
-      "minimo_storico": 53.99,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Govee EU (spedito da Amazon)",
-      "nota": "Al minimo storico (CamelCamelCamel, media 81,99€); venduto da Govee EU, spedito da Amazon.",
       "trovata_il": "2026-12-06T20:05:53+01:00"
     }
   ]
