@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T21:53:52+01:00",
+  "aggiornato": "2026-12-10T22:01:31+01:00",
   "offerte": [
+    {
+      "id": "B0CZ7D9G8D",
+      "titolo": "Anker Prime 250W caricatore USB-C GaN a 6 porte",
+      "url": "https://www.amazon.it/dp/B0CZ7D9G8D",
+      "immagine": "https://m.media-amazon.com/images/I/81v0KiuHxAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 159.99,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Torna al minimo storico di 109,99€ (Prezzaffari), di solito 159,99€.",
+      "trovata_il": "2026-12-10T22:01:31+01:00"
+    },
     {
       "id": "B0F8P3W3XR",
       "titolo": "Hisense HV642D65 lavastoviglie da incasso 60 cm, 14 coperti, apertura porta automatica",
@@ -2981,21 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato su Telegram; listino 529,90€.",
-      "trovata_il": "2026-12-08T22:10:29+01:00"
-    },
-    {
-      "id": "B0GT3VFN84",
-      "titolo": "DWARFLAB Dwarf Mini smart telescopio ultra-portatile",
-      "url": "https://www.amazon.it/dp/B0GT3VFN84",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 349.7,
-      "prezzo_abituale": 427.39,
-      "minimo_storico": 349.7,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "DWARF LAB (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: prima mai sotto 409€ (Camel), media 427€.",
       "trovata_il": "2026-12-08T22:10:29+01:00"
     }
   ]
