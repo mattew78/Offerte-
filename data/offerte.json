@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T21:40:17+01:00",
+  "aggiornato": "2026-12-10T21:53:52+01:00",
   "offerte": [
+    {
+      "id": "B0F8P3W3XR",
+      "titolo": "Hisense HV642D65 lavastoviglie da incasso 60 cm, 14 coperti, apertura porta automatica",
+      "url": "https://www.amazon.it/dp/B0F8P3W3XR",
+      "immagine": "https://m.media-amazon.com/images/I/71PKPt01BwL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299,
+      "prezzo_abituale": 369,
+      "minimo_storico": 299,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: prima stabile a 369€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-10T21:53:52+01:00"
+    },
+    {
+      "id": "B0FLKJ7FH7",
+      "titolo": "HyperX SoloCast 2 microfono a condensatore USB-C",
+      "url": "https://www.amazon.it/dp/B0FLKJ7FH7",
+      "immagine": "https://m.media-amazon.com/images/I/61B-VIQ5iNL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 32.9,
+      "prezzo_abituale": 38.2,
+      "minimo_storico": 32.9,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 38,20€).",
+      "trovata_il": "2026-12-10T21:53:52+01:00"
+    },
     {
       "id": "B0H9MMYZM1",
       "titolo": "ASUS ROG Strix G16 G615LR notebook gaming 16\" IPS 300 Hz, Intel Core Ultra",
@@ -2967,36 +2997,6 @@
       "venditore": "DWARF LAB (spedito da Amazon)",
       "nota": "Nuovo minimo storico: prima mai sotto 409€ (Camel), media 427€.",
       "trovata_il": "2026-12-08T22:10:29+01:00"
-    },
-    {
-      "id": "B0CWH4ND6V",
-      "titolo": "Belkin BoostCharge caricatore USB-C 67W a 3 porte, ricarica rapida da muro",
-      "url": "https://www.amazon.it/dp/B0CWH4ND6V",
-      "immagine": "https://m.media-amazon.com/images/I/51QSAWZAcrL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 22.99,
-      "prezzo_abituale": 34.3,
-      "minimo_storico": 20.33,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico di 20,33€ (Camel), media 34,30€; listino 44,99€ (-49%).",
-      "trovata_il": "2026-12-08T21:48:19+01:00"
-    },
-    {
-      "id": "B0GR739P7S",
-      "titolo": "Hisense 58E6ST Smart TV 58\" Direct LED 4K HDR10",
-      "url": "https://www.amazon.it/dp/B0GR739P7S",
-      "immagine": "https://m.media-amazon.com/images/I/71B2y75PtmL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 339,
-      "prezzo_abituale": 399,
-      "minimo_storico": 339,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato (prima 349€ secondo Camel), listino 399€.",
-      "trovata_il": "2026-12-08T21:48:19+01:00"
     }
   ]
 }
