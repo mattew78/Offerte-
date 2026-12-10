@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T12:25:05+01:00",
+  "aggiornato": "2026-12-10T12:32:54+01:00",
   "offerte": [
+    {
+      "id": "B0HB4KFSTN",
+      "titolo": "Insta360 Luna Ultra Pack Luce videocamera 8K con 2 obiettivi Leica (Nero notte)",
+      "url": "https://www.amazon.it/dp/B0HB4KFSTN",
+      "immagine": "https://m.media-amazon.com/images/I/51s1-u+ha9L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 699.0,
+      "prezzo_abituale": 780.73,
+      "minimo_storico": 699.0,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
+      "nota": "Minimo storico (Prezzaffari: min 699, max 799), -10% vs media 90 giorni 780,73€, listino 799€. Venduto dallo store ufficiale Insta360, spedito da Amazon.",
+      "trovata_il": "2026-12-10T12:32:54+01:00"
+    },
     {
       "id": "B09CMFKQJ2",
       "titolo": "ASUS TUF Gaming B850M-PLUS WIFI7 scheda madre Micro ATX AM5",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 44,99 € contro il precedente minimo di 49,90 € (CamelCamelCamel, media 76,72 €). -10% sul minimo degli ultimi 30 giorni. Venduto da Amazon.",
       "trovata_il": "2026-12-07T09:52:18+01:00"
-    },
-    {
-      "id": "B0CXSPR2HY",
-      "titolo": "cellularline Mag Speaker - Speaker Bluetooth magnetico 3W, 12 ore, per iPhone 12+ e smartphone magnetici - Nero",
-      "url": "https://www.amazon.it/dp/B0CXSPR2HY",
-      "immagine": "https://m.media-amazon.com/images/I/71zfW7iFdVL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 4.99,
-      "prezzo_abituale": 11.96,
-      "minimo_storico": 4.99,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Tornato disponibile al minimo storico (CamelCamelCamel): 4,99 € contro una media di 11,96 € e un massimo di 20,90 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-07T08:55:47+01:00"
     }
   ]
 }
