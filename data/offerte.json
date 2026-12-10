@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T22:01:31+01:00",
+  "aggiornato": "2026-12-10T22:20:25+01:00",
   "offerte": [
+    {
+      "id": "B0CZ8T8PVC",
+      "titolo": "Soundcore di Anker Boom 2 Plus cassa Bluetooth portatile IPX7",
+      "url": "https://www.amazon.it/dp/B0CZ8T8PVC",
+      "immagine": "https://m.media-amazon.com/images/I/71bt2Ql5++L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 129.99,
+      "prezzo_abituale": 169.99,
+      "minimo_storico": 129.99,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Prezzo più basso mai registrato (Prezzaffari); prima 169,99€.",
+      "trovata_il": "2026-12-10T22:20:25+01:00"
+    },
     {
       "id": "B0CZ7D9G8D",
       "titolo": "Anker Prime 250W caricatore USB-C GaN a 6 porte",
@@ -2982,21 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima mai sotto 44,99€ (Camel); listino 59,99€ (-35%).",
       "trovata_il": "2026-12-08T22:34:24+01:00"
-    },
-    {
-      "id": "B0H1CYLHXX",
-      "titolo": "POCO X8 Pro smartphone 12+512GB",
-      "url": "https://www.amazon.it/dp/B0H1CYLHXX",
-      "immagine": "https://m.media-amazon.com/images/I/71n+aLW95-L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 429.9,
-      "prezzo_abituale": 529.9,
-      "minimo_storico": 429.9,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato su Telegram; listino 529,90€.",
-      "trovata_il": "2026-12-08T22:10:29+01:00"
     }
   ]
 }
