@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T19:51:39+01:00",
+  "aggiornato": "2026-12-10T20:09:39+01:00",
   "offerte": [
+    {
+      "id": "B07W6HCFYX",
+      "titolo": "Logitech M240 Silent mouse Bluetooth wireless compatto",
+      "url": "https://www.amazon.it/dp/B07W6HCFYX",
+      "immagine": "https://m.media-amazon.com/images/I/51MV3ECR-RL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.99,
+      "prezzo_abituale": 17.23,
+      "minimo_storico": 13.39,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 13,39€, media 17,23€).",
+      "trovata_il": "2026-12-10T20:09:39+01:00"
+    },
     {
       "id": "B0GH5FW4GZ",
       "titolo": "ECOVACS WINBOT Mini 2 robot lavavetri",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico di 22,47€ (Camel), media 26,60€; listino 44,99€ (-49%).",
       "trovata_il": "2026-12-08T21:07:15+01:00"
-    },
-    {
-      "id": "B0FLB2LRM3",
-      "titolo": "Nuovo Amazon Alexa Tablet 8, 4 GB RAM, 64 GB, display 8,7\"",
-      "url": "https://www.amazon.it/dp/B0FLB2LRM3",
-      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 114,
-      "prezzo_abituale": 229.99,
-      "minimo_storico": 114,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-50% sul prezzo pieno di 229,99€; minimo storico (114,99€ al Black Friday secondo Camel).",
-      "trovata_il": "2026-12-08T20:52:40+01:00"
     }
   ]
 }
