@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T07:09:21+01:00",
+  "aggiornato": "2026-12-10T07:10:59+01:00",
   "offerte": [
+    {
+      "id": "B0GV53XV7J",
+      "titolo": "Ninja Double Stack XL, Friggitrice ad Aria Verticale 9,5L, Oro Chiaro, SL451EUSD",
+      "url": "https://www.amazon.it/dp/B0GV53XV7J",
+      "immagine": "https://m.media-amazon.com/images/I/411ijeKlNbL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 169.99,
+      "prezzo_abituale": 289.99,
+      "minimo_storico": 259.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 169,99€ venduto da Amazon, -41% sul listino 289,99€ (precedente minimo Camel 259,99€, media 279,99€).",
+      "trovata_il": "2026-12-10T07:10:59+01:00"
+    },
+    {
+      "id": "B0FJG3YCHZ",
+      "titolo": "Shark PowerDetect Clean & Empty Pet, Aspirapolvere Senza Filo con base autosvuotante, 70 min, Oro",
+      "url": "https://www.amazon.it/dp/B0FJG3YCHZ",
+      "immagine": "https://m.media-amazon.com/images/I/41aUPQKVgQL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 399.99,
+      "prezzo_abituale": 562.92,
+      "minimo_storico": 399.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (399,99€, venduto da Amazon); media ultimi 30 giorni 562,92€, massimo 610,77€.",
+      "trovata_il": "2026-12-10T07:10:59+01:00"
+    },
+    {
+      "id": "B0FMSHV4RD",
+      "titolo": "Nuovo Amazon Alexa Tablet 12 Pro, 8 GB RAM, 128 GB, schermo Nanomatte 2,8K da 12\", Grafite",
+      "url": "https://www.amazon.it/dp/B0FMSHV4RD",
+      "immagine": "https://m.media-amazon.com/images/I/31jHLmuSDaL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 379.0,
+      "prezzo_abituale": 559.99,
+      "minimo_storico": 379.0,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per il nuovo Alexa Tablet 12 Pro: 379€ venduto da Amazon (prima 559,99€, media 30 giorni 424,74€).",
+      "trovata_il": "2026-12-10T07:10:59+01:00"
+    },
     {
       "id": "B0DJ7LFXC6",
       "titolo": "roborock F25 XT Lavapavimenti e Aspirapolvere Senza Fili, 20.000 Pa, Autopulizia, Design Ultra Piatto 180°",
@@ -2950,51 +2995,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Nuovo minimo: sotto i 299,99€ già segnalati, -30% sul listino 399,96€",
       "trovata_il": "2026-12-05T06:10:13+01:00"
-    },
-    {
-      "id": "B0FJYGZR6G",
-      "titolo": "Belkin ScreenForce TemperedGlass pellicola protettiva fotocamera iPhone 17",
-      "url": "https://www.amazon.it/dp/B0FJYGZR6G",
-      "immagine": "https://m.media-amazon.com/images/I/61KXLcbVkyL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 10.99,
-      "prezzo_abituale": 19.99,
-      "minimo_storico": 10.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: -45% sul prezzo abituale di 19,99€, venduto da Amazon",
-      "trovata_il": "2026-12-05T06:10:13+01:00"
-    },
-    {
-      "id": "B0DTJ32GDM",
-      "titolo": "Hisense HAF1600D Friggitrice ad Aria 5,2 Litri, 10 programmi automatici",
-      "url": "https://www.amazon.it/dp/B0DTJ32GDM",
-      "immagine": "https://m.media-amazon.com/images/I/71pOw57u-kL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 61.99,
-      "prezzo_abituale": 109.65,
-      "minimo_storico": 64.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 64,99€), -43% sul prezzo mediano; venduto da Amazon",
-      "trovata_il": "2026-12-05T05:48:10+01:00"
-    },
-    {
-      "id": "B0FKNKGFLR",
-      "titolo": "CRONOS: The New Dawn - Nintendo Switch 2",
-      "url": "https://www.amazon.it/dp/B0FKNKGFLR",
-      "immagine": "https://m.media-amazon.com/images/I/81oykJwepOL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 28.49,
-      "prezzo_abituale": 47.92,
-      "minimo_storico": 37.49,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Nuovo minimo storico: -41% sul prezzo mediano (47,92€); il minimo precedente su Camel era 37,49€",
-      "trovata_il": "2026-12-05T05:33:55+01:00"
     }
   ]
 }
