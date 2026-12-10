@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T22:36:24+01:00",
+  "aggiornato": "2026-12-10T22:55:16+01:00",
   "offerte": [
+    {
+      "id": "B0BXYK15H2",
+      "titolo": "Nespresso Inissia EN80B macchina caffè a capsule + 100 capsule",
+      "url": "https://www.amazon.it/dp/B0BXYK15H2",
+      "immagine": "https://m.media-amazon.com/images/I/81r1+7jVw4L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 94.9,
+      "prezzo_abituale": 143.89,
+      "minimo_storico": 94.9,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Nespresso Italiana (spedito da Amazon)",
+      "nota": "Di nuovo al minimo storico di 94,90€ (Prezzaffari); la settimana scorsa era 143,89€.",
+      "trovata_il": "2026-12-10T22:55:16+01:00"
+    },
     {
       "id": "B0GY4DVDWM",
       "titolo": "Smartphone realme P4 Lite 4G, 4GB+256GB, display 6,8\" 120Hz, batteria 6600mAh",
@@ -2982,21 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico; a ottobre era 19,96€ da terzi (Camel).",
       "trovata_il": "2026-12-08T23:15:58+01:00"
-    },
-    {
-      "id": "B0CRT1VB6F",
-      "titolo": "Soundcore di Anker Sport X20, cuffie Bluetooth in-ear sport con ANC, IP68",
-      "url": "https://www.amazon.it/dp/B0CRT1VB6F",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 55.99,
-      "prezzo_abituale": 74.9,
-      "minimo_storico": 55.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Al minimo storico (Camel), media 74,90€; listino 99,99€ (-44%).",
-      "trovata_il": "2026-12-08T22:46:24+01:00"
     }
   ]
 }
