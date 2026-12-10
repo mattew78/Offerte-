@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T08:42:38+01:00",
+  "aggiornato": "2026-12-10T08:56:28+01:00",
   "offerte": [
+    {
+      "id": "B0DP7RMFS5",
+      "titolo": "Samsung Rugged FlipSuit Case per Galaxy S25 Ultra con card NFC, Nero",
+      "url": "https://www.amazon.it/dp/B0DP7RMFS5",
+      "immagine": "https://m.media-amazon.com/images/I/41oqA0FjKaL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.36,
+      "prezzo_abituale": 17.35,
+      "minimo_storico": 9.36,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover originale Samsung (listino 54,90€): -46% vs prezzo mediano Amazon 17,35€; nuovo minimo storico (prec. 14,33€ CamelCamelCamel).",
+      "trovata_il": "2026-12-10T08:56:28+01:00"
+    },
     {
       "id": "B0HBZ4DSLC",
       "titolo": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming wireless - Nero",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 24,99€, media 36,75€ su CamelCamelCamel).",
       "trovata_il": "2026-12-06T08:40:03+01:00"
-    },
-    {
-      "id": "B0GJD62M6N",
-      "titolo": "Lenovo Yoga Pro 27UD-10 monitor 27\" 4K QD-OLED 120Hz, USB4 140W, webcam 4K",
-      "url": "https://www.amazon.it/dp/B0GJD62M6N",
-      "immagine": "https://m.media-amazon.com/images/I/71K3HyCsiIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 866.14,
-      "prezzo_abituale": 1499,
-      "minimo_storico": 866.14,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo ribasso: il 5/12 era a 910,52€. Venduto da Amazon, listino 1.499€.",
-      "trovata_il": "2026-12-06T07:50:24+01:00"
     }
   ]
 }
