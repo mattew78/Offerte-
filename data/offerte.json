@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T09:57:47+01:00",
+  "aggiornato": "2026-12-10T10:00:12+01:00",
   "offerte": [
+    {
+      "id": "B0F5FKXFDH",
+      "titolo": "Nuovo Amazon Alexa Tablet 11, 8 GB RAM, 64 GB, schermo 2,5K da 11\", Google Play, Grafite",
+      "url": "https://www.amazon.it/dp/B0F5FKXFDH",
+      "immagine": "https://m.media-amazon.com/images/I/71vaYh8ervL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.0,
+      "prezzo_abituale": 288.0,
+      "minimo_storico": 199.0,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari; minimo 30gg Amazon 199,99€, media 90gg 288€, listino 329,99€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T10:00:12+01:00"
+    },
     {
       "id": "B0F6VQBY29",
       "titolo": "Princess Friggitrice ad Aria Slim 8 L, 2000 W, Finestra di Controllo",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "-46% sul prezzo medio Amazon (CamelCamelCamel 18,65€); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-06T18:53:58+01:00"
-    },
-    {
-      "id": "B0052EH8OA",
-      "titolo": "Logitech M185 Mouse Wireless, 2,4 GHz con Mini Ricevitore USB, Grigio",
-      "url": "https://www.amazon.it/dp/B0052EH8OA",
-      "immagine": "https://m.media-amazon.com/images/I/51WN5aXZWIL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.49,
-      "prezzo_abituale": 18.2,
-      "minimo_storico": 6.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-48% sul prezzo medio Amazon (CamelCamelCamel 18,20€); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-06T18:06:20+01:00"
     }
   ]
 }
