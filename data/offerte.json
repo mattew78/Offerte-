@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T11:24:23+01:00",
+  "aggiornato": "2026-12-10T11:39:47+01:00",
   "offerte": [
+    {
+      "id": "B0GFB2WX82",
+      "titolo": "Sony WF-1000XM6 Auricolari Wireless con Cancellazione del Rumore, Argento",
+      "url": "https://www.amazon.it/dp/B0GFB2WX82",
+      "immagine": "https://m.media-amazon.com/images/I/51+xqq0APbL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 236.99,
+      "prezzo_abituale": 284.77,
+      "minimo_storico": 236.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari: minimo precedente 239€, media 90gg 284,77€; listino 299€). Venduto e spedito da Amazon, versione argento.",
+      "trovata_il": "2026-12-10T11:39:47+01:00"
+    },
     {
       "id": "B0DHL7WWMQ",
       "titolo": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless sportivi, Nero",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Probabile errore di prezzo segnalato da più canali: -64%, venduto da Amazon. Potrebbe sparire presto.",
       "trovata_il": "2026-12-07T00:22:25+01:00"
-    },
-    {
-      "id": "B0GSXBQP7Y",
-      "titolo": "EA Sports UFC 6 Standard Edition PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0GSXBQP7Y",
-      "immagine": "https://m.media-amazon.com/images/I/81svzGfWXEL._AC_SX679_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 45.9,
-      "prezzo_abituale": 79.88,
-      "minimo_storico": 45.9,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon a -43% sul prezzo di lancio (79,88€); prezzo più basso visto finora.",
-      "trovata_il": "2026-12-06T23:40:29+01:00"
     }
   ]
 }
