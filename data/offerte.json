@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T07:39:41+01:00",
+  "aggiornato": "2026-12-10T07:56:22+01:00",
   "offerte": [
+    {
+      "id": "B0B2VQ462Z",
+      "titolo": "Anker 511 Caricatore USB-C GaN 30W (Nano 3), Bianco",
+      "url": "https://www.amazon.it/dp/B0B2VQ462Z",
+      "immagine": "https://m.media-amazon.com/images/I/21WMidrSOfL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 10.49,
+      "prezzo_abituale": 13.09,
+      "minimo_storico": 10.49,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (CamelCamelCamel 10,49€, media 13,09€; TracciaPrezzo min 13,99€). Venduto dal marchio, spedito da Amazon.",
+      "trovata_il": "2026-12-10T07:56:22+01:00"
+    },
     {
       "id": "B0DJ8VV2TT",
       "titolo": "BEKO Deumidificatore BDPM020, 20 L/giorno, gas R290, timer 24h",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon (126,81€); prezzo medio Camel 163,33€",
       "trovata_il": "2026-12-05T11:23:40+01:00"
-    },
-    {
-      "id": "B0GWMTYLTG",
-      "titolo": "LG QNED evo AI MiniLED 100 pollici QNED87B 2026 Smart TV 4K - 100QNED87B6",
-      "url": "https://www.amazon.it/dp/B0GWMTYLTG",
-      "immagine": "https://m.media-amazon.com/images/I/81bnZAUrbPL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1813.51,
-      "prezzo_abituale": 2350.55,
-      "minimo_storico": 1985,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 1.985€); prezzo medio Camel 2.350€",
-      "trovata_il": "2026-12-05T10:46:42+01:00"
     }
   ]
 }
