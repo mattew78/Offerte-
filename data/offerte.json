@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T18:53:54+01:00",
+  "aggiornato": "2026-12-10T19:09:54+01:00",
   "offerte": [
+    {
+      "id": "B0C2VFH9RB",
+      "titolo": "Hisense MWC4894GF cantina vino 30 bottiglie, vetri anti UV",
+      "url": "https://www.amazon.it/dp/B0C2VFH9RB",
+      "immagine": "https://m.media-amazon.com/images/I/41Vb7MTAUkL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 224,
+      "prezzo_abituale": 284.39,
+      "minimo_storico": 224,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 229€, media 284,39€).",
+      "trovata_il": "2026-12-10T19:09:54+01:00"
+    },
     {
       "id": "B0CV15FP74",
       "titolo": "Stellar Blade - PlayStation 5",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon (prima 14,99€ secondo Camel), media 18,29€.",
-      "trovata_il": "2026-12-08T18:55:06+01:00"
-    },
-    {
-      "id": "B0CNS15D6K",
-      "titolo": "Cyberpunk 2077 Ultimate Edition PS5",
-      "url": "https://www.amazon.it/dp/B0CNS15D6K",
-      "immagine": "https://m.media-amazon.com/images/I/81ChrvCtzgL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.9,
-      "prezzo_abituale": 49.72,
-      "minimo_storico": 29.9,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Uguaglia il minimo storico di 29,90€ (Camel), media 49,72€. Poche unità disponibili.",
       "trovata_il": "2026-12-08T18:55:06+01:00"
     }
   ]
