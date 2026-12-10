@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T12:57:31+01:00",
+  "aggiornato": "2026-12-10T13:17:18+01:00",
   "offerte": [
+    {
+      "id": "B0DT7BFNNW",
+      "titolo": "Bose SoundLink Home diffusore Bluetooth da scaffale, portatile, fino a 9 ore (Argento chiaro)",
+      "url": "https://www.amazon.it/dp/B0DT7BFNNW",
+      "immagine": "https://m.media-amazon.com/images/I/61WXhKhSKzL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 124.99,
+      "prezzo_abituale": 199.0,
+      "minimo_storico": 124.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico (precedente 129€ del 12/11, Prezzaffari), -37% vs prezzo abituale 199€, -46% vs listino 229,95€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T13:17:18+01:00"
+    },
     {
       "id": "B0H8257F6C",
       "titolo": "MOVA S70 Ultra Roller Robot Aspirapolvere Lavapavimenti 32.000 Pa HydroForce (Onyx)",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-41% sul prezzo Amazon abituale (169,90€), vicino al minimo storico (97,99€ nel 2019).",
-      "trovata_il": "2026-12-07T12:09:00+01:00"
-    },
-    {
-      "id": "B0H44PLCP3",
-      "titolo": "Xiaomi TV 55 pollici 2026, 4K UHD Smart TV Fire OS8 HDR10 L55MB",
-      "url": "https://www.amazon.it/dp/B0H44PLCP3",
-      "immagine": "https://m.media-amazon.com/images/I/61trt7WOZAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 379,
-      "prezzo_abituale": 479,
-      "minimo_storico": 379,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Tecnofferte (modello 2026, storico Camel non disponibile).",
       "trovata_il": "2026-12-07T12:09:00+01:00"
     }
   ]
