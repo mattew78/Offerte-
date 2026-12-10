@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T13:17:18+01:00",
+  "aggiornato": "2026-12-10T13:36:27+01:00",
   "offerte": [
+    {
+      "id": "B0HH7W387C",
+      "titolo": "Lenovo IdeaPad Slim 3 15,6\" Notebook, AMD Ryzen 3, 8GB RAM, 256GB SSD, Windows 11",
+      "url": "https://www.amazon.it/dp/B0HH7W387C",
+      "immagine": "https://m.media-amazon.com/images/I/7135wdGYVQL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 429.0,
+      "prezzo_abituale": 638.64,
+      "minimo_storico": 429.0,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (Prezzaffari), -33% vs media 90 giorni 638,64€; minimo 30 giorni Amazon 449€. Offerta a tempo, venduto da Amazon. Caricatore non incluso.",
+      "trovata_il": "2026-12-10T13:36:27+01:00"
+    },
+    {
+      "id": "B0HH7QRG64",
+      "titolo": "Lenovo IdeaPad Slim 3 15,6\" FHD Notebook, AMD Athlon, 8GB RAM, 128GB SSD, Windows 11",
+      "url": "https://www.amazon.it/dp/B0HH7QRG64",
+      "immagine": "https://m.media-amazon.com/images/I/71ZvfIOPtmL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 379.0,
+      "prezzo_abituale": 533.63,
+      "minimo_storico": 379.0,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (Prezzaffari), -29% vs media 90 giorni 533,63€; minimo 30 giorni Amazon 449€. Venduto e spedito da Amazon. Caricatore non incluso.",
+      "trovata_il": "2026-12-10T13:36:27+01:00"
+    },
     {
       "id": "B0DT7BFNNW",
       "titolo": "Bose SoundLink Home diffusore Bluetooth da scaffale, portatile, fino a 9 ore (Argento chiaro)",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (149,99€ a giugno 2026, media Camel 201€).",
       "trovata_il": "2026-12-07T12:32:43+01:00"
-    },
-    {
-      "id": "B0B59V9SVM",
-      "titolo": "Girmi BL03 Bollitore Pieghevole da viaggio in Silicone, 0,6 L, 600 W",
-      "url": "https://www.amazon.it/dp/B0B59V9SVM",
-      "immagine": "https://m.media-amazon.com/images/I/61T+P8VzXuL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.9,
-      "prezzo_abituale": 31.9,
-      "minimo_storico": 19.9,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 22,50€ a marzo 2026, media Camel 27,56€).",
-      "trovata_il": "2026-12-07T12:18:58+01:00"
-    },
-    {
-      "id": "B00187DV14",
-      "titolo": "FoodSaver V2860 Macchina Sottovuoto per Alimenti Secchi/Umidi, Sigillatura Automatica",
-      "url": "https://www.amazon.it/dp/B00187DV14",
-      "immagine": "https://m.media-amazon.com/images/I/81OWhZyPYFL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 169.9,
-      "minimo_storico": 97.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-41% sul prezzo Amazon abituale (169,90€), vicino al minimo storico (97,99€ nel 2019).",
-      "trovata_il": "2026-12-07T12:09:00+01:00"
     }
   ]
 }
