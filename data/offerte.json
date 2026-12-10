@@ -1,11 +1,26 @@
 {
-  "aggiornato": "2026-12-10T14:23:44+01:00",
+  "aggiornato": "2026-12-10T14:40:10+01:00",
   "offerte": [
+    {
+      "id": "B0CPM34CNJ",
+      "titolo": "TEKKEN 8 PS5 (edizione standard, disco)",
+      "url": "https://www.amazon.it/dp/B0CPM34CNJ",
+      "immagine": "https://m.media-amazon.com/images/I/51wA4UD4B9L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.99,
+      "prezzo_abituale": 33.9,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico su Amazon.it: CamelCamelCamel min precedente 22,99€ (06/2026), media 68,35€, listino 33,90€. Venduto e spedito da Amazon; prezzo stabile da fine novembre.",
+      "trovata_il": "2026-12-10T14:40:10+01:00"
+    },
     {
       "id": "B0BWNWC8JH",
       "titolo": "Rowenta Compact Power XXL RO4B23 aspirapolvere senza sacco 900 W, contenitore 2,5 L",
       "url": "https://www.amazon.it/dp/B0BWNWC8JH",
-      "immagine": "",
+      "immagine": "https://m.media-amazon.com/images/I/31aRy-PikWL._SL500_.jpg",
       "categoria": "Casa ed elettrodomestici",
       "prezzo": 65.57,
       "prezzo_abituale": 114.49,
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (309,64€), media Camel 440€.",
       "trovata_il": "2026-12-07T14:11:12+01:00"
-    },
-    {
-      "id": "B0DGHM5N6V",
-      "titolo": "Apple Custodia MagSafe in silicone per iPhone 16 - Fucsia",
-      "url": "https://www.amazon.it/dp/B0DGHM5N6V",
-      "immagine": "https://m.media-amazon.com/images/I/612CAYz3p2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 59,
-      "minimo_storico": null,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Custodia originale Apple a metà del prezzo consigliato (59€).",
-      "trovata_il": "2026-12-07T13:35:10+01:00"
     }
   ]
 }
