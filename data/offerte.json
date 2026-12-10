@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T16:25:19+01:00",
+  "aggiornato": "2026-12-10T16:41:01+01:00",
   "offerte": [
+    {
+      "id": "B07KPTB56T",
+      "titolo": "Amazon Basics Bollitore elettrico in vetro, 1,7 l, 2200 W",
+      "url": "https://www.amazon.it/dp/B07KPTB56T",
+      "immagine": "https://m.media-amazon.com/images/I/31Z7E7SmbrL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 22.29,
+      "prezzo_abituale": 30.16,
+      "minimo_storico": 22.29,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 22,49€, media 30,16€); minimo 30 giorni Amazon 25,99€.",
+      "trovata_il": "2026-12-10T16:41:01+01:00"
+    },
+    {
+      "id": "B0DDYBZ7T3",
+      "titolo": "Amazon Echo Spot (ultimo modello) Bianco + Amazon Basics Presa intelligente",
+      "url": "https://www.amazon.it/dp/B0DDYBZ7T3",
+      "immagine": "https://m.media-amazon.com/images/I/31zxJtaG3PL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 55.98,
+      "prezzo_abituale": 105.98,
+      "minimo_storico": null,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Bundle Echo Spot + presa smart a 55,98€; prezzo Amazon precedente rilevato da CamelCamelCamel 105,98€.",
+      "trovata_il": "2026-12-10T16:41:01+01:00"
+    },
+    {
+      "id": "B0GKHWXC7Q",
+      "titolo": "Amazon Echo Dot Max (ultimo modello) Ametista + WiZ Presa intelligente",
+      "url": "https://www.amazon.it/dp/B0GKHWXC7Q",
+      "immagine": "https://m.media-amazon.com/images/I/31tOSqYLPdL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 66.98,
+      "prezzo_abituale": 114.57,
+      "minimo_storico": null,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Bundle Echo Dot Max + presa WiZ; prezzo precedente CamelCamelCamel 114,57€. Stesso prezzo anche in Grafite (B0GKHSM4RN).",
+      "trovata_il": "2026-12-10T16:41:01+01:00"
+    },
     {
       "id": "B0DZY2BZPB",
       "titolo": "Bialetti Gioia, Macchina Caffè Espresso con 32 capsule incluse",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Ricondizionato venduto da Amazon, al minimo storico (74,99€). Media Camel 124€, minimo dei 30 giorni 91,91€.",
       "trovata_il": "2026-12-07T17:54:31+01:00"
-    },
-    {
-      "id": "B0C8187TV9",
-      "titolo": "Marvel's Spider-Man 2 - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0C8187TV9",
-      "immagine": "https://m.media-amazon.com/images/I/81qBiCSoegL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 34.99,
-      "prezzo_abituale": 57.07,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 39,90€ (media Camel 57€).",
-      "trovata_il": "2026-12-07T17:37:02+01:00"
-    },
-    {
-      "id": "B0HBR9SZ58",
-      "titolo": "Sony WH-CH530 Cuffie Bluetooth Wireless - Nero",
-      "url": "https://www.amazon.it/dp/B0HBR9SZ58",
-      "immagine": "https://m.media-amazon.com/images/I/619Ngm0DbgL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 39,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, sotto il minimo degli ultimi 30 giorni (45€). Listino 59,99€.",
-      "trovata_il": "2026-12-07T17:37:02+01:00"
-    },
-    {
-      "id": "B0DSJ5ZH8F",
-      "titolo": "UGREEN Docking Station Hub USB-C con supporto per Mac Mini M4",
-      "url": "https://www.amazon.it/dp/B0DSJ5ZH8F",
-      "immagine": "https://m.media-amazon.com/images/I/31qCory5lgL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 75.09,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "UGREEN (spedito da Amazon)",
-      "nota": "Al minimo storico (59,99€), media Camel 75€. Listino 99,99€.",
-      "trovata_il": "2026-12-07T16:56:38+01:00"
     }
   ]
 }
