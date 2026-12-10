@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T03:48:18+01:00",
+  "aggiornato": "2026-12-10T04:39:18+01:00",
   "offerte": [
+    {
+      "id": "B0H4H1SZ8K",
+      "titolo": "REDMI Note 17 5G smartphone 6+128GB, nero, batteria 7700 mAh",
+      "url": "https://www.amazon.it/dp/B0H4H1SZ8K",
+      "immagine": "https://m.media-amazon.com/images/I/41dp12fdgzL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 249.9,
+      "prezzo_abituale": 349.9,
+      "minimo_storico": 249.9,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (Telegram), venduto da Amazon; -29% sul listino di lancio.",
+      "trovata_il": "2026-12-10T04:39:18+01:00"
+    },
     {
       "id": "B0DPZWDTGB",
       "titolo": "MOVA AeroChef FD20 Pro friggitrice ad aria a doppio cestello (powered by Dreame)",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: -33% sul prezzo più basso degli ultimi 30 giorni (592,82€)",
       "trovata_il": "2026-12-04T23:35:03+01:00"
-    },
-    {
-      "id": "B07FFKQN58",
-      "titolo": "Ratchet & Clank (PS Hits) - PlayStation 4",
-      "url": "https://www.amazon.it/dp/B07FFKQN58",
-      "immagine": "https://m.media-amazon.com/images/I/91E-HGhe3hL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 9.99,
-      "prezzo_abituale": 16.77,
-      "minimo_storico": 7.79,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sulla media, a novembre era 20,35€",
-      "trovata_il": "2026-12-04T23:25:01+01:00"
     }
   ]
 }
