@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T11:53:37+01:00",
+  "aggiornato": "2026-12-10T11:54:19+01:00",
   "offerte": [
+    {
+      "id": "B0CZ6XY78Y",
+      "titolo": "OBSBOT Tiny 2 Lite Webcam 4K con tracciamento IA e PTZ",
+      "url": "https://www.amazon.it/dp/B0CZ6XY78Y",
+      "immagine": "https://m.media-amazon.com/images/I/31VP0ctn9GL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 129.0,
+      "prezzo_abituale": 183.47,
+      "minimo_storico": 129.0,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "OBSBOT Official Store (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: Camel min precedente 149€, media 183€; listino 199€.",
+      "trovata_il": "2026-12-10T11:54:19+01:00"
+    },
+    {
+      "id": "B0DT9MMZTL",
+      "titolo": "UGREEN FineCam Lite Webcam 4K 30FPS con messa a fuoco automatica",
+      "url": "https://www.amazon.it/dp/B0DT9MMZTL",
+      "immagine": "https://m.media-amazon.com/images/I/619KR4eEZkL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 28.48,
+      "prezzo_abituale": 37.49,
+      "minimo_storico": 28.48,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Di nuovo al minimo storico 28,48€ (Prezzaffari), ieri 37,49€; listino 46,99€.",
+      "trovata_il": "2026-12-10T11:54:19+01:00"
+    },
     {
       "id": "B0G2T3L84G",
       "titolo": "FRITZ!Box 6850 4G Edition International, modem router 4G con Wi-Fi Dual Band, Mesh, DECT",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Auricolari Bluetooth per bambini (volume limitato) a -40% sul prezzo abituale Amazon di 29,99 €, segnalati come minimo storico. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-07T08:06:10+01:00"
-    },
-    {
-      "id": "B0F45BLD1H",
-      "titolo": "XIAOMI TV F Pro 75\" (190 cm) 4K UHD QLED Smart TV Fire TV, 120Hz Game Boost",
-      "url": "https://www.amazon.it/dp/B0F45BLD1H",
-      "immagine": "https://m.media-amazon.com/images/I/71jFpWHltjL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 499,
-      "prezzo_abituale": 599,
-      "minimo_storico": 499,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "TV QLED 75\" Xiaomi al minimo storico Amazon (499 € come a giugno 2026, media CamelCamelCamel 568 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-07T07:53:44+01:00"
-    },
-    {
-      "id": "B0H8P33WPJ",
-      "titolo": "Samsung Silicone Magnet Case per Galaxy S26 FE, Pink",
-      "url": "https://www.amazon.it/dp/B0H8P33WPJ",
-      "immagine": "https://m.media-amazon.com/images/I/51jlj27zc-L._AC_SY355_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.9,
-      "prezzo_abituale": 29.9,
-      "minimo_storico": 13.9,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cover ufficiale Samsung a -54% sul prezzo di listino, venduta e spedita da Amazon. Indicata come minimo storico (storico Keepa/Camel non disponibile).",
-      "trovata_il": "2026-12-07T04:01:34+01:00"
     }
   ]
 }
