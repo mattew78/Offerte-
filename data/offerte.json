@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T10:49:49+01:00",
+  "aggiornato": "2026-12-10T11:06:32+01:00",
   "offerte": [
+    {
+      "id": "B0FG81WF3N",
+      "titolo": "VITURE Beast Occhiali AR/XR, 174\" 1200p 120Hz, 58° FOV, 1250 nit",
+      "url": "https://www.amazon.it/dp/B0FG81WF3N",
+      "immagine": "https://m.media-amazon.com/images/I/31zbxiewJdL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 519.0,
+      "prezzo_abituale": 699.0,
+      "minimo_storico": 519.0,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "VITURE EU (spedito da Amazon)",
+      "nota": "Minimo storico (Amazon: min 30gg 519€; Camel min precedente 569€, media 622€). Venditore ufficiale del marchio, spedito da Amazon.",
+      "trovata_il": "2026-12-10T11:06:32+01:00"
+    },
     {
       "id": "B09B1F74VQ",
       "titolo": "Logitech G213 Prodigy Tastiera Gaming Cablata + Logitech G203 LIGHTSYNC Mouse Gaming RGB (bundle)",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon al minimo storico (229€ invece di 300€); stesso prezzo già visto su altre varianti Ceramic.",
       "trovata_il": "2026-12-06T21:06:27+01:00"
-    },
-    {
-      "id": "B0FMRKWHGF",
-      "titolo": "Insta360 X5 Pack Essential Bianco - Videocamera 8K 360°",
-      "url": "https://www.amazon.it/dp/B0FMRKWHGF",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 525,
-      "prezzo_abituale": 699.99,
-      "minimo_storico": 525,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Bundle Essential al minimo storico segnalato (525€ invece di 699,99€); venditore ufficiale con spedizione Amazon.",
-      "trovata_il": "2026-12-06T20:35:12+01:00"
     }
   ]
 }
