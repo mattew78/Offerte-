@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T11:39:47+01:00",
+  "aggiornato": "2026-12-10T11:52:37+01:00",
   "offerte": [
+    {
+      "id": "B0F8J8C8K1",
+      "titolo": "LAICA VT3220 Macchina Sottovuoto 20L/min, Doppia Pompa, Argento",
+      "url": "https://www.amazon.it/dp/B0F8J8C8K1",
+      "immagine": "https://m.media-amazon.com/images/I/71gZ9gxHWVL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 118.7,
+      "prezzo_abituale": 149.9,
+      "minimo_storico": 118.7,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "LAICA (spedito da Amazon)",
+      "nota": "Al minimo storico (118,70€, uguale ai minimi di novembre); media 90gg 141€, listino 169,90€.",
+      "trovata_il": "2026-12-10T11:52:37+01:00"
+    },
     {
       "id": "B0GFB2WX82",
       "titolo": "Sony WF-1000XM6 Auricolari Wireless con Cancellazione del Rumore, Argento",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: CamelCamelCamel registra solo 8,90€ come prezzo Amazon. Venduto da Amazon, ultimo pezzo disponibile.",
       "trovata_il": "2026-12-07T03:03:09+01:00"
-    },
-    {
-      "id": "B0F6CXDXG1",
-      "titolo": "Hoover HW3 Aspirapolvere e Lavapavimenti Senza Fili",
-      "url": "https://www.amazon.it/dp/B0F6CXDXG1",
-      "immagine": "https://m.media-amazon.com/images/I/71L1mrZpLYL._AC_SX679_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 279.99,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 64,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo segnalato da più canali: -64%, venduto da Amazon. Potrebbe sparire presto.",
-      "trovata_il": "2026-12-07T00:22:25+01:00"
     }
   ]
 }
