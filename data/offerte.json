@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T23:05:07+01:00",
+  "aggiornato": "2026-12-10T23:23:47+01:00",
   "offerte": [
+    {
+      "id": "B0D45QGV1H",
+      "titolo": "Philips Lumea Series 9900 epilatore a luce pulsata IPL con SenseIQ e SkinAI",
+      "url": "https://www.amazon.it/dp/B0D45QGV1H",
+      "immagine": "https://m.media-amazon.com/images/I/713CQ-4uvqL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 349,
+      "prezzo_abituale": 459.56,
+      "minimo_storico": 349,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: prima 399,99€, media 459,56€; listino 649,99€).",
+      "trovata_il": "2026-12-10T23:23:47+01:00"
+    },
     {
       "id": "B0B1324W2T",
       "titolo": "Philips Sonicare DiamondClean 9000 spazzolino elettrico sonico con app",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima 36,00€ (Camel); media 53,89€, listino 70,99€ (-49%).",
       "trovata_il": "2026-12-09T01:52:32+01:00"
-    },
-    {
-      "id": "B0GF1WDV3V",
-      "titolo": "Lefant M210P robot aspirapolvere ultra sottile 7,8 cm anti-groviglio",
-      "url": "https://www.amazon.it/dp/B0GF1WDV3V",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 199.99,
-      "minimo_storico": 85.48,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics, spedito da Amazon",
-      "nota": "-50% sul prezzo più basso degli ultimi 30 giorni (199,99€); minimo storico 85,48€ a luglio (Camel).",
-      "trovata_il": "2026-12-09T01:36:40+01:00",
-      "immagine": "https://m.media-amazon.com/images/I/61pycZlJMkL._AC_SL1500_.jpg"
     }
   ]
 }
