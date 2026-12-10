@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T19:17:11+01:00",
+  "aggiornato": "2026-12-10T19:36:10+01:00",
   "offerte": [
+    {
+      "id": "B0H824YXJH",
+      "titolo": "VITURE Pro 2 occhiali XR/AR UltraClarity 3.0 120 Hz",
+      "url": "https://www.amazon.it/dp/B0H824YXJH",
+      "immagine": "https://m.media-amazon.com/images/I/31GyXGZvNRL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299,
+      "prezzo_abituale": 408.99,
+      "minimo_storico": 299,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "VITURE EU (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 348,99€, media 408,99€).",
+      "trovata_il": "2026-12-10T19:36:10+01:00"
+    },
+    {
+      "id": "B0BFJ734GQ",
+      "titolo": "Bialetti Gioia macchina caffè espresso a capsule",
+      "url": "https://www.amazon.it/dp/B0BFJ734GQ",
+      "immagine": "https://m.media-amazon.com/images/I/31PZXUmxmKL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.9,
+      "prezzo_abituale": 69.44,
+      "minimo_storico": 48.34,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 48,34€, media 69,44€).",
+      "trovata_il": "2026-12-10T19:36:10+01:00"
+    },
+    {
+      "id": "B0F9PKNWS1",
+      "titolo": "BLUETTI Elite 100 V2 centrale elettrica portatile 1024 Wh LFP",
+      "url": "https://www.amazon.it/dp/B0F9PKNWS1",
+      "immagine": "https://m.media-amazon.com/images/I/31P5ROa5O1L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 499,
+      "prezzo_abituale": 672.2,
+      "minimo_storico": 498.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "BLUETTI-IT",
+      "nota": "Al minimo storico (CamelCamelCamel: minimo 498,99€, media 672,20€).",
+      "trovata_il": "2026-12-10T19:36:10+01:00"
+    },
     {
       "id": "B09F3RYX8T",
       "titolo": "Bosch BGBS2RD1 aspirapolvere con sacco 700 W, accessori inclusi",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 40,69€ secondo Camel), media 53,27€; -52% sui 59,99€ recenti.",
       "trovata_il": "2026-12-08T20:06:52+01:00"
-    },
-    {
-      "id": "B0F1V3N383",
-      "titolo": "Logitech Brio 4K webcam per videochiamate",
-      "url": "https://www.amazon.it/dp/B0F1V3N383",
-      "immagine": "https://m.media-amazon.com/images/I/51KIsAkiqqL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 90.24,
-      "prezzo_abituale": 132.99,
-      "minimo_storico": 90.24,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 99,99€ secondo Camel), media 132,99€.",
-      "trovata_il": "2026-12-08T20:06:52+01:00"
-    },
-    {
-      "id": "B0GSS73FLQ",
-      "titolo": "Ninja MAX PRO friggitrice ad aria formato famiglia, 6 funzioni, Beige/Oro",
-      "url": "https://www.amazon.it/dp/B0GSS73FLQ",
-      "immagine": "https://m.media-amazon.com/images/I/61JEN9cSmfL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico; 149,99€ il prezzo Amazon registrato da Camel. Consegna 21-28 dicembre, poche unità.",
-      "trovata_il": "2026-12-08T19:21:56+01:00"
-    },
-    {
-      "id": "B0F5FDQZH3",
-      "titolo": "Amazon Kids Tablet 11 (ultimo modello), schermo 2,5K da 11\"",
-      "url": "https://www.amazon.it/dp/B0F5FDQZH3",
-      "immagine": "https://m.media-amazon.com/images/I/71Oxx9+U4SL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.99,
-      "prezzo_abituale": 329.99,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-39% sul prezzo pieno Amazon di 329,99€, come il prezzo più basso visto finora per i Tablet 11.",
-      "trovata_il": "2026-12-08T19:21:56+01:00"
     }
   ]
 }
