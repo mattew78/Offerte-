@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T17:31:15+01:00",
+  "aggiornato": "2026-12-10T17:52:39+01:00",
   "offerte": [
+    {
+      "id": "B0CVBC9ZLS",
+      "titolo": "Trust GXT Fayzo cuffie gaming wireless Bluetooth + 2,4 GHz, Nero",
+      "url": "https://www.amazon.it/dp/B0CVBC9ZLS",
+      "immagine": "https://m.media-amazon.com/images/I/31c8EcouTlL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 44.89,
+      "prezzo_abituale": 58.64,
+      "minimo_storico": 44.89,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 54,58€, media 58,64€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T17:52:39+01:00"
+    },
     {
       "id": "B0FRMVCR8B",
       "titolo": "Philips Monitor 27M2N6501L 26,5\" QD-OLED WQHD 2560x1440, 240 Hz, 0,03 ms, G-Sync Compatible, Bianco",
@@ -2980,21 +2995,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Uguaglia il minimo storico di 25,99€ (Camel). Listino 39,99€.",
       "trovata_il": "2026-12-08T16:40:08+01:00"
-    },
-    {
-      "id": "B0FDQTRVSZ",
-      "titolo": "Tapo C660 KIT telecamera WiFi esterna 4K 8MP a energia solare, 360°, batteria 10000mAh",
-      "url": "https://www.amazon.it/dp/B0FDQTRVSZ",
-      "immagine": "https://m.media-amazon.com/images/I/41STW1L-OSL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 128.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima il più basso era 119,99€ (Camel), media 129€.",
-      "trovata_il": "2026-12-08T16:07:11+01:00"
     }
   ]
 }
