@@ -1,6 +1,66 @@
 {
-  "aggiornato": "2026-12-10T00:56:55+01:00",
+  "aggiornato": "2026-12-10T03:48:18+01:00",
   "offerte": [
+    {
+      "id": "B0DPZWDTGB",
+      "titolo": "MOVA AeroChef FD20 Pro friggitrice ad aria a doppio cestello (powered by Dreame)",
+      "url": "https://www.amazon.it/dp/B0DPZWDTGB",
+      "immagine": "https://m.media-amazon.com/images/I/416zz3odcRL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 68,
+      "prezzo_abituale": 98.17,
+      "minimo_storico": 68,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (CamelCamelCamel, media 98,17€); sotto i 74,99€ già segnalati.",
+      "trovata_il": "2026-12-10T03:48:18+01:00"
+    },
+    {
+      "id": "B09T7DX1HC",
+      "titolo": "Elden Ring - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B09T7DX1HC",
+      "immagine": "https://m.media-amazon.com/images/I/5132Gxl9xxL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 16.49,
+      "prezzo_abituale": 31.49,
+      "minimo_storico": 16.49,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba (venditore terzo)",
+      "nota": "Minimo storico (Camel); Amazon diretto a 17,99€. -48% sulla media.",
+      "trovata_il": "2026-12-10T03:48:18+01:00"
+    },
+    {
+      "id": "B0H3C3HWKD",
+      "titolo": "Marvel's Wolverine PS5",
+      "url": "https://www.amazon.it/dp/B0H3C3HWKD",
+      "immagine": "https://m.media-amazon.com/images/I/817RaiXm-CL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 46.5,
+      "prezzo_abituale": 57.51,
+      "minimo_storico": 46.5,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba (venditore terzo)",
+      "nota": "Nuovo minimo storico (prima 47,50€); Amazon diretto min 54,16€.",
+      "trovata_il": "2026-12-10T03:48:18+01:00"
+    },
+    {
+      "id": "B0H7JPQ1LM",
+      "titolo": "Just Dance: Decades of Hits (Code in Box) - Nintendo Switch",
+      "url": "https://www.amazon.it/dp/B0H7JPQ1LM",
+      "immagine": "https://m.media-amazon.com/images/I/416fY4RSuKL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 23.01,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 23.01,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon, -42% sul prezzo abituale di 39,99€.",
+      "trovata_il": "2026-12-10T03:48:18+01:00"
+    },
     {
       "id": "B0FJMBBNGM",
       "titolo": "UGREEN cavo DisplayPort 2.1 16K 60Hz / 8K 120Hz / 4K 240Hz, 3 m",
@@ -839,21 +899,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (29,63€ a giugno, Camel); media 38,48€, listino 59,99€ (-45%).",
       "trovata_il": "2026-12-09T03:37:03+01:00"
-    },
-    {
-      "id": "B0H3C3HWKD",
-      "titolo": "Marvel's Wolverine PS5",
-      "url": "https://www.amazon.it/dp/B0H3C3HWKD",
-      "immagine": "https://m.media-amazon.com/images/I/817RaiXm-CL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 47.5,
-      "prezzo_abituale": 57.51,
-      "minimo_storico": 47.5,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba (venditore terzo)",
-      "nota": "Minimo storico assoluto (Camel); da Amazon il minimo è 54,16€. Listino 80,99€ (-41%).",
-      "trovata_il": "2026-12-09T02:31:38+01:00"
     },
     {
       "id": "B0H957V6MQ",
@@ -2487,21 +2532,6 @@
       "trovata_il": "2026-12-06T04:02:22+01:00"
     },
     {
-      "id": "B09T7DX1HC",
-      "titolo": "Elden Ring - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B09T7DX1HC",
-      "immagine": "https://m.media-amazon.com/images/I/81YykkgYcIL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 18.47,
-      "prezzo_abituale": 31.79,
-      "minimo_storico": 18.47,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 19,97€ su CamelCamelCamel, media 31,57€).",
-      "trovata_il": "2026-12-06T03:18:53+01:00"
-    },
-    {
       "id": "B07D3FH46K",
       "titolo": "Amazon Basics Termoventilatore oscillante in ceramica 1800 W con termostato regolabile, nero",
       "url": "https://www.amazon.it/dp/B07D3FH46K",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "-40% sulla media, a novembre era 20,35€",
       "trovata_il": "2026-12-04T23:25:01+01:00"
-    },
-    {
-      "id": "B0821GZLF1",
-      "titolo": "Need for Speed: Payback Edition | Xbox One - Codice download",
-      "url": "https://www.amazon.it/dp/B0821GZLF1",
-      "immagine": "https://m.media-amazon.com/images/I/71DST2GHD3L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 6.03,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 6.03,
-      "sconto_percentuale": 80,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Codice digitale a -80%, promo EA su Amazon (non un errore di prezzo)",
-      "trovata_il": "2026-12-04T22:23:10+01:00"
-    },
-    {
-      "id": "B09Y2MYL5C",
-      "titolo": "Sony WH-1000XM5 Cuffie wireless con cancellazione del rumore",
-      "url": "https://www.amazon.it/dp/B09Y2MYL5C",
-      "immagine": "https://m.media-amazon.com/images/I/61fxPWFu6aL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 179,
-      "prezzo_abituale": 242.72,
-      "minimo_storico": 179,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 218,01€), listino 299€",
-      "trovata_il": "2026-12-04T21:33:19+01:00"
     }
   ]
 }
