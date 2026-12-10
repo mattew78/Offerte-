@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T11:06:32+01:00",
+  "aggiornato": "2026-12-10T11:23:05+01:00",
   "offerte": [
+    {
+      "id": "B0HC7VG5Z8",
+      "titolo": "Samsung Galaxy Book6 (14\", Intel Core 5, 8GB), 3 anni di garanzia",
+      "url": "https://www.amazon.it/dp/B0HC7VG5Z8",
+      "immagine": "https://m.media-amazon.com/images/I/517h55ZDnrL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 599.0,
+      "prezzo_abituale": 775.83,
+      "minimo_storico": 599.0,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari: prezzo più basso mai registrato; media 90gg 775,83€; listino 849€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T11:23:05+01:00"
+    },
     {
       "id": "B0FG81WF3N",
       "titolo": "VITURE Beast Occhiali AR/XR, 174\" 1200p 120Hz, 58° FOV, 1250 nit",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Venduta e spedita da Amazon a -57% (minimo storico); consegna stimata da metà gennaio.",
       "trovata_il": "2026-12-06T22:37:19+01:00"
-    },
-    {
-      "id": "B0FKR4TPKV",
-      "titolo": "Oura Ring 4 Ceramic Petal - Misura 15",
-      "url": "https://www.amazon.it/dp/B0FKR4TPKV",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 229,
-      "prezzo_abituale": 300,
-      "minimo_storico": 229,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon al minimo storico (229€ invece di 300€); stesso prezzo già visto su altre varianti Ceramic.",
-      "trovata_il": "2026-12-06T21:06:27+01:00"
     }
   ]
 }
