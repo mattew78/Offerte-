@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T07:11:37+01:00",
+  "aggiornato": "2026-12-10T07:12:55+01:00",
   "offerte": [
+    {
+      "id": "B0GSH6FCBN",
+      "titolo": "Amazon Fire TV Stick 4K (ultimo modello), streaming 4K, nuovo telecomando Fire TV, Wi-Fi 6",
+      "url": "https://www.amazon.it/dp/B0GSH6FCBN",
+      "immagine": "https://m.media-amazon.com/images/I/61IZUioNdDL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 74.99,
+      "minimo_storico": 35.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 29,99€ venduto da Amazon (-60% sul listino 74,99€; precedente minimo Camel 35,99€, media 48,99€).",
+      "trovata_il": "2026-12-10T07:12:55+01:00"
+    },
     {
       "id": "B0FDGS8B5D",
       "titolo": "Samsung Galaxy Watch Ultra 2025 (Titanium Blue, LTE, 47mm) Smartwatch Galaxy AI",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico venduto da Amazon (prima 19,99€); prezzo medio Camel 28,74€",
       "trovata_il": "2026-12-05T08:33:21+01:00"
-    },
-    {
-      "id": "B0FKT5LQXK",
-      "titolo": "Persona 3 Reload - Nintendo Switch 2",
-      "url": "https://www.amazon.it/dp/B0FKT5LQXK",
-      "immagine": "https://m.media-amazon.com/images/I/81RzrO-kLWL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 25.97,
-      "prezzo_abituale": 61.24,
-      "minimo_storico": 33.99,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (prima 33,99€); prezzo medio Camel 61,24€",
-      "trovata_il": "2026-12-05T07:08:31+01:00"
     }
   ]
 }
