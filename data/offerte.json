@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T12:32:54+01:00",
+  "aggiornato": "2026-12-10T12:56:16+01:00",
   "offerte": [
+    {
+      "id": "B0D9PPV1YY",
+      "titolo": "Rowenta X-Pert 6.60 Allergy, Aspirapolvere Senza Fili RH6831 (Blu Notte), fino a 45 min",
+      "url": "https://www.amazon.it/dp/B0D9PPV1YY",
+      "immagine": "https://m.media-amazon.com/images/I/71EDmSO21fL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), -15% vs media 90 giorni 117,83€; prezzo abituale 119,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T12:56:16+01:00"
+    },
     {
       "id": "B0HB4KFSTN",
       "titolo": "Insta360 Luna Ultra Pack Luce videocamera 8K con 2 obiettivi Leica (Nero notte)",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Frigorifero side by side da 544 L segnalato al minimo storico: 649 € contro un listino di 829 €. CamelCamelCamel registrava 719 € a giugno. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-07T10:06:30+01:00"
-    },
-    {
-      "id": "B0C2S2J7JP",
-      "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Nero, con Accesso Anticipato ad Alexa+",
-      "url": "https://www.amazon.it/dp/B0C2S2J7JP",
-      "immagine": "https://m.media-amazon.com/images/I/71JwhL4aD+L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 76.72,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 44,99 € contro il precedente minimo di 49,90 € (CamelCamelCamel, media 76,72 €). -10% sul minimo degli ultimi 30 giorni. Venduto da Amazon.",
-      "trovata_il": "2026-12-07T09:52:18+01:00"
     }
   ]
 }
