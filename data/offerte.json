@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T19:09:54+01:00",
+  "aggiornato": "2026-12-10T19:17:11+01:00",
   "offerte": [
+    {
+      "id": "B09F3RYX8T",
+      "titolo": "Bosch BGBS2RD1 aspirapolvere con sacco 700 W, accessori inclusi",
+      "url": "https://www.amazon.it/dp/B09F3RYX8T",
+      "immagine": "https://m.media-amazon.com/images/I/31O6zOKjM0L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 66.84,
+      "prezzo_abituale": 86.56,
+      "minimo_storico": 66.84,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 74,99€, media 86,56€).",
+      "trovata_il": "2026-12-10T19:17:11+01:00"
+    },
+    {
+      "id": "B0DZ76PMVJ",
+      "titolo": "Sony ULT FIELD 5 speaker Bluetooth portatile",
+      "url": "https://www.amazon.it/dp/B0DZ76PMVJ",
+      "immagine": "https://m.media-amazon.com/images/I/41-DEEekcaL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 159,
+      "prezzo_abituale": 201.04,
+      "minimo_storico": 159,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 161,65€, media 201,04€).",
+      "trovata_il": "2026-12-10T19:17:11+01:00"
+    },
     {
       "id": "B0C2VFH9RB",
       "titolo": "Hisense MWC4894GF cantina vino 30 bottiglie, vetri anti UV",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "-39% sul prezzo pieno Amazon di 329,99€, come il prezzo più basso visto finora per i Tablet 11.",
       "trovata_il": "2026-12-08T19:21:56+01:00"
-    },
-    {
-      "id": "B0H762BFXJ",
-      "titolo": "Lenovo IdeaPad Slim 3 15\" Snapdragon X, 8GB RAM, 256GB SSD, Windows 11",
-      "url": "https://www.amazon.it/dp/B0H762BFXJ",
-      "immagine": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 459,
-      "prezzo_abituale": 799,
-      "minimo_storico": 459,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-43% rispetto ai 799€ registrati da Camel su Amazon ad agosto; prezzo più basso tracciato.",
-      "trovata_il": "2026-12-08T19:08:54+01:00"
-    },
-    {
-      "id": "B0C7CMS8CS",
-      "titolo": "Prince of Persia: The Lost Crown (PS5)",
-      "url": "https://www.amazon.it/dp/B0C7CMS8CS",
-      "immagine": "https://m.media-amazon.com/images/I/81cPyHMMAYL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 9.9,
-      "prezzo_abituale": 18.29,
-      "minimo_storico": 9.9,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico venduto da Amazon (prima 14,99€ secondo Camel), media 18,29€.",
-      "trovata_il": "2026-12-08T18:55:06+01:00"
     }
   ]
 }
