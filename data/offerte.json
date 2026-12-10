@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T10:00:12+01:00",
+  "aggiornato": "2026-12-10T10:20:14+01:00",
   "offerte": [
+    {
+      "id": "B0DC72VG9Q",
+      "titolo": "Philips OneBlade Pro 360 QP6552/30 Regolabarba elettrico viso e corpo, 2 lame 360",
+      "url": "https://www.amazon.it/dp/B0DC72VG9Q",
+      "immagine": "https://m.media-amazon.com/images/I/81BCs6pxa0L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 53.99,
+      "prezzo_abituale": 87.1,
+      "minimo_storico": 50.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (Prezzaffari: minimo 50,99€ il 12/11, media 90gg 87,10€, ultime settimane 69,99€; listino 99,99€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T10:20:14+01:00"
+    },
     {
       "id": "B0F5FKXFDH",
       "titolo": "Nuovo Amazon Alexa Tablet 11, 8 GB RAM, 64 GB, schermo 2,5K da 11\", Google Play, Grafite",
@@ -2980,21 +2995,6 @@
       "venditore": "Govee EU (spedito da Amazon)",
       "nota": "Al minimo storico (CamelCamelCamel, media 81,99€); venduto da Govee EU, spedito da Amazon.",
       "trovata_il": "2026-12-06T20:05:53+01:00"
-    },
-    {
-      "id": "B07TKXVQSC",
-      "titolo": "God of War III Remastered HITS - PlayStation 4",
-      "url": "https://www.amazon.it/dp/B07TKXVQSC",
-      "immagine": "https://m.media-amazon.com/images/I/91n3JhX7d1L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 9.99,
-      "prezzo_abituale": 18.65,
-      "minimo_storico": 7.71,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-46% sul prezzo medio Amazon (CamelCamelCamel 18,65€); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-06T18:53:58+01:00"
     }
   ]
 }
