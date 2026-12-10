@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T06:54:12+01:00",
+  "aggiornato": "2026-12-10T07:09:21+01:00",
   "offerte": [
+    {
+      "id": "B0DJ7LFXC6",
+      "titolo": "roborock F25 XT Lavapavimenti e Aspirapolvere Senza Fili, 20.000 Pa, Autopulizia, Design Ultra Piatto 180°",
+      "url": "https://www.amazon.it/dp/B0DJ7LFXC6",
+      "immagine": "https://m.media-amazon.com/images/I/41vgb56JNJL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 229.0,
+      "prezzo_abituale": 449.0,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 229€ venduto e spedito da Amazon, prima del calo 449€ (precedente minimo Camel 299€, media 458€).",
+      "trovata_il": "2026-12-10T07:09:21+01:00"
+    },
     {
       "id": "B0DS28MM88",
       "titolo": "TOKIT 8-in-1 Frullatore Blender Pro Metallo 1400W, 2000 ml, display touch, 8 programmi",
@@ -2979,21 +2994,6 @@
       "tipo": "offerta",
       "venditore": "Prezzo Bomba",
       "nota": "Nuovo minimo storico: -41% sul prezzo mediano (47,92€); il minimo precedente su Camel era 37,49€",
-      "trovata_il": "2026-12-05T05:33:55+01:00"
-    },
-    {
-      "id": "B07PM2CVV1",
-      "titolo": "Melitta Macchina da caffè con filtro e caraffa Thermos, Nero",
-      "url": "https://www.amazon.it/dp/B07PM2CVV1",
-      "immagine": "https://m.media-amazon.com/images/I/71HDZ5LuuKL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 23.61,
-      "prezzo_abituale": 40.41,
-      "minimo_storico": null,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-42% sul prezzo mediano (40,41€), venduto e spedito da Amazon",
       "trovata_il": "2026-12-05T05:33:55+01:00"
     }
   ]
