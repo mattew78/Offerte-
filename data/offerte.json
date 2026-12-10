@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T17:22:09+01:00",
+  "aggiornato": "2026-12-10T17:31:15+01:00",
   "offerte": [
+    {
+      "id": "B0FRMVCR8B",
+      "titolo": "Philips Monitor 27M2N6501L 26,5\" QD-OLED WQHD 2560x1440, 240 Hz, 0,03 ms, G-Sync Compatible, Bianco",
+      "url": "https://www.amazon.it/dp/B0FRMVCR8B",
+      "immagine": "https://m.media-amazon.com/images/I/41o6nQLImhL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 349,
+      "prezzo_abituale": 401.31,
+      "minimo_storico": 349,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico per questo monitor QD-OLED 240 Hz (CamelCamelCamel: precedente 369€, media 401,31€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T17:31:15+01:00"
+    },
+    {
+      "id": "B0H95KQ65J",
+      "titolo": "Princess Scopa Elettrica Senza Fili, autonomia 50 minuti, spazzola combi",
+      "url": "https://www.amazon.it/dp/B0H95KQ65J",
+      "immagine": "https://m.media-amazon.com/images/I/41rPguXfKsL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo prezzo più basso: minimo 30 giorni Amazon 109,99€ (già segnalata a 109,99€), prima 119,99€. Listino 199,99€.",
+      "trovata_il": "2026-12-10T17:31:15+01:00"
+    },
     {
       "id": "B0F5FDF1D8",
       "titolo": "Amazon Alexa Tablet 11, 8 GB di RAM, 128 GB, schermo 2,5K da 11\"",
@@ -2965,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima il più basso era 119,99€ (Camel), media 129€.",
       "trovata_il": "2026-12-08T16:07:11+01:00"
-    },
-    {
-      "id": "B09T935X38",
-      "titolo": "Sennheiser MOMENTUM True Wireless 3 - auricolari Bluetooth con ANC adattiva, nere",
-      "url": "https://www.amazon.it/dp/B09T935X38",
-      "immagine": "https://m.media-amazon.com/images/I/411HYuHNylL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 77.4,
-      "prezzo_abituale": 149,
-      "minimo_storico": null,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "77,40€ contro 149€ dell'altra offerta in pagina e 86€ di ieri (Camel): prezzo tra i più bassi visti.",
-      "trovata_il": "2026-12-08T15:56:23+01:00"
-    },
-    {
-      "id": "B0FQF32ZH2",
-      "titolo": "Apple Custodia MagSafe in tessuto TechWoven per iPhone 17 Pro - Terra di Siena",
-      "url": "https://www.amazon.it/dp/B0FQF32ZH2",
-      "immagine": "https://m.media-amazon.com/images/I/61KwVW8gHpL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.9,
-      "prezzo_abituale": 64.25,
-      "minimo_storico": 29.9,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima il più basso era 39€ (Camel), media 64,25€.",
-      "trovata_il": "2026-12-08T15:56:23+01:00"
     }
   ]
 }
