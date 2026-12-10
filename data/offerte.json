@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-10T07:20:10+01:00",
+  "aggiornato": "2026-12-10T07:39:41+01:00",
   "offerte": [
+    {
+      "id": "B0DJ8VV2TT",
+      "titolo": "BEKO Deumidificatore BDPM020, 20 L/giorno, gas R290, timer 24h",
+      "url": "https://www.amazon.it/dp/B0DJ8VV2TT",
+      "immagine": "https://m.media-amazon.com/images/I/71mICOe0omL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 117.99,
+      "prezzo_abituale": 149.95,
+      "minimo_storico": 117.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: sotto il minimo Amazon di 154,99€ su CamelCamelCamel; media 30 giorni 149,95€ (TracciaPrezzo). Listino 249,99€.",
+      "trovata_il": "2026-12-10T07:39:41+01:00"
+    },
+    {
+      "id": "B0DB5DMDW3",
+      "titolo": "Logitech ERGO M575S mouse trackball wireless, Grafite",
+      "url": "https://www.amazon.it/dp/B0DB5DMDW3",
+      "immagine": "https://m.media-amazon.com/images/I/51ncb3XF4ML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 31.57,
+      "prezzo_abituale": 44.92,
+      "minimo_storico": 31.57,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel: 31,57€, media 44,92€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-10T07:39:41+01:00"
+    },
+    {
+      "id": "B00552K0GM",
+      "titolo": "Logitech M185 Mouse Wireless 2,4 GHz con mini ricevitore USB, Grigio",
+      "url": "https://www.amazon.it/dp/B00552K0GM",
+      "immagine": "https://m.media-amazon.com/images/I/51WN5aXZWIL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.02,
+      "prezzo_abituale": 11.73,
+      "minimo_storico": 7.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (7,99€ nel 2019; media Camel 11,73€). Venduto da Amazon.",
+      "trovata_il": "2026-12-10T07:39:41+01:00"
+    },
     {
       "id": "B0H9S2WFHH",
       "titolo": "ECOVACS T90S Pro OMNI Robot Aspirapolvere Lavapavimenti 40.000 Pa",
@@ -2950,51 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 1.985€); prezzo medio Camel 2.350€",
       "trovata_il": "2026-12-05T10:46:42+01:00"
-    },
-    {
-      "id": "B0GWN6L3JG",
-      "titolo": "LG Mini RGB 50 pollici MRGB87 2026 Smart TV 4K - 50MRGB87B6B",
-      "url": "https://www.amazon.it/dp/B0GWN6L3JG",
-      "immagine": "https://m.media-amazon.com/images/I/81HLGaRyYEL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 649,
-      "prezzo_abituale": 733,
-      "minimo_storico": 649,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (649€); prezzo medio Camel 733€, listino 1.199€",
-      "trovata_il": "2026-12-05T10:46:42+01:00"
-    },
-    {
-      "id": "B0DG8WY6MX",
-      "titolo": "CORSAIR VIRTUOSO MAX WIRELESS cuffie gaming Bluetooth, Dolby Atmos, Silver",
-      "url": "https://www.amazon.it/dp/B0DG8WY6MX",
-      "immagine": "https://m.media-amazon.com/images/I/81kGY1KvdWL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 169.99,
-      "prezzo_abituale": 290.22,
-      "minimo_storico": 169.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (169,99€); prezzo medio Camel 290,22€",
-      "trovata_il": "2026-12-05T10:31:05+01:00"
-    },
-    {
-      "id": "B0DJFJFFKG",
-      "titolo": "Belkin BoostCharge Power Bank 10000mAh con cavo USB-C integrato, 20W, blu",
-      "url": "https://www.amazon.it/dp/B0DJFJFFKG",
-      "immagine": "https://m.media-amazon.com/images/I/511Rg05S8xL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.99,
-      "prezzo_abituale": 21.11,
-      "minimo_storico": 16.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (16,99€); prezzo medio Camel 21,11€, listino 29,99€",
-      "trovata_il": "2026-12-05T09:23:33+01:00"
     }
   ]
 }
