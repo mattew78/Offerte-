@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-10T21:05:30+01:00",
+  "aggiornato": "2026-12-10T21:40:17+01:00",
   "offerte": [
+    {
+      "id": "B0H9MMYZM1",
+      "titolo": "ASUS ROG Strix G16 G615LR notebook gaming 16\" IPS 300 Hz, Intel Core Ultra",
+      "url": "https://www.amazon.it/dp/B0H9MMYZM1",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 2449,
+      "prezzo_abituale": 3299,
+      "minimo_storico": 2449,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso degli ultimi 30 giorni secondo Amazon: prima era 3.299€.",
+      "trovata_il": "2026-12-10T21:40:17+01:00"
+    },
+    {
+      "id": "B08XZH4X1N",
+      "titolo": "Sodastream Duo gasatore per acqua frizzante, nero",
+      "url": "https://www.amazon.it/dp/B08XZH4X1N",
+      "immagine": "https://m.media-amazon.com/images/I/417wEylkzQL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 109.99,
+      "prezzo_abituale": 152.78,
+      "minimo_storico": 109.9,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (CamelCamelCamel: minimo 109,90€, media 152,78€).",
+      "trovata_il": "2026-12-10T21:40:17+01:00"
+    },
     {
       "id": "B0FKHG4Z46",
       "titolo": "Belkin UltraCharge caricatore wireless magnetico pieghevole 3 in 1 Qi2 25 W",
@@ -2967,35 +2997,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato (prima 349€ secondo Camel), listino 399€.",
       "trovata_il": "2026-12-08T21:48:19+01:00"
-    },
-    {
-      "id": "B092CM6L1T",
-      "titolo": "Rowenta SF1810 Express Style piastra per capelli",
-      "url": "https://www.amazon.it/dp/B092CM6L1T",
-      "immagine": "https://m.media-amazon.com/images/I/61QJUi367dL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 17.09,
-      "prezzo_abituale": 18.99,
-      "minimo_storico": 16.99,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico di 16,99€ (Camel); listino 29,99€ (-43%).",
-      "trovata_il": "2026-12-08T21:34:41+01:00"
-    },
-    {
-      "id": "B0HSP6338Z",
-      "titolo": "DREAME BioKnead robot da cucina, 12 velocità",
-      "url": "https://www.amazon.it/dp/B0HSP6338Z",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199.99,
-      "prezzo_abituale": 399,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Metà prezzo: Amazon lo vendeva a 399€ il 2 dicembre (Camel). Minimo storico, poche unità.",
-      "trovata_il": "2026-12-08T21:25:48+01:00"
     }
   ]
 }
