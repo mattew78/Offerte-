@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-10T20:09:39+01:00",
+  "aggiornato": "2026-12-10T20:46:59+01:00",
   "offerte": [
+    {
+      "id": "B0DCBB2YTR",
+      "titolo": "Anker Laptop Power Bank 25000 mAh, 3 porte USB-C 165 W",
+      "url": "https://www.amazon.it/dp/B0DCBB2YTR",
+      "immagine": "https://m.media-amazon.com/images/I/31FDhRgId1L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 74.99,
+      "prezzo_abituale": 89.7,
+      "minimo_storico": 71.89,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 71,89€, media 89,70€).",
+      "trovata_il": "2026-12-10T20:46:59+01:00"
+    },
     {
       "id": "B07W6HCFYX",
       "titolo": "Logitech M240 Silent mouse Bluetooth wireless compatto",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 900€ secondo Camel), media 1.011€, listino 1.499€ (-40%).",
       "trovata_il": "2026-12-08T21:25:48+01:00"
-    },
-    {
-      "id": "B0BG8H6B3T",
-      "titolo": "Philips asciugacapelli Serie 3000 ionico 2100 W, blu scuro",
-      "url": "https://www.amazon.it/dp/B0BG8H6B3T",
-      "immagine": "https://m.media-amazon.com/images/I/71GrwP-KfPL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 22.76,
-      "prezzo_abituale": 26.6,
-      "minimo_storico": 22.47,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico di 22,47€ (Camel), media 26,60€; listino 44,99€ (-49%).",
-      "trovata_il": "2026-12-08T21:07:15+01:00"
     }
   ]
 }
