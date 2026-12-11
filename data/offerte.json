@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T18:49:52+01:00",
+  "aggiornato": "2026-12-11T19:39:52+01:00",
   "offerte": [
+    {
+      "id": "B0D9WWDR5H",
+      "titolo": "Oura Ring 4 Stealth - Smart Ring (misura 15)",
+      "url": "https://www.amazon.it/dp/B0D9WWDR5H",
+      "immagine": "https://m.media-amazon.com/images/I/61mbTUZZXcL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 253.5,
+      "minimo_storico": 199,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato: minimo 30 giorni 253,50€, su Amazon era 329€ a novembre 2025. Richiede abbonamento Oura.",
+      "trovata_il": "2026-12-11T19:39:52+01:00"
+    },
     {
       "id": "B0GZW45TP9",
       "titolo": "Bose QuietComfort Earbuds Auricolari Wireless con Cancellazione del Rumore (Rose Mallow)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (CamelCamelCamel, media 76€, massimo 110€ il 2/12); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T06:54:12+01:00"
-    },
-    {
-      "id": "B0DZDXF47Q",
-      "titolo": "Canon SELPHY CP1500 stampante fotografica portatile con kit carta",
-      "url": "https://www.amazon.it/dp/B0DZDXF47Q",
-      "immagine": "https://m.media-amazon.com/images/I/31oirXhX1-L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 164.21,
-      "minimo_storico": 109,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (CamelCamelCamel, media 164€); consegna 4-7 gennaio.",
-      "trovata_il": "2026-12-10T05:49:32+01:00"
     }
   ]
 }
