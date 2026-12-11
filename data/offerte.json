@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T17:48:15+01:00",
+  "aggiornato": "2026-12-11T18:49:52+01:00",
   "offerte": [
+    {
+      "id": "B0GZW45TP9",
+      "titolo": "Bose QuietComfort Earbuds Auricolari Wireless con Cancellazione del Rumore (Rose Mallow)",
+      "url": "https://www.amazon.it/dp/B0GZW45TP9",
+      "immagine": "https://m.media-amazon.com/images/I/51DCP9Wb7XL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 168.82,
+      "minimo_storico": 109,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari: media 90 giorni 168,82€); prezzo consigliato 199,95€.",
+      "trovata_il": "2026-12-11T18:49:52+01:00"
+    },
+    {
+      "id": "B0CQMDMSGL",
+      "titolo": "Philips Airfryer 3000 Doppio Cestello 9L con Kit Colazione",
+      "url": "https://www.amazon.it/dp/B0CQMDMSGL",
+      "immagine": "https://m.media-amazon.com/images/I/51fuByr-EwL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.99,
+      "prezzo_abituale": 173.14,
+      "minimo_storico": 119.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico (Prezzaffari: media 90 giorni 173,14€; a fine novembre era a 198€).",
+      "trovata_il": "2026-12-11T18:49:52+01:00"
+    },
     {
       "id": "B0GNS3HL37",
       "titolo": "Samsung Galaxy Book6 (14\", Intel Core Ultra 5 325, 16GB) Copilot+ PC",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (CamelCamelCamel, media 164€); consegna 4-7 gennaio.",
       "trovata_il": "2026-12-10T05:49:32+01:00"
-    },
-    {
-      "id": "B0H4H1SZ8K",
-      "titolo": "REDMI Note 17 5G smartphone 6+128GB, nero, batteria 7700 mAh",
-      "url": "https://www.amazon.it/dp/B0H4H1SZ8K",
-      "immagine": "https://m.media-amazon.com/images/I/41dp12fdgzL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 249.9,
-      "prezzo_abituale": 349.9,
-      "minimo_storico": 249.9,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato (Telegram), venduto da Amazon; -29% sul listino di lancio.",
-      "trovata_il": "2026-12-10T04:39:18+01:00"
-    },
-    {
-      "id": "B0DPZWDTGB",
-      "titolo": "MOVA AeroChef FD20 Pro friggitrice ad aria a doppio cestello (powered by Dreame)",
-      "url": "https://www.amazon.it/dp/B0DPZWDTGB",
-      "immagine": "https://m.media-amazon.com/images/I/416zz3odcRL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 68,
-      "prezzo_abituale": 98.17,
-      "minimo_storico": 68,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel, media 98,17€); sotto i 74,99€ già segnalati.",
-      "trovata_il": "2026-12-10T03:48:18+01:00"
     }
   ]
 }
