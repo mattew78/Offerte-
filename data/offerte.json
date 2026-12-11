@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T10:08:32+01:00",
+  "aggiornato": "2026-12-11T10:37:41+01:00",
   "offerte": [
+    {
+      "id": "B0CMQTW6MH",
+      "titolo": "SEVERIN Affettatrice Pieghevole con Motore DC 100W, Salvaspazio - AS 3912",
+      "url": "https://www.amazon.it/dp/B0CMQTW6MH",
+      "immagine": "https://m.media-amazon.com/images/I/61qNLpQPwVL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 35.99,
+      "prezzo_abituale": 46.67,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (34,99€, Prezzaffari); listino 59,99€, media 90 giorni 46,67€.",
+      "trovata_il": "2026-12-11T10:37:41+01:00"
+    },
+    {
+      "id": "B0FSD5H7WM",
+      "titolo": "Avatar: Frontiers of Pandora From the Ashes Edition (Xbox Series X)",
+      "url": "https://www.amazon.it/dp/B0FSD5H7WM",
+      "immagine": "https://m.media-amazon.com/images/I/812x4KjmjvL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 25.49,
+      "prezzo_abituale": 34.75,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (24,99€, Prezzaffari); media 90 giorni 34,73€.",
+      "trovata_il": "2026-12-11T10:37:41+01:00"
+    },
     {
       "id": "B07TX8MT4F",
       "titolo": "De'Longhi Lattissima One - Macchina da Caffè a Capsule con Montalatte Automatico",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (950€ su CamelCamelCamel). Controlla che l'offerta a 979€ sia quella venduta da Amazon.",
       "trovata_il": "2026-12-09T15:21:22+01:00"
-    },
-    {
-      "id": "B0BQLB596V",
-      "titolo": "RØDE Wireless ME Sistema Microfono Wireless Ultra-compatto 100m",
-      "url": "https://www.amazon.it/dp/B0BQLB596V",
-      "immagine": "https://m.media-amazon.com/images/I/61rwqXaKzfL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 73.99,
-      "prezzo_abituale": 117.95,
-      "minimo_storico": 73.99,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 84,99€ (media 117,95€).",
-      "trovata_il": "2026-12-09T14:51:53+01:00"
-    },
-    {
-      "id": "B0HBVXWDRR",
-      "titolo": "Smartphone TCL P80 Pro 5G, Fotocamera OIS 50MP, Display NXTPAPER, 512GB, Oro",
-      "url": "https://www.amazon.it/dp/B0HBVXWDRR",
-      "immagine": "https://m.media-amazon.com/images/I/61sIHoTwnpL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399.99,
-      "prezzo_abituale": 499.99,
-      "minimo_storico": 399.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Primo calo di prezzo: minimo storico (prima sempre 499,99€ su CamelCamelCamel).",
-      "trovata_il": "2026-12-09T14:40:25+01:00"
     }
   ]
 }
