@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T13:37:49+01:00",
+  "aggiornato": "2026-12-11T13:47:57+01:00",
   "offerte": [
+    {
+      "id": "B07W6G822T",
+      "titolo": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
+      "url": "https://www.amazon.it/dp/B07W6G822T",
+      "immagine": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 26.99,
+      "prezzo_abituale": 35,
+      "minimo_storico": 24.63,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (24,63€ secondo CamelCamelCamel; media 35€). -40% sul listino 44,99€.",
+      "trovata_il": "2026-12-11T13:47:57+01:00"
+    },
+    {
+      "id": "B07FNHV4MW",
+      "titolo": "Logitech MX Vertical Mouse Wireless Ergonomico",
+      "url": "https://www.amazon.it/dp/B07FNHV4MW",
+      "immagine": "https://m.media-amazon.com/images/I/61iiZ-gDYEL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.58,
+      "prezzo_abituale": 67.23,
+      "minimo_storico": 55.5,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (55,50€ del 2019; media 67,23€). -40% sul listino 99,99€.",
+      "trovata_il": "2026-12-11T13:47:57+01:00"
+    },
     {
       "id": "B0B7X9BPBH",
       "titolo": "SteelSeries Arctis Nova 1X - Cuffie da gaming multisistema (Xbox, PS5, PC)",
@@ -2970,36 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Vicino al minimo storico di 19,94€ (CamelCamelCamel), media 24,75€.",
       "trovata_il": "2026-12-09T21:06:57+01:00"
-    },
-    {
-      "id": "B0BY2PKY5X",
-      "titolo": "Amazon Basics scaffale modulare a 6 cubi con griglia metallica, 66 x 32 x 96,5 cm, nero",
-      "url": "https://www.amazon.it/dp/B0BY2PKY5X",
-      "immagine": "https://m.media-amazon.com/images/I/51T0ecKh7cL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 21.64,
-      "prezzo_abituale": 26.99,
-      "minimo_storico": 21.64,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato (Scontiamolo), -40% sul listino 35,99€; ultimo prezzo su CamelCamelCamel 26,99€ (storico limitato).",
-      "trovata_il": "2026-12-09T20:54:36+01:00"
-    },
-    {
-      "id": "B0CVYLY7TG",
-      "titolo": "Canon EOS R100 + RF-S 18-45mm IS STM + borsa + scheda SD 64GB",
-      "url": "https://www.amazon.it/dp/B0CVYLY7TG",
-      "immagine": "https://m.media-amazon.com/images/I/312oOmKzZdL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 489.99,
-      "prezzo_abituale": 559,
-      "minimo_storico": 499,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente 499€ (CamelCamelCamel), prezzo mediano 559€.",
-      "trovata_il": "2026-12-09T19:32:58+01:00"
     }
   ]
 }
