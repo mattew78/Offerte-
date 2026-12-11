@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T17:11:23+01:00",
+  "aggiornato": "2026-12-11T17:18:11+01:00",
   "offerte": [
+    {
+      "id": "B0D2VH915C",
+      "titolo": "Edifier W830NB - Cuffie wireless Over Ear con ANC -45dB, 94 ore, LDAC Hi-Res",
+      "url": "https://www.amazon.it/dp/B0D2VH915C",
+      "immagine": "https://m.media-amazon.com/images/I/61ddX0qTurL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 48.99,
+      "prezzo_abituale": 67.36,
+      "minimo_storico": 48.99,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "EdifierDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (CamelCamelCamel, media 67,36€); listino 79,99€ (-39%).",
+      "trovata_il": "2026-12-11T17:18:11+01:00"
+    },
     {
       "id": "B0GDDKJGJZ",
       "titolo": "SoundPEATS C30 Cuffie Bluetooth Hi-Res LDAC, ANC ibrido (Lilla)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
       "nota": "Minimo storico segnalato (scontiamolo), prezzo verificato su Amazon.it; prima 15,99€ (CamelCamelCamel).",
-      "trovata_il": "2026-12-10T00:56:55+01:00"
-    },
-    {
-      "id": "B0FQJ27VN2",
-      "titolo": "Anker cavo USB-C 240W ricarica rapida, 3 pezzi da 1,5 m, nylon bianco",
-      "url": "https://www.amazon.it/dp/B0FQJ27VN2",
-      "immagine": "https://m.media-amazon.com/images/I/81jvJLBh9WL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.99,
-      "prezzo_abituale": 16.99,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico segnalato (scontiamolo), prezzo verificato su Amazon.it: 5€ a cavo.",
       "trovata_il": "2026-12-10T00:56:55+01:00"
     }
   ]
