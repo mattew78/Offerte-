@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T06:38:21+01:00",
+  "aggiornato": "2026-12-11T07:10:23+01:00",
   "offerte": [
+    {
+      "id": "B0DT4F2NM9",
+      "titolo": "Soundcore di Anker Liberty 5, Cuffie Bluetooth In Ear con ANC, Dolby Audio",
+      "url": "https://www.amazon.it/dp/B0DT4F2NM9",
+      "immagine": "https://m.media-amazon.com/images/I/5174IU9TALL._AC_SL1435_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 51.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 51.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 54,99€. Min30 Amazon 54,99€.",
+      "trovata_il": "2026-12-11T07:10:23+01:00"
+    },
+    {
+      "id": "B0GHRB5CQG",
+      "titolo": "Samsung Soundbar Q930H 9.1.4 ch. 580W, Wireless Dolby Atmos, Q-Symphony",
+      "url": "https://www.amazon.it/dp/B0GHRB5CQG",
+      "immagine": "https://m.media-amazon.com/images/I/61s86A9s8bL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 499,
+      "prezzo_abituale": 576.79,
+      "minimo_storico": 499,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari (media 90 giorni 576,79€). Listino 999€.",
+      "trovata_il": "2026-12-11T07:10:23+01:00"
+    },
     {
       "id": "B0GJ3J2SGQ",
       "titolo": "Xiaomi TV S Mini LED 65\" (165 cm), QLED Mini LED 4K UHD, Google TV, HDR10+",
@@ -2969,36 +2999,6 @@
       "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
       "nota": "Minimo storico per questo modello: sotto il minimo degli ultimi 30 giorni (474€).",
       "trovata_il": "2026-12-09T12:36:09+01:00"
-    },
-    {
-      "id": "B0DB1NG88R",
-      "titolo": "TCL NXTPAPER 14 Tablet 14\" 256GB, 8GB RAM",
-      "url": "https://www.amazon.it/dp/B0DB1NG88R",
-      "immagine": "https://m.media-amazon.com/images/I/61A80jY2qYL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 269,
-      "prezzo_abituale": 337.49,
-      "minimo_storico": 263.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (263,99€ su CamelCamelCamel), -20% rispetto al minimo dei 30 giorni.",
-      "trovata_il": "2026-12-09T12:36:09+01:00"
-    },
-    {
-      "id": "B0HBXHB1TQ",
-      "titolo": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore, Nero",
-      "url": "https://www.amazon.it/dp/B0HBXHB1TQ",
-      "immagine": "https://m.media-amazon.com/images/I/61geKVSuZDL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 169,
-      "prezzo_abituale": 249.99,
-      "minimo_storico": 169,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, pari al prezzo più basso degli ultimi 30 giorni. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-09T12:19:33+01:00"
     }
   ]
 }
