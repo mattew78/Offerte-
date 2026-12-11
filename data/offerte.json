@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T10:37:41+01:00",
+  "aggiornato": "2026-12-11T11:33:30+01:00",
   "offerte": [
+    {
+      "id": "B0F5B56X84",
+      "titolo": "CMF by Nothing Buds Pro 2 Auricolari wireless con Audio HiFi e Cancellazione attiva del rumore",
+      "url": "https://www.amazon.it/dp/B0F5B56X84",
+      "immagine": "https://m.media-amazon.com/images/I/71UdcEWUgAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.95,
+      "prezzo_abituale": 64.95,
+      "minimo_storico": 36.95,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Camel 36,95€); prezzo abituale 64,95€, media 57€.",
+      "trovata_il": "2026-12-11T11:33:30+01:00"
+    },
     {
       "id": "B0CMQTW6MH",
       "titolo": "SEVERIN Affettatrice Pieghevole con Motore DC 100W, Salvaspazio - AS 3912",
@@ -2984,21 +2999,6 @@
       "venditore": "AOSOM (marchio ufficiale HOMCOM), spedito dal venditore",
       "nota": "-59% sul prezzo più basso degli ultimi 30 giorni (113,67€); segnalato come possibile errore di prezzo dai canali Telegram, offerta a tempo.",
       "trovata_il": "2026-12-09T15:49:57+01:00"
-    },
-    {
-      "id": "B072XPQ9PQ",
-      "titolo": "Nikon D7500 + AF-S DX 18-140 f/3.5-5.6G, Fotocamera Reflex Digitale (Nital)",
-      "url": "https://www.amazon.it/dp/B072XPQ9PQ",
-      "immagine": "https://m.media-amazon.com/images/I/81nLHohX5aL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 979,
-      "prezzo_abituale": 1270.75,
-      "minimo_storico": 950,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (950€ su CamelCamelCamel). Controlla che l'offerta a 979€ sia quella venduta da Amazon.",
-      "trovata_il": "2026-12-09T15:21:22+01:00"
     }
   ]
 }
