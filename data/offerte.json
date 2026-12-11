@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T07:17:59+01:00",
+  "aggiornato": "2026-12-11T08:20:47+01:00",
   "offerte": [
+    {
+      "id": "B0GR74VWBH",
+      "titolo": "Hisense 75UR9S Smart TV 75\" RGB MiniLED 4000 nit 180Hz 4K HDR Dolby Vision",
+      "url": "https://www.amazon.it/dp/B0GR74VWBH",
+      "immagine": "https://m.media-amazon.com/images/I/8190sghdwxL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1599,
+      "prezzo_abituale": 1764.51,
+      "minimo_storico": 1599,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 1.623,15€ (agosto). Listino 2.999€.",
+      "trovata_il": "2026-12-11T08:20:47+01:00"
+    },
     {
       "id": "B0FJY461CJ",
       "titolo": "Battlefield 6 Standard Edition PS5 (disco, italiano)",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 879€ (media 924€).",
-      "trovata_il": "2026-12-09T12:55:36+01:00"
-    },
-    {
-      "id": "B0D1RJYP78",
-      "titolo": "JBL Wind 3S Red Cassa Bluetooth Portatile IP67 per Bici con Supporto",
-      "url": "https://www.amazon.it/dp/B0D1RJYP78",
-      "immagine": "https://m.media-amazon.com/images/I/714wy8h8xcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 63.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-50% sul prezzo consigliato (79,50€); prezzo più basso in Italia su idealo, la variante grigia è a 63,99€.",
       "trovata_il": "2026-12-09T12:55:36+01:00"
     }
   ]
