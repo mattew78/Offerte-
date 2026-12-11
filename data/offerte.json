@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T21:23:13+01:00",
+  "aggiornato": "2026-12-11T21:36:07+01:00",
   "offerte": [
+    {
+      "id": "B0B8W3JR26",
+      "titolo": "Logitech Lift per Mac, mouse ergonomico verticale senza fili (Bianco)",
+      "url": "https://www.amazon.it/dp/B0B8W3JR26",
+      "immagine": "https://m.media-amazon.com/images/I/51H3dJvxkrL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 38.49,
+      "prezzo_abituale": 52.99,
+      "minimo_storico": 38.49,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon. Torna al minimo storico di 38,49€ (Prezzaffari); fino a ieri era 52,99€, media a 90 giorni 48,97€.",
+      "trovata_il": "2026-12-11T21:36:07+01:00"
+    },
     {
       "id": "B0C573BR6H",
       "titolo": "Kärcher WD 6 P S V-30/8/35/T aspiratore solidi e liquidi 30 L con presa per elettroutensili",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 169,99€ venduto da Amazon, -41% sul listino 289,99€ (precedente minimo Camel 259,99€, media 279,99€).",
-      "trovata_il": "2026-12-10T07:10:59+01:00"
-    },
-    {
-      "id": "B0FJG3YCHZ",
-      "titolo": "Shark PowerDetect Clean & Empty Pet, Aspirapolvere Senza Filo con base autosvuotante, 70 min, Oro",
-      "url": "https://www.amazon.it/dp/B0FJG3YCHZ",
-      "immagine": "https://m.media-amazon.com/images/I/41aUPQKVgQL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 399.99,
-      "prezzo_abituale": 562.92,
-      "minimo_storico": 399.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (399,99€, venduto da Amazon); media ultimi 30 giorni 562,92€, massimo 610,77€.",
       "trovata_il": "2026-12-10T07:10:59+01:00"
     }
   ]
