@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T07:10:23+01:00",
+  "aggiornato": "2026-12-11T07:17:59+01:00",
   "offerte": [
+    {
+      "id": "B0FJY461CJ",
+      "titolo": "Battlefield 6 Standard Edition PS5 (disco, italiano)",
+      "url": "https://www.amazon.it/dp/B0FJY461CJ",
+      "immagine": "https://m.media-amazon.com/images/I/81EAW8m3ktL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 24.08,
+      "prezzo_abituale": 32.25,
+      "minimo_storico": 23.76,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (23,76€ il 5/12 secondo Prezzaffari); media 90 giorni 32,25€, listino 59,99€.",
+      "trovata_il": "2026-12-11T07:17:59+01:00"
+    },
     {
       "id": "B0DT4F2NM9",
       "titolo": "Soundcore di Anker Liberty 5, Cuffie Bluetooth In Ear con ANC, Dolby Audio",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "-50% sul prezzo consigliato (79,50€); prezzo più basso in Italia su idealo, la variante grigia è a 63,99€.",
       "trovata_il": "2026-12-09T12:55:36+01:00"
-    },
-    {
-      "id": "B0H9RZGYPH",
-      "titolo": "ECOVACS T90S OMNI Robot Aspirapolvere Lavapavimenti, OZMO Roller 30.000 Pa",
-      "url": "https://www.amazon.it/dp/B0H9RZGYPH",
-      "immagine": "https://m.media-amazon.com/images/I/61Dazfn9O-L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 449,
-      "prezzo_abituale": 474,
-      "minimo_storico": 449,
-      "sconto_percentuale": 5,
-      "tipo": "offerta",
-      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
-      "nota": "Minimo storico per questo modello: sotto il minimo degli ultimi 30 giorni (474€).",
-      "trovata_il": "2026-12-09T12:36:09+01:00"
     }
   ]
 }
