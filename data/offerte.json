@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-11T09:31:52+01:00",
+  "aggiornato": "2026-12-11T09:51:50+01:00",
   "offerte": [
+    {
+      "id": "B0D9Q5C41T",
+      "titolo": "COMFEE' Deumidificatore Casa 12L/24h, Doppio Drenaggio",
+      "url": "https://www.amazon.it/dp/B0D9Q5C41T",
+      "immagine": "https://m.media-amazon.com/images/I/61wwMZGKOEL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 109.9,
+      "prezzo_abituale": 136.15,
+      "minimo_storico": 109.9,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media 90 giorni 136,15€, minimo 30 giorni Amazon 122,90€.",
+      "trovata_il": "2026-12-11T09:51:50+01:00"
+    },
+    {
+      "id": "B0CRT6HQ82",
+      "titolo": "Soundcore di Anker Sport X20, Cuffie Bluetooth In Ear Sport con ANC, IP68",
+      "url": "https://www.amazon.it/dp/B0CRT6HQ82",
+      "immagine": "https://m.media-amazon.com/images/I/51dhkN5TYiL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 51.99,
+      "prezzo_abituale": 59.79,
+      "minimo_storico": 51.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (Prezzaffari); minimo 30 giorni 54,99€.",
+      "trovata_il": "2026-12-11T09:51:50+01:00"
+    },
+    {
+      "id": "B0BTYDLTM3",
+      "titolo": "Soundcore di Anker P20i, Cuffie Bluetooth In Ear con Riduzione Rumore IA",
+      "url": "https://www.amazon.it/dp/B0BTYDLTM3",
+      "immagine": "https://m.media-amazon.com/images/I/51GbU4yIv4L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18.99,
+      "prezzo_abituale": 25.99,
+      "minimo_storico": 17.94,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Vicino al minimo storico (17,94€, Prezzaffari); minimo 30 giorni 20,89€.",
+      "trovata_il": "2026-12-11T09:51:50+01:00"
+    },
     {
       "id": "B0GWCK7HQL",
       "titolo": "Lefant Robot Aspirapolvere Lavapavimenti con rullo, aspirazione 20000Pa, grigio",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (14,99€ su CamelCamelCamel, media 18,19€): 0,75€ a pila.",
       "trovata_il": "2026-12-09T14:04:45+01:00"
-    },
-    {
-      "id": "B0DC75RHK8",
-      "titolo": "Logitech POP ICON COMBO, kit mouse e tastiera Bluetooth, ITA QWERTY",
-      "url": "https://www.amazon.it/dp/B0DC75RHK8",
-      "immagine": "https://m.media-amazon.com/images/I/61aUJ5-JVTL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 77.12,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 63,66€ (media 77,12€).",
-      "trovata_il": "2026-12-09T13:52:55+01:00"
-    },
-    {
-      "id": "B07M8GSLQB",
-      "titolo": "UGREEN Adattatore Ethernet USB C Gigabit 1000Mbps Thunderbolt 3 RJ45",
-      "url": "https://www.amazon.it/dp/B07M8GSLQB",
-      "immagine": "https://m.media-amazon.com/images/I/61IRPj5TgvL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 12.99,
-      "prezzo_abituale": 15.32,
-      "minimo_storico": 11.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Vicino al minimo storico (11,99€ su CamelCamelCamel), -35% sul listino di 19,99€.",
-      "trovata_il": "2026-12-09T13:52:55+01:00"
-    },
-    {
-      "id": "B07HCM573N",
-      "titolo": "VARTA Pile AA, Confezione scorta da 100, Industrial Pro, alcaline, 1,5 V",
-      "url": "https://www.amazon.it/dp/B07HCM573N",
-      "immagine": "https://m.media-amazon.com/images/I/81UoFsyttfL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23,
-      "prezzo_abituale": 30.19,
-      "minimo_storico": 21.12,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (21,12€ su CamelCamelCamel): 0,23€ a pila, -42% sul prezzo di listino.",
-      "trovata_il": "2026-12-09T13:18:37+01:00"
     }
   ]
 }
