@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T03:22:21+01:00",
+  "aggiornato": "2026-12-11T03:39:15+01:00",
   "offerte": [
+    {
+      "id": "B0FHHYDTSS",
+      "titolo": "Russell Hobbs bollitore elettrico Brontë Stone 1,7 L, 2400 W (26751-70)",
+      "url": "https://www.amazon.it/dp/B0FHHYDTSS",
+      "immagine": "https://m.media-amazon.com/images/I/5126ZesLbVL._AC_SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 26.29,
+      "prezzo_abituale": 68.38,
+      "minimo_storico": 26.29,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico, quasi metà del precedente (48,44€ su CamelCamelCamel); minimo 30 giorni 47,63€, prezzo mediano 68,38€.",
+      "trovata_il": "2026-12-11T03:39:15+01:00"
+    },
+    {
+      "id": "B0FPNXHJVX",
+      "titolo": "Beats Powerbeats Fit auricolari wireless, Rosa energico",
+      "url": "https://www.amazon.it/dp/B0FPNXHJVX",
+      "immagine": "https://m.media-amazon.com/images/I/416xSiZtJxL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 172.65,
+      "minimo_storico": 109,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (CamelCamelCamel, media 172,65€); listino 229,95€.",
+      "trovata_il": "2026-12-11T03:39:15+01:00"
+    },
     {
       "id": "B007NUV7MA",
       "titolo": "CHERRY MW 3000 mouse wireless ergonomico per destrimani",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico per il giallo: 29€ (prima 39€, Camel); prezzo recente 39,90€, listino 59,90€.",
       "trovata_il": "2026-12-09T09:39:14+01:00"
-    },
-    {
-      "id": "B0DX2DSS25",
-      "titolo": "Girmi SB04 sbattitore elettrico 150W, 5 velocità e funzione Turbo",
-      "url": "https://www.amazon.it/dp/B0DX2DSS25",
-      "immagine": "https://m.media-amazon.com/images/I/41CBwTH3T6L._AC_SL1080_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 14.16,
-      "prezzo_abituale": 27.9,
-      "minimo_storico": 14.16,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (14,16€, Camel); prezzo recente 27,90€, media 22,09€.",
-      "trovata_il": "2026-12-09T09:39:14+01:00"
-    },
-    {
-      "id": "B0001JZVEK",
-      "titolo": "D-Link switch 5 porte Gigabit 10/100/1000",
-      "url": "https://www.amazon.it/dp/B0001JZVEK",
-      "immagine": "https://m.media-amazon.com/images/I/61nnm+Y1zML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 3.9,
-      "prezzo_abituale": 16.9,
-      "minimo_storico": 10.09,
-      "sconto_percentuale": 77,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: 3,90€ venduto e spedito da Amazon; prezzo recente 16,90€, minimo storico 10,09€ (Camel). Potrebbe sparire presto.",
-      "trovata_il": "2026-12-09T09:05:58+01:00"
     }
   ]
 }
