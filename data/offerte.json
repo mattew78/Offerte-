@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T12:22:27+01:00",
+  "aggiornato": "2026-12-11T12:48:37+01:00",
   "offerte": [
+    {
+      "id": "B0C6KFZC9Z",
+      "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
+      "url": "https://www.amazon.it/dp/B0C6KFZC9Z",
+      "immagine": "https://m.media-amazon.com/images/I/51IrRQaEltL._AC_SL1200_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 58.99,
+      "prezzo_abituale": 76.27,
+      "minimo_storico": 65.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: sotto i 65,99€ del minimo CamelCamelCamel (media 76,27€). -41% sul listino 99,99€.",
+      "trovata_il": "2026-12-11T12:48:37+01:00"
+    },
     {
       "id": "B0B7NTLKF2",
       "titolo": "Turtle Beach VelocityOne Rudder Pedaliera universale",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (229,99€ a giugno, CamelCamelCamel), media 277,20€.",
       "trovata_il": "2026-12-09T19:18:34+01:00"
-    },
-    {
-      "id": "B0CGRXXPLZ",
-      "titolo": "MACOM Just Kitchen 884 forno pizza professionale 1700W, pietra refrattaria 32 cm, fino a 450°",
-      "url": "https://www.amazon.it/dp/B0CGRXXPLZ",
-      "immagine": "https://m.media-amazon.com/images/I/61xHBrmxB4L.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 144.4,
-      "prezzo_abituale": 200.52,
-      "minimo_storico": 144.4,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (144,40€, CamelCamelCamel); media 200,52€, listino 259,99€ (-44%).",
-      "trovata_il": "2026-12-09T18:52:35+01:00"
     }
   ]
 }
