@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T19:39:52+01:00",
+  "aggiornato": "2026-12-11T20:08:46+01:00",
   "offerte": [
+    {
+      "id": "B0DJ17GWGT",
+      "titolo": "Cellularline Power Bank 10000 mAh con USB-C In/Out + 2 porte USB-A, Nero",
+      "url": "https://www.amazon.it/dp/B0DJ17GWGT",
+      "immagine": "https://m.media-amazon.com/images/I/71b+w6qlh6L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.69,
+      "prezzo_abituale": 13.82,
+      "minimo_storico": 11.69,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (CamelCamelCamel, media 13,82€); listino 19,95€.",
+      "trovata_il": "2026-12-11T20:08:46+01:00"
+    },
     {
       "id": "B0D9WWDR5H",
       "titolo": "Oura Ring 4 Stealth - Smart Ring (misura 15)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 229€ venduto e spedito da Amazon, prima del calo 449€ (precedente minimo Camel 299€, media 458€).",
       "trovata_il": "2026-12-10T07:09:21+01:00"
-    },
-    {
-      "id": "B0DS28MM88",
-      "titolo": "TOKIT 8-in-1 Frullatore Blender Pro Metallo 1400W, 2000 ml, display touch, 8 programmi",
-      "url": "https://www.amazon.it/dp/B0DS28MM88",
-      "immagine": "https://m.media-amazon.com/images/I/41ktAfgVVpL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 56.21,
-      "prezzo_abituale": 76.17,
-      "minimo_storico": 56.21,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (CamelCamelCamel, media 76€, massimo 110€ il 2/12); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T06:54:12+01:00"
     }
   ]
 }
