@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T00:50:56+01:00",
+  "aggiornato": "2026-12-11T01:38:01+01:00",
   "offerte": [
+    {
+      "id": "B0FPRCXJMB",
+      "titolo": "DJI ROMO A robot aspirapolvere e lavapavimenti, 25.000 Pa",
+      "url": "https://www.amazon.it/dp/B0FPRCXJMB",
+      "immagine": "https://m.media-amazon.com/images/I/61yW6t+zkoL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 599,
+      "prezzo_abituale": 883.91,
+      "minimo_storico": 599,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente era 651,58€ (CamelCamelCamel, media 883,91€); listino 1.359€.",
+      "trovata_il": "2026-12-11T01:38:01+01:00"
+    },
     {
       "id": "B0F5FLXDXB",
       "titolo": "Amazon Alexa Tablet 11, 8 GB RAM, 128 GB, schermo 2,5K da 11\"",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (361,66€, Camel/TracciaPrezzo); prezzo recente 369€, listino 599€ (-40%).",
       "trovata_il": "2026-12-09T05:33:06+01:00"
-    },
-    {
-      "id": "B0CN1LH5DQ",
-      "titolo": "MSI MAG PANO M100L PZ case Micro-ATX con stand GPU e USB-C 20 Gbps",
-      "url": "https://www.amazon.it/dp/B0CN1LH5DQ",
-      "immagine": "https://m.media-amazon.com/images/I/71r9NrgYwPL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.85,
-      "prezzo_abituale": 65.39,
-      "minimo_storico": 52.2,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente 52,20€ (Camel); media 65,39€, mediana Amazon 49,83€.",
-      "trovata_il": "2026-12-09T04:47:04+01:00"
     }
   ]
 }
