@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T03:52:20+01:00",
+  "aggiornato": "2026-12-11T05:35:47+01:00",
   "offerte": [
+    {
+      "id": "B0GZVLCJ5Y",
+      "titolo": "SONOFF Basic DIN Rail (BASIC-1GSP), interruttore smart per guida DIN",
+      "url": "https://www.amazon.it/dp/B0GZVLCJ5Y",
+      "immagine": "https://m.media-amazon.com/images/I/61VqCOXNwSL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.92,
+      "prezzo_abituale": 19.12,
+      "minimo_storico": 14.92,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "SONOFFEU (spedito da Amazon)",
+      "nota": "Al minimo storico (14,92€, Prezzaffari); media 90 giorni 19,12€, prezzo recente 20,40€.",
+      "trovata_il": "2026-12-11T05:35:47+01:00"
+    },
     {
       "id": "B07R59FHVG",
       "titolo": "PNY Performance Plus scheda microSDHC 32 GB Classe 10",
@@ -2984,21 +2999,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Minimo storico: sotto il minimo di 28,49€ registrato su CamelCamelCamel.",
       "trovata_il": "2026-12-09T12:19:33+01:00"
-    },
-    {
-      "id": "B0F995JNBZ",
-      "titolo": "DJI Mic 3 (1 TX + 1 RX), microfono lavalier wireless",
-      "url": "https://www.amazon.it/dp/B0F995JNBZ",
-      "immagine": "https://m.media-amazon.com/images/I/51ubB4+AyFL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 107.49,
-      "prezzo_abituale": 169,
-      "minimo_storico": 107.49,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon secondo CamelCamelCamel (107,49€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-09T11:36:20+01:00"
     }
   ]
 }
