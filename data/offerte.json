@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T08:33:35+01:00",
+  "aggiornato": "2026-12-11T09:31:52+01:00",
   "offerte": [
+    {
+      "id": "B0GWCK7HQL",
+      "titolo": "Lefant Robot Aspirapolvere Lavapavimenti con rullo, aspirazione 20000Pa, grigio",
+      "url": "https://www.amazon.it/dp/B0GWCK7HQL",
+      "immagine": "https://m.media-amazon.com/images/I/71hD0WvxSkL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 269.98,
+      "prezzo_abituale": 587.63,
+      "minimo_storico": 269.98,
+      "sconto_percentuale": 54,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Minimo storico (Prezzaffari). Amazon indica 699,99€ come prezzo più basso degli ultimi 30 giorni (-61%); media 90 giorni 587,63€.",
+      "trovata_il": "2026-12-11T09:31:52+01:00"
+    },
     {
       "id": "B0DZDG4MGW",
       "titolo": "Canon SELPHY CP1500 stampante fotografica portatile con kit carta (54 fogli), nero",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (21,12€ su CamelCamelCamel): 0,23€ a pila, -42% sul prezzo di listino.",
       "trovata_il": "2026-12-09T13:18:37+01:00"
-    },
-    {
-      "id": "B0F82HR8QZ",
-      "titolo": "UGREEN FineTrack Smart Finder Localizzatore Supporto iOS 4 pezzi",
-      "url": "https://www.amazon.it/dp/B0F82HR8QZ",
-      "immagine": "https://m.media-amazon.com/images/I/61P-U5rHVRL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 28.31,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico: su CamelCamelCamel il minimo era 22,19€ (media 28,31€). 4 tracker compatibili con Dov'è di Apple.",
-      "trovata_il": "2026-12-09T13:03:26+01:00"
     }
   ]
 }
