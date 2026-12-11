@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T02:22:28+01:00",
+  "aggiornato": "2026-12-11T03:09:59+01:00",
   "offerte": [
+    {
+      "id": "B0CJ3FK1DP",
+      "titolo": "Braun CareStyle 1 PRO IS1512BL ferro generatore di vapore",
+      "url": "https://www.amazon.it/dp/B0CJ3FK1DP",
+      "immagine": "https://m.media-amazon.com/images/I/6187XfMCAAL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 94.99,
+      "prezzo_abituale": 158.23,
+      "minimo_storico": 94.9,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sulla media di 90 giorni (158,23€); pari al minimo degli ultimi 12 mesi (Prezzaffari).",
+      "trovata_il": "2026-12-11T03:09:59+01:00"
+    },
+    {
+      "id": "B0F5FMRKPC",
+      "titolo": "Amazon Alexa Tablet 11, 8 GB RAM, 128 GB (altra colorazione)",
+      "url": "https://www.amazon.it/dp/B0F5FMRKPC",
+      "immagine": "https://m.media-amazon.com/images/I/71pQAV-vKqL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229,
+      "prezzo_abituale": 379.99,
+      "minimo_storico": 229,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo dei 30 giorni (229,99€); media 90 giorni 340,66€ (Prezzaffari).",
+      "trovata_il": "2026-12-11T03:09:59+01:00"
+    },
     {
       "id": "B09PZ8G5XQ",
       "titolo": "Technics EAH-A800E-S cuffie wireless con cancellazione del rumore, argento",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 28,99€); ieri 54,72€, media 45,66€ (Camel). 0,18€ a pastiglia.",
       "trovata_il": "2026-12-09T08:53:28+01:00"
-    },
-    {
-      "id": "B09VCCQNJJ",
-      "titolo": "GLORIOUS GMMK PRO 75% tastiera meccanica (Nero) - US QWERTY",
-      "url": "https://www.amazon.it/dp/B09VCCQNJJ",
-      "immagine": "https://m.media-amazon.com/images/I/61loXUYUsWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 84.78,
-      "prezzo_abituale": 104.99,
-      "minimo_storico": 104.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon: 84,78€ contro 104,99€ (Camel, nov 2026); media 228€. Layout US.",
-      "trovata_il": "2026-12-09T08:34:56+01:00"
-    },
-    {
-      "id": "B0FQGPHDT7",
-      "titolo": "Apple iPhone Air 256 GB - Nero siderale",
-      "url": "https://www.amazon.it/dp/B0FQGPHDT7",
-      "immagine": "https://m.media-amazon.com/images/I/61l9SovyFUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 829,
-      "prezzo_abituale": 1022.39,
-      "minimo_storico": 853.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 829€ contro il precedente 853,99€ (Camel); media Amazon 1022€, listino 1339€ (-38%).",
-      "trovata_il": "2026-12-09T08:20:16+01:00"
     }
   ]
 }
