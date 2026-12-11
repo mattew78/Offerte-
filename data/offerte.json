@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-11T12:08:33+01:00",
+  "aggiornato": "2026-12-11T12:22:27+01:00",
   "offerte": [
+    {
+      "id": "B0B7NTLKF2",
+      "titolo": "Turtle Beach VelocityOne Rudder Pedaliera universale",
+      "url": "https://www.amazon.it/dp/B0B7NTLKF2",
+      "immagine": "https://m.media-amazon.com/images/I/813L5dejnXL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 179.99,
+      "prezzo_abituale": 299.99,
+      "minimo_storico": 179.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari); prezzo abituale 299,99€, media 90 giorni 271,18€.",
+      "trovata_il": "2026-12-11T12:22:27+01:00"
+    },
+    {
+      "id": "B0DZXRQ2RY",
+      "titolo": "Razer Pro Click V2 Vertical - Mouse ergonomico verticale senza fili",
+      "url": "https://www.amazon.it/dp/B0DZXRQ2RY",
+      "immagine": "https://m.media-amazon.com/images/I/8107v4EGGiL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 78.29,
+      "prezzo_abituale": 121.92,
+      "minimo_storico": 78.29,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: prima 79,99€; media 121,92€).",
+      "trovata_il": "2026-12-11T12:22:27+01:00"
+    },
+    {
+      "id": "B0HFXHBK8T",
+      "titolo": "Haier M90 Smart TV Mini LED 55'' 4K, Dolby Vision, 144Hz, Google TV",
+      "url": "https://www.amazon.it/dp/B0HFXHBK8T",
+      "immagine": "https://m.media-amazon.com/images/I/71-xJbH9mCL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 474,
+      "prezzo_abituale": 1099,
+      "minimo_storico": 474,
+      "sconto_percentuale": 57,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Ulteriore ribasso (prima 500€); minimo 30 giorni Amazon 474€. Listino 1099€.",
+      "trovata_il": "2026-12-11T12:22:27+01:00"
+    },
     {
       "id": "B0CCRV3XTC",
       "titolo": "Soundcore di Anker AeroFit Pro, Cuffie Bluetooth Open Ear",
@@ -2955,50 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (144,40€, CamelCamelCamel); media 200,52€, listino 259,99€ (-44%).",
       "trovata_il": "2026-12-09T18:52:35+01:00"
-    },
-    {
-      "id": "B09GKLCP95",
-      "titolo": "Manfrotto PIXI treppiede da tavolo per fotocamere CSC, DSLR, impugnatura video",
-      "url": "https://www.amazon.it/dp/B09GKLCP95",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 15.99,
-      "prezzo_abituale": 27.88,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-43% sul prezzo medio (27,88€), vicino al minimo storico di 14,99€ (CamelCamelCamel).",
-      "trovata_il": "2026-12-09T18:39:30+01:00"
-    },
-    {
-      "id": "B0FKHGHJMR",
-      "titolo": "Belkin UltraCharge caricatore wireless magnetico pieghevole 3 in 1 Qi2 25W",
-      "url": "https://www.amazon.it/dp/B0FKHGHJMR",
-      "immagine": "https://m.media-amazon.com/images/I/61cCnFuxuOL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 67.99,
-      "prezzo_abituale": 82.73,
-      "minimo_storico": 67.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 69,99€ su CamelCamelCamel); listino 89,99€.",
-      "trovata_il": "2026-12-09T17:55:19+01:00"
-    },
-    {
-      "id": "B0G1TK5G72",
-      "titolo": "ASUS ProArt Display PA278QGV, monitor professionale 27\" QHD IPS",
-      "url": "https://www.amazon.it/dp/B0G1TK5G72",
-      "immagine": "https://m.media-amazon.com/images/I/81iZHpTVJpL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 219,
-      "prezzo_abituale": 279,
-      "minimo_storico": 219,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato da tecnofferte; venduto e spedito da Amazon (in passato 292€ da terzi).",
-      "trovata_il": "2026-12-09T17:55:19+01:00"
     }
   ]
 }
