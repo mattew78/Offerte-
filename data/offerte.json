@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T14:35:41+01:00",
+  "aggiornato": "2026-12-11T15:27:18+01:00",
   "offerte": [
+    {
+      "id": "B0FJY461CJ",
+      "titolo": "Battlefield 6 Standard Edition PS5 (Disco, Italiano)",
+      "url": "https://www.amazon.it/dp/B0FJY461CJ",
+      "immagine": "https://m.media-amazon.com/images/I/81EAW8m3ktL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 21.99,
+      "prezzo_abituale": 48.96,
+      "minimo_storico": 31.86,
+      "sconto_percentuale": 55,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prec. 31,86€ secondo CamelCamelCamel; media 48,96€). -63% sul listino 59,99€.",
+      "trovata_il": "2026-12-11T15:27:18+01:00"
+    },
     {
       "id": "B0BC1YF55H",
       "titolo": "CANDY Comfort Frigorifero Sottotavolo 106 Litri, Statico, Argento",
@@ -450,21 +465,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 1.623,15€ (agosto). Listino 2.999€.",
       "trovata_il": "2026-12-11T08:20:47+01:00"
-    },
-    {
-      "id": "B0FJY461CJ",
-      "titolo": "Battlefield 6 Standard Edition PS5 (disco, italiano)",
-      "url": "https://www.amazon.it/dp/B0FJY461CJ",
-      "immagine": "https://m.media-amazon.com/images/I/81EAW8m3ktL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.08,
-      "prezzo_abituale": 32.25,
-      "minimo_storico": 23.76,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (23,76€ il 5/12 secondo Prezzaffari); media 90 giorni 32,25€, listino 59,99€.",
-      "trovata_il": "2026-12-11T07:17:59+01:00"
     },
     {
       "id": "B0DT4F2NM9",
