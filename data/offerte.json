@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T20:08:46+01:00",
+  "aggiornato": "2026-12-11T20:50:48+01:00",
   "offerte": [
+    {
+      "id": "B0GMK3F8B6",
+      "titolo": "Amazon Echo Dot (ultimo modello), altoparlante intelligente con Alexa",
+      "url": "https://www.amazon.it/dp/B0GMK3F8B6",
+      "immagine": "https://m.media-amazon.com/images/I/71nuhpGOSQL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 54.99,
+      "prezzo_abituale": 104.99,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon. Al minimo registrato (54,99€, stabile dal 23/11 su CamelCamelCamel); -48% sul prezzo di listino 104,99€.",
+      "trovata_il": "2026-12-11T20:50:48+01:00"
+    },
     {
       "id": "B0DJ17GWGT",
       "titolo": "Cellularline Power Bank 10000 mAh con USB-C In/Out + 2 porte USB-A, Nero",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico per il nuovo Alexa Tablet 12 Pro: 379€ venduto da Amazon (prima 559,99€, media 30 giorni 424,74€).",
       "trovata_il": "2026-12-10T07:10:59+01:00"
-    },
-    {
-      "id": "B0DJ7LFXC6",
-      "titolo": "roborock F25 XT Lavapavimenti e Aspirapolvere Senza Fili, 20.000 Pa, Autopulizia, Design Ultra Piatto 180°",
-      "url": "https://www.amazon.it/dp/B0DJ7LFXC6",
-      "immagine": "https://m.media-amazon.com/images/I/41vgb56JNJL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 229.0,
-      "prezzo_abituale": 449.0,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 229€ venduto e spedito da Amazon, prima del calo 449€ (precedente minimo Camel 299€, media 458€).",
-      "trovata_il": "2026-12-10T07:09:21+01:00"
     }
   ]
 }
