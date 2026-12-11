@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T17:18:11+01:00",
+  "aggiornato": "2026-12-11T17:31:21+01:00",
   "offerte": [
+    {
+      "id": "B0HBRCHBG7",
+      "titolo": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
+      "url": "https://www.amazon.it/dp/B0HBRCHBG7",
+      "immagine": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39,
+      "prezzo_abituale": 45,
+      "minimo_storico": 39,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per il modello 2026 (minimo 30 giorni 45€, listino 59,99€: -35%). Stesso prezzo anche in Rosa (B0HBRN7DTG).",
+      "trovata_il": "2026-12-11T17:31:21+01:00"
+    },
     {
       "id": "B0D2VH915C",
       "titolo": "Edifier W830NB - Cuffie wireless Over Ear con ANC -45dB, 94 ore, LDAC Hi-Res",
@@ -2985,21 +3000,6 @@
       "venditore": "Prezzo Bomba (venditore terzo)",
       "nota": "Minimo storico (Camel); Amazon diretto a 17,99€. -48% sulla media.",
       "trovata_il": "2026-12-10T03:48:18+01:00"
-    },
-    {
-      "id": "B0FJMBBNGM",
-      "titolo": "UGREEN cavo DisplayPort 2.1 16K 60Hz / 8K 120Hz / 4K 240Hz, 3 m",
-      "url": "https://www.amazon.it/dp/B0FJMBBNGM",
-      "immagine": "https://m.media-amazon.com/images/I/41m9iEOEKaL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.29,
-      "prezzo_abituale": 19.99,
-      "minimo_storico": 13.29,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico segnalato (scontiamolo), prezzo verificato su Amazon.it; prima 15,99€ (CamelCamelCamel).",
-      "trovata_il": "2026-12-10T00:56:55+01:00"
     }
   ]
 }
