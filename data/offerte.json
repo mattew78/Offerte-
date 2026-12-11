@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T15:27:18+01:00",
+  "aggiornato": "2026-12-11T15:35:38+01:00",
   "offerte": [
+    {
+      "id": "B0BX3W81SL",
+      "titolo": "Rowenta Compact Power XXL Aspirapolvere Senza Sacco, 2.5 Litri, 900 W",
+      "url": "https://www.amazon.it/dp/B0BX3W81SL",
+      "immagine": "https://m.media-amazon.com/images/I/51uTaonmvpL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.99,
+      "prezzo_abituale": 137.08,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (109,99€ secondo CamelCamelCamel; media 137,08€). -40% sul listino 199,99€.",
+      "trovata_il": "2026-12-11T15:35:38+01:00"
+    },
     {
       "id": "B0FJY461CJ",
       "titolo": "Battlefield 6 Standard Edition PS5 (Disco, Italiano)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Venditore terzo su Amazon.it (marca Anker)",
       "nota": "Nuovo minimo storico: sotto il precedente 98,99€ (CamelCamelCamel), media 116,08€; listino 159,99€ (-44%).",
-      "trovata_il": "2026-12-09T21:56:09+01:00"
-    },
-    {
-      "id": "B0DK5FTVPK",
-      "titolo": "Anker caricatore USB-C 140W GaN compatto a 4 porte, nero",
-      "url": "https://www.amazon.it/dp/B0DK5FTVPK",
-      "immagine": "https://m.media-amazon.com/images/I/41roIawRc1L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.99,
-      "prezzo_abituale": 76.13,
-      "minimo_storico": 58.92,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT",
-      "nota": "Vicino al minimo storico di 58,92€ (CamelCamelCamel), media 76,13€; listino 89,99€.",
       "trovata_il": "2026-12-09T21:56:09+01:00"
     }
   ]
