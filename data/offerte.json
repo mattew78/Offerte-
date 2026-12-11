@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T03:39:15+01:00",
+  "aggiornato": "2026-12-11T03:51:04+01:00",
   "offerte": [
+    {
+      "id": "B0CRTYZG5C",
+      "titolo": "Soundcore di Anker P30i, cuffie Bluetooth in-ear con cancellazione rumore",
+      "url": "https://www.amazon.it/dp/B0CRTYZG5C",
+      "immagine": "https://m.media-amazon.com/images/I/51Rk2W1V1IL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 21.99,
+      "prezzo_abituale": 25.27,
+      "minimo_storico": 21.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Di nuovo al minimo storico (21,99€, Prezzaffari); media 90 giorni 25,27€, listino 39,99€.",
+      "trovata_il": "2026-12-11T03:51:04+01:00"
+    },
+    {
+      "id": "B0FNWCYLZN",
+      "titolo": "Soundcore P31i di Anker, cuffie Bluetooth con cancellazione adattiva del rumore",
+      "url": "https://www.amazon.it/dp/B0FNWCYLZN",
+      "immagine": "https://m.media-amazon.com/images/I/51nHT2kQ1bL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 26.65,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (precedente 25,49€, Prezzaffari); media 90 giorni 26,65€. Il listino di 69,99€ è gonfiato.",
+      "trovata_il": "2026-12-11T03:51:04+01:00"
+    },
     {
       "id": "B0FHHYDTSS",
       "titolo": "Russell Hobbs bollitore elettrico Brontë Stone 1,7 L, 2400 W (26751-70)",
@@ -2969,36 +2999,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Minimo storico: sotto il minimo di 65,99€ registrato su CamelCamelCamel.",
       "trovata_il": "2026-12-09T10:38:11+01:00"
-    },
-    {
-      "id": "B0H86QZ484",
-      "titolo": "Xiaomi Smart Band 11, Sport Tracker, Autonomia 21 Giorni, NFC, Rosa",
-      "url": "https://www.amazon.it/dp/B0H86QZ484",
-      "immagine": "https://m.media-amazon.com/images/I/61TQUkC4sWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 67.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 67.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Xiaomi Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico per un modello appena uscito: è anche il prezzo più basso degli ultimi 30 giorni.",
-      "trovata_il": "2026-12-09T10:01:30+01:00"
-    },
-    {
-      "id": "B0DBLPBVVY",
-      "titolo": "Sony WF-C510 auricolari true wireless Bluetooth multipoint, Giallo",
-      "url": "https://www.amazon.it/dp/B0DBLPBVVY",
-      "immagine": "https://m.media-amazon.com/images/I/61bd2HT01BL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29,
-      "prezzo_abituale": 39.9,
-      "minimo_storico": 39,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico per il giallo: 29€ (prima 39€, Camel); prezzo recente 39,90€, listino 59,90€.",
-      "trovata_il": "2026-12-09T09:39:14+01:00"
     }
   ]
 }
