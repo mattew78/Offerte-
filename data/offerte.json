@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T15:55:33+01:00",
+  "aggiornato": "2026-12-11T16:09:37+01:00",
   "offerte": [
+    {
+      "id": "B0FWCPVZZ4",
+      "titolo": "MSI MAG 322UPA QD-OLED E16 Monitor Gaming 32\" 4K UHD",
+      "url": "https://www.amazon.it/dp/B0FWCPVZZ4",
+      "immagine": "https://m.media-amazon.com/images/I/81klWPJDnDL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 599,
+      "prezzo_abituale": 640.23,
+      "minimo_storico": 599,
+      "sconto_percentuale": 6,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (segnalato da Scontiamolo); minimo 30 giorni su Amazon 640,23€. Monitor QD-OLED 4K uscito da poco.",
+      "trovata_il": "2026-12-11T16:09:37+01:00"
+    },
     {
       "id": "B0C2RSJHS6",
       "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Blu",
@@ -2985,21 +3000,6 @@
       "venditore": "elago IT ufficiale",
       "nota": "Nuovo minimo storico: sotto il precedente 17,00€ (CamelCamelCamel), media 22,33€; listino 24,99€ (-38%).",
       "trovata_il": "2026-12-09T22:03:43+01:00"
-    },
-    {
-      "id": "B0F5B2D2YY",
-      "titolo": "CMF by Nothing Buds Pro 2 auricolari wireless ANC ibrida 50dB, grigio chiaro",
-      "url": "https://www.amazon.it/dp/B0F5B2D2YY",
-      "immagine": "https://m.media-amazon.com/images/I/312Gw-S4asL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 36.95,
-      "prezzo_abituale": 56.64,
-      "minimo_storico": 36.95,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (36,95€, CamelCamelCamel), media 56,64€; listino 64,95€ (-43%).",
-      "trovata_il": "2026-12-09T21:56:09+01:00"
     }
   ]
 }
