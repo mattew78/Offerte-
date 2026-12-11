@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T16:09:37+01:00",
+  "aggiornato": "2026-12-11T17:11:23+01:00",
   "offerte": [
+    {
+      "id": "B0GDDKJGJZ",
+      "titolo": "SoundPEATS C30 Cuffie Bluetooth Hi-Res LDAC, ANC ibrido (Lilla)",
+      "url": "https://www.amazon.it/dp/B0GDDKJGJZ",
+      "immagine": "https://m.media-amazon.com/images/I/5163W1TvwUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.55,
+      "prezzo_abituale": 34.58,
+      "minimo_storico": 22.55,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "SoundPEATS EU (spedito da Amazon)",
+      "nota": "Nuovo minimo storico secondo Prezzaffari (media 90 giorni 34,58€); listino 39,99€ (-44%). Variante Lilla.",
+      "trovata_il": "2026-12-11T17:11:23+01:00"
+    },
     {
       "id": "B0FWCPVZZ4",
       "titolo": "MSI MAG 322UPA QD-OLED E16 Monitor Gaming 32\" 4K UHD",
@@ -2985,21 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Minimo storico segnalato (scontiamolo), prezzo verificato su Amazon.it: 5€ a cavo.",
       "trovata_il": "2026-12-10T00:56:55+01:00"
-    },
-    {
-      "id": "B078YR6PPL",
-      "titolo": "elago Home Hub Mount supporto da parete per Apple iPad Mini/Air/Pro",
-      "url": "https://www.amazon.it/dp/B078YR6PPL",
-      "immagine": "https://m.media-amazon.com/images/I/41fDpQgIOdL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 15.4,
-      "prezzo_abituale": 22.33,
-      "minimo_storico": 17,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "elago IT ufficiale",
-      "nota": "Nuovo minimo storico: sotto il precedente 17,00€ (CamelCamelCamel), media 22,33€; listino 24,99€ (-38%).",
-      "trovata_il": "2026-12-09T22:03:43+01:00"
     }
   ]
 }
