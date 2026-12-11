@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T14:05:07+01:00",
+  "aggiornato": "2026-12-11T14:35:41+01:00",
   "offerte": [
+    {
+      "id": "B0BC1YF55H",
+      "titolo": "CANDY Comfort Frigorifero Sottotavolo 106 Litri, Statico, Argento",
+      "url": "https://www.amazon.it/dp/B0BC1YF55H",
+      "immagine": "https://m.media-amazon.com/images/I/515lEYLq4hL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 149,
+      "prezzo_abituale": 161.32,
+      "minimo_storico": 139,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (139€ secondo CamelCamelCamel; media 161,32€). -40% sul listino 249,90€.",
+      "trovata_il": "2026-12-11T14:35:41+01:00"
+    },
     {
       "id": "B0CZ8G716J",
       "titolo": "Soundcore di Anker Space One Pro, Cuffie Bluetooth Over Ear, ANC Adattiva (Nero)",
@@ -2985,21 +3000,6 @@
       "venditore": "AnkerDirect IT",
       "nota": "Vicino al minimo storico di 58,92€ (CamelCamelCamel), media 76,13€; listino 89,99€.",
       "trovata_il": "2026-12-09T21:56:09+01:00"
-    },
-    {
-      "id": "B09HHMTG9K",
-      "titolo": "Baroni Home sedia gaming ergonomica con poggiatesta e supporto lombare",
-      "url": "https://www.amazon.it/dp/B09HHMTG9K",
-      "immagine": "https://m.media-amazon.com/images/I/31OlPG3qoDL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 61.39,
-      "prezzo_abituale": 95.95,
-      "minimo_storico": 64.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente 64,99€ (CamelCamelCamel), media 95,95€.",
-      "trovata_il": "2026-12-09T21:06:57+01:00"
     }
   ]
 }
