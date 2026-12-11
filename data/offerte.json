@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T00:47:44+01:00",
+  "aggiornato": "2026-12-12T00:48:34+01:00",
   "offerte": [
+    {
+      "id": "B0FPNX9SCT",
+      "titolo": "Beats Powerbeats Fit Auricolari wireless - Arancione scintilla",
+      "url": "https://www.amazon.it/dp/B0FPNX9SCT",
+      "immagine": "https://m.media-amazon.com/images/I/51mGGGqDFVL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 229.95,
+      "minimo_storico": 109,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon. Minimo storico (Prezzaffari), stabile da metà novembre; prima 229,95€, media 90 giorni 196,41€.",
+      "trovata_il": "2026-12-12T00:48:34+01:00"
+    },
     {
       "id": "B0H498C4FS",
       "titolo": "Bose Lifestyle Ultra, diffusore home wireless con audio TrueSpatial (Nero)",
@@ -2985,21 +3000,6 @@
       "venditore": "Maxideals (spedito da Amazon)",
       "nota": "A un passo dal minimo storico di 369€ (TracciaPrezzo; media 30 giorni 451€). Venduto da Maxideals, spedito da Amazon.",
       "trovata_il": "2026-12-10T07:20:10+01:00"
-    },
-    {
-      "id": "B0GSH6FCBN",
-      "titolo": "Amazon Fire TV Stick 4K (ultimo modello), streaming 4K, nuovo telecomando Fire TV, Wi-Fi 6",
-      "url": "https://www.amazon.it/dp/B0GSH6FCBN",
-      "immagine": "https://m.media-amazon.com/images/I/61IZUioNdDL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 74.99,
-      "minimo_storico": 35.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 29,99€ venduto da Amazon (-60% sul listino 74,99€; precedente minimo Camel 35,99€, media 48,99€).",
-      "trovata_il": "2026-12-10T07:12:55+01:00"
     }
   ]
 }
