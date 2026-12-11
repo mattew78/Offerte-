@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T13:47:57+01:00",
+  "aggiornato": "2026-12-11T14:05:07+01:00",
   "offerte": [
+    {
+      "id": "B0CZ8G716J",
+      "titolo": "Soundcore di Anker Space One Pro, Cuffie Bluetooth Over Ear, ANC Adattiva (Nero)",
+      "url": "https://www.amazon.it/dp/B0CZ8G716J",
+      "immagine": "https://m.media-amazon.com/images/I/51XkPj2rfzL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 155,
+      "minimo_storico": 119.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: sotto i 119,99€ del minimo CamelCamelCamel. -45% sul listino 199,99€.",
+      "trovata_il": "2026-12-11T14:05:07+01:00"
+    },
     {
       "id": "B07W6G822T",
       "titolo": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente 64,99€ (CamelCamelCamel), media 95,95€.",
-      "trovata_il": "2026-12-09T21:06:57+01:00"
-    },
-    {
-      "id": "B09LLRNGSD",
-      "titolo": "Anker 735 Nano II 65W caricatore USB-C GaN a 3 porte",
-      "url": "https://www.amazon.it/dp/B09LLRNGSD",
-      "immagine": "https://m.media-amazon.com/images/I/31bq13wE3SL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 24.75,
-      "minimo_storico": 19.94,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Vicino al minimo storico di 19,94€ (CamelCamelCamel), media 24,75€.",
       "trovata_il": "2026-12-09T21:06:57+01:00"
     }
   ]
