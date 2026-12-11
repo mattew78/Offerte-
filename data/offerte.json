@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T22:54:52+01:00",
+  "aggiornato": "2026-12-11T23:06:08+01:00",
   "offerte": [
+    {
+      "id": "B0F5B56X84",
+      "titolo": "CMF by Nothing Buds Pro 2 Auricolari wireless ANC 50dB, 6 microfoni (Grigio Scuro)",
+      "url": "https://www.amazon.it/dp/B0F5B56X84",
+      "immagine": "https://m.media-amazon.com/images/I/41zB0CL9SaL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.95,
+      "prezzo_abituale": 57.0,
+      "minimo_storico": 36.95,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel), media 57€; listino 64,95€ (-43%).",
+      "trovata_il": "2026-12-11T23:06:08+01:00"
+    },
     {
       "id": "B001QB4I8C",
       "titolo": "Severin Bistecchiera Elettrica / Piastra per Panini e Tostapane 800W (mod. 2394)",
@@ -510,21 +525,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (31,39€, Camel); media 47,93€.",
       "trovata_il": "2026-12-11T11:54:15+01:00"
-    },
-    {
-      "id": "B0F5B56X84",
-      "titolo": "CMF by Nothing Buds Pro 2 Auricolari wireless con Audio HiFi e Cancellazione attiva del rumore",
-      "url": "https://www.amazon.it/dp/B0F5B56X84",
-      "immagine": "https://m.media-amazon.com/images/I/71UdcEWUgAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 36.95,
-      "prezzo_abituale": 64.95,
-      "minimo_storico": 36.95,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Camel 36,95€); prezzo abituale 64,95€, media 57€.",
-      "trovata_il": "2026-12-11T11:33:30+01:00"
     },
     {
       "id": "B0CMQTW6MH",
