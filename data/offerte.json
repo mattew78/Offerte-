@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T21:36:07+01:00",
+  "aggiornato": "2026-12-11T22:54:52+01:00",
   "offerte": [
+    {
+      "id": "B001QB4I8C",
+      "titolo": "Severin Bistecchiera Elettrica / Piastra per Panini e Tostapane 800W (mod. 2394)",
+      "url": "https://www.amazon.it/dp/B001QB4I8C",
+      "immagine": "https://m.media-amazon.com/images/I/218IIR8gnqL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 18.99,
+      "prezzo_abituale": 26.9,
+      "minimo_storico": 18.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon. Minimo storico (CamelCamelCamel), media Amazon 26,90€; listino 39,99€.",
+      "trovata_il": "2026-12-11T22:54:52+01:00"
+    },
     {
       "id": "B0B8W3JR26",
       "titolo": "Logitech Lift per Mac, mouse ergonomico verticale senza fili (Bianco)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (339,32€ TracciaPrezzo; minimo Amazon Camel 374,93€): 343,60€ venduto da Amazon, media storica 473,58€.",
       "trovata_il": "2026-12-10T07:11:37+01:00"
-    },
-    {
-      "id": "B0GV53XV7J",
-      "titolo": "Ninja Double Stack XL, Friggitrice ad Aria Verticale 9,5L, Oro Chiaro, SL451EUSD",
-      "url": "https://www.amazon.it/dp/B0GV53XV7J",
-      "immagine": "https://m.media-amazon.com/images/I/411ijeKlNbL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 169.99,
-      "prezzo_abituale": 289.99,
-      "minimo_storico": 259.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 169,99€ venduto da Amazon, -41% sul listino 289,99€ (precedente minimo Camel 259,99€, media 279,99€).",
-      "trovata_il": "2026-12-10T07:10:59+01:00"
     }
   ]
 }
