@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T12:48:37+01:00",
+  "aggiornato": "2026-12-11T13:37:49+01:00",
   "offerte": [
+    {
+      "id": "B0B7X9BPBH",
+      "titolo": "SteelSeries Arctis Nova 1X - Cuffie da gaming multisistema (Xbox, PS5, PC)",
+      "url": "https://www.amazon.it/dp/B0B7X9BPBH",
+      "immagine": "https://m.media-amazon.com/images/I/71zEgFdRDoL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 64.52,
+      "minimo_storico": 42.49,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (precedente 42,49€ secondo CamelCamelCamel; media 64,52€).",
+      "trovata_il": "2026-12-11T13:37:49+01:00"
+    },
+    {
+      "id": "B0B7X8392G",
+      "titolo": "SteelSeries Arctis Nova 1 - Cuffie da gaming multisistema",
+      "url": "https://www.amazon.it/dp/B0B7X8392G",
+      "immagine": "https://m.media-amazon.com/images/I/714zmb7dPbL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 54.63,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (39,99€ secondo CamelCamelCamel; media 54,63€).",
+      "trovata_il": "2026-12-11T13:37:49+01:00"
+    },
     {
       "id": "B0C6KFZC9Z",
       "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente 499€ (CamelCamelCamel), prezzo mediano 559€.",
       "trovata_il": "2026-12-09T19:32:58+01:00"
-    },
-    {
-      "id": "B0GL2CSWHG",
-      "titolo": "Ninja CRISPi PRO friggitrice ad aria in vetro XL, 5 funzioni, bianco",
-      "url": "https://www.amazon.it/dp/B0GL2CSWHG",
-      "immagine": "https://m.media-amazon.com/images/I/41xA9yBCvsL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 189.49,
-      "prezzo_abituale": 244.79,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente 199,99€ (CamelCamelCamel), media 244,79€.",
-      "trovata_il": "2026-12-09T19:18:34+01:00"
-    },
-    {
-      "id": "B0DPPT99LJ",
-      "titolo": "Cosori Turbo Tower Pro friggitrice ad aria smart 10,8 L con Wi-Fi",
-      "url": "https://www.amazon.it/dp/B0DPPT99LJ",
-      "immagine": "https://m.media-amazon.com/images/I/41V8giEIybL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 229.97,
-      "prezzo_abituale": 277.2,
-      "minimo_storico": 229.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (229,99€ a giugno, CamelCamelCamel), media 277,20€.",
-      "trovata_il": "2026-12-09T19:18:34+01:00"
     }
   ]
 }
