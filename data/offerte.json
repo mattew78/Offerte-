@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T17:31:21+01:00",
+  "aggiornato": "2026-12-11T17:48:15+01:00",
   "offerte": [
+    {
+      "id": "B0GNS3HL37",
+      "titolo": "Samsung Galaxy Book6 (14\", Intel Core Ultra 5 325, 16GB) Copilot+ PC",
+      "url": "https://www.amazon.it/dp/B0GNS3HL37",
+      "immagine": "https://m.media-amazon.com/images/I/715e7WNF8YL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 799,
+      "prezzo_abituale": 959.52,
+      "minimo_storico": 799,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari: media 90 giorni 959,52€); minimo 30 giorni 829€, al lancio 1.049€.",
+      "trovata_il": "2026-12-11T17:48:15+01:00"
+    },
     {
       "id": "B0HBRCHBG7",
       "titolo": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Amazon (CamelCamelCamel, media 98,17€); sotto i 74,99€ già segnalati.",
-      "trovata_il": "2026-12-10T03:48:18+01:00"
-    },
-    {
-      "id": "B09T7DX1HC",
-      "titolo": "Elden Ring - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B09T7DX1HC",
-      "immagine": "https://m.media-amazon.com/images/I/5132Gxl9xxL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.49,
-      "prezzo_abituale": 31.49,
-      "minimo_storico": 16.49,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba (venditore terzo)",
-      "nota": "Minimo storico (Camel); Amazon diretto a 17,99€. -48% sulla media.",
       "trovata_il": "2026-12-10T03:48:18+01:00"
     }
   ]
