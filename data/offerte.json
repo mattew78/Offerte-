@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T15:35:38+01:00",
+  "aggiornato": "2026-12-11T15:55:33+01:00",
   "offerte": [
+    {
+      "id": "B0C2RSJHS6",
+      "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Blu",
+      "url": "https://www.amazon.it/dp/B0C2RSJHS6",
+      "immagine": "https://m.media-amazon.com/images/I/710jervy6dL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.99,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 49.9,
+      "sconto_percentuale": 63,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (precedente 49,90€ secondo Prezzaffari); prezzo abituale 119,99€, minimo 30 giorni 49,99€.",
+      "trovata_il": "2026-12-11T15:55:33+01:00"
+    },
     {
       "id": "B0BX3W81SL",
       "titolo": "Rowenta Compact Power XXL Aspirapolvere Senza Sacco, 2.5 Litri, 900 W",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (36,95€, CamelCamelCamel), media 56,64€; listino 64,95€ (-43%).",
-      "trovata_il": "2026-12-09T21:56:09+01:00"
-    },
-    {
-      "id": "B0FKN9R7P1",
-      "titolo": "Anker Soundcore Work × Typeless registratore vocale AI e dettatura, 8 GB, bianco",
-      "url": "https://www.amazon.it/dp/B0FKN9R7P1",
-      "immagine": "https://m.media-amazon.com/images/I/21f4oUe4W8L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 116.08,
-      "minimo_storico": 98.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Venditore terzo su Amazon.it (marca Anker)",
-      "nota": "Nuovo minimo storico: sotto il precedente 98,99€ (CamelCamelCamel), media 116,08€; listino 159,99€ (-44%).",
       "trovata_il": "2026-12-09T21:56:09+01:00"
     }
   ]
