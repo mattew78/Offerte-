@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T05:35:47+01:00",
+  "aggiornato": "2026-12-11T06:38:21+01:00",
   "offerte": [
+    {
+      "id": "B0GJ3J2SGQ",
+      "titolo": "Xiaomi TV S Mini LED 65\" (165 cm), QLED Mini LED 4K UHD, Google TV, HDR10+",
+      "url": "https://www.amazon.it/dp/B0GJ3J2SGQ",
+      "immagine": "https://m.media-amazon.com/images/I/71qDeMIELgL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 629,
+      "prezzo_abituale": 689.08,
+      "minimo_storico": 629,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Segnalato come minimo storico; l'unico prezzo Amazon registrato su CamelCamelCamel è 689,08€ (luglio). Listino 749€.",
+      "trovata_il": "2026-12-11T06:38:21+01:00"
+    },
     {
       "id": "B0GZVLCJ5Y",
       "titolo": "SONOFF Basic DIN Rail (BASIC-1GSP), interruttore smart per guida DIN",
@@ -2983,21 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico, pari al prezzo più basso degli ultimi 30 giorni. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-09T12:19:33+01:00"
-    },
-    {
-      "id": "B0GQLKGD1F",
-      "titolo": "Anker Nano Caricatore iPhone USB C 45W con Smart Display",
-      "url": "https://www.amazon.it/dp/B0GQLKGD1F",
-      "immagine": "https://m.media-amazon.com/images/I/51Ioa4M723L._AC_SL1344_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 25.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 25.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico: sotto il minimo di 28,49€ registrato su CamelCamelCamel.",
       "trovata_il": "2026-12-09T12:19:33+01:00"
     }
   ]
