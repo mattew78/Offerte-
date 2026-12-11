@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-11T09:51:50+01:00",
+  "aggiornato": "2026-12-11T10:08:32+01:00",
   "offerte": [
+    {
+      "id": "B07TX8MT4F",
+      "titolo": "De'Longhi Lattissima One - Macchina da Caffè a Capsule con Montalatte Automatico",
+      "url": "https://www.amazon.it/dp/B07TX8MT4F",
+      "immagine": "https://m.media-amazon.com/images/I/71F98kgaPaL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 164.31,
+      "prezzo_abituale": 279.9,
+      "minimo_storico": 164.31,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: precedente 220,90€); prezzo più basso 30 giorni Amazon 279,90€.",
+      "trovata_il": "2026-12-11T10:08:32+01:00"
+    },
+    {
+      "id": "B0DFGJY9XR",
+      "titolo": "Technics EAH-AZ80E-A Auricolari Wireless con Cancellazione del Rumore",
+      "url": "https://www.amazon.it/dp/B0DFGJY9XR",
+      "immagine": "https://m.media-amazon.com/images/I/71TqWG-YdWL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149,
+      "prezzo_abituale": 219.74,
+      "minimo_storico": 149,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel: precedente 168,90€, media 219,74€); min 30 giorni 159€.",
+      "trovata_il": "2026-12-11T10:08:32+01:00"
+    },
+    {
+      "id": "B0H7JPQ1LM",
+      "titolo": "Just Dance: Decades of Hits (Code in Box - Switch, aggiornamento gratuito a Switch 2)",
+      "url": "https://www.amazon.it/dp/B0H7JPQ1LM",
+      "immagine": "https://m.media-amazon.com/images/I/81dIL-YtAzL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 21.46,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 21.46,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Ulteriore ribasso (ieri 23,01€); Camel registra 39,99€ a luglio.",
+      "trovata_il": "2026-12-11T10:08:32+01:00"
+    },
     {
       "id": "B0D9Q5C41T",
       "titolo": "COMFEE' Deumidificatore Casa 12L/24h, Doppio Drenaggio",
@@ -2552,21 +2597,6 @@
       "trovata_il": "2026-12-10T03:48:18+01:00"
     },
     {
-      "id": "B0H7JPQ1LM",
-      "titolo": "Just Dance: Decades of Hits (Code in Box) - Nintendo Switch",
-      "url": "https://www.amazon.it/dp/B0H7JPQ1LM",
-      "immagine": "https://m.media-amazon.com/images/I/416fY4RSuKL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 23.01,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 23.01,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon, -42% sul prezzo abituale di 39,99€.",
-      "trovata_il": "2026-12-10T03:48:18+01:00"
-    },
-    {
       "id": "B0FJMBBNGM",
       "titolo": "UGREEN cavo DisplayPort 2.1 16K 60Hz / 8K 120Hz / 4K 240Hz, 3 m",
       "url": "https://www.amazon.it/dp/B0FJMBBNGM",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Primo calo di prezzo: minimo storico (prima sempre 499,99€ su CamelCamelCamel).",
       "trovata_il": "2026-12-09T14:40:25+01:00"
-    },
-    {
-      "id": "B0CNGS6HDY",
-      "titolo": "Anker caricatore USB C 45W superveloce, cavi da 1,5m inclusi",
-      "url": "https://www.amazon.it/dp/B0CNGS6HDY",
-      "immagine": "https://m.media-amazon.com/images/I/51z9g2aOwKL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.99,
-      "prezzo_abituale": 17.03,
-      "minimo_storico": 13.99,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Vicino al minimo storico (13,99€ su CamelCamelCamel), -32% sul listino di 21,99€.",
-      "trovata_il": "2026-12-09T14:40:25+01:00"
-    },
-    {
-      "id": "B093CC7XJQ",
-      "titolo": "Pile Duracell AA Plus, confezione da 20",
-      "url": "https://www.amazon.it/dp/B093CC7XJQ",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.99,
-      "prezzo_abituale": 18.19,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (14,99€ su CamelCamelCamel, media 18,19€): 0,75€ a pila.",
-      "trovata_il": "2026-12-09T14:04:45+01:00"
     }
   ]
 }
