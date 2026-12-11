@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-11T01:48:02+01:00",
+  "aggiornato": "2026-12-11T02:22:28+01:00",
   "offerte": [
+    {
+      "id": "B09PZ8G5XQ",
+      "titolo": "Technics EAH-A800E-S cuffie wireless con cancellazione del rumore, argento",
+      "url": "https://www.amazon.it/dp/B09PZ8G5XQ",
+      "immagine": "https://m.media-amazon.com/images/I/71n6N-WHMWL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149,
+      "prezzo_abituale": 229.71,
+      "minimo_storico": 149,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 152€ su CamelCamelCamel, media 229,71€); sotto il minimo dei 30 giorni (159€).",
+      "trovata_il": "2026-12-11T02:22:28+01:00"
+    },
+    {
+      "id": "B0FPNV7H69",
+      "titolo": "Beats Powerbeats Fit auricolari wireless, Jet Black",
+      "url": "https://www.amazon.it/dp/B0FPNV7H69",
+      "immagine": "https://m.media-amazon.com/images/I/41r6PyPKJEL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 200.86,
+      "minimo_storico": 109,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (CamelCamelCamel, media 200,86€); listino 229,95€.",
+      "trovata_il": "2026-12-11T02:22:28+01:00"
+    },
+    {
+      "id": "B0DG8XHXPD",
+      "titolo": "CORSAIR VIRTUOSO MAX WIRELESS cuffie gaming con Bluetooth, Carbon",
+      "url": "https://www.amazon.it/dp/B0DG8XHXPD",
+      "immagine": "https://m.media-amazon.com/images/I/81lPrTPokuL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 169.99,
+      "prezzo_abituale": 252.06,
+      "minimo_storico": 169.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 179,99€ su CamelCamelCamel, media 252,06€); listino 329,99€.",
+      "trovata_il": "2026-12-11T02:22:28+01:00"
+    },
     {
       "id": "B0DJBV2671",
       "titolo": "Canon PIXMA TR4756i stampante multifunzione WiFi con fax",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 829€ contro il precedente 853,99€ (Camel); media Amazon 1022€, listino 1339€ (-38%).",
       "trovata_il": "2026-12-09T08:20:16+01:00"
-    },
-    {
-      "id": "B0FKHJNRCK",
-      "titolo": "Lagostina Ingenio Pastel, set padelle antiaderenti 11 pezzi, color salvia",
-      "url": "https://www.amazon.it/dp/B0FKHJNRCK",
-      "immagine": "https://m.media-amazon.com/images/I/71iP5fNwtsL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109.98,
-      "prezzo_abituale": 153.15,
-      "minimo_storico": 109.9,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (109,90€ a nov 2025, Camel); media Amazon 153,15€, listino 169,99€.",
-      "trovata_il": "2026-12-09T08:07:36+01:00"
-    },
-    {
-      "id": "B0F2J91B18",
-      "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina di Ricambio",
-      "url": "https://www.amazon.it/dp/B0F2J91B18",
-      "immagine": "https://m.media-amazon.com/images/I/81HZSjdncoL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.99,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 69,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (39,99€, stesso prezzo delle altre varianti iO 2); listino 129,99€.",
-      "trovata_il": "2026-12-09T07:35:38+01:00"
-    },
-    {
-      "id": "B008F5MRFI",
-      "titolo": "Varta Longlife Power pile alcaline AA (LR6), confezione 8+4 (12 pile)",
-      "url": "https://www.amazon.it/dp/B008F5MRFI",
-      "immagine": "https://m.media-amazon.com/images/I/71qvNZ-3D3L._AC_SL1280_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 0.9,
-      "prezzo_abituale": 7.9,
-      "minimo_storico": 0.9,
-      "sconto_percentuale": 89,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: 12 pile Varta AA a 0,90€ invece di ~7-8€ (-89%), venduto e spedito da Amazon. Potrebbe sparire presto.",
-      "trovata_il": "2026-12-09T07:02:21+01:00"
     }
   ]
 }
