@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-11T11:33:30+01:00",
+  "aggiornato": "2026-12-11T11:54:15+01:00",
   "offerte": [
+    {
+      "id": "B0GTV447W6",
+      "titolo": "Cosori Bollitore Elettrico in Acciaio Inox 1,7 Litri, Senza Plastica",
+      "url": "https://www.amazon.it/dp/B0GTV447W6",
+      "immagine": "https://m.media-amazon.com/images/I/71uYCFWy+jL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 26.48,
+      "prezzo_abituale": 32.99,
+      "minimo_storico": 26.48,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari 26,48€); media 90 giorni 30,04€.",
+      "trovata_il": "2026-12-11T11:54:15+01:00"
+    },
+    {
+      "id": "B0DB5G5QC5",
+      "titolo": "Logitech ERGO M575S mouse trackball wireless",
+      "url": "https://www.amazon.it/dp/B0DB5G5QC5",
+      "immagine": "https://m.media-amazon.com/images/I/51FUC8H2ChL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 33.38,
+      "prezzo_abituale": 47.93,
+      "minimo_storico": 31.39,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (31,39€, Camel); media 47,93€.",
+      "trovata_il": "2026-12-11T11:54:15+01:00"
+    },
     {
       "id": "B0F5B56X84",
       "titolo": "CMF by Nothing Buds Pro 2 Auricolari wireless con Audio HiFi e Cancellazione attiva del rumore",
@@ -2969,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 999€ su Amazon); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-09T16:07:26+01:00"
-    },
-    {
-      "id": "B0GRSY4LRQ",
-      "titolo": "Smartphone realme 16 5G, 6GB+256GB, AMOLED 120Hz 6,57\", batteria 6550mAh",
-      "url": "https://www.amazon.it/dp/B0GRSY4LRQ",
-      "immagine": "https://m.media-amazon.com/images/I/71qS0TkkT4L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 269.98,
-      "prezzo_abituale": 379.99,
-      "minimo_storico": 269.98,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Telefonino.net (prima 349,99€ su Amazon); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-09T15:51:33+01:00"
-    },
-    {
-      "id": "B0GQDNVPQ4",
-      "titolo": "HOMCOM Credenza Cucina Alta con 4 Ante 60x30x170.5 cm Nero, mobile dispensa 5 ripiani regolabili",
-      "url": "https://www.amazon.it/dp/B0GQDNVPQ4",
-      "immagine": "https://m.media-amazon.com/images/I/71kERmQQhYL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 47.07,
-      "prezzo_abituale": 113.67,
-      "minimo_storico": 47.07,
-      "sconto_percentuale": 59,
-      "tipo": "offerta",
-      "venditore": "AOSOM (marchio ufficiale HOMCOM), spedito dal venditore",
-      "nota": "-59% sul prezzo più basso degli ultimi 30 giorni (113,67€); segnalato come possibile errore di prezzo dai canali Telegram, offerta a tempo.",
-      "trovata_il": "2026-12-09T15:49:57+01:00"
     }
   ]
 }
