@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-11T01:38:01+01:00",
+  "aggiornato": "2026-12-11T01:48:02+01:00",
   "offerte": [
+    {
+      "id": "B0DJBV2671",
+      "titolo": "Canon PIXMA TR4756i stampante multifunzione WiFi con fax",
+      "url": "https://www.amazon.it/dp/B0DJBV2671",
+      "immagine": "https://m.media-amazon.com/images/I/51NoNkQTJGL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49,
+      "prezzo_abituale": 54.07,
+      "minimo_storico": 47.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (47,99€ su CamelCamelCamel, media 54,07€); -42% sul listino di 84,99€.",
+      "trovata_il": "2026-12-11T01:48:02+01:00"
+    },
     {
       "id": "B0FPRCXJMB",
       "titolo": "DJI ROMO A robot aspirapolvere e lavapavimenti, 25.000 Pa",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Probabile errore di prezzo: 12 pile Varta AA a 0,90€ invece di ~7-8€ (-89%), venduto e spedito da Amazon. Potrebbe sparire presto.",
       "trovata_il": "2026-12-09T07:02:21+01:00"
-    },
-    {
-      "id": "B0FH9SJJ5K",
-      "titolo": "ECOVACS WINBOT W2S OMNI robot lavavetri con stazione multifunzione",
-      "url": "https://www.amazon.it/dp/B0FH9SJJ5K",
-      "immagine": "https://m.media-amazon.com/images/I/611YKRFTeIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 361.66,
-      "prezzo_abituale": 369,
-      "minimo_storico": 361.66,
-      "sconto_percentuale": 2,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (361,66€, Camel/TracciaPrezzo); prezzo recente 369€, listino 599€ (-40%).",
-      "trovata_il": "2026-12-09T05:33:06+01:00"
     }
   ]
 }
