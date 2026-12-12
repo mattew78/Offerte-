@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-12T11:39:37+01:00",
+  "aggiornato": "2026-12-12T11:52:39+01:00",
   "offerte": [
+    {
+      "id": "B0HHHVFYKH",
+      "titolo": "OPPO Pad 5 Pro tablet 13,2 pollici 3,4K, 8+256 GB, 13380 mAh, Mocha Brown",
+      "url": "https://www.amazon.it/dp/B0HHHVFYKH",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 699.99,
+      "prezzo_abituale": 799,
+      "minimo_storico": 699.99,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per un tablet appena uscito.",
+      "trovata_il": "2026-12-12T11:52:39+01:00"
+    },
     {
       "id": "B0DM6J84LM",
       "titolo": "Ninja Blast Max, Frullatore Portatile da 570ml, 3 Funzioni, Grigio",
@@ -2981,21 +2995,6 @@
       "venditore": "AnkerDirect IT",
       "nota": "Nuovo minimo: min30 Amazon 53,99€, precedente minimo CamelCamelCamel 54,99€ (media 63,49€). Venduto da AnkerDirect, spedito da Amazon.",
       "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0DCG837SM",
-      "titolo": "Cat Quest: The Fur-tastic Trilogy Nintendo Switch",
-      "url": "https://www.amazon.it/dp/B0DCG837SM",
-      "immagine": "https://m.media-amazon.com/images/I/81bdQVWLWDL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 23.41,
-      "prezzo_abituale": 40.16,
-      "minimo_storico": 23.41,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: -42% vs media Amazon 40,16€ (prec. minimo 34,68€ CamelCamelCamel); min30 Amazon 30,89€.",
-      "trovata_il": "2026-12-10T09:09:38+01:00"
     }
   ]
 }
