@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-12T10:03:22+01:00",
+  "aggiornato": "2026-12-12T10:17:41+01:00",
   "offerte": [
+    {
+      "id": "B0FQGGJ916",
+      "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm alluminio Jet Black, cinturino Sport nero S/M",
+      "url": "https://www.amazon.it/dp/B0FQGGJ916",
+      "immagine": "https://m.media-amazon.com/images/I/31z3cUDoe+L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 459,
+      "prezzo_abituale": 545.73,
+      "minimo_storico": 474,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (precedente 474€, media CamelCamelCamel 545,73€).",
+      "trovata_il": "2026-12-12T10:17:41+01:00"
+    },
+    {
+      "id": "B0GWH4ZZ7T",
+      "titolo": "Anker Nano Hub USB C 8 in 1, Hub per Doppio Monitor 4K@60Hz",
+      "url": "https://www.amazon.it/dp/B0GWH4ZZ7T",
+      "immagine": "https://m.media-amazon.com/images/I/41dTGf7s12L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 27.99,
+      "prezzo_abituale": 35.89,
+      "minimo_storico": 31.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (precedente 31,99€).",
+      "trovata_il": "2026-12-12T10:17:41+01:00"
+    },
     {
       "id": "B0HNNQH9GX",
       "titolo": "Midea Asciugatrice a Pompa di Calore 8 kg Classe A++ Asciugatura Rapida 35'",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Cover originale Samsung (listino 54,90€): -46% vs prezzo mediano Amazon 17,35€; nuovo minimo storico (prec. 14,33€ CamelCamelCamel).",
       "trovata_il": "2026-12-10T08:56:28+01:00"
-    },
-    {
-      "id": "B0HBZ4DSLC",
-      "titolo": "Logitech G PRO X Superlight 2 DEX SE Mouse gaming wireless - Nero",
-      "url": "https://www.amazon.it/dp/B0HBZ4DSLC",
-      "immagine": "https://m.media-amazon.com/images/I/61ocaaw5KRL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 134.06,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari): -33% vs media 90gg 134,06€.",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B07W4DJF29",
-      "titolo": "Logitech G G735 Cuffie Gaming Wireless - Bianco",
-      "url": "https://www.amazon.it/dp/B07W4DJF29",
-      "immagine": "https://m.media-amazon.com/images/I/61gnGTGkPkL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 139.2,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico, pari al minimo 30gg; -35% vs media 90gg 139,20€ (Prezzaffari).",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
     }
   ]
 }
