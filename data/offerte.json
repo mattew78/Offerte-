@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T00:48:34+01:00",
+  "aggiornato": "2026-12-12T02:20:43+01:00",
   "offerte": [
+    {
+      "id": "B0D1RHN5WW",
+      "titolo": "Krups Nespresso Pixie, macchina per caffè a capsule, Titan, XN306TK",
+      "url": "https://www.amazon.it/dp/B0D1RHN5WW",
+      "immagine": "https://m.media-amazon.com/images/I/71kpE8URiPL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 109,
+      "prezzo_abituale": 141,
+      "minimo_storico": 108,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon. A 1€ dal minimo storico (108€, CamelCamelCamel); media 132€, era 141€ a inizio dicembre.",
+      "trovata_il": "2026-12-12T02:20:43+01:00"
+    },
     {
       "id": "B0FPNX9SCT",
       "titolo": "Beats Powerbeats Fit Auricolari wireless - Arancione scintilla",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
       "nota": "Minimo storico dal lancio (TracciaPrezzo: 799€ → 499€; Amazon indica 499€ come minimo 30 giorni). Venditore ufficiale, spedito da Amazon.",
-      "trovata_il": "2026-12-10T07:20:10+01:00"
-    },
-    {
-      "id": "B0DV9TVS5N",
-      "titolo": "iRobot Roomba Plus 405 Combo, robot aspirapolvere lavapavimenti, 7.000 Pa",
-      "url": "https://www.amazon.it/dp/B0DV9TVS5N",
-      "immagine": "https://m.media-amazon.com/images/I/41hdCs97BeL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 369.91,
-      "prezzo_abituale": 451.23,
-      "minimo_storico": 369.0,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Maxideals (spedito da Amazon)",
-      "nota": "A un passo dal minimo storico di 369€ (TracciaPrezzo; media 30 giorni 451€). Venduto da Maxideals, spedito da Amazon.",
       "trovata_il": "2026-12-10T07:20:10+01:00"
     }
   ]
