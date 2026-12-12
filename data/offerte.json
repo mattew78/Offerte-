@@ -1,6 +1,35 @@
 {
-  "aggiornato": "2026-12-12T11:52:39+01:00",
+  "aggiornato": "2026-12-12T12:05:01+01:00",
   "offerte": [
+    {
+      "id": "B0DB899XLS",
+      "titolo": "Trust Yuno Mouse Ergonomico Senza Filo, Mouse Verticale Ricaricabile, Nero",
+      "url": "https://www.amazon.it/dp/B0DB899XLS",
+      "immagine": "https://m.media-amazon.com/images/I/315oXNF8xLL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 24.25,
+      "minimo_storico": 18.99,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (18,99€), sotto il minimo dei 30 giorni (21,79€).",
+      "trovata_il": "2026-12-12T12:05:01+01:00"
+    },
+    {
+      "id": "B0H4T4XB6X",
+      "titolo": "RayNeo iO Occhiali Smart con display, assistente IA, teleprompter, 33g",
+      "url": "https://www.amazon.it/dp/B0H4T4XB6X",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 509.14,
+      "prezzo_abituale": 699,
+      "minimo_storico": 509.14,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "RayNeo Direct (spedito da Amazon)",
+      "nota": "Minimo storico per un prodotto nuovo.",
+      "trovata_il": "2026-12-12T12:05:01+01:00"
+    },
     {
       "id": "B0HHHVFYKH",
       "titolo": "OPPO Pad 5 Pro tablet 13,2 pollici 3,4K, 8+256 GB, 13380 mAh, Mocha Brown",
@@ -2964,36 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico Prezzaffari: -39% vs media 90gg 139,23€. Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0F54891V4",
-      "titolo": "Logitech Flip Folio custodia tastiera iPad Pro da 13\" (M4, M5) - ITA QWERTY",
-      "url": "https://www.amazon.it/dp/B0F54891V4",
-      "immagine": "https://m.media-amazon.com/images/I/613xbNy-7iL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 87.4,
-      "prezzo_abituale": 131.17,
-      "minimo_storico": 87.4,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Prezzaffari: -33% vs media 90gg 131,17€ (12 mesi min 87,40€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0DYJYHNGQ",
-      "titolo": "soundcore di Anker C40i, Cuffie Bluetooth Open Ear Clip-On, Comfort Leggero",
-      "url": "https://www.amazon.it/dp/B0DYJYHNGQ",
-      "immagine": "https://m.media-amazon.com/images/I/61G7No-Hi+L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 33.99,
-      "prezzo_abituale": 63.49,
-      "minimo_storico": 33.99,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT",
-      "nota": "Nuovo minimo: min30 Amazon 53,99€, precedente minimo CamelCamelCamel 54,99€ (media 63,49€). Venduto da AnkerDirect, spedito da Amazon.",
       "trovata_il": "2026-12-10T09:20:33+01:00"
     }
   ]
