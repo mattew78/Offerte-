@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T20:22:31+01:00",
+  "aggiornato": "2026-12-12T20:23:31+01:00",
   "offerte": [
+    {
+      "id": "B0HCC1911W",
+      "titolo": "ECOVACS X11S OMNICYCLONE Care Kit Robot Aspirapolvere Lavapavimenti 30000Pa",
+      "url": "https://www.amazon.it/dp/B0HCC1911W",
+      "immagine": "https://m.media-amazon.com/images/I/61KWRogTkAL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 649.0,
+      "prezzo_abituale": 895.16,
+      "minimo_storico": 649.0,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Minimo storico: 649€ (media 90 giorni 895,16€ Prezzaffari, min 30 giorni Amazon 699€). Venditore ufficiale ECOVACS, spedito da Amazon.",
+      "trovata_il": "2026-12-12T20:23:31+01:00"
+    },
     {
       "id": "B0GF9ZNLWM",
       "titolo": "Sony WF-1000XM6 Auricolari Wireless con Cancellazione del Rumore, Hi-Res, nero",
@@ -2979,21 +2994,6 @@
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Minimo storico (Prezzaffari: min 699, max 799), -10% vs media 90 giorni 780,73€, listino 799€. Venduto dallo store ufficiale Insta360, spedito da Amazon.",
       "trovata_il": "2026-12-10T12:32:54+01:00"
-    },
-    {
-      "id": "B09CMFKQJ2",
-      "titolo": "ASUS TUF Gaming B850M-PLUS WIFI7 scheda madre Micro ATX AM5",
-      "url": "https://www.amazon.it/dp/B09CMFKQJ2",
-      "immagine": "https://m.media-amazon.com/images/I/81kaerpxXYL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 143.99,
-      "prezzo_abituale": 254.58,
-      "minimo_storico": 143.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), -43% vs media 90 giorni 254,58€, listino 279€. Venduta da Amazon; consegna 28-29 dicembre.",
-      "trovata_il": "2026-12-10T12:25:05+01:00"
     }
   ]
 }
