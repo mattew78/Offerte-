@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T17:20:57+01:00",
+  "aggiornato": "2026-12-12T17:33:52+01:00",
   "offerte": [
+    {
+      "id": "B0FJY1CCQW",
+      "titolo": "Battlefield 6 Standard Edition - Xbox Series X",
+      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
+      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 18.89,
+      "prezzo_abituale": 46.66,
+      "minimo_storico": 18.89,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 19,19€ il 3/12; Camel min 20,60€), media Amazon 46,66€.",
+      "trovata_il": "2026-12-12T17:33:52+01:00"
+    },
     {
       "id": "B09WPQQS8V",
       "titolo": "Instant Sports All-Star - PlayStation 5",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90gg 32,70€; listino 39,99€, -38%). Venduto da Amazon.",
       "trovata_il": "2026-12-10T10:37:09+01:00"
-    },
-    {
-      "id": "B0FGD18XRL",
-      "titolo": "TCL A1s Proiettore 4K compatibile, Google TV/Netflix integrato, 600 lumen ISO, Dolby Audio, HDR10, autofocus",
-      "url": "https://www.amazon.it/dp/B0FGD18XRL",
-      "immagine": "https://m.media-amazon.com/images/I/815LCYqQChL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.99,
-      "prezzo_abituale": 379.01,
-      "minimo_storico": 299.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "TCL Projector Official (spedito da Amazon)",
-      "nota": "Al minimo storico (Prezzaffari: minimo 299,99€ il 19/11, media 90gg 379,01€, settimana scorsa 399,99€; listino 399,99€, -25%). Venduto da TCL ufficiale, spedito da Amazon.",
-      "trovata_il": "2026-12-10T10:36:04+01:00"
     }
   ]
 }
