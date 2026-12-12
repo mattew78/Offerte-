@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T16:46:34+01:00",
+  "aggiornato": "2026-12-12T17:20:57+01:00",
   "offerte": [
+    {
+      "id": "B09WPQQS8V",
+      "titolo": "Instant Sports All-Star - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B09WPQQS8V",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 15.65,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 15.65,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a 15,65€, prezzo abituale 29,99€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-12T17:20:57+01:00"
+    },
     {
       "id": "B0FM7BWR4Z",
       "titolo": "Tineco PURE ONE Aspirapolvere Senza Fili S70 (Orange) Aspirazione 260AW",
@@ -2979,21 +2994,6 @@
       "venditore": "TCL Projector Official (spedito da Amazon)",
       "nota": "Al minimo storico (Prezzaffari: minimo 299,99€ il 19/11, media 90gg 379,01€, settimana scorsa 399,99€; listino 399,99€, -25%). Venduto da TCL ufficiale, spedito da Amazon.",
       "trovata_il": "2026-12-10T10:36:04+01:00"
-    },
-    {
-      "id": "B0DC72VG9Q",
-      "titolo": "Philips OneBlade Pro 360 QP6552/30 Regolabarba elettrico viso e corpo, 2 lame 360",
-      "url": "https://www.amazon.it/dp/B0DC72VG9Q",
-      "immagine": "https://m.media-amazon.com/images/I/81BCs6pxa0L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 53.99,
-      "prezzo_abituale": 87.1,
-      "minimo_storico": 50.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (Prezzaffari: minimo 50,99€ il 12/11, media 90gg 87,10€, ultime settimane 69,99€; listino 99,99€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T10:20:14+01:00"
     }
   ]
 }
