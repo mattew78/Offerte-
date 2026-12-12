@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T05:10:26+01:00",
+  "aggiornato": "2026-12-12T05:19:07+01:00",
   "offerte": [
+    {
+      "id": "B0CL6YY7D7",
+      "titolo": "Bosch TCG3323 Bistecchiera, 2000 Watt, 5 livelli di temperatura, Nero",
+      "url": "https://www.amazon.it/dp/B0CL6YY7D7",
+      "immagine": "https://m.media-amazon.com/images/I/31XDMGUJU0L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 70.64,
+      "prezzo_abituale": 82.86,
+      "minimo_storico": 70.64,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (CamelCamelCamel), media 82,86€; il listino 189,90€ è gonfiato.",
+      "trovata_il": "2026-12-12T05:19:07+01:00"
+    },
     {
       "id": "B0D9KN4KYB",
       "titolo": "Samsung Auricolari EO-IC100 con connettore USB Type-C, Nero",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari); media 90gg 1.008€, Camel 1.499€ a giugno.",
-      "trovata_il": "2026-12-10T08:22:17+01:00"
-    },
-    {
-      "id": "B0GWN4SNXP",
-      "titolo": "LG OLED evo AI 77 pollici Serie G6 2026 Smart TV 4K - OLED77G64LW",
-      "url": "https://www.amazon.it/dp/B0GWN4SNXP",
-      "immagine": "https://m.media-amazon.com/images/I/81SzZb7YgUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 2899.0,
-      "prezzo_abituale": 3371.74,
-      "minimo_storico": 2899.0,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (TracciaPrezzo, prima 3.299€); media 30gg 3.371€. Consegna metà gennaio.",
       "trovata_il": "2026-12-10T08:22:17+01:00"
     }
   ]
