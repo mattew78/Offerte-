@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T20:04:52+01:00",
+  "aggiornato": "2026-12-12T20:05:43+01:00",
   "offerte": [
+    {
+      "id": "B0C4LTWXFH",
+      "titolo": "Technics EAH-AZ80E-K auricolari wireless con Noise Cancelling, Bluetooth multipoint 3 dispositivi, nero",
+      "url": "https://www.amazon.it/dp/B0C4LTWXFH",
+      "immagine": "https://m.media-amazon.com/images/I/31b-MRq8hGL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.0,
+      "prezzo_abituale": 231.56,
+      "minimo_storico": 169.0,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 149€ venduto da Amazon (precedente minimo Amazon 169€ a maggio 2026, media Camel 231,56€; min 30 giorni 159€).",
+      "trovata_il": "2026-12-12T20:05:43+01:00"
+    },
     {
       "id": "B088PHB8SV",
       "titolo": "SEVERIN BA 3261 Ferro da stiro a vapore e secco 2400W, colpo vapore 85 g, antigoccia e autopulente",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima 45€ (10/11, Prezzaffari), media 90 giorni 52,82€, listino 59,99€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T12:25:05+01:00"
-    },
-    {
-      "id": "B0CZ6XY78Y",
-      "titolo": "OBSBOT Tiny 2 Lite Webcam 4K con tracciamento IA e PTZ",
-      "url": "https://www.amazon.it/dp/B0CZ6XY78Y",
-      "immagine": "https://m.media-amazon.com/images/I/31VP0ctn9GL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 129.0,
-      "prezzo_abituale": 183.47,
-      "minimo_storico": 129.0,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "OBSBOT Official Store (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: Camel min precedente 149€, media 183€; listino 199€.",
-      "trovata_il": "2026-12-10T11:54:19+01:00"
     }
   ]
 }
