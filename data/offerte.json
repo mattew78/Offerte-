@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T18:52:03+01:00",
+  "aggiornato": "2026-12-12T19:05:57+01:00",
   "offerte": [
+    {
+      "id": "B0F6Y4SQX6",
+      "titolo": "Moulinex Dual Easy Fry Flex, Friggitrice ad Aria 9L, EZ9228",
+      "url": "https://www.amazon.it/dp/B0F6Y4SQX6",
+      "immagine": "https://m.media-amazon.com/images/I/61xuKrgJRqL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.99,
+      "prezzo_abituale": 149.99,
+      "minimo_storico": 119.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna al minimo storico (119,99€, Prezzaffari, nov 2026); media 90 giorni 140,90€, listino 149,99€.",
+      "trovata_il": "2026-12-12T19:05:57+01:00"
+    },
     {
       "id": "B0BJVRCTHB",
       "titolo": "Polar Ignite 3 Smartwatch Fitness GPS AMOLED, Greige Sand, S-L",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (Camel: min 54,97€ nel 2022, media 68,60€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T10:49:49+01:00"
-    },
-    {
-      "id": "B0FDWRGMM5",
-      "titolo": "Mova S2 Aspirapolvere Senza Fili 150 AW, 60 min, Powered by dreame",
-      "url": "https://www.amazon.it/dp/B0FDWRGMM5",
-      "immagine": "https://m.media-amazon.com/images/I/41xcWMsO2ML._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 98.99,
-      "prezzo_abituale": 199.0,
-      "minimo_storico": 98.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (sotto il min 30gg di 99€; listino 199€, -50%). Venduto da Amazon.",
       "trovata_il": "2026-12-10T10:49:49+01:00"
     }
   ]
