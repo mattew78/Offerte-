@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T12:24:41+01:00",
+  "aggiornato": "2026-12-12T12:40:41+01:00",
   "offerte": [
+    {
+      "id": "B0FQGRG73S",
+      "titolo": "Apple Watch Ultra 3 GPS + Cellular, cassa 49 mm in titanio naturale, cinturino Ocean blu salmastro",
+      "url": "https://www.amazon.it/dp/B0FQGRG73S",
+      "immagine": "https://m.media-amazon.com/images/I/411Icc9Lf6L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 709,
+      "prezzo_abituale": 880.82,
+      "minimo_storico": 749,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (precedente 749€, media CamelCamelCamel 880,82€).",
+      "trovata_il": "2026-12-12T12:40:41+01:00"
+    },
     {
       "id": "B0H3Z5XGF5",
       "titolo": "5G CPE C7 Router SIM, WiFi 6 AX3000, fino a 5,8 Gbps, 2x Gigabit LAN",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico TracciaPrezzo (66 rilevazioni da 08/2026; media 90gg 449,85€, max 599€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0CX92GNCX",
-      "titolo": "Shark NeverChange MAX, Purificatore D’aria, Copertura 130 M², Bianco",
-      "url": "https://www.amazon.it/dp/B0CX92GNCX",
-      "immagine": "https://m.media-amazon.com/images/I/71xywe3P8fL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 249.99,
-      "prezzo_abituale": 381.4,
-      "minimo_storico": 249.99,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico TracciaPrezzo: -34% vs 381,40€ (media 30gg 341,33€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T09:20:33+01:00"
     }
   ]
