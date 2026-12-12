@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T20:05:43+01:00",
+  "aggiornato": "2026-12-12T20:22:31+01:00",
   "offerte": [
+    {
+      "id": "B0GF9ZNLWM",
+      "titolo": "Sony WF-1000XM6 Auricolari Wireless con Cancellazione del Rumore, Hi-Res, nero",
+      "url": "https://www.amazon.it/dp/B0GF9ZNLWM",
+      "immagine": "https://m.media-amazon.com/images/I/21CCWk8MY6L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 236.55,
+      "prezzo_abituale": 277.82,
+      "minimo_storico": 236.55,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 236,55€ venduto da Amazon (media 90 giorni 277,82€ Prezzaffari, lancio 299€; min 30 giorni Amazon 239€).",
+      "trovata_il": "2026-12-12T20:22:31+01:00"
+    },
     {
       "id": "B0C4LTWXFH",
       "titolo": "Technics EAH-AZ80E-K auricolari wireless con Noise Cancelling, Bluetooth multipoint 3 dispositivi, nero",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), -43% vs media 90 giorni 254,58€, listino 279€. Venduta da Amazon; consegna 28-29 dicembre.",
-      "trovata_il": "2026-12-10T12:25:05+01:00"
-    },
-    {
-      "id": "B0HBR8YSKG",
-      "titolo": "Sony WH-CH530 cuffie Bluetooth wireless bianche",
-      "url": "https://www.amazon.it/dp/B0HBR8YSKG",
-      "immagine": "https://m.media-amazon.com/images/I/61AOLGZ3efL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.0,
-      "prezzo_abituale": 52.82,
-      "minimo_storico": 45.0,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 45€ (10/11, Prezzaffari), media 90 giorni 52,82€, listino 59,99€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T12:25:05+01:00"
     }
   ]
