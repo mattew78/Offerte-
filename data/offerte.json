@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-12T15:20:11+01:00",
+  "aggiornato": "2026-12-12T15:34:13+01:00",
   "offerte": [
+    {
+      "id": "B0B12TTTF2",
+      "titolo": "Philips Sonicare DiamondClean serie 9000 edizione speciale, spazzolino elettrico",
+      "url": "https://www.amazon.it/dp/B0B12TTTF2",
+      "immagine": "https://m.media-amazon.com/images/I/7143PSUfO9L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 129.99,
+      "prezzo_abituale": 183.88,
+      "minimo_storico": 129.99,
+      "sconto_percentuale": 54,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (129,99€, CamelCamelCamel); listino 279,99€, media 183,88€.",
+      "trovata_il": "2026-12-12T15:34:13+01:00"
+    },
+    {
+      "id": "B0HB43Y11Z",
+      "titolo": "SwitchBot Citofono senza fili da esterno, videocitofono 2K",
+      "url": "https://www.amazon.it/dp/B0HB43Y11Z",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 128.85,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "SwitchBot (spedito da Amazon)",
+      "nota": "Al minimo storico (99,99€, Prezzaffari), media 90 giorni 128,85€.",
+      "trovata_il": "2026-12-12T15:34:13+01:00"
+    },
     {
       "id": "B0GGRHTZQ5",
       "titolo": "Dell 27 Monitor Gaming SE2726HG, Full HD, 240Hz, Fast IPS",
@@ -2963,36 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Pari al minimo storico (Prezzaffari 99€, 19/11/2026; media 90gg 130,15€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T09:57:47+01:00"
-    },
-    {
-      "id": "B0D2HHDKTD",
-      "titolo": "Shokz OpenRun Pro 2 Mini cuffie a conduzione ossea, IP55 - Nero",
-      "url": "https://www.amazon.it/dp/B0D2HHDKTD",
-      "immagine": "https://m.media-amazon.com/images/I/51KgcdR2nSL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.0,
-      "prezzo_abituale": 199.0,
-      "minimo_storico": 149.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "SHOKZ Store (spedito da Amazon)",
-      "nota": "Pari al minimo storico (Prezzaffari 149€; media 90gg 192,38€). Store ufficiale Shokz, spedizione Amazon.",
-      "trovata_il": "2026-12-10T09:57:47+01:00"
-    },
-    {
-      "id": "B0D7NZLYVN",
-      "titolo": "OSRAM Vintage 1906 Big Elipse, lampada LED dimmerabile a filamento, E27, 215 mm",
-      "url": "https://www.amazon.it/dp/B0D7NZLYVN",
-      "immagine": "https://m.media-amazon.com/images/I/61aSg+ai0dL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 17.99,
-      "prezzo_abituale": 37.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-53% sul listino Amazon (37,99€); segnalato come minimo storico da Scontiamolo, CamelCamelCamel senza storico. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T09:57:47+01:00"
     }
   ]
