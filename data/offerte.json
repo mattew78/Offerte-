@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T12:05:01+01:00",
+  "aggiornato": "2026-12-12T12:24:41+01:00",
   "offerte": [
+    {
+      "id": "B0H3Z5XGF5",
+      "titolo": "5G CPE C7 Router SIM, WiFi 6 AX3000, fino a 5,8 Gbps, 2x Gigabit LAN",
+      "url": "https://www.amazon.it/dp/B0H3Z5XGF5",
+      "immagine": "https://m.media-amazon.com/images/I/31xxeVQfLjL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 165.99,
+      "prezzo_abituale": 204.99,
+      "minimo_storico": 179.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (precedente 179,99€, media CamelCamelCamel 204,99€).",
+      "trovata_il": "2026-12-12T12:24:41+01:00"
+    },
     {
       "id": "B0DB899XLS",
       "titolo": "Trust Yuno Mouse Ergonomico Senza Filo, Mouse Verticale Ricaricabile, Nero",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico TracciaPrezzo: -34% vs 381,40€ (media 30gg 341,33€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0DM8M1B4B",
-      "titolo": "FAMIVAC FV2 Aspirapolvere con Filo 65 kPa/600W, Spazzola per Materassi",
-      "url": "https://www.amazon.it/dp/B0DM8M1B4B",
-      "immagine": "https://m.media-amazon.com/images/I/71u-eUZIwSL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 84.99,
-      "prezzo_abituale": 139.23,
-      "minimo_storico": 84.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Prezzaffari: -39% vs media 90gg 139,23€. Venduto da Amazon.",
       "trovata_il": "2026-12-10T09:20:33+01:00"
     }
   ]
