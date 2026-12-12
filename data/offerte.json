@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T18:03:04+01:00",
+  "aggiornato": "2026-12-12T18:52:03+01:00",
   "offerte": [
+    {
+      "id": "B0BJVRCTHB",
+      "titolo": "Polar Ignite 3 Smartwatch Fitness GPS AMOLED, Greige Sand, S-L",
+      "url": "https://www.amazon.it/dp/B0BJVRCTHB",
+      "immagine": "https://m.media-amazon.com/images/I/41HrT+nH5UL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 189.0,
+      "prezzo_abituale": 233.47,
+      "minimo_storico": 189.0,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (189€, CamelCamelCamel); listino 339,90€, media 233,47€.",
+      "trovata_il": "2026-12-12T18:52:03+01:00"
+    },
     {
       "id": "B0FV3QWBJN",
       "titolo": "JBL Tune 680NC Cuffie On-Ear Wireless con Cancellazione del Rumore Adattiva, Bianco",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (sotto il min 30gg di 99€; listino 199€, -50%). Venduto da Amazon.",
       "trovata_il": "2026-12-10T10:49:49+01:00"
-    },
-    {
-      "id": "B0H448WZ71",
-      "titolo": "Xiaomi TV Pro 55 pollici 2026, 4K UHD QLED Smart Fire TV, HDR10+ (L55MB-FPVEU)",
-      "url": "https://www.amazon.it/dp/B0H448WZ71",
-      "immagine": "https://m.media-amazon.com/images/I/71d06TUtrrL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 359.0,
-      "prezzo_abituale": 471.28,
-      "minimo_storico": 359.0,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90gg 471,28€; listino 569€, -37%). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T10:37:09+01:00"
     }
   ]
 }
