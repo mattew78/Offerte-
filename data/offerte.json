@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T16:17:33+01:00",
+  "aggiornato": "2026-12-12T16:35:24+01:00",
   "offerte": [
+    {
+      "id": "B0GWN8FYTQ",
+      "titolo": "LG OLED evo AI 55 Pollici, Serie C6 2026 Smart TV 4K - OLED55C64LA",
+      "url": "https://www.amazon.it/dp/B0GWN8FYTQ",
+      "immagine": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 989,
+      "prezzo_abituale": 1477.75,
+      "minimo_storico": 989,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Mecamedia (venduto e spedito)",
+      "nota": "Nuovo minimo: 989€, sotto i 999€ di Amazon del 3/12; media Amazon 1477€, listino 1899€.",
+      "trovata_il": "2026-12-12T16:35:24+01:00"
+    },
     {
       "id": "B0GX6QQ68P",
       "titolo": "Dyson Cyclone V10 Aspirapolvere Senza Filo, Adattatore per Angoli Nascosti",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Prezzaffari; minimo 30gg Amazon 199,99€, media 90gg 288€, listino 329,99€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T10:00:12+01:00"
-    },
-    {
-      "id": "B0F6VQBY29",
-      "titolo": "Princess Friggitrice ad Aria Slim 8 L, 2000 W, Finestra di Controllo",
-      "url": "https://www.amazon.it/dp/B0F6VQBY29",
-      "immagine": "https://m.media-amazon.com/images/I/61KUtikUqHL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 82.87,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Prezzaffari: minimo precedente 64,99€, media 90gg 82,87€, prezzo pieno 94,99€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T09:57:47+01:00"
     }
   ]
 }
