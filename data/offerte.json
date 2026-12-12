@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-12T07:51:26+01:00",
+  "aggiornato": "2026-12-12T08:22:52+01:00",
   "offerte": [
+    {
+      "id": "B0DPZTS99T",
+      "titolo": "Mova P50 Pro Ultra robot aspirapolvere lavapavimenti (by Dreame)",
+      "url": "https://www.amazon.it/dp/B0DPZTS99T",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 398,
+      "prezzo_abituale": 639,
+      "minimo_storico": 398,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: CamelCamelCamel registra un minimo Amazon di 429€ e una media di 639€; listino 649€.",
+      "trovata_il": "2026-12-12T08:22:52+01:00"
+    },
+    {
+      "id": "B0F9Z46NPP",
+      "titolo": "Belkin caricatore wireless 2 in 1 Qi2 15 W con MagSafe per iPhone e AirPods, bianco",
+      "url": "https://www.amazon.it/dp/B0F9Z46NPP",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.99,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 36.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (CamelCamelCamel aveva 37,99€ a ottobre); listino 59,99€.",
+      "trovata_il": "2026-12-12T08:22:52+01:00"
+    },
     {
       "id": "B08HMWZBXC",
       "titolo": "Soundcore di Anker Q30, cuffie Bluetooth over-ear con cancellazione del rumore",
@@ -2970,36 +3000,6 @@
       "venditore": "UGREEN (store ufficiale, spedito da Amazon)",
       "nota": "Minimo storico: -46% vs media 90gg 14,72€ (Prezzaffari).",
       "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B0D5HVD8G6",
-      "titolo": "Lenovo Yoga Pro Mouse - mouse Bluetooth ricaricabile, 4000 DPI, clic silenziosi (Tidal Teal)",
-      "url": "https://www.amazon.it/dp/B0D5HVD8G6",
-      "immagine": "https://m.media-amazon.com/images/I/51sHjze2kWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 38.19,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: media 90gg 38,19€ (Prezzaffari), precedente minimo Amazon 34,31€ (Camel).",
-      "trovata_il": "2026-12-10T08:22:17+01:00"
-    },
-    {
-      "id": "B0DGHMQ9KH",
-      "titolo": "Apple Custodia MagSafe in silicone per iPhone 16 Plus - Nero",
-      "url": "https://www.amazon.it/dp/B0DGHMQ9KH",
-      "immagine": "https://m.media-amazon.com/images/I/51VwZLMaMiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.9,
-      "prezzo_abituale": 37.65,
-      "minimo_storico": 19.9,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico; media 90gg 37,65€ (Prezzaffari), listino 59€.",
-      "trovata_il": "2026-12-10T08:22:17+01:00"
     }
   ]
 }
