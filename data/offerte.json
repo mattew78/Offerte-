@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T19:17:49+01:00",
+  "aggiornato": "2026-12-12T19:33:04+01:00",
   "offerte": [
+    {
+      "id": "B0BGSYRXLD",
+      "titolo": "Canon ZOEMINI 2 Stampante fotografica portatile Bluetooth + 20 foto (bianco perla)",
+      "url": "https://www.amazon.it/dp/B0BGSYRXLD",
+      "immagine": "https://m.media-amazon.com/images/I/41obJ1PGuyL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 86.99,
+      "prezzo_abituale": 106.88,
+      "minimo_storico": 82.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna al minimo degli ultimi 12 mesi (86,99€), vicino al minimo storico 82,99€ (2023); media 90 giorni 106,88€ (Prezzaffari).",
+      "trovata_il": "2026-12-12T19:33:04+01:00"
+    },
     {
       "id": "B0FSZNC4NV",
       "titolo": "roborock F25 ACE Pro Aspirapolvere Lavapavimenti Senza Fili 25000Pa, autopulizia acqua calda",
@@ -2979,21 +2994,6 @@
       "venditore": "LAICA (spedito da Amazon)",
       "nota": "Al minimo storico (118,70€, uguale ai minimi di novembre); media 90gg 141€, listino 169,90€.",
       "trovata_il": "2026-12-10T11:52:37+01:00"
-    },
-    {
-      "id": "B0GFB2WX82",
-      "titolo": "Sony WF-1000XM6 Auricolari Wireless con Cancellazione del Rumore, Argento",
-      "url": "https://www.amazon.it/dp/B0GFB2WX82",
-      "immagine": "https://m.media-amazon.com/images/I/51+xqq0APbL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 236.99,
-      "prezzo_abituale": 284.77,
-      "minimo_storico": 236.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Prezzaffari: minimo precedente 239€, media 90gg 284,77€; listino 299€). Venduto e spedito da Amazon, versione argento.",
-      "trovata_il": "2026-12-10T11:39:47+01:00"
     }
   ]
 }
