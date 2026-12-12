@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T14:08:12+01:00",
+  "aggiornato": "2026-12-12T14:48:55+01:00",
   "offerte": [
+    {
+      "id": "B0GFN72RL1",
+      "titolo": "Soundcore di Anker Boom Go 3i, cassa Bluetooth portatile IP68, 15W",
+      "url": "https://www.amazon.it/dp/B0GFN72RL1",
+      "immagine": "https://m.media-amazon.com/images/I/81GR8j62iWL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 42.99,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 42.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (prima 47,49€ su CamelCamelCamel), media 53,42€.",
+      "trovata_il": "2026-12-12T14:48:55+01:00"
+    },
     {
       "id": "B0GF446459",
       "titolo": "Garmin Venu X1 51mm, smartwatch GPS AMOLED 2\", French Grey",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Prezzaffari (19,99€; media 30gg 28,05€, media 90gg 29,29€, max 90gg 35,84€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T09:36:42+01:00"
-    },
-    {
-      "id": "B0H2JXW744",
-      "titolo": "Sony BRAVIA 7 II True RGB 55 Inch TV, 4K Smart TV (Google TV), RGB LED, XR Processor with ",
-      "url": "https://www.amazon.it/dp/B0H2JXW744",
-      "immagine": "https://m.media-amazon.com/images/I/819Zn+lJUiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1574.25,
-      "prezzo_abituale": 2099.0,
-      "minimo_storico": 1574.25,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico TracciaPrezzo (da 08/2026, max 2.099€; media 30gg 1.856,93€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
     }
   ]
 }
