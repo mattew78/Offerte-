@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-12T19:47:15+01:00",
+  "aggiornato": "2026-12-12T20:04:52+01:00",
   "offerte": [
+    {
+      "id": "B088PHB8SV",
+      "titolo": "SEVERIN BA 3261 Ferro da stiro a vapore e secco 2400W, colpo vapore 85 g, antigoccia e autopulente",
+      "url": "https://www.amazon.it/dp/B088PHB8SV",
+      "immagine": "https://m.media-amazon.com/images/I/31YY0MOBCTL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 14.99,
+      "prezzo_abituale": 24.99,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "14,99€ venduto e spedito da Amazon: -40% sul prezzo abituale di 24,99€ (Camel) e -63% sul listino 39,99€; segnalato come 'errore o affare' da erroridiprezzo, può terminare presto.",
+      "trovata_il": "2026-12-12T20:04:52+01:00"
+    },
+    {
+      "id": "B0GWLN2Y14",
+      "titolo": "Soundcore di Anker Liberty 5 Pro Max, cuffie Bluetooth con ANC e Smart Case",
+      "url": "https://www.amazon.it/dp/B0GWLN2Y14",
+      "immagine": "https://m.media-amazon.com/images/I/51mVayapphL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.99,
+      "prezzo_abituale": 240.1,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Minimo storico: 199,99€ è il prezzo più basso mai registrato su Prezzaffari (media 90 giorni 240,10€, listino 249,99€). Venduto da AnkerDirect, spedito da Amazon.",
+      "trovata_il": "2026-12-12T20:04:52+01:00"
+    },
     {
       "id": "B07W8P3MV6",
       "titolo": "Logitech G Astro A50 X LIGHTSPEED cuffie gaming wireless + base di ricarica (PS5, Xbox, PC, Switch)",
@@ -2964,36 +2994,6 @@
       "venditore": "OBSBOT Official Store (spedito da Amazon)",
       "nota": "Nuovo minimo storico: Camel min precedente 149€, media 183€; listino 199€.",
       "trovata_il": "2026-12-10T11:54:19+01:00"
-    },
-    {
-      "id": "B0DT9MMZTL",
-      "titolo": "UGREEN FineCam Lite Webcam 4K 30FPS con messa a fuoco automatica",
-      "url": "https://www.amazon.it/dp/B0DT9MMZTL",
-      "immagine": "https://m.media-amazon.com/images/I/619KR4eEZkL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 28.48,
-      "prezzo_abituale": 37.49,
-      "minimo_storico": 28.48,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Di nuovo al minimo storico 28,48€ (Prezzaffari), ieri 37,49€; listino 46,99€.",
-      "trovata_il": "2026-12-10T11:54:19+01:00"
-    },
-    {
-      "id": "B0G2T3L84G",
-      "titolo": "FRITZ!Box 6850 4G Edition International, modem router 4G con Wi-Fi Dual Band, Mesh, DECT",
-      "url": "https://www.amazon.it/dp/B0G2T3L84G",
-      "immagine": "https://m.media-amazon.com/images/I/31qH7z0wQDL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 145.99,
-      "prezzo_abituale": 172.82,
-      "minimo_storico": 145.99,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "FRITZ! (store ufficiale)",
-      "nota": "Nuovo minimo storico: Camel min precedente 149,99€, media 172,82€; listino 229€. Prezzo più basso 30gg Amazon = 145,99€.",
-      "trovata_il": "2026-12-10T11:53:37+01:00"
     }
   ]
 }
