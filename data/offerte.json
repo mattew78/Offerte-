@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T05:40:17+01:00",
+  "aggiornato": "2026-12-12T06:21:42+01:00",
   "offerte": [
+    {
+      "id": "B0H26RB46K",
+      "titolo": "Xiaomi TV FX Mini LED 43\" QD Mini LED Smart TV 4K UHD, Fire TV",
+      "url": "https://www.amazon.it/dp/B0H26RB46K",
+      "immagine": "https://m.media-amazon.com/images/I/41qbMJk5o0L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 293,
+      "prezzo_abituale": 349,
+      "minimo_storico": 293,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (segnalato su Telegram; CamelCamelCamel registrava 309€ a luglio), prezzo più basso dei 30 giorni.",
+      "trovata_il": "2026-12-12T06:21:42+01:00"
+    },
     {
       "id": "B07VDM482D",
       "titolo": "Ardes KOOKIE ONE Fornello elettrico a induzione 2000 W, piastra singola, display touch",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico; prezzo più basso ultimi 30gg su Amazon 69,99€.",
-      "trovata_il": "2026-12-10T08:22:17+01:00"
-    },
-    {
-      "id": "B0HJ6CQ8N9",
-      "titolo": "Lenovo IdeaPad Slim 3 14\" Notebook, AMD Ryzen 7 155, 16GB RAM, 512GB SSD",
-      "url": "https://www.amazon.it/dp/B0HJ6CQ8N9",
-      "immagine": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SL1080_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 749.0,
-      "prezzo_abituale": 1049.0,
-      "minimo_storico": 749.0,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); prezzo più basso ultimi 30gg 1.049€. Alimentatore non incluso.",
       "trovata_il": "2026-12-10T08:22:17+01:00"
     }
   ]
