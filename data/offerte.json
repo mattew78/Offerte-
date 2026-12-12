@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T09:24:58+01:00",
+  "aggiornato": "2026-12-12T09:40:46+01:00",
   "offerte": [
+    {
+      "id": "B0DR2TXYW7",
+      "titolo": "Girmi MX04 frullatore a immersione 400 W",
+      "url": "https://www.amazon.it/dp/B0DR2TXYW7",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 12.34,
+      "prezzo_abituale": 21.65,
+      "minimo_storico": 12.34,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 12,38€ su CamelCamelCamel), media 21,65€.",
+      "trovata_il": "2026-12-12T09:40:46+01:00"
+    },
     {
       "id": "B0DDXVMV2N",
       "titolo": "SONOFF ZBMINIR2 interruttore smart Zigbee senza neutro, 2 pezzi",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Set da 4 al minimo storico; fino a inizio novembre 86-99€ (Prezzaffari).",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B0FSTDQGXX",
-      "titolo": "JBL Tune 530 Cuffie con filo on-ear, Blu",
-      "url": "https://www.amazon.it/dp/B0FSTDQGXX",
-      "immagine": "https://m.media-amazon.com/images/I/61URvZLhZAL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.16,
-      "prezzo_abituale": 38.36,
-      "minimo_storico": 24.16,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: -37% vs media 90gg 38,36€ (Prezzaffari).",
       "trovata_il": "2026-12-10T08:42:38+01:00"
     }
   ]
