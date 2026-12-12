@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T08:51:14+01:00",
+  "aggiornato": "2026-12-12T09:24:58+01:00",
   "offerte": [
+    {
+      "id": "B0DDXVMV2N",
+      "titolo": "SONOFF ZBMINIR2 interruttore smart Zigbee senza neutro, 2 pezzi",
+      "url": "https://www.amazon.it/dp/B0DDXVMV2N",
+      "immagine": "https://m.media-amazon.com/images/I/51KABU0PI1L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.91,
+      "prezzo_abituale": 23.48,
+      "minimo_storico": 14.91,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Di nuovo al minimo storico (Prezzaffari); la settimana scorsa costava 29,44€, media 90 giorni 21,26€.",
+      "trovata_il": "2026-12-12T09:24:58+01:00"
+    },
     {
       "id": "B0H75Y47N1",
       "titolo": "Lenovo IdeaPad Slim 3 notebook 15\" IPS, Intel Core 5 320",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico: -37% vs media 90gg 38,36€ (Prezzaffari).",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B0DTQ95TC7",
-      "titolo": "Princess Friggitrice ad aria Dual Heat 8 L, 2000 W",
-      "url": "https://www.amazon.it/dp/B0DTQ95TC7",
-      "immagine": "https://m.media-amazon.com/images/I/71XTlT3E4PL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.99,
-      "prezzo_abituale": 89.99,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico; minimo 30gg Amazon 59,99€, a ottobre 89,99€ (Prezzaffari).",
       "trovata_il": "2026-12-10T08:42:38+01:00"
     }
   ]
