@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T03:10:52+01:00",
+  "aggiornato": "2026-12-12T05:10:26+01:00",
   "offerte": [
+    {
+      "id": "B0D9KN4KYB",
+      "titolo": "Samsung Auricolari EO-IC100 con connettore USB Type-C, Nero",
+      "url": "https://www.amazon.it/dp/B0D9KN4KYB",
+      "immagine": "https://m.media-amazon.com/images/I/315S9BIWP-L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.55,
+      "prezzo_abituale": 16.67,
+      "minimo_storico": 11.55,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (CamelCamelCamel), media 16,67€; listino 29,90€.",
+      "trovata_il": "2026-12-12T05:10:26+01:00"
+    },
     {
       "id": "B0F936ZL31",
       "titolo": "Anker Prime Power Bank Black Myth: Wukong Edition, caricatore portatile",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (TracciaPrezzo, prima 3.299€); media 30gg 3.371€. Consegna metà gennaio.",
       "trovata_il": "2026-12-10T08:22:17+01:00"
-    },
-    {
-      "id": "B0B2VQ462Z",
-      "titolo": "Anker 511 Caricatore USB-C GaN 30W (Nano 3), Bianco",
-      "url": "https://www.amazon.it/dp/B0B2VQ462Z",
-      "immagine": "https://m.media-amazon.com/images/I/21WMidrSOfL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 10.49,
-      "prezzo_abituale": 13.09,
-      "minimo_storico": 10.49,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Al minimo storico (CamelCamelCamel 10,49€, media 13,09€; TracciaPrezzo min 13,99€). Venduto dal marchio, spedito da Amazon.",
-      "trovata_il": "2026-12-10T07:56:22+01:00"
     }
   ]
 }
