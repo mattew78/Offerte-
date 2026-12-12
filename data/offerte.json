@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T20:40:58+01:00",
+  "aggiornato": "2026-12-12T20:53:26+01:00",
   "offerte": [
+    {
+      "id": "B0DX8B9K9S",
+      "titolo": "Ring Videocamera esterna Plus Power-Over-Ethernet (ultimo modello), video 2K",
+      "url": "https://www.amazon.it/dp/B0DX8B9K9S",
+      "immagine": "https://m.media-amazon.com/images/I/51uKbHmB4RL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 64.99,
+      "prezzo_abituale": 129.32,
+      "minimo_storico": 64.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 64,99€ (media 90 giorni 129,32€ Prezzaffari, a 159,99€ fino a fine ottobre; min 30 giorni Amazon 74,99€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-12T20:53:26+01:00"
+    },
     {
       "id": "B0F3J363BH",
       "titolo": "SoundPEATS Air5 Pro Auricolari In-Ear ANC 55dB Hi-Res 37h BT5.4",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "MOVA_Official (spedito da Amazon)",
       "nota": "Minimo storico (Prezzaffari), -23% vs media 90 giorni 390,26€. Venduto dallo store ufficiale MOVA, spedito da Amazon.",
-      "trovata_il": "2026-12-10T12:57:31+01:00"
-    },
-    {
-      "id": "B0GVG68LQK",
-      "titolo": "Sony INZONE H6 Air Cuffie Gaming Open-Back, 360 Spatial Sound, 199 g, PC/PS5 (Nero)",
-      "url": "https://www.amazon.it/dp/B0GVG68LQK",
-      "immagine": "https://m.media-amazon.com/images/I/61gUYp1ed1L.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 149.0,
-      "prezzo_abituale": 187.1,
-      "minimo_storico": 149.0,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), -20% vs media 90 giorni 187,10€. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T12:57:31+01:00"
     }
   ]
