@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T02:20:43+01:00",
+  "aggiornato": "2026-12-12T02:53:43+01:00",
   "offerte": [
+    {
+      "id": "B07B7NXV4R",
+      "titolo": "SwitchBot Bot, interruttore robot intelligente (controllo app Bluetooth o timer)",
+      "url": "https://www.amazon.it/dp/B07B7NXV4R",
+      "immagine": "https://m.media-amazon.com/images/I/71hmmAVrNUL._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 18,
+      "prezzo_abituale": 29.61,
+      "minimo_storico": 18,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "SwitchBot (spedito da Amazon)",
+      "nota": "Al minimo storico di 18€ (CamelCamelCamel); media 29,61€, era 27,58€ a fine novembre.",
+      "trovata_il": "2026-12-12T02:53:43+01:00"
+    },
     {
       "id": "B0D1RHN5WW",
       "titolo": "Krups Nespresso Pixie, macchina per caffè a capsule, Titan, XN306TK",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (7,99€ nel 2019; media Camel 11,73€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T07:39:41+01:00"
-    },
-    {
-      "id": "B0H9S2WFHH",
-      "titolo": "ECOVACS T90S Pro OMNI Robot Aspirapolvere Lavapavimenti 40.000 Pa",
-      "url": "https://www.amazon.it/dp/B0H9S2WFHH",
-      "immagine": "https://m.media-amazon.com/images/I/41zuJhHWrvL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499.0,
-      "prezzo_abituale": 799.0,
-      "minimo_storico": 499.0,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
-      "nota": "Minimo storico dal lancio (TracciaPrezzo: 799€ → 499€; Amazon indica 499€ come minimo 30 giorni). Venditore ufficiale, spedito da Amazon.",
-      "trovata_il": "2026-12-10T07:20:10+01:00"
     }
   ]
 }
