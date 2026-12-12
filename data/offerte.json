@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T19:33:04+01:00",
+  "aggiornato": "2026-12-12T19:47:15+01:00",
   "offerte": [
+    {
+      "id": "B07W8P3MV6",
+      "titolo": "Logitech G Astro A50 X LIGHTSPEED cuffie gaming wireless + base di ricarica (PS5, Xbox, PC, Switch)",
+      "url": "https://www.amazon.it/dp/B07W8P3MV6",
+      "immagine": "https://m.media-amazon.com/images/I/41S+GF-fE1L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 249.99,
+      "prezzo_abituale": 292.41,
+      "minimo_storico": 264.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 249,99€ venduto e spedito da Amazon (precedente minimo 264,99€ a nov 2026, media 90 giorni 292,41€ su Prezzaffari; listino 349,99€).",
+      "trovata_il": "2026-12-12T19:47:15+01:00"
+    },
     {
       "id": "B0BGSYRXLD",
       "titolo": "Canon ZOEMINI 2 Stampante fotografica portatile Bluetooth + 20 foto (bianco perla)",
@@ -2979,21 +2994,6 @@
       "venditore": "FRITZ! (store ufficiale)",
       "nota": "Nuovo minimo storico: Camel min precedente 149,99€, media 172,82€; listino 229€. Prezzo più basso 30gg Amazon = 145,99€.",
       "trovata_il": "2026-12-10T11:53:37+01:00"
-    },
-    {
-      "id": "B0F8J8C8K1",
-      "titolo": "LAICA VT3220 Macchina Sottovuoto 20L/min, Doppia Pompa, Argento",
-      "url": "https://www.amazon.it/dp/B0F8J8C8K1",
-      "immagine": "https://m.media-amazon.com/images/I/71gZ9gxHWVL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 118.7,
-      "prezzo_abituale": 149.9,
-      "minimo_storico": 118.7,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "LAICA (spedito da Amazon)",
-      "nota": "Al minimo storico (118,70€, uguale ai minimi di novembre); media 90gg 141€, listino 169,90€.",
-      "trovata_il": "2026-12-10T11:52:37+01:00"
     }
   ]
 }
