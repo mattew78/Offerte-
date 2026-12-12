@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-12T12:40:41+01:00",
+  "aggiornato": "2026-12-12T14:08:12+01:00",
   "offerte": [
+    {
+      "id": "B0GF446459",
+      "titolo": "Garmin Venu X1 51mm, smartwatch GPS AMOLED 2\", French Grey",
+      "url": "https://www.amazon.it/dp/B0GF446459",
+      "immagine": "https://m.media-amazon.com/images/I/71-RiHQ4bUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 418.46,
+      "prezzo_abituale": 699.99,
+      "minimo_storico": 418.46,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul listino 699,99€; a fine novembre era a circa 560€: probabile nuovo minimo.",
+      "trovata_il": "2026-12-12T14:08:12+01:00"
+    },
+    {
+      "id": "B0H26TKHL5",
+      "titolo": "Xiaomi TV FX Mini LED 65\" QD Mini LED 4K, Fire TV, HDR10+ (2026)",
+      "url": "https://www.amazon.it/dp/B0H26TKHL5",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 569,
+      "prezzo_abituale": 649,
+      "minimo_storico": 569,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: su CamelCamelCamel era 599€ ad agosto.",
+      "trovata_il": "2026-12-12T14:08:12+01:00"
+    },
     {
       "id": "B0FQGRG73S",
       "titolo": "Apple Watch Ultra 3 GPS + Cellular, cassa 49 mm in titanio naturale, cinturino Ocean blu salmastro",
@@ -2963,36 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico TracciaPrezzo (da 08/2026, max 2.099€; media 30gg 1.856,93€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0H2JSJ8QM",
-      "titolo": "Sony BRAVIA 7 II True RGB 65 Inch TV, 4K Smart TV (Google TV), RGB LED, XR Processor with ",
-      "url": "https://www.amazon.it/dp/B0H2JSJ8QM",
-      "immagine": "https://m.media-amazon.com/images/I/819Zn+lJUiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1724.25,
-      "prezzo_abituale": 2299.0,
-      "minimo_storico": 1724.0,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico TracciaPrezzo (1.724€, da 11/2026; media 30gg 2.022,12€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T09:20:33+01:00"
-    },
-    {
-      "id": "B0GHR8R3F3",
-      "titolo": "Samsung Soundbar QS90H, 7.1.2 ch.,330W, Bluetooth, Q-Symphony, Wireless Dolby Atmos",
-      "url": "https://www.amazon.it/dp/B0GHR8R3F3",
-      "immagine": "https://m.media-amazon.com/images/I/61onBz1mAvL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 419.0,
-      "prezzo_abituale": 449.85,
-      "minimo_storico": 419.0,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico TracciaPrezzo (66 rilevazioni da 08/2026; media 90gg 449,85€, max 599€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T09:20:33+01:00"
     }
   ]
