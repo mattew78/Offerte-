@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T14:48:55+01:00",
+  "aggiornato": "2026-12-12T15:07:25+01:00",
   "offerte": [
+    {
+      "id": "B0FKHDLK9X",
+      "titolo": "Belkin UltraCharge Pro caricatore wireless 3 in 1 Qi2 25W certificato",
+      "url": "https://www.amazon.it/dp/B0FKHDLK9X",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 115.04,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 109,59€ (media 115,04€).",
+      "trovata_il": "2026-12-12T15:07:25+01:00"
+    },
     {
       "id": "B0GFN72RL1",
       "titolo": "Soundcore di Anker Boom Go 3i, cassa Bluetooth portatile IP68, 15W",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (TracciaPrezzo da 02/2026, max 109,03€; media 30gg 69,67€; Prezzaffari -36% vs media 90gg). Venduto da Amazon, consegna indicata 4 gennaio.",
-      "trovata_il": "2026-12-10T09:36:42+01:00"
-    },
-    {
-      "id": "B08CHFWHYV",
-      "titolo": "Severin Bollitore Elettrico in Vetro, 0,5 L, Filtro Anticalcare, 1100 W (WK 3472)",
-      "url": "https://www.amazon.it/dp/B08CHFWHYV",
-      "immagine": "https://m.media-amazon.com/images/I/51aHEyDGW7L._SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.99,
-      "prezzo_abituale": 28.05,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Prezzaffari (19,99€; media 30gg 28,05€, media 90gg 29,29€, max 90gg 35,84€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T09:36:42+01:00"
     }
   ]
