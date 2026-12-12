@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T19:06:44+01:00",
+  "aggiornato": "2026-12-12T19:16:52+01:00",
   "offerte": [
+    {
+      "id": "B0CXSZP77T",
+      "titolo": "Midea Lavatrice Slim 9 kg Classe A 1400 giri, motore BLDC (MF10EW90B)",
+      "url": "https://www.amazon.it/dp/B0CXSZP77T",
+      "immagine": "https://m.media-amazon.com/images/I/41xBu1HK9gL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 294.4,
+      "prezzo_abituale": 399.9,
+      "minimo_storico": 294.4,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna al minimo storico Amazon (294,40€, Camel dic 2025); media 350,90€, minimo 30 giorni 399,90€.",
+      "trovata_il": "2026-12-12T19:16:52+01:00"
+    },
     {
       "id": "B0DDYDLPJ4",
       "titolo": "Datacolor Spyder - Calibratore monitor per grafici e fotografi (OLED e LED), SP2024",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari: prezzo più basso mai registrato, media 90gg 66,74€; listino 79,99€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T11:24:23+01:00"
-    },
-    {
-      "id": "B0HC7VG5Z8",
-      "titolo": "Samsung Galaxy Book6 (14\", Intel Core 5, 8GB), 3 anni di garanzia",
-      "url": "https://www.amazon.it/dp/B0HC7VG5Z8",
-      "immagine": "https://m.media-amazon.com/images/I/517h55ZDnrL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 599.0,
-      "prezzo_abituale": 775.83,
-      "minimo_storico": 599.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari: prezzo più basso mai registrato; media 90gg 775,83€; listino 849€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T11:23:05+01:00"
     }
   ]
 }
