@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T19:16:52+01:00",
+  "aggiornato": "2026-12-12T19:17:49+01:00",
   "offerte": [
+    {
+      "id": "B0FSZNC4NV",
+      "titolo": "roborock F25 ACE Pro Aspirapolvere Lavapavimenti Senza Fili 25000Pa, autopulizia acqua calda",
+      "url": "https://www.amazon.it/dp/B0FSZNC4NV",
+      "immagine": "https://m.media-amazon.com/images/I/71YyIdP4byL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 349.0,
+      "prezzo_abituale": 572.71,
+      "minimo_storico": 349.0,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: Camel minimo Amazon precedente 429€ (ago 2026), media 572,71€, listino 649€ (-46%).",
+      "trovata_il": "2026-12-12T19:17:49+01:00"
+    },
     {
       "id": "B0CXSZP77T",
       "titolo": "Midea Lavatrice Slim 9 kg Classe A 1400 giri, motore BLDC (MF10EW90B)",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Prezzaffari: minimo precedente 239€, media 90gg 284,77€; listino 299€). Venduto e spedito da Amazon, versione argento.",
       "trovata_il": "2026-12-10T11:39:47+01:00"
-    },
-    {
-      "id": "B0DHL7WWMQ",
-      "titolo": "JBL Endurance Race 2, Auricolari Bluetooth True Wireless sportivi, Nero",
-      "url": "https://www.amazon.it/dp/B0DHL7WWMQ",
-      "immagine": "https://m.media-amazon.com/images/I/51B0BUm83zL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 66.74,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari: prezzo più basso mai registrato, media 90gg 66,74€; listino 79,99€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T11:24:23+01:00"
     }
   ]
 }
