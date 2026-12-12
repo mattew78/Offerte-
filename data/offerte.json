@@ -1,6 +1,34 @@
 {
-  "aggiornato": "2026-12-12T10:17:41+01:00",
+  "aggiornato": "2026-12-12T10:52:12+01:00",
   "offerte": [
+    {
+      "id": "B0HF1SZCZL",
+      "titolo": "Dyson R2 Nurovi Wash+Dry Robot Aspirapolvere Lavapavimenti (2026)",
+      "url": "https://www.amazon.it/dp/B0HF1SZCZL",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 549,
+      "prezzo_abituale": 599,
+      "minimo_storico": 549,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto il minimo dei 30 giorni (599€): minimo storico per questo modello 2026.",
+      "trovata_il": "2026-12-12T10:52:12+01:00"
+    },
+    {
+      "id": "B0H4Q8YCNN",
+      "titolo": "UGREEN Nexode Zapix 65W Caricatore USB C con Cavo USB C 1 m",
+      "url": "https://www.amazon.it/dp/B0H4Q8YCNN",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Minimo storico.",
+      "trovata_il": "2026-12-12T10:52:12+01:00"
+    },
     {
       "id": "B0FQGGJ916",
       "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm alluminio Jet Black, cinturino Sport nero S/M",
@@ -2968,36 +2996,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prec. minimo Amazon 28,71€ (CamelCamelCamel, dal 2020), media 29,57€; Prezzaffari -35% vs media 90gg.",
       "trovata_il": "2026-12-10T09:09:38+01:00"
-    },
-    {
-      "id": "B0CJ95K8YV",
-      "titolo": "Mario vs. Donkey Kong - Nintendo Switch, Ed. Italiana",
-      "url": "https://www.amazon.it/dp/B0CJ95K8YV",
-      "immagine": "https://m.media-amazon.com/images/I/81GvdH1DjUL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (CamelCamelCamel, dal 06/12): prima mai sotto 39,99€ (TracciaPrezzo dal 2023); media 41,25€.",
-      "trovata_il": "2026-12-10T09:09:38+01:00"
-    },
-    {
-      "id": "B0DP7RMFS5",
-      "titolo": "Samsung Rugged FlipSuit Case per Galaxy S25 Ultra con card NFC, Nero",
-      "url": "https://www.amazon.it/dp/B0DP7RMFS5",
-      "immagine": "https://m.media-amazon.com/images/I/41oqA0FjKaL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.36,
-      "prezzo_abituale": 17.35,
-      "minimo_storico": 9.36,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cover originale Samsung (listino 54,90€): -46% vs prezzo mediano Amazon 17,35€; nuovo minimo storico (prec. 14,33€ CamelCamelCamel).",
-      "trovata_il": "2026-12-10T08:56:28+01:00"
     }
   ]
 }
