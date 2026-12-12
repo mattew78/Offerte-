@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-12T02:53:43+01:00",
+  "aggiornato": "2026-12-12T03:10:52+01:00",
   "offerte": [
+    {
+      "id": "B0F936ZL31",
+      "titolo": "Anker Prime Power Bank Black Myth: Wukong Edition, caricatore portatile",
+      "url": "https://www.amazon.it/dp/B0F936ZL31",
+      "immagine": "https://m.media-amazon.com/images/I/61mD7mSnM5L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 148.27,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: il precedente era 119€ (CamelCamelCamel), media 148,27€.",
+      "trovata_il": "2026-12-12T03:10:52+01:00"
+    },
+    {
+      "id": "B0B1QPMNYR",
+      "titolo": "Marshall Acton III altoparlante Bluetooth, Nero",
+      "url": "https://www.amazon.it/dp/B0B1QPMNYR",
+      "immagine": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 159.49,
+      "prezzo_abituale": 205.59,
+      "minimo_storico": 157.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Optimizon Retail (spedito da Amazon)",
+      "nota": "Scende da 169€ a 159,49€, a un passo dal minimo storico di 157,99€ (CamelCamelCamel); media 205,59€.",
+      "trovata_il": "2026-12-12T03:10:52+01:00"
+    },
+    {
+      "id": "B0853TQ457",
+      "titolo": "Girmi TS03 tostiera 750 W, piastre antiaderenti",
+      "url": "https://www.amazon.it/dp/B0853TQ457",
+      "immagine": "https://m.media-amazon.com/images/I/61+tMlRtdNL._AC_SL1024_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.21,
+      "prezzo_abituale": 20.36,
+      "minimo_storico": 15.21,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon, al minimo storico (CamelCamelCamel); media 20,36€.",
+      "trovata_il": "2026-12-12T03:10:52+01:00"
+    },
     {
       "id": "B07B7NXV4R",
       "titolo": "SwitchBot Bot, interruttore robot intelligente (controllo app Bluetooth o timer)",
@@ -2955,51 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Al minimo storico (CamelCamelCamel 10,49€, media 13,09€; TracciaPrezzo min 13,99€). Venduto dal marchio, spedito da Amazon.",
       "trovata_il": "2026-12-10T07:56:22+01:00"
-    },
-    {
-      "id": "B0DJ8VV2TT",
-      "titolo": "BEKO Deumidificatore BDPM020, 20 L/giorno, gas R290, timer 24h",
-      "url": "https://www.amazon.it/dp/B0DJ8VV2TT",
-      "immagine": "https://m.media-amazon.com/images/I/71mICOe0omL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 117.99,
-      "prezzo_abituale": 149.95,
-      "minimo_storico": 117.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: sotto il minimo Amazon di 154,99€ su CamelCamelCamel; media 30 giorni 149,95€ (TracciaPrezzo). Listino 249,99€.",
-      "trovata_il": "2026-12-10T07:39:41+01:00"
-    },
-    {
-      "id": "B0DB5DMDW3",
-      "titolo": "Logitech ERGO M575S mouse trackball wireless, Grafite",
-      "url": "https://www.amazon.it/dp/B0DB5DMDW3",
-      "immagine": "https://m.media-amazon.com/images/I/51ncb3XF4ML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 31.57,
-      "prezzo_abituale": 44.92,
-      "minimo_storico": 31.57,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel: 31,57€, media 44,92€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T07:39:41+01:00"
-    },
-    {
-      "id": "B00552K0GM",
-      "titolo": "Logitech M185 Mouse Wireless 2,4 GHz con mini ricevitore USB, Grigio",
-      "url": "https://www.amazon.it/dp/B00552K0GM",
-      "immagine": "https://m.media-amazon.com/images/I/51WN5aXZWIL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.02,
-      "prezzo_abituale": 11.73,
-      "minimo_storico": 7.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (7,99€ nel 2019; media Camel 11,73€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T07:39:41+01:00"
     }
   ]
 }
