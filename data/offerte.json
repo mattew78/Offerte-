@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T15:07:25+01:00",
+  "aggiornato": "2026-12-12T15:20:11+01:00",
   "offerte": [
+    {
+      "id": "B0GGRHTZQ5",
+      "titolo": "Dell 27 Monitor Gaming SE2726HG, Full HD, 240Hz, Fast IPS",
+      "url": "https://www.amazon.it/dp/B0GGRHTZQ5",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 101.25,
+      "prezzo_abituale": 135,
+      "minimo_storico": 101.25,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: su CamelCamelCamel era 108€ a settembre.",
+      "trovata_il": "2026-12-12T15:20:11+01:00"
+    },
     {
       "id": "B0FKHDLK9X",
       "titolo": "Belkin UltraCharge Pro caricatore wireless 3 in 1 Qi2 25W certificato",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "-53% sul listino Amazon (37,99€); segnalato come minimo storico da Scontiamolo, CamelCamelCamel senza storico. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T09:57:47+01:00"
-    },
-    {
-      "id": "B0FNRGVFFN",
-      "titolo": "Lagostina Rosé, Set 3 Padelle Antiaderenti Ø 20/24/28 cm, Colore Oro Rosa, rivestimento Titanio, Thermo-Signal, induzione",
-      "url": "https://www.amazon.it/dp/B0FNRGVFFN",
-      "immagine": "https://m.media-amazon.com/images/I/512aozBDQEL._SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.99,
-      "prezzo_abituale": 69.67,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (TracciaPrezzo da 02/2026, max 109,03€; media 30gg 69,67€; Prezzaffari -36% vs media 90gg). Venduto da Amazon, consegna indicata 4 gennaio.",
-      "trovata_il": "2026-12-10T09:36:42+01:00"
     }
   ]
 }
