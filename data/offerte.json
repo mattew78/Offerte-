@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T16:35:24+01:00",
+  "aggiornato": "2026-12-12T16:46:34+01:00",
   "offerte": [
+    {
+      "id": "B0FM7BWR4Z",
+      "titolo": "Tineco PURE ONE Aspirapolvere Senza Fili S70 (Orange) Aspirazione 260AW",
+      "url": "https://www.amazon.it/dp/B0FM7BWR4Z",
+      "immagine": "https://m.media-amazon.com/images/I/71DaGW3NcSL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 236.55,
+      "prezzo_abituale": 396.14,
+      "minimo_storico": 236.55,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: sotto i 249€ già segnalati; media Amazon 396€ (CamelCamelCamel), listino 499€.",
+      "trovata_il": "2026-12-12T16:46:34+01:00"
+    },
     {
       "id": "B0GWN8FYTQ",
       "titolo": "LG OLED evo AI 55 Pollici, Serie C6 2026 Smart TV 4K - OLED55C64LA",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (Prezzaffari: minimo 50,99€ il 12/11, media 90gg 87,10€, ultime settimane 69,99€; listino 99,99€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T10:20:14+01:00"
-    },
-    {
-      "id": "B0F5FKXFDH",
-      "titolo": "Nuovo Amazon Alexa Tablet 11, 8 GB RAM, 64 GB, schermo 2,5K da 11\", Google Play, Grafite",
-      "url": "https://www.amazon.it/dp/B0F5FKXFDH",
-      "immagine": "https://m.media-amazon.com/images/I/71vaYh8ervL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.0,
-      "prezzo_abituale": 288.0,
-      "minimo_storico": 199.0,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Prezzaffari; minimo 30gg Amazon 199,99€, media 90gg 288€, listino 329,99€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T10:00:12+01:00"
     }
   ]
 }
