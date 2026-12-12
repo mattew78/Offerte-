@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T10:52:12+01:00",
+  "aggiornato": "2026-12-12T11:39:37+01:00",
   "offerte": [
+    {
+      "id": "B0DM6J84LM",
+      "titolo": "Ninja Blast Max, Frullatore Portatile da 570ml, 3 Funzioni, Grigio",
+      "url": "https://www.amazon.it/dp/B0DM6J84LM",
+      "immagine": "https://m.media-amazon.com/images/I/619d70tC8xL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 65.99,
+      "prezzo_abituale": 88.86,
+      "minimo_storico": 65.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (media CamelCamelCamel 88,86€, listino 99,99€).",
+      "trovata_il": "2026-12-12T11:39:37+01:00"
+    },
     {
       "id": "B0HF1SZCZL",
       "titolo": "Dyson R2 Nurovi Wash+Dry Robot Aspirapolvere Lavapavimenti (2026)",
@@ -2980,21 +2995,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: -42% vs media Amazon 40,16€ (prec. minimo 34,68€ CamelCamelCamel); min30 Amazon 30,89€.",
-      "trovata_il": "2026-12-10T09:09:38+01:00"
-    },
-    {
-      "id": "B07L953VTQ",
-      "titolo": "Sega Mega Drive Classics - Nintendo Switch",
-      "url": "https://www.amazon.it/dp/B07L953VTQ",
-      "immagine": "https://m.media-amazon.com/images/I/71Gnc54sOTL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 29.57,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prec. minimo Amazon 28,71€ (CamelCamelCamel, dal 2020), media 29,57€; Prezzaffari -35% vs media 90gg.",
       "trovata_il": "2026-12-10T09:09:38+01:00"
     }
   ]
