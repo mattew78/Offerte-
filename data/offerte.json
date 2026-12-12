@@ -1,6 +1,35 @@
 {
-  "aggiornato": "2026-12-12T09:40:46+01:00",
+  "aggiornato": "2026-12-12T09:54:20+01:00",
   "offerte": [
+    {
+      "id": "B07RBMXVG2",
+      "titolo": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
+      "url": "https://www.amazon.it/dp/B07RBMXVG2",
+      "immagine": "https://m.media-amazon.com/images/I/71RZNwAPk1L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 17.99,
+      "prezzo_abituale": 25.47,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (media CamelCamelCamel 25,47€, min 30 gg 23,90€).",
+      "trovata_il": "2026-12-12T09:54:20+01:00"
+    },
+    {
+      "id": "B0HJZ3P9VG",
+      "titolo": "Xiaomi Watch S5 41mm Smartwatch, Batteria 14 Giorni, GPS, NFC Google Wallet",
+      "url": "https://www.amazon.it/dp/B0HJZ3P9VG",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 203.99,
+      "prezzo_abituale": 239.99,
+      "minimo_storico": 203.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Xiaomi Official Store EU (spedito da Amazon)",
+      "nota": "Minimo storico per un modello appena uscito.",
+      "trovata_il": "2026-12-12T09:54:20+01:00"
+    },
     {
       "id": "B0DR2TXYW7",
       "titolo": "Girmi MX04 frullatore a immersione 400 W",
@@ -2969,36 +2998,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari): -33% vs media 90gg 126,35€; era 129€ a ottobre.",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B0FH5JPQ3Z",
-      "titolo": "NBA 2K26 Standard Edition PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0FH5JPQ3Z",
-      "immagine": "https://m.media-amazon.com/images/I/814skI0GHjL.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 34.28,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: prima stabile a 34,28€ (Prezzaffari).",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B0F2TQBG6T",
-      "titolo": "Life360 Tile - Localizzatore Bluetooth, confezione da 4",
-      "url": "https://www.amazon.it/dp/B0F2TQBG6T",
-      "immagine": "https://m.media-amazon.com/images/I/615blXJ9AQL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 41.99,
-      "prezzo_abituale": 86.34,
-      "minimo_storico": 41.99,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Set da 4 al minimo storico; fino a inizio novembre 86-99€ (Prezzaffari).",
       "trovata_il": "2026-12-10T08:42:38+01:00"
     }
   ]
