@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-12T09:54:20+01:00",
+  "aggiornato": "2026-12-12T10:03:22+01:00",
   "offerte": [
+    {
+      "id": "B0HNNQH9GX",
+      "titolo": "Midea Asciugatrice a Pompa di Calore 8 kg Classe A++ Asciugatura Rapida 35'",
+      "url": "https://www.amazon.it/dp/B0HNNQH9GX",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 359.9,
+      "prezzo_abituale": 429.9,
+      "minimo_storico": 359.9,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per un modello nuovo (min 30 gg 359,90€).",
+      "trovata_il": "2026-12-12T10:03:22+01:00"
+    },
     {
       "id": "B07RBMXVG2",
       "titolo": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
@@ -2983,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico, pari al minimo 30gg; -35% vs media 90gg 139,20€ (Prezzaffari).",
-      "trovata_il": "2026-12-10T08:42:38+01:00"
-    },
-    {
-      "id": "B0FMYGNYMB",
-      "titolo": "Haier Friggitrice ad Aria Doppio Cassetto 11L, 8 funzioni",
-      "url": "https://www.amazon.it/dp/B0FMYGNYMB",
-      "immagine": "https://m.media-amazon.com/images/I/61o8yiCpQeL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 84.73,
-      "prezzo_abituale": 126.35,
-      "minimo_storico": 84.73,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari): -33% vs media 90gg 126,35€; era 129€ a ottobre.",
       "trovata_il": "2026-12-10T08:42:38+01:00"
     }
   ]
