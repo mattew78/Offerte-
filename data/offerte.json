@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T15:34:13+01:00",
+  "aggiornato": "2026-12-12T16:17:33+01:00",
   "offerte": [
+    {
+      "id": "B0GX6QQ68P",
+      "titolo": "Dyson Cyclone V10 Aspirapolvere Senza Filo, Adattatore per Angoli Nascosti",
+      "url": "https://www.amazon.it/dp/B0GX6QQ68P",
+      "immagine": "https://m.media-amazon.com/images/I/61PDXw5y9QL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 329,
+      "prezzo_abituale": 386.33,
+      "minimo_storico": 329,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prec. 331€ a nov., CamelCamelCamel); listino 479€, media 386€.",
+      "trovata_il": "2026-12-12T16:17:33+01:00"
+    },
     {
       "id": "B0B12TTTF2",
       "titolo": "Philips Sonicare DiamondClean serie 9000 edizione speciale, spazzolino elettrico",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Prezzaffari: minimo precedente 64,99€, media 90gg 82,87€, prezzo pieno 94,99€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T09:57:47+01:00"
-    },
-    {
-      "id": "B0CJ3F37F3",
-      "titolo": "Sony INZONE Buds - Auricolari gaming True Wireless con Noise Cancelling, PC/PS5 - Bianco",
-      "url": "https://www.amazon.it/dp/B0CJ3F37F3",
-      "immagine": "https://m.media-amazon.com/images/I/61ZrnAvbaCL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 99.0,
-      "prezzo_abituale": 129.0,
-      "minimo_storico": 99.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico (Prezzaffari 99€, 19/11/2026; media 90gg 130,15€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T09:57:47+01:00"
     }
   ]
