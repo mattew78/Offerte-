@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-12T05:19:07+01:00",
+  "aggiornato": "2026-12-12T05:40:17+01:00",
   "offerte": [
+    {
+      "id": "B07VDM482D",
+      "titolo": "Ardes KOOKIE ONE Fornello elettrico a induzione 2000 W, piastra singola, display touch",
+      "url": "https://www.amazon.it/dp/B07VDM482D",
+      "immagine": "https://m.media-amazon.com/images/I/3156eUmgbkL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 38.89,
+      "prezzo_abituale": 46.69,
+      "minimo_storico": 38.89,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon: il precedente era 39,90€ (CamelCamelCamel), media 46,69€.",
+      "trovata_il": "2026-12-12T05:40:17+01:00"
+    },
     {
       "id": "B0CL6YY7D7",
       "titolo": "Bosch TCG3323 Bistecchiera, 2000 Watt, 5 livelli di temperatura, Nero",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari); prezzo più basso ultimi 30gg 1.049€. Alimentatore non incluso.",
-      "trovata_il": "2026-12-10T08:22:17+01:00"
-    },
-    {
-      "id": "B0GWMV9TRX",
-      "titolo": "LG OLED AI 55 pollici Serie B6E 2026 Smart TV 4K - OLED55B6ELC",
-      "url": "https://www.amazon.it/dp/B0GWMV9TRX",
-      "immagine": "https://m.media-amazon.com/images/I/711D5a6whjL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 829.0,
-      "prezzo_abituale": 1008.36,
-      "minimo_storico": 829.0,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); media 90gg 1.008€, Camel 1.499€ a giugno.",
       "trovata_il": "2026-12-10T08:22:17+01:00"
     }
   ]
