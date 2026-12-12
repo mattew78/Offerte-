@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-12T19:05:57+01:00",
+  "aggiornato": "2026-12-12T19:06:44+01:00",
   "offerte": [
+    {
+      "id": "B0DDYDLPJ4",
+      "titolo": "Datacolor Spyder - Calibratore monitor per grafici e fotografi (OLED e LED), SP2024",
+      "url": "https://www.amazon.it/dp/B0DDYDLPJ4",
+      "immagine": "https://m.media-amazon.com/images/I/31E-I5fKOZL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 119.0,
+      "prezzo_abituale": 163.85,
+      "minimo_storico": 119.0,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prec. 127€, CamelCamelCamel); media 163,85€, listino 189€.",
+      "trovata_il": "2026-12-12T19:06:44+01:00"
+    },
+    {
+      "id": "B0DWFYRPFN",
+      "titolo": "De'Longhi Classic EM450.M, Macchina da Caffè Manuale con Schiumatore, 15 bar, acciaio",
+      "url": "https://www.amazon.it/dp/B0DWFYRPFN",
+      "immagine": "https://m.media-amazon.com/images/I/31jxPcNpi0L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 110.0,
+      "prezzo_abituale": 121.28,
+      "minimo_storico": 109.0,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (109€ ago 2026, CamelCamelCamel); media 121,28€, listino 179,90€.",
+      "trovata_il": "2026-12-12T19:06:44+01:00"
+    },
     {
       "id": "B0F6Y4SQX6",
       "titolo": "Moulinex Dual Easy Fry Flex, Friggitrice ad Aria 9L, EZ9228",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari: prezzo più basso mai registrato; media 90gg 775,83€; listino 849€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T11:23:05+01:00"
-    },
-    {
-      "id": "B0FG81WF3N",
-      "titolo": "VITURE Beast Occhiali AR/XR, 174\" 1200p 120Hz, 58° FOV, 1250 nit",
-      "url": "https://www.amazon.it/dp/B0FG81WF3N",
-      "immagine": "https://m.media-amazon.com/images/I/31zbxiewJdL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 519.0,
-      "prezzo_abituale": 699.0,
-      "minimo_storico": 519.0,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "VITURE EU (spedito da Amazon)",
-      "nota": "Minimo storico (Amazon: min 30gg 519€; Camel min precedente 569€, media 622€). Venditore ufficiale del marchio, spedito da Amazon.",
-      "trovata_il": "2026-12-10T11:06:32+01:00"
-    },
-    {
-      "id": "B09B1F74VQ",
-      "titolo": "Logitech G213 Prodigy Tastiera Gaming Cablata + Logitech G203 LIGHTSYNC Mouse Gaming RGB (bundle)",
-      "url": "https://www.amazon.it/dp/B09B1F74VQ",
-      "immagine": "https://m.media-amazon.com/images/I/31sWSkiz1KL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 56.98,
-      "prezzo_abituale": 68.6,
-      "minimo_storico": 54.97,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (Camel: min 54,97€ nel 2022, media 68,60€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T10:49:49+01:00"
     }
   ]
 }
