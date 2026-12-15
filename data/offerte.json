@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-12T20:53:26+01:00",
+  "aggiornato": "2026-12-15T15:50:37+01:00",
   "offerte": [
+    {
+      "id": "B0GS64JBHY",
+      "titolo": "ECOVACS T30e OMNI Robot Aspirapolvere Lavapavimenti 25000 Pa",
+      "url": "https://www.amazon.it/dp/B0GS64JBHY",
+      "immagine": null,
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.0,
+      "prezzo_abituale": 302.14,
+      "minimo_storico": 199.0,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (media 90 gg 302,14€ su Prezzaffari); già segnalato a 249€ il 2/12.",
+      "trovata_il": "2026-12-15T15:50:37+01:00"
+    },
+    {
+      "id": "B0F8QSLQLK",
+      "titolo": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione",
+      "url": "https://www.amazon.it/dp/B0F8QSLQLK",
+      "immagine": null,
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 139.0,
+      "prezzo_abituale": 159.0,
+      "minimo_storico": 139.0,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Tineco (spedito da Amazon)",
+      "nota": "Al minimo storico (139€, stabile da novembre); venduto da Tineco, spedito da Amazon. Già segnalato a 159,99€.",
+      "trovata_il": "2026-12-15T15:50:37+01:00"
+    },
+    {
+      "id": "B0DT4NRV5Z",
+      "titolo": "ASUS ZENSCREEN MB169CK, Monitor Portatile da 15, 6\" IPS FHD, Nero",
+      "url": "https://www.amazon.it/dp/B0DT4NRV5Z",
+      "immagine": null,
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.0,
+      "prezzo_abituale": 114.63,
+      "minimo_storico": 89.0,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente 90,23€ (CamelCamelCamel, media 114,63€).",
+      "trovata_il": "2026-12-15T15:50:37+01:00"
+    },
     {
       "id": "B0DX8B9K9S",
       "titolo": "Ring Videocamera esterna Plus Power-Over-Ethernet (ultimo modello), video 2K",
@@ -2949,51 +2994,6 @@
       "venditore": "Amazon.it",
       "nota": "Minimo storico (Prezzaffari), -29% vs media 90 giorni 533,63€; minimo 30 giorni Amazon 449€. Venduto e spedito da Amazon. Caricatore non incluso.",
       "trovata_il": "2026-12-10T13:36:27+01:00"
-    },
-    {
-      "id": "B0DT7BFNNW",
-      "titolo": "Bose SoundLink Home diffusore Bluetooth da scaffale, portatile, fino a 9 ore (Argento chiaro)",
-      "url": "https://www.amazon.it/dp/B0DT7BFNNW",
-      "immagine": "https://m.media-amazon.com/images/I/61WXhKhSKzL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 124.99,
-      "prezzo_abituale": 199.0,
-      "minimo_storico": 124.99,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Nuovo minimo storico (precedente 129€ del 12/11, Prezzaffari), -37% vs prezzo abituale 199€, -46% vs listino 229,95€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T13:17:18+01:00"
-    },
-    {
-      "id": "B0H8257F6C",
-      "titolo": "MOVA S70 Ultra Roller Robot Aspirapolvere Lavapavimenti 32.000 Pa HydroForce (Onyx)",
-      "url": "https://www.amazon.it/dp/B0H8257F6C",
-      "immagine": "https://m.media-amazon.com/images/I/71PdvaG-euL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 549.0,
-      "prezzo_abituale": 737.09,
-      "minimo_storico": 549.0,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico (Prezzaffari), -26% vs media 90 giorni 737,09€. Disponibile, venduto su Amazon.it.",
-      "trovata_il": "2026-12-10T12:57:31+01:00"
-    },
-    {
-      "id": "B0HCC5GFNK",
-      "titolo": "MOVA E50 Ultra Robot Aspirapolvere 30.000 Pa con mocio estensibile e base autosvuotante (Nero)",
-      "url": "https://www.amazon.it/dp/B0HCC5GFNK",
-      "immagine": "https://m.media-amazon.com/images/I/6151BnTitIL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.0,
-      "prezzo_abituale": 390.26,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "MOVA_Official (spedito da Amazon)",
-      "nota": "Minimo storico (Prezzaffari), -23% vs media 90 giorni 390,26€. Venduto dallo store ufficiale MOVA, spedito da Amazon.",
-      "trovata_il": "2026-12-10T12:57:31+01:00"
     }
   ]
 }
