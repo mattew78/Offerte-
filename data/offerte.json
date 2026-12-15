@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T17:05:22+01:00",
+  "aggiornato": "2026-12-15T17:34:40+01:00",
   "offerte": [
+    {
+      "id": "B0HJ9W7JMB",
+      "titolo": "Apple Watch Ultra 4 GPS + Cellular 49 mm",
+      "url": "https://www.amazon.it/dp/B0HJ9W7JMB",
+      "immagine": "https://m.media-amazon.com/images/I/816kVmlRuZL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 849.0,
+      "prezzo_abituale": 1007.62,
+      "minimo_storico": 849.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (da 1.029€; media 90 gg 1.007,62€ su Prezzaffari).",
+      "trovata_il": "2026-12-15T17:34:40+01:00"
+    },
     {
       "id": "B0DWFYRPFN",
       "titolo": "De'Longhi Classic EM450.M, Macchina da Caffè Manuale con Schiumatore",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon.it",
       "nota": "Minimo storico (prima 799,90€ su CamelCamelCamel); venduto e spedito da Amazon.",
       "trovata_il": "2026-12-10T16:06:41+01:00"
-    },
-    {
-      "id": "B0F5BPL6PW",
-      "titolo": "Logitech H390, cuffia con microfono e cavo per PC/laptop, cancellazione del rumore, controlli sul cavo - Nero",
-      "url": "https://www.amazon.it/dp/B0F5BPL6PW",
-      "immagine": "https://m.media-amazon.com/images/I/31NRyCUbTgL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.94,
-      "prezzo_abituale": 36.95,
-      "minimo_storico": 19.94,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico (CamelCamelCamel e Prezzaffari); media Camel 36,95€, media 90 giorni 35,25€, listino 53,99€. Venduto da Amazon.",
-      "trovata_il": "2026-12-10T15:38:29+01:00"
     }
   ]
 }
