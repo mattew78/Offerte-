@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-15T16:21:50+01:00",
+  "aggiornato": "2026-12-15T17:05:22+01:00",
   "offerte": [
+    {
+      "id": "B0DWFYRPFN",
+      "titolo": "De'Longhi Classic EM450.M, Macchina da Caffè Manuale con Schiumatore",
+      "url": "https://www.amazon.it/dp/B0DWFYRPFN",
+      "immagine": "https://m.media-amazon.com/images/I/71fmk5woQVL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 103.35,
+      "prezzo_abituale": 119.87,
+      "minimo_storico": 103.35,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto i 109€ di agosto (media 119,87€ su CamelCamelCamel).",
+      "trovata_il": "2026-12-15T17:05:22+01:00"
+    },
+    {
+      "id": "B0H7RB3KW3",
+      "titolo": "EA SPORTS FC 27 Edizione Standard Xbox Series X | Disco | Italiano",
+      "url": "https://www.amazon.it/dp/B0H7RB3KW3",
+      "immagine": "https://m.media-amazon.com/images/I/81g3hVQ3KOL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 63.52,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 46,99€ (media 90 gg 63,52€ su Prezzaffari).",
+      "trovata_il": "2026-12-15T17:05:22+01:00"
+    },
     {
       "id": "B0GQHGGWHX",
       "titolo": "TCL 55V6D – Smart TV 4K HDR10+ da 55\" con Fire TV e Dolby Atmos",
@@ -404,21 +434,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prec. 127€, CamelCamelCamel); media 163,85€, listino 189€.",
-      "trovata_il": "2026-12-12T19:06:44+01:00"
-    },
-    {
-      "id": "B0DWFYRPFN",
-      "titolo": "De'Longhi Classic EM450.M, Macchina da Caffè Manuale con Schiumatore, 15 bar, acciaio",
-      "url": "https://www.amazon.it/dp/B0DWFYRPFN",
-      "immagine": "https://m.media-amazon.com/images/I/31jxPcNpi0L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 110.0,
-      "prezzo_abituale": 121.28,
-      "minimo_storico": 109.0,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon (109€ ago 2026, CamelCamelCamel); media 121,28€, listino 179,90€.",
       "trovata_il": "2026-12-12T19:06:44+01:00"
     },
     {
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon.it",
       "nota": "Minimo storico (CamelCamelCamel e Prezzaffari); media Camel 36,95€, media 90 giorni 35,25€, listino 53,99€. Venduto da Amazon.",
-      "trovata_il": "2026-12-10T15:38:29+01:00"
-    },
-    {
-      "id": "B0H3C3HWKD",
-      "titolo": "Marvel's Wolverine PS5",
-      "url": "https://www.amazon.it/dp/B0H3C3HWKD",
-      "immagine": "https://m.media-amazon.com/images/I/817RaiXm-CL.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 45.99,
-      "prezzo_abituale": 64.35,
-      "minimo_storico": 45.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba (venditore terzo)",
-      "nota": "Nuovo minimo storico (prima 46,50€); media 90 giorni 64,35€ (Prezzaffari).",
       "trovata_il": "2026-12-10T15:38:29+01:00"
     }
   ]
