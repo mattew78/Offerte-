@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T15:52:22+01:00",
+  "aggiornato": "2026-12-15T16:03:46+01:00",
   "offerte": [
+    {
+      "id": "B0H762BFXJ",
+      "titolo": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Snapdragon X X1-26-100, RAM 8GB, 256GB SSD, Windows",
+      "url": "https://www.amazon.it/dp/B0H762BFXJ",
+      "immagine": "https://m.media-amazon.com/images/I/71E4OX8jaVL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 439.0,
+      "prezzo_abituale": 582.06,
+      "minimo_storico": 439.0,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 459€; media 90 gg 582,06€ su Prezzaffari, min 30 gg Amazon 529€).",
+      "trovata_il": "2026-12-15T16:03:46+01:00"
+    },
     {
       "id": "B0FLY8LB5R",
       "titolo": "Videocamera Blink Outdoor 4 con Videocitofono HD, Modulo di sincronizzazione di base inclu",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon.it",
       "nota": "Nuovo minimo storico: CamelCamelCamel min precedente 327€ (08/2026), media 371,98€. Venduto da Amazon.",
-      "trovata_il": "2026-12-10T15:09:11+01:00"
-    },
-    {
-      "id": "B09GJW3MXK",
-      "titolo": "SEVERIN Forno a Microonde 20 L 800W con fondo in ceramica - MW 7761",
-      "url": "https://www.amazon.it/dp/B09GJW3MXK",
-      "immagine": "https://m.media-amazon.com/images/I/71Fa1VIjScL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.56,
-      "prezzo_abituale": 78.99,
-      "minimo_storico": 58.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Vicino al minimo storico (58,99€ il 28/11/2026, CamelCamelCamel); media 78,99€. Venduto da Amazon.",
       "trovata_il": "2026-12-10T15:09:11+01:00"
     }
   ]
