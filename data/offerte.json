@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T18:40:22+01:00",
+  "aggiornato": "2026-12-15T20:03:32+01:00",
   "offerte": [
+    {
+      "id": "B07JJMGF7M",
+      "titolo": "Klarstein Lavastoviglie da incasso Amazonia 6 Secret, 55 cm, 6 coperti, totalmente integrata, Aquastop",
+      "url": "https://www.amazon.it/dp/B07JJMGF7M",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 191.63,
+      "prezzo_abituale": 383.86,
+      "minimo_storico": 191.63,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Klarstein Italia (spedito da Amazon)",
+      "nota": "Offerta a tempo: -50% sul minimo dei 30 giorni (383,86€). Su CamelCamelCamel non è mai scesa sotto i 359,99€.",
+      "trovata_il": "2026-12-15T20:03:32+01:00"
+    },
     {
       "id": "B0CX8MQF7R",
       "titolo": "Amazon Kindle Colorsoft 16 GB (modello 2024), schermo a colori",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon.it",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 22,49€, media 30,16€); minimo 30 giorni Amazon 25,99€.",
-      "trovata_il": "2026-12-10T16:41:01+01:00"
-    },
-    {
-      "id": "B0DDYBZ7T3",
-      "titolo": "Amazon Echo Spot (ultimo modello) Bianco + Amazon Basics Presa intelligente",
-      "url": "https://www.amazon.it/dp/B0DDYBZ7T3",
-      "immagine": "https://m.media-amazon.com/images/I/31zxJtaG3PL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 55.98,
-      "prezzo_abituale": 105.98,
-      "minimo_storico": null,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Bundle Echo Spot + presa smart a 55,98€; prezzo Amazon precedente rilevato da CamelCamelCamel 105,98€.",
       "trovata_il": "2026-12-10T16:41:01+01:00"
     }
   ]
