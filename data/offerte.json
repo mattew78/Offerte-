@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T20:54:50+01:00",
+  "aggiornato": "2026-12-15T21:38:33+01:00",
   "offerte": [
+    {
+      "id": "B0GBXY2YKK",
+      "titolo": "Cosori Twinfry Compact Friggitrice ad Aria 8,6 L doppio cestello, ceramica - Deep Black",
+      "url": "https://www.amazon.it/dp/B0GBXY2YKK",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 149.99,
+      "prezzo_abituale": 175.73,
+      "minimo_storico": 149.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon (presunto)",
+      "nota": "Nuovo minimo storico: prima il minimo Amazon su Camel era 159,99€ (media 175,73€). Offerta a tempo.",
+      "trovata_il": "2026-12-15T21:38:33+01:00"
+    },
     {
       "id": "B0FLYC222N",
       "titolo": "RAY-BAN Meta Wayfarer Gen 2 - Occhiali smart unisex, lenti Transitions - L",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "UGREEN (spedito da Amazon)",
       "nota": "Al minimo storico (CamelCamelCamel, massimo 29,99€). Venditore ufficiale UGREEN, spedito da Amazon.",
-      "trovata_il": "2026-12-10T17:22:09+01:00"
-    },
-    {
-      "id": "B0C76ZD7KV",
-      "titolo": "UGREEN Webcam Full HD 1080p 30 fps USB, fuoco fisso",
-      "url": "https://www.amazon.it/dp/B0C76ZD7KV",
-      "immagine": "https://m.media-amazon.com/images/I/31CJ3-gWsEL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 16.79,
-      "prezzo_abituale": 27.99,
-      "minimo_storico": 16.79,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "UGREEN (spedito da Amazon)",
-      "nota": "Al minimo storico (CamelCamelCamel, massimo 34,99€). Venditore ufficiale UGREEN, spedito da Amazon.",
       "trovata_il": "2026-12-10T17:22:09+01:00"
     }
   ]
