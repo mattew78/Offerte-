@@ -1,6 +1,66 @@
 {
-  "aggiornato": "2026-12-15T18:03:15+01:00",
+  "aggiornato": "2026-12-15T18:40:22+01:00",
   "offerte": [
+    {
+      "id": "B0CX8MQF7R",
+      "titolo": "Amazon Kindle Colorsoft 16 GB (modello 2024), schermo a colori",
+      "url": "https://www.amazon.it/dp/B0CX8MQF7R",
+      "immagine": "https://m.media-amazon.com/images/I/519ynmHjFVL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 164.0,
+      "prezzo_abituale": 256.71,
+      "minimo_storico": 164.0,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 164,99€ (media 90 gg 256,71€ su Prezzaffari).",
+      "trovata_il": "2026-12-15T18:40:22+01:00"
+    },
+    {
+      "id": "B0FLDJRTQ2",
+      "titolo": "Amazon Kindle Colorsoft 16 GB + Custodia in fibra vegetale nera + Caricatore da 9 W",
+      "url": "https://www.amazon.it/dp/B0FLDJRTQ2",
+      "immagine": "https://m.media-amazon.com/images/I/61qgRf3ZWbL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.78,
+      "prezzo_abituale": 261.81,
+      "minimo_storico": 199.78,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo per il bundle: già segnalato a 220,02€ il 12/12 (media Camel 261,81€).",
+      "trovata_il": "2026-12-15T18:40:22+01:00"
+    },
+    {
+      "id": "B07W4DJF29",
+      "titolo": "Logitech G G735 Cuffie Gaming Wireless - Bianco",
+      "url": "https://www.amazon.it/dp/B07W4DJF29",
+      "immagine": "https://m.media-amazon.com/images/I/61gnGTGkPkL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 79.99,
+      "prezzo_abituale": 136.82,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 89,99€ (media 90 gg 136,82€ su Prezzaffari).",
+      "trovata_il": "2026-12-15T18:40:22+01:00"
+    },
+    {
+      "id": "B07W4DJDCW",
+      "titolo": "Logitech G PRO X 2 LIGHTSPEED Cuffie gaming wireless (Bianco)",
+      "url": "https://www.amazon.it/dp/B07W4DJDCW",
+      "immagine": "https://m.media-amazon.com/images/I/61aswwxb9aL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 126.53,
+      "prezzo_abituale": 168.31,
+      "minimo_storico": 126.53,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (media 90 gg 168,31€ su Prezzaffari).",
+      "trovata_il": "2026-12-15T18:40:22+01:00"
+    },
     {
       "id": "B0GLYK7TVD",
       "titolo": "DREAME PortFresh Frullatore Portatile, Base Rimovibile, Ricarica Rapida, Verde",
@@ -329,21 +389,6 @@
       "tipo": "offerta",
       "venditore": "SoundPEATS EU (spedito da Amazon)",
       "nota": "Minimo storico: 39,80€ (media 90 giorni 62,64€ Prezzaffari, min 30 giorni Amazon 41,90€, listino 79,99€). Venditore ufficiale, spedito da Amazon.",
-      "trovata_il": "2026-12-12T20:40:58+01:00"
-    },
-    {
-      "id": "B0FLDJRTQ2",
-      "titolo": "Amazon Kindle Colorsoft 16 GB + Custodia in fibra vegetale nera + Caricatore da 9 W",
-      "url": "https://www.amazon.it/dp/B0FLDJRTQ2",
-      "immagine": "https://m.media-amazon.com/images/I/61qgRf3ZWbL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 220.02,
-      "prezzo_abituale": 261.81,
-      "minimo_storico": 220.02,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico del bundle: 220,02€ (prec. minimo Camel 227,67€, media 261,81€, listino 367,97€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-12T20:40:58+01:00"
     },
     {
@@ -2949,51 +2994,6 @@
       "venditore": "Amazon.it",
       "nota": "Bundle Echo Spot + presa smart a 55,98€; prezzo Amazon precedente rilevato da CamelCamelCamel 105,98€.",
       "trovata_il": "2026-12-10T16:41:01+01:00"
-    },
-    {
-      "id": "B0GKHWXC7Q",
-      "titolo": "Amazon Echo Dot Max (ultimo modello) Ametista + WiZ Presa intelligente",
-      "url": "https://www.amazon.it/dp/B0GKHWXC7Q",
-      "immagine": "https://m.media-amazon.com/images/I/31tOSqYLPdL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 66.98,
-      "prezzo_abituale": 114.57,
-      "minimo_storico": null,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Bundle Echo Dot Max + presa WiZ; prezzo precedente CamelCamelCamel 114,57€. Stesso prezzo anche in Grafite (B0GKHSM4RN).",
-      "trovata_il": "2026-12-10T16:41:01+01:00"
-    },
-    {
-      "id": "B0DZY2BZPB",
-      "titolo": "Bialetti Gioia, Macchina Caffè Espresso con 32 capsule incluse",
-      "url": "https://www.amazon.it/dp/B0DZY2BZPB",
-      "immagine": "https://m.media-amazon.com/images/I/41MJuzXxpNL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.9,
-      "prezzo_abituale": 66.11,
-      "minimo_storico": 49.9,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Al minimo storico (CamelCamelCamel: media 66,11€, massimo 79,90€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T16:25:19+01:00"
-    },
-    {
-      "id": "B0GHKWY3KT",
-      "titolo": "FAMIVAC FV2 Aspirapolvere con Filo 65 kPa/600W, scopa elettrica con spazzola per materassi",
-      "url": "https://www.amazon.it/dp/B0GHKWY3KT",
-      "immagine": "https://m.media-amazon.com/images/I/41oHWSvfagL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.99,
-      "prezzo_abituale": 102.99,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Al minimo storico (CamelCamelCamel: media 102,99€, massimo 127,99€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T16:25:19+01:00"
     }
   ]
 }
