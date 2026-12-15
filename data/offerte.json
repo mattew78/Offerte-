@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T22:54:16+01:00",
+  "aggiornato": "2026-12-15T23:09:41+01:00",
   "offerte": [
+    {
+      "id": "B0CK1971VB",
+      "titolo": "Telecomando vocale Alexa per Fire TV, realizzato da Amazon",
+      "url": "https://www.amazon.it/dp/B0CK1971VB",
+      "immagine": "https://m.media-amazon.com/images/I/51GZSgllHGL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (CamelCamelCamel): -50% sul prezzo pieno di 29,99€, media 24,89€.",
+      "trovata_il": "2026-12-15T23:09:41+01:00"
+    },
     {
       "id": "B0DT12DNVF",
       "titolo": "Anker Power Bank 20000mAh 45W con cavo USB-C integrato (Blu)",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 69,99€, media 94,80€).",
-      "trovata_il": "2026-12-10T18:53:54+01:00"
-    },
-    {
-      "id": "B0DQWC5399",
-      "titolo": "Braun Serie 7 rasoio barba e capelli AIO7565 Blu",
-      "url": "https://www.amazon.it/dp/B0DQWC5399",
-      "immagine": "https://m.media-amazon.com/images/I/41kGLVg4nlL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 98.03,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel: media 98,03€).",
       "trovata_il": "2026-12-10T18:53:54+01:00"
     }
   ]
