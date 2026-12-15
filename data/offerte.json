@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-15T21:55:49+01:00",
+  "aggiornato": "2026-12-15T22:10:39+01:00",
   "offerte": [
+    {
+      "id": "B0CFLLFS2Y",
+      "titolo": "MERCUSYS MS105GS Switch 5 Porte Gigabit, Custodia in Metallo",
+      "url": "https://www.amazon.it/dp/B0CFLLFS2Y",
+      "immagine": "https://m.media-amazon.com/images/I/51uE9HzqbcL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.99,
+      "prezzo_abituale": 11.82,
+      "minimo_storico": 9.49,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (9,49€ a ottobre 2025, CamelCamelCamel); media 11,82€.",
+      "trovata_il": "2026-12-15T22:10:39+01:00"
+    },
+    {
+      "id": "B0H3C3HWKD",
+      "titolo": "Marvel's Wolverine PS5",
+      "url": "https://www.amazon.it/dp/B0H3C3HWKD",
+      "immagine": "https://m.media-amazon.com/images/I/817RaiXm-CL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 64.81,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto i 45,99€ già segnalati; minimo 30gg Amazon 46,50€.",
+      "trovata_il": "2026-12-15T22:10:39+01:00"
+    },
+    {
+      "id": "B0H7R8YC44",
+      "titolo": "EA SPORTS FC 27 Edizione Standard PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0H7R8YC44",
+      "immagine": "https://m.media-amazon.com/images/I/81sXBv+hbnL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 37.99,
+      "prezzo_abituale": 46.97,
+      "minimo_storico": 37.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: sotto il minimo 30gg Amazon di 46,97€ già segnalato.",
+      "trovata_il": "2026-12-15T22:10:39+01:00"
+    },
     {
       "id": "B0GHN39ZGJ",
       "titolo": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, Lavaggio Panno 75°C",
@@ -2949,51 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel: media Amazon 191,20€).",
       "trovata_il": "2026-12-10T18:41:28+01:00"
-    },
-    {
-      "id": "B0G4CRSH2H",
-      "titolo": "Braun Skin i·Expert epilatore a luce pulsata smart PL7431",
-      "url": "https://www.amazon.it/dp/B0G4CRSH2H",
-      "immagine": "https://m.media-amazon.com/images/I/4139QqHeDYL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 459.99,
-      "prezzo_abituale": 653.12,
-      "minimo_storico": 459.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel: media Amazon 653,12€).",
-      "trovata_il": "2026-12-10T18:41:28+01:00"
-    },
-    {
-      "id": "B0DQWHKHN2",
-      "titolo": "Braun Serie 9 regolabarba BT9565 con base di ricarica",
-      "url": "https://www.amazon.it/dp/B0DQWHKHN2",
-      "immagine": "https://m.media-amazon.com/images/I/410sDVcM3WL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 131.48,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel: media Amazon 131,48€).",
-      "trovata_il": "2026-12-10T18:41:28+01:00"
-    },
-    {
-      "id": "B0CZ7BL16W",
-      "titolo": "Anker Caricatore Auto USB-C 167,5 W, 3 porte",
-      "url": "https://www.amazon.it/dp/B0CZ7BL16W",
-      "immagine": "https://m.media-amazon.com/images/I/31iuq3voscL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.69,
-      "prezzo_abituale": 35.5,
-      "minimo_storico": 23.69,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 23,99€, media 35,50€).",
-      "trovata_il": "2026-12-10T18:21:00+01:00"
     }
   ]
 }
