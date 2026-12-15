@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T22:25:23+01:00",
+  "aggiornato": "2026-12-15T22:54:16+01:00",
   "offerte": [
+    {
+      "id": "B0DT12DNVF",
+      "titolo": "Anker Power Bank 20000mAh 45W con cavo USB-C integrato (Blu)",
+      "url": "https://www.amazon.it/dp/B0DT12DNVF",
+      "immagine": "https://m.media-amazon.com/images/I/61ElMi7ObtL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 31.99,
+      "prezzo_abituale": 40.11,
+      "minimo_storico": 31.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (31,99€, Prezzaffari); media 90 giorni 40,11€.",
+      "trovata_il": "2026-12-15T22:54:16+01:00"
+    },
     {
       "id": "B0H7RJH9DC",
       "titolo": "EA SPORTS FC 27 Edizione Standard Nintendo Switch 2 (cartuccia fisica)",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (CamelCamelCamel: media 98,03€).",
       "trovata_il": "2026-12-10T18:53:54+01:00"
-    },
-    {
-      "id": "B07DD5YHMH",
-      "titolo": "Anker 331 cavo USB-C intrecciato, confezione da 2",
-      "url": "https://www.amazon.it/dp/B07DD5YHMH",
-      "immagine": "https://m.media-amazon.com/images/I/51ZZLXfnbXL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.69,
-      "prezzo_abituale": 11.24,
-      "minimo_storico": 6.69,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 7,99€, media 11,24€).",
-      "trovata_il": "2026-12-10T18:41:28+01:00"
     }
   ]
 }
