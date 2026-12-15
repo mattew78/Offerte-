@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-15T17:34:40+01:00",
+  "aggiornato": "2026-12-15T17:54:37+01:00",
   "offerte": [
+    {
+      "id": "B0FJMFLNLD",
+      "titolo": "Panasonic SC-GNW30 Altoparlante da collo, Home Cinema, audio surround personale, HDMI 2.1, Bluetooth",
+      "url": "https://www.amazon.it/dp/B0FJMFLNLD",
+      "immagine": "https://m.media-amazon.com/images/I/71SzbzjNYIL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.0,
+      "prezzo_abituale": 251.11,
+      "minimo_storico": 99.0,
+      "sconto_percentuale": 61,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico assoluto: -61% sulla media 90 gg (251,11€ Prezzaffari), listino 349€. Segnalato come possibile errore di prezzo: può sparire presto.",
+      "trovata_il": "2026-12-15T17:54:37+01:00"
+    },
+    {
+      "id": "B0FKSV2GW2",
+      "titolo": "Soundcore di Anker C50i, Cuffie Bluetooth Open-Ear Clip-On, FlexiClip",
+      "url": "https://www.amazon.it/dp/B0FKSV2GW2",
+      "immagine": "https://m.media-amazon.com/images/I/61R-NgdII1L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 33.99,
+      "prezzo_abituale": 39.13,
+      "minimo_storico": 33.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: prima 35,99€ (media 90 gg 39,13€).",
+      "trovata_il": "2026-12-15T17:54:37+01:00"
+    },
     {
       "id": "B0HJ9W7JMB",
       "titolo": "Apple Watch Ultra 4 GPS + Cellular 49 mm",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon.it",
       "nota": "Al minimo storico (CamelCamelCamel: media 17,62€, listino 24,99€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T16:25:19+01:00"
-    },
-    {
-      "id": "B0DHVWLCMW",
-      "titolo": "Princess Friggitrice ad Aria Slim, 8 L, 2000 W, per Tutta la Famiglia",
-      "url": "https://www.amazon.it/dp/B0DHVWLCMW",
-      "immagine": "https://m.media-amazon.com/images/I/31IsIH-KOvL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 54.99,
-      "prezzo_abituale": 86.25,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: min precedente 59,99€, media 86,25€); minimo 30 giorni Amazon 59,99€. Venduto da Amazon.",
-      "trovata_il": "2026-12-10T16:06:41+01:00"
-    },
-    {
-      "id": "B0H6XGHLZV",
-      "titolo": "POCO F9 Pro, Smartphone 12+512GB, Bianco, Batteria 6330mAh, HyperCharge100W",
-      "url": "https://www.amazon.it/dp/B0H6XGHLZV",
-      "immagine": "https://m.media-amazon.com/images/I/41XN0AuiuzL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 669.9,
-      "prezzo_abituale": 799.9,
-      "minimo_storico": 669.9,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico (prima 799,90€ su CamelCamelCamel); venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-10T16:06:41+01:00"
     }
   ]
 }
