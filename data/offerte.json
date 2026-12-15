@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T20:03:32+01:00",
+  "aggiornato": "2026-12-15T20:22:08+01:00",
   "offerte": [
+    {
+      "id": "B0FHHV7BTG",
+      "titolo": "Logitech MX Master 4 per Mac, mouse Bluetooth ergonomico - Space Black",
+      "url": "https://www.amazon.it/dp/B0FHHV7BTG",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.9,
+      "prezzo_abituale": 127.62,
+      "minimo_storico": 99.9,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon (presunto)",
+      "nota": "Nuovo minimo storico: prima il minimo Amazon su Camel era 107€ (media 127,62€). Offerta a tempo.",
+      "trovata_il": "2026-12-15T20:22:08+01:00"
+    },
     {
       "id": "B07JJMGF7M",
       "titolo": "Klarstein Lavastoviglie da incasso Amazonia 6 Secret, 55 cm, 6 coperti, totalmente integrata, Aquastop",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon.it",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 49,99€, media 83,08€). Venduto da Amazon.",
       "trovata_il": "2026-12-10T17:06:21+01:00"
-    },
-    {
-      "id": "B07KPTB56T",
-      "titolo": "Amazon Basics Bollitore elettrico in vetro, 1,7 l, 2200 W",
-      "url": "https://www.amazon.it/dp/B07KPTB56T",
-      "immagine": "https://m.media-amazon.com/images/I/31Z7E7SmbrL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 22.29,
-      "prezzo_abituale": 30.16,
-      "minimo_storico": 22.29,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 22,49€, media 30,16€); minimo 30 giorni Amazon 25,99€.",
-      "trovata_il": "2026-12-10T16:41:01+01:00"
     }
   ]
 }
