@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T23:09:41+01:00",
+  "aggiornato": "2026-12-15T23:33:10+01:00",
   "offerte": [
+    {
+      "id": "B0F5HVK17Y",
+      "titolo": "LG QNED AI 55 Pollici, Serie QNED84 2025 Smart TV 4K - 55QNED84A6C",
+      "url": "https://www.amazon.it/dp/B0F5HVK17Y",
+      "immagine": "https://m.media-amazon.com/images/I/81-a9-ATq3L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 429.0,
+      "prezzo_abituale": 515.74,
+      "minimo_storico": 429.0,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto i 449€ di giugno (CamelCamelCamel); media Amazon 515,74€.",
+      "trovata_il": "2026-12-15T23:33:10+01:00"
+    },
     {
       "id": "B0CK1971VB",
       "titolo": "Telecomando vocale Alexa per Fire TV, realizzato da Amazon",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 39,99€, media 69,71€).",
-      "trovata_il": "2026-12-10T18:53:54+01:00"
-    },
-    {
-      "id": "B0DQWJXSCL",
-      "titolo": "Braun Serie 7 rasoio elettrico corpo uomo BG7555 con 8 accessori",
-      "url": "https://www.amazon.it/dp/B0DQWJXSCL",
-      "immagine": "https://m.media-amazon.com/images/I/41e75nFLXzL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.99,
-      "prezzo_abituale": 94.8,
-      "minimo_storico": 59.99,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 69,99€, media 94,80€).",
       "trovata_il": "2026-12-10T18:53:54+01:00"
     }
   ]
