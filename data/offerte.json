@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T20:22:08+01:00",
+  "aggiornato": "2026-12-15T20:54:50+01:00",
   "offerte": [
+    {
+      "id": "B0FLYC222N",
+      "titolo": "RAY-BAN Meta Wayfarer Gen 2 - Occhiali smart unisex, lenti Transitions - L",
+      "url": "https://www.amazon.it/dp/B0FLYC222N",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 373,
+      "prezzo_abituale": 499,
+      "minimo_storico": 373,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: già segnalato a 374,25€ il 02/12, listino 499€.",
+      "trovata_il": "2026-12-15T20:54:50+01:00"
+    },
     {
       "id": "B0FHHV7BTG",
       "titolo": "Logitech MX Master 4 per Mac, mouse Bluetooth ergonomico - Space Black",
@@ -2979,21 +2994,6 @@
       "venditore": "UGREEN (spedito da Amazon)",
       "nota": "Al minimo storico (CamelCamelCamel, massimo 34,99€). Venditore ufficiale UGREEN, spedito da Amazon.",
       "trovata_il": "2026-12-10T17:22:09+01:00"
-    },
-    {
-      "id": "B08KQJ7XGM",
-      "titolo": "BLUEAIR Mini Max Purificatore d'aria, rimuove il 99,97% di polvere, polline e fumo, silenzioso",
-      "url": "https://www.amazon.it/dp/B08KQJ7XGM",
-      "immagine": "https://m.media-amazon.com/images/I/31JtugXHcWL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 48.79,
-      "prezzo_abituale": 83.08,
-      "minimo_storico": 48.79,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 49,99€, media 83,08€). Venduto da Amazon.",
-      "trovata_il": "2026-12-10T17:06:21+01:00"
     }
   ]
 }
