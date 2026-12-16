@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T14:24:57+01:00",
+  "aggiornato": "2026-12-16T14:33:26+01:00",
   "offerte": [
+    {
+      "id": "B08F7R6DRC",
+      "titolo": "Braun Serie 9 Pro+ Rasoio Elettrico Barba, 9617psi Argento",
+      "url": "https://www.amazon.it/dp/B08F7R6DRC",
+      "immagine": "https://m.media-amazon.com/images/I/81tnFMMa-cL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 279.99,
+      "prezzo_abituale": 462.89,
+      "minimo_storico": 249.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sulla media Amazon (CamelCamelCamel 462,89 €); minimo storico 249,99 € (nov 2025).",
+      "trovata_il": "2026-12-16T14:33:26+01:00"
+    },
     {
       "id": "B0GGC342WJ",
       "titolo": "Google Pixel 10a 256 GB, 7 anni di aggiornamenti, oltre 30 ore di autonomia",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 152€ su CamelCamelCamel, media 229,71€); sotto il minimo dei 30 giorni (159€).",
-      "trovata_il": "2026-12-11T02:22:28+01:00"
-    },
-    {
-      "id": "B0FPNV7H69",
-      "titolo": "Beats Powerbeats Fit auricolari wireless, Jet Black",
-      "url": "https://www.amazon.it/dp/B0FPNV7H69",
-      "immagine": "https://m.media-amazon.com/images/I/41r6PyPKJEL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 200.86,
-      "minimo_storico": 109,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel, media 200,86€); listino 229,95€.",
       "trovata_il": "2026-12-11T02:22:28+01:00"
     }
   ]
