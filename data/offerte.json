@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T19:26:08+01:00",
+  "aggiornato": "2026-12-16T19:52:34+01:00",
   "offerte": [
+    {
+      "id": "B0H5BW3DKM",
+      "titolo": "EZVIZ C8c 2K 3MP Telecamera Wi-Fi da Esterno",
+      "url": "https://www.amazon.it/dp/B0H5BW3DKM",
+      "immagine": "https://m.media-amazon.com/images/I/61uNge8cw4L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39.99,
+      "prezzo_abituale": 43.74,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Ezviz Direct (spedito da Amazon)",
+      "nota": "Minimo storico (TracciaPrezzo: min 39,99 €, media 90 gg 43,74 €, listino 49,99 €).",
+      "trovata_il": "2026-12-16T19:52:34+01:00"
+    },
     {
       "id": "B0CP7ZR134",
       "titolo": "The Last of Us Parte II Remastered - PlayStation 5",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel: prima 79,99€; media 121,92€).",
-      "trovata_il": "2026-12-11T12:22:27+01:00"
-    },
-    {
-      "id": "B0HFXHBK8T",
-      "titolo": "Haier M90 Smart TV Mini LED 55'' 4K, Dolby Vision, 144Hz, Google TV",
-      "url": "https://www.amazon.it/dp/B0HFXHBK8T",
-      "immagine": "https://m.media-amazon.com/images/I/71-xJbH9mCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 474,
-      "prezzo_abituale": 1099,
-      "minimo_storico": 474,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ulteriore ribasso (prima 500€); minimo 30 giorni Amazon 474€. Listino 1099€.",
       "trovata_il": "2026-12-11T12:22:27+01:00"
     }
   ]
