@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T16:13:10+01:00",
+  "aggiornato": "2026-12-16T16:13:48+01:00",
   "offerte": [
+    {
+      "id": "B0GZL6KZ7J",
+      "titolo": "Samsung Smart TV 50\" UE50U8090HUXZT Crystal UHD 4K, 2026",
+      "url": "https://www.amazon.it/dp/B0GZL6KZ7J",
+      "immagine": "https://m.media-amazon.com/images/I/71CbLYoq2FL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 300.0,
+      "prezzo_abituale": 355.15,
+      "minimo_storico": 300.0,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari; prima segnalato a 324,49 €), media 90 gg 355,15 €.",
+      "trovata_il": "2026-12-16T16:13:48+01:00"
+    },
     {
       "id": "B0GGVW3BX9",
       "titolo": "Ring Spioncino digitale con videocamera 2K (Peephole Camera 2K, ultimo modello)",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Prezzaffari (media 90 giorni 576,79€). Listino 999€.",
       "trovata_il": "2026-12-11T07:10:23+01:00"
-    },
-    {
-      "id": "B0GJ3J2SGQ",
-      "titolo": "Xiaomi TV S Mini LED 65\" (165 cm), QLED Mini LED 4K UHD, Google TV, HDR10+",
-      "url": "https://www.amazon.it/dp/B0GJ3J2SGQ",
-      "immagine": "https://m.media-amazon.com/images/I/71qDeMIELgL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 629,
-      "prezzo_abituale": 689.08,
-      "minimo_storico": 629,
-      "sconto_percentuale": 9,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Segnalato come minimo storico; l'unico prezzo Amazon registrato su CamelCamelCamel è 689,08€ (luglio). Listino 749€.",
-      "trovata_il": "2026-12-11T06:38:21+01:00"
     }
   ]
 }
