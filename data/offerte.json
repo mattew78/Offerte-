@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T13:38:45+01:00",
+  "aggiornato": "2026-12-16T14:24:57+01:00",
   "offerte": [
+    {
+      "id": "B0GGC342WJ",
+      "titolo": "Google Pixel 10a 256 GB, 7 anni di aggiornamenti, oltre 30 ore di autonomia",
+      "url": "https://www.amazon.it/dp/B0GGC342WJ",
+      "immagine": "https://m.media-amazon.com/images/I/61BXg8mkxsL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 455,
+      "prezzo_abituale": 558.63,
+      "minimo_storico": 455,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), media 90 giorni 558,63 €. Listino 649 € (-30%).",
+      "trovata_il": "2026-12-16T14:24:57+01:00"
+    },
     {
       "id": "B0CH92B3S2",
       "titolo": "GIGABYTE B650M D3HP, scheda madre AMD AM5 mATX, supporta Ryzen serie 9000/8000/7000, DDR5",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel, media 200,86€); listino 229,95€.",
-      "trovata_il": "2026-12-11T02:22:28+01:00"
-    },
-    {
-      "id": "B0DG8XHXPD",
-      "titolo": "CORSAIR VIRTUOSO MAX WIRELESS cuffie gaming con Bluetooth, Carbon",
-      "url": "https://www.amazon.it/dp/B0DG8XHXPD",
-      "immagine": "https://m.media-amazon.com/images/I/81lPrTPokuL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 169.99,
-      "prezzo_abituale": 252.06,
-      "minimo_storico": 169.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 179,99€ su CamelCamelCamel, media 252,06€); listino 329,99€.",
       "trovata_il": "2026-12-11T02:22:28+01:00"
     }
   ]
