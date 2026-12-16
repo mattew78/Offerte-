@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T06:05:50+01:00",
+  "aggiornato": "2026-12-16T06:51:44+01:00",
   "offerte": [
+    {
+      "id": "B0D3LGQ841",
+      "titolo": "Sennheiser ACCENTUM Special Edition - Cuffie ACCENTUM e dongle Bluetooth BTD 600",
+      "url": "https://www.amazon.it/dp/B0D3LGQ841",
+      "immagine": "https://m.media-amazon.com/images/I/715xmAN3-qL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.99,
+      "prezzo_abituale": 147.21,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (prec. ~100-141 €); minimo 30 giorni Amazon 147,21 €.",
+      "trovata_il": "2026-12-16T06:51:44+01:00"
+    },
     {
       "id": "B0DP15WQP8",
       "titolo": "Amazon Echo Show 15 + Supporto premium regolabile",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 899€, media 1.119,44€).",
-      "trovata_il": "2026-12-10T19:51:39+01:00"
-    },
-    {
-      "id": "B0F1FVM3LT",
-      "titolo": "Edifier ES850NB cuffie over ear wireless ANC, nero",
-      "url": "https://www.amazon.it/dp/B0F1FVM3LT",
-      "immagine": "https://m.media-amazon.com/images/I/41QBelzK95L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 124.98,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "EdifierDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 99,98€, media 124,98€).",
       "trovata_il": "2026-12-10T19:51:39+01:00"
     }
   ]
