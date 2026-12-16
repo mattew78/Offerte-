@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T07:23:34+01:00",
+  "aggiornato": "2026-12-16T07:49:07+01:00",
   "offerte": [
+    {
+      "id": "B0FY3HS4NK",
+      "titolo": "DREAME AP10 Purificatore d'aria per animali domestici, CADR 430 m³/h",
+      "url": "https://www.amazon.it/dp/B0FY3HS4NK",
+      "immagine": "https://m.media-amazon.com/images/I/61+TvSf4qhL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 129,
+      "prezzo_abituale": 149,
+      "minimo_storico": 129,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 149 €, minimo 30 giorni Amazon); listino 399 €.",
+      "trovata_il": "2026-12-16T07:49:07+01:00"
+    },
+    {
+      "id": "B0FNWFXG2W",
+      "titolo": "Soundcore di Anker P31i Cuffie Bluetooth con cancellazione adattiva del rumore",
+      "url": "https://www.amazon.it/dp/B0FNWFXG2W",
+      "immagine": "https://m.media-amazon.com/images/I/41eIAZOZIeL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 66,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (prec. 25,99 €, minimo 30 giorni).",
+      "trovata_il": "2026-12-16T07:49:07+01:00"
+    },
     {
       "id": "B0DJC9563Z",
       "titolo": "Horizon Zero Dawn Remastered Edition - PlayStation 5",
@@ -2964,36 +2994,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 71,89€, media 89,70€).",
       "trovata_il": "2026-12-10T20:46:59+01:00"
-    },
-    {
-      "id": "B07W6HCFYX",
-      "titolo": "Logitech M240 Silent mouse Bluetooth wireless compatto",
-      "url": "https://www.amazon.it/dp/B07W6HCFYX",
-      "immagine": "https://m.media-amazon.com/images/I/51MV3ECR-RL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.99,
-      "prezzo_abituale": 17.23,
-      "minimo_storico": 13.39,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 13,39€, media 17,23€).",
-      "trovata_il": "2026-12-10T20:09:39+01:00"
-    },
-    {
-      "id": "B0GH5FW4GZ",
-      "titolo": "ECOVACS WINBOT Mini 2 robot lavavetri",
-      "url": "https://www.amazon.it/dp/B0GH5FW4GZ",
-      "immagine": "https://m.media-amazon.com/images/I/211xc9HC1hL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 179.55,
-      "prezzo_abituale": 284.94,
-      "minimo_storico": 179.55,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 185,14€; CamelCamelCamel media 284,94€).",
-      "trovata_il": "2026-12-10T19:51:39+01:00"
     }
   ]
 }
