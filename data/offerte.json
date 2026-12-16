@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T17:05:40+01:00",
+  "aggiornato": "2026-12-16T17:17:50+01:00",
   "offerte": [
+    {
+      "id": "B0GSXBQP7Y",
+      "titolo": "EA Sports UFC 6 Standard Edition PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0GSXBQP7Y",
+      "immagine": "https://m.media-amazon.com/images/I/81svzGfWXEL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 43.5,
+      "prezzo_abituale": 57.62,
+      "minimo_storico": 43.5,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel): 43,50 € venduto da Amazon, prima 45,90 € (min 30 gg); media 57,62 €, lancio 79,88 €.",
+      "trovata_il": "2026-12-16T17:17:50+01:00"
+    },
+    {
+      "id": "B0FSD8HM9N",
+      "titolo": "Avatar: Frontiers of Pandora From the Ashes Edition (PS5)",
+      "url": "https://www.amazon.it/dp/B0FSD8HM9N",
+      "immagine": "https://m.media-amazon.com/images/I/51xJrsi+hKL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 23.99,
+      "prezzo_abituale": 29.48,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (Camel) a 23,99 €, prima 24,97 €; media 29,48 €, listino 39,99 €.",
+      "trovata_il": "2026-12-16T17:17:50+01:00"
+    },
     {
       "id": "B07FMM2W12",
       "titolo": "Philips Avent DECT Audio Baby Monitor, audio bidirezionale, nessuna interferenza, SCD723/26",
@@ -2964,36 +2994,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Al minimo storico (Prezzaffari); minimo 30 giorni 54,99€.",
       "trovata_il": "2026-12-11T09:51:50+01:00"
-    },
-    {
-      "id": "B0BTYDLTM3",
-      "titolo": "Soundcore di Anker P20i, Cuffie Bluetooth In Ear con Riduzione Rumore IA",
-      "url": "https://www.amazon.it/dp/B0BTYDLTM3",
-      "immagine": "https://m.media-amazon.com/images/I/51GbU4yIv4L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 18.99,
-      "prezzo_abituale": 25.99,
-      "minimo_storico": 17.94,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Vicino al minimo storico (17,94€, Prezzaffari); minimo 30 giorni 20,89€.",
-      "trovata_il": "2026-12-11T09:51:50+01:00"
-    },
-    {
-      "id": "B0GWCK7HQL",
-      "titolo": "Lefant Robot Aspirapolvere Lavapavimenti con rullo, aspirazione 20000Pa, grigio",
-      "url": "https://www.amazon.it/dp/B0GWCK7HQL",
-      "immagine": "https://m.media-amazon.com/images/I/71hD0WvxSkL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 269.98,
-      "prezzo_abituale": 587.63,
-      "minimo_storico": 269.98,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Minimo storico (Prezzaffari). Amazon indica 699,99€ come prezzo più basso degli ultimi 30 giorni (-61%); media 90 giorni 587,63€.",
-      "trovata_il": "2026-12-11T09:31:52+01:00"
     }
   ]
 }
