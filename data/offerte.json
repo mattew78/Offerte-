@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T05:53:32+01:00",
+  "aggiornato": "2026-12-16T06:05:50+01:00",
   "offerte": [
+    {
+      "id": "B0DP15WQP8",
+      "titolo": "Amazon Echo Show 15 + Supporto premium regolabile",
+      "url": "https://www.amazon.it/dp/B0DP15WQP8",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 308.33,
+      "prezzo_abituale": 420.86,
+      "minimo_storico": 308.33,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 351,99 € su CamelCamelCamel, media 420,86 €).",
+      "trovata_il": "2026-12-16T06:05:50+01:00"
+    },
     {
       "id": "B0C9V91171",
       "titolo": "Philips Asciugacapelli Serie 5000, tecnologia ThermoShield, agli ioni",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "EdifierDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 99,98€, media 124,98€).",
-      "trovata_il": "2026-12-10T19:51:39+01:00"
-    },
-    {
-      "id": "B0B7X6PWMR",
-      "titolo": "SteelSeries Arctis Nova 1P cuffie gaming multipiattaforma",
-      "url": "https://www.amazon.it/dp/B0B7X6PWMR",
-      "immagine": "https://m.media-amazon.com/images/I/41814VSEK+L._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 55.16,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 40,36€, media 55,16€).",
       "trovata_il": "2026-12-10T19:51:39+01:00"
     }
   ]
