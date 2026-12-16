@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T08:48:16+01:00",
+  "aggiornato": "2026-12-16T09:02:28+01:00",
   "offerte": [
+    {
+      "id": "B09TLFHZ3R",
+      "titolo": "Taurus Amazing – Ferro da stiro a vapore 3000W, colpo vapore 200 g/min",
+      "url": "https://www.amazon.it/dp/B09TLFHZ3R",
+      "immagine": "https://m.media-amazon.com/images/I/61UvpvTD+QL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 42.99,
+      "prezzo_abituale": 71.99,
+      "minimo_storico": 42.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% rispetto al prezzo più basso degli ultimi 30 giorni (71,99 €).",
+      "trovata_il": "2026-12-16T09:02:28+01:00"
+    },
+    {
+      "id": "B0H4GYHGZQ",
+      "titolo": "REDMI Note 17, Smartphone 6+256GB, Black, batteria 7700 mAh",
+      "url": "https://www.amazon.it/dp/B0H4GYHGZQ",
+      "immagine": "https://m.media-amazon.com/images/I/61Ho28YMxwL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 239.9,
+      "prezzo_abituale": 299.9,
+      "minimo_storico": 239.9,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per il modello appena uscito (prima 249,90 €).",
+      "trovata_il": "2026-12-16T09:02:28+01:00"
+    },
     {
       "id": "B0DD2HYX6L",
       "titolo": "Amazon Ember serie QLED da 50\" con Fire TV, smart TV 4K Ultra HD, HDR10+",
@@ -2964,36 +2994,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Torna al minimo storico di 109,99€ (Prezzaffari), di solito 159,99€.",
       "trovata_il": "2026-12-10T22:01:31+01:00"
-    },
-    {
-      "id": "B0F8P3W3XR",
-      "titolo": "Hisense HV642D65 lavastoviglie da incasso 60 cm, 14 coperti, apertura porta automatica",
-      "url": "https://www.amazon.it/dp/B0F8P3W3XR",
-      "immagine": "https://m.media-amazon.com/images/I/71PKPt01BwL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299,
-      "prezzo_abituale": 369,
-      "minimo_storico": 299,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: prima stabile a 369€ (CamelCamelCamel).",
-      "trovata_il": "2026-12-10T21:53:52+01:00"
-    },
-    {
-      "id": "B0FLKJ7FH7",
-      "titolo": "HyperX SoloCast 2 microfono a condensatore USB-C",
-      "url": "https://www.amazon.it/dp/B0FLKJ7FH7",
-      "immagine": "https://m.media-amazon.com/images/I/61B-VIQ5iNL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 32.9,
-      "prezzo_abituale": 38.2,
-      "minimo_storico": 32.9,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 38,20€).",
-      "trovata_il": "2026-12-10T21:53:52+01:00"
     }
   ]
 }
