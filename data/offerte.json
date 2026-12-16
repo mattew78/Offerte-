@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T05:37:00+01:00",
+  "aggiornato": "2026-12-16T05:53:32+01:00",
   "offerte": [
+    {
+      "id": "B0C9V91171",
+      "titolo": "Philips Asciugacapelli Serie 5000, tecnologia ThermoShield, agli ioni",
+      "url": "https://www.amazon.it/dp/B0C9V91171",
+      "immagine": "https://m.media-amazon.com/images/I/716FbgBbcVL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 30.9,
+      "prezzo_abituale": 47.53,
+      "minimo_storico": 30.9,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 33,60 € su CamelCamelCamel, media 47,53 €).",
+      "trovata_il": "2026-12-16T05:53:32+01:00"
+    },
     {
       "id": "B0FNQ6PFHZ",
       "titolo": "Oral-B iO 10 Spazzolino Elettrico, Testina di Ricambio, Custodia, Gold",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 40,36€, media 55,16€).",
-      "trovata_il": "2026-12-10T19:51:39+01:00"
-    },
-    {
-      "id": "B07W6J6TG5",
-      "titolo": "Logitech G335 cuffie gaming cablate",
-      "url": "https://www.amazon.it/dp/B07W6J6TG5",
-      "immagine": "https://m.media-amazon.com/images/I/41NVI9RUgkS._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 33.09,
-      "prezzo_abituale": 42.17,
-      "minimo_storico": 33.09,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 33,59€, media 42,17€).",
       "trovata_il": "2026-12-10T19:51:39+01:00"
     }
   ]
