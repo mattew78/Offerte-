@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T16:13:48+01:00",
+  "aggiornato": "2026-12-16T16:19:22+01:00",
   "offerte": [
+    {
+      "id": "B0FZPQF3C6",
+      "titolo": "Ring Videocamera 2K con proiettori (Floodlight Camera 2K, ultimo modello), nero",
+      "url": "https://www.amazon.it/dp/B0FZPQF3C6",
+      "immagine": "https://m.media-amazon.com/images/I/51Gcocv105L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 169.63,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), -35% rispetto alla media 90 gg di 169,63 €.",
+      "trovata_il": "2026-12-16T16:19:22+01:00"
+    },
+    {
+      "id": "B07N8N6C85",
+      "titolo": "Cosori Friggitrice ad Aria 5,7 L, 13 Funzioni, 1700W, Nero",
+      "url": "https://www.amazon.it/dp/B07N8N6C85",
+      "immagine": "https://m.media-amazon.com/images/I/81WB3lxyLnL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 86.67,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari/Amazon min 30 gg 79,99 €), media 90 gg 86,67 €.",
+      "trovata_il": "2026-12-16T16:19:22+01:00"
+    },
     {
       "id": "B0GZL6KZ7J",
       "titolo": "Samsung Smart TV 50\" UE50U8090HUXZT Crystal UHD 4K, 2026",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 1.623,15€ (agosto). Listino 2.999€.",
       "trovata_il": "2026-12-11T08:20:47+01:00"
-    },
-    {
-      "id": "B0DT4F2NM9",
-      "titolo": "Soundcore di Anker Liberty 5, Cuffie Bluetooth In Ear con ANC, Dolby Audio",
-      "url": "https://www.amazon.it/dp/B0DT4F2NM9",
-      "immagine": "https://m.media-amazon.com/images/I/5174IU9TALL._AC_SL1435_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 51.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 51.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 54,99€. Min30 Amazon 54,99€.",
-      "trovata_il": "2026-12-11T07:10:23+01:00"
-    },
-    {
-      "id": "B0GHRB5CQG",
-      "titolo": "Samsung Soundbar Q930H 9.1.4 ch. 580W, Wireless Dolby Atmos, Q-Symphony",
-      "url": "https://www.amazon.it/dp/B0GHRB5CQG",
-      "immagine": "https://m.media-amazon.com/images/I/61s86A9s8bL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 499,
-      "prezzo_abituale": 576.79,
-      "minimo_storico": 499,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Prezzaffari (media 90 giorni 576,79€). Listino 999€.",
-      "trovata_il": "2026-12-11T07:10:23+01:00"
     }
   ]
 }
