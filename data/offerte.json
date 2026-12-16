@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T09:02:28+01:00",
+  "aggiornato": "2026-12-16T09:22:03+01:00",
   "offerte": [
+    {
+      "id": "B0FG2HNTMK",
+      "titolo": "eufy by Anker E25 Robot aspirapolvere HydroJet con rullo mop, 20000 Pa, Bianco",
+      "url": "https://www.amazon.it/dp/B0FG2HNTMK",
+      "immagine": "https://m.media-amazon.com/images/I/51uCTxhq+yL._AC_SL1344_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 499,
+      "prezzo_abituale": 692.63,
+      "minimo_storico": 499,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (CamelCamelCamel min 579 €, media 693 €; minimo 30 giorni 529 €).",
+      "trovata_il": "2026-12-16T09:22:03+01:00"
+    },
+    {
+      "id": "B0FL7GXSCV",
+      "titolo": "eufy by Anker Omni C28 Robot aspirapolvere HydroJet 5 in 1, Nero",
+      "url": "https://www.amazon.it/dp/B0FL7GXSCV",
+      "immagine": "https://m.media-amazon.com/images/I/61jq-gOJMkL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 379,
+      "prezzo_abituale": 515,
+      "minimo_storico": 379,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Minimo storico (CamelCamelCamel min 399 €, media 515 €).",
+      "trovata_il": "2026-12-16T09:22:03+01:00"
+    },
     {
       "id": "B09TLFHZ3R",
       "titolo": "Taurus Amazing – Ferro da stiro a vapore 3000W, colpo vapore 200 g/min",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 213,91€, listino 259,99€).",
       "trovata_il": "2026-12-10T22:36:24+01:00"
-    },
-    {
-      "id": "B0CZ8T8PVC",
-      "titolo": "Soundcore di Anker Boom 2 Plus cassa Bluetooth portatile IPX7",
-      "url": "https://www.amazon.it/dp/B0CZ8T8PVC",
-      "immagine": "https://m.media-amazon.com/images/I/71bt2Ql5++L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 129.99,
-      "prezzo_abituale": 169.99,
-      "minimo_storico": 129.99,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Prezzo più basso mai registrato (Prezzaffari); prima 169,99€.",
-      "trovata_il": "2026-12-10T22:20:25+01:00"
-    },
-    {
-      "id": "B0CZ7D9G8D",
-      "titolo": "Anker Prime 250W caricatore USB-C GaN a 6 porte",
-      "url": "https://www.amazon.it/dp/B0CZ7D9G8D",
-      "immagine": "https://m.media-amazon.com/images/I/81v0KiuHxAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 159.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Torna al minimo storico di 109,99€ (Prezzaffari), di solito 159,99€.",
-      "trovata_il": "2026-12-10T22:01:31+01:00"
     }
   ]
 }
