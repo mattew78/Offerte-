@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T17:52:10+01:00",
+  "aggiornato": "2026-12-16T18:03:03+01:00",
   "offerte": [
+    {
+      "id": "B0FKNNRJW2",
+      "titolo": "Cecotec Friggitrice ad Aria senza Olio 9L Cecofry Advance 9000 Full Inox 2800W, 2 vaschette",
+      "url": "https://www.amazon.it/dp/B0FKNNRJW2",
+      "immagine": "https://m.media-amazon.com/images/I/413xK9HweUL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 66.99,
+      "prezzo_abituale": 78.83,
+      "minimo_storico": 66.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari) a 66,99 €, media 90 giorni 78,83 €, minimo 30gg Amazon 70,99 €.",
+      "trovata_il": "2026-12-16T18:03:03+01:00"
+    },
+    {
+      "id": "B0FH6WFL66",
+      "titolo": "Anker Nano 45W Caricatore USB-C, ricarica rapida, compatto e pieghevole (bianco)",
+      "url": "https://www.amazon.it/dp/B0FH6WFL66",
+      "immagine": "https://m.media-amazon.com/images/I/71rPejuBvML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 17.99,
+      "prezzo_abituale": 19.38,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Minimo storico (Prezzaffari) a 17,99 €, media 90 giorni 19,38 €; listino 29,99 € poco realistico.",
+      "trovata_il": "2026-12-16T18:03:03+01:00"
+    },
     {
       "id": "B0DX27WKBG",
       "titolo": "G3 Ferrari G10208 Energiko Fornello a Induzione 2000W",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel: precedente 168,90€, media 219,74€); min 30 giorni 159€.",
       "trovata_il": "2026-12-11T10:08:32+01:00"
-    },
-    {
-      "id": "B0H7JPQ1LM",
-      "titolo": "Just Dance: Decades of Hits (Code in Box - Switch, aggiornamento gratuito a Switch 2)",
-      "url": "https://www.amazon.it/dp/B0H7JPQ1LM",
-      "immagine": "https://m.media-amazon.com/images/I/81dIL-YtAzL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 21.46,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 21.46,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ulteriore ribasso (ieri 23,01€); Camel registra 39,99€ a luglio.",
-      "trovata_il": "2026-12-11T10:08:32+01:00"
-    },
-    {
-      "id": "B0D9Q5C41T",
-      "titolo": "COMFEE' Deumidificatore Casa 12L/24h, Doppio Drenaggio",
-      "url": "https://www.amazon.it/dp/B0D9Q5C41T",
-      "immagine": "https://m.media-amazon.com/images/I/61wwMZGKOEL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109.9,
-      "prezzo_abituale": 136.15,
-      "minimo_storico": 109.9,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); media 90 giorni 136,15€, minimo 30 giorni Amazon 122,90€.",
-      "trovata_il": "2026-12-11T09:51:50+01:00"
     }
   ]
 }
