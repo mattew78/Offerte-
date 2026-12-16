@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T05:18:47+01:00",
+  "aggiornato": "2026-12-16T05:37:00+01:00",
   "offerte": [
+    {
+      "id": "B0FNQ6PFHZ",
+      "titolo": "Oral-B iO 10 Spazzolino Elettrico, Testina di Ricambio, Custodia, Gold",
+      "url": "https://www.amazon.it/dp/B0FNQ6PFHZ",
+      "immagine": "https://m.media-amazon.com/images/I/71l3ivfwvrL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 255.15,
+      "prezzo_abituale": 340.39,
+      "minimo_storico": 255.15,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 281,61 € su CamelCamelCamel, media 340,39 €).",
+      "trovata_il": "2026-12-16T05:37:00+01:00"
+    },
+    {
+      "id": "B0F2J5LS2Y",
+      "titolo": "Oral-B iO 6 Spazzolino Elettrico, 2 Testine, Custodia, Dentifricio, Nero",
+      "url": "https://www.amazon.it/dp/B0F2J5LS2Y",
+      "immagine": "https://m.media-amazon.com/images/I/81VEQVEI5eL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 119.99,
+      "prezzo_abituale": 173.75,
+      "minimo_storico": 113.98,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (113,98 €), media CamelCamelCamel 173,75 €.",
+      "trovata_il": "2026-12-16T05:37:00+01:00"
+    },
     {
       "id": "B0G58PVGSN",
       "titolo": "Samsung Magnet Wireless Battery Pack 5.000 mAh",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 33,59€, media 42,17€).",
       "trovata_il": "2026-12-10T19:51:39+01:00"
-    },
-    {
-      "id": "B0H824YXJH",
-      "titolo": "VITURE Pro 2 occhiali XR/AR UltraClarity 3.0 120 Hz",
-      "url": "https://www.amazon.it/dp/B0H824YXJH",
-      "immagine": "https://m.media-amazon.com/images/I/31GyXGZvNRL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299,
-      "prezzo_abituale": 408.99,
-      "minimo_storico": 299,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "VITURE EU (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 348,99€, media 408,99€).",
-      "trovata_il": "2026-12-10T19:36:10+01:00"
-    },
-    {
-      "id": "B0BFJ734GQ",
-      "titolo": "Bialetti Gioia macchina caffè espresso a capsule",
-      "url": "https://www.amazon.it/dp/B0BFJ734GQ",
-      "immagine": "https://m.media-amazon.com/images/I/31PZXUmxmKL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.9,
-      "prezzo_abituale": 69.44,
-      "minimo_storico": 48.34,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 48,34€, media 69,44€).",
-      "trovata_il": "2026-12-10T19:36:10+01:00"
     }
   ]
 }
