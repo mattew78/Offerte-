@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T04:35:29+01:00",
+  "aggiornato": "2026-12-16T05:05:14+01:00",
   "offerte": [
+    {
+      "id": "B0GPDKPDTM",
+      "titolo": "Kenwood Multi Tasker Impastatrice Planetaria, Ciotola 4,3L, Bianca",
+      "url": "https://www.amazon.it/dp/B0GPDKPDTM",
+      "immagine": "https://m.media-amazon.com/images/I/71v1mVS9-PL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 82.6,
+      "prezzo_abituale": 112.28,
+      "minimo_storico": 82.6,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (82,60 €); media CamelCamelCamel 112,28 €, listino 179,90 €.",
+      "trovata_il": "2026-12-16T05:05:14+01:00"
+    },
+    {
+      "id": "B0CQ53RVTW",
+      "titolo": "Soundcore di Anker Boom 2, Cassa Bluetooth Portatile per Esterni, 80W",
+      "url": "https://www.amazon.it/dp/B0CQ53RVTW",
+      "immagine": "https://m.media-amazon.com/images/I/81CV6Hf1x1L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 101.95,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (79,99 €); media CamelCamelCamel 101,95 €, listino 129,99 €.",
+      "trovata_il": "2026-12-16T05:05:14+01:00"
+    },
     {
       "id": "B0DHLV4P1B",
       "titolo": "Videocamera Blink Outdoor 4 - Videocamera di sicurezza smart HD wireless",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 74,99€, media 86,56€).",
       "trovata_il": "2026-12-10T19:17:11+01:00"
-    },
-    {
-      "id": "B0DZ76PMVJ",
-      "titolo": "Sony ULT FIELD 5 speaker Bluetooth portatile",
-      "url": "https://www.amazon.it/dp/B0DZ76PMVJ",
-      "immagine": "https://m.media-amazon.com/images/I/41-DEEekcaL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 159,
-      "prezzo_abituale": 201.04,
-      "minimo_storico": 159,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 161,65€, media 201,04€).",
-      "trovata_il": "2026-12-10T19:17:11+01:00"
-    },
-    {
-      "id": "B0C2VFH9RB",
-      "titolo": "Hisense MWC4894GF cantina vino 30 bottiglie, vetri anti UV",
-      "url": "https://www.amazon.it/dp/B0C2VFH9RB",
-      "immagine": "https://m.media-amazon.com/images/I/41Vb7MTAUkL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 224,
-      "prezzo_abituale": 284.39,
-      "minimo_storico": 224,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 229€, media 284,39€).",
-      "trovata_il": "2026-12-10T19:09:54+01:00"
     }
   ]
 }
