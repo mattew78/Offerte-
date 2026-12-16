@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T11:19:09+01:00",
+  "aggiornato": "2026-12-16T11:37:43+01:00",
   "offerte": [
+    {
+      "id": "B0FQGG37N4",
+      "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm in alluminio Jet Black, cinturino Sport nero M/L",
+      "url": "https://www.amazon.it/dp/B0FQGG37N4",
+      "immagine": "https://m.media-amazon.com/images/I/61QkVRoBiBL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 459,
+      "prezzo_abituale": 554.33,
+      "minimo_storico": 459,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima era 479 € (CamelCamelCamel); media 554 €, listino 529 €.",
+      "trovata_il": "2026-12-16T11:37:43+01:00"
+    },
+    {
+      "id": "B0D4DS7NZZ",
+      "titolo": "Logitech MX Keys S, Tastiera Wireless, Profilo Basso, Tasti Programmabili, Retroilluminazione",
+      "url": "https://www.amazon.it/dp/B0D4DS7NZZ",
+      "immagine": "https://m.media-amazon.com/images/I/51+bb+scpEL._AC_SL1001_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139.57,
+      "prezzo_abituale": 152.1,
+      "minimo_storico": 139.57,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima era 142,99 € (CamelCamelCamel); media 152,10 €.",
+      "trovata_il": "2026-12-16T11:37:43+01:00"
+    },
     {
       "id": "B0HGFQ3R39",
       "titolo": "Midea Lavasciuga 8/6 kg, Classe A-10%, 1400 giri, Silent Inverter Motor",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo dei 30 giorni (229,99€); media 90 giorni 340,93€ (Prezzaffari).",
       "trovata_il": "2026-12-11T00:50:56+01:00"
-    },
-    {
-      "id": "B09B2R276Z",
-      "titolo": "Echo Show 5 (ultimo modello), Azzurro",
-      "url": "https://www.amazon.it/dp/B09B2R276Z",
-      "immagine": "https://m.media-amazon.com/images/I/81dp5JOpnwL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 64.99,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": 54,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-46% sul prezzo abituale di 119,99€; minimo 12 mesi 59,90€ (Prezzaffari).",
-      "trovata_il": "2026-12-11T00:50:56+01:00"
-    },
-    {
-      "id": "B0HBRDYN7F",
-      "titolo": "Sony WH-CH730N cuffie wireless con cancellazione del rumore, blu",
-      "url": "https://www.amazon.it/dp/B0HBRDYN7F",
-      "immagine": "https://m.media-amazon.com/images/I/61VVBmyfw5L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89,
-      "prezzo_abituale": 106.98,
-      "minimo_storico": 89,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 106,98€, listino 119,99€).",
-      "trovata_il": "2026-12-10T23:55:25+01:00"
     }
   ]
 }
