@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T09:22:03+01:00",
+  "aggiornato": "2026-12-16T09:33:00+01:00",
   "offerte": [
+    {
+      "id": "B0HKJKJWN2",
+      "titolo": "roborock F25 Steam Set Aspirapolvere lavapavimenti a vapore senza fili, 25.000 Pa",
+      "url": "https://www.amazon.it/dp/B0HKJKJWN2",
+      "immagine": "https://m.media-amazon.com/images/I/51QUJ0JRNqL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 329,
+      "prezzo_abituale": 467.58,
+      "minimo_storico": 329,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media 90 giorni 467,58 €, minimo 30 giorni 349 €.",
+      "trovata_il": "2026-12-16T09:33:00+01:00"
+    },
+    {
+      "id": "B0DJ1VG6DW",
+      "titolo": "Controller wireless DualSense – Chroma Teal",
+      "url": "https://www.amazon.it/dp/B0DJ1VG6DW",
+      "immagine": "https://m.media-amazon.com/images/I/61ro2W333+L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 59.99,
+      "prezzo_abituale": 64.97,
+      "minimo_storico": 59.9,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Praticamente al minimo storico (59,90 €); listino 79,99 €.",
+      "trovata_il": "2026-12-16T09:33:00+01:00"
+    },
     {
       "id": "B0FG2HNTMK",
       "titolo": "eufy by Anker E25 Robot aspirapolvere HydroJet con rullo mop, 20000 Pa, Bianco",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel: 24,90€).",
       "trovata_il": "2026-12-10T23:05:07+01:00"
-    },
-    {
-      "id": "B0BXYK15H2",
-      "titolo": "Nespresso Inissia EN80B macchina caffè a capsule + 100 capsule",
-      "url": "https://www.amazon.it/dp/B0BXYK15H2",
-      "immagine": "https://m.media-amazon.com/images/I/81r1+7jVw4L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 94.9,
-      "prezzo_abituale": 143.89,
-      "minimo_storico": 94.9,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Nespresso Italiana (spedito da Amazon)",
-      "nota": "Di nuovo al minimo storico di 94,90€ (Prezzaffari); la settimana scorsa era 143,89€.",
-      "trovata_il": "2026-12-10T22:55:16+01:00"
-    },
-    {
-      "id": "B0GY4DVDWM",
-      "titolo": "Smartphone realme P4 Lite 4G, 4GB+256GB, display 6,8\" 120Hz, batteria 6600mAh",
-      "url": "https://www.amazon.it/dp/B0GY4DVDWM",
-      "immagine": "https://m.media-amazon.com/images/I/71QYOx2-7PL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 159.99,
-      "prezzo_abituale": 213.91,
-      "minimo_storico": 159.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 213,91€, listino 259,99€).",
-      "trovata_il": "2026-12-10T22:36:24+01:00"
     }
   ]
 }
