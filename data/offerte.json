@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T14:33:26+01:00",
+  "aggiornato": "2026-12-16T14:46:17+01:00",
   "offerte": [
+    {
+      "id": "B0H7R6M1RN",
+      "titolo": "EA SPORTS FC 27 Edizione Standard Nintendo Switch, cartuccia fisica, italiano",
+      "url": "https://www.amazon.it/dp/B0H7R6M1RN",
+      "immagine": "https://m.media-amazon.com/images/I/81liIud26lL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.99,
+      "prezzo_abituale": 49.61,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 34,99 €), media Amazon 49,61 € (CamelCamelCamel).",
+      "trovata_il": "2026-12-16T14:46:17+01:00"
+    },
     {
       "id": "B08F7R6DRC",
       "titolo": "Braun Serie 9 Pro+ Rasoio Elettrico Barba, 9617psi Argento",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo dei 30 giorni (229,99€); media 90 giorni 340,66€ (Prezzaffari).",
       "trovata_il": "2026-12-11T03:09:59+01:00"
-    },
-    {
-      "id": "B09PZ8G5XQ",
-      "titolo": "Technics EAH-A800E-S cuffie wireless con cancellazione del rumore, argento",
-      "url": "https://www.amazon.it/dp/B09PZ8G5XQ",
-      "immagine": "https://m.media-amazon.com/images/I/71n6N-WHMWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149,
-      "prezzo_abituale": 229.71,
-      "minimo_storico": 149,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 152€ su CamelCamelCamel, media 229,71€); sotto il minimo dei 30 giorni (159€).",
-      "trovata_il": "2026-12-11T02:22:28+01:00"
     }
   ]
 }
