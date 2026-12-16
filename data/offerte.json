@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T18:40:37+01:00",
+  "aggiornato": "2026-12-16T18:52:20+01:00",
   "offerte": [
+    {
+      "id": "B0G8JG71F7",
+      "titolo": "Amazon Basics Canalina Passacavi per Gestione Cavi Sotto la Scrivania e TV a Parete",
+      "url": "https://www.amazon.it/dp/B0G8JG71F7",
+      "immagine": "https://m.media-amazon.com/images/I/61MwmEzqtCL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.96,
+      "prezzo_abituale": 19.94,
+      "minimo_storico": 13.96,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (segnalato da erroreofferte); sotto il minimo 30 gg di Amazon (15,07 €).",
+      "trovata_il": "2026-12-16T18:52:20+01:00"
+    },
     {
       "id": "B0FQWJ4BVM",
       "titolo": "Metroid Prime 4: Beyond - Nintendo Switch 2 Edition (Ed. Italiana, versione su scheda)",
@@ -2979,21 +2994,6 @@
       "venditore": "VENTION (spedito da Amazon)",
       "nota": "Nuovo minimo (Camel: prima 16,13€).",
       "trovata_il": "2026-12-11T12:08:33+01:00"
-    },
-    {
-      "id": "B0GTV447W6",
-      "titolo": "Cosori Bollitore Elettrico in Acciaio Inox 1,7 Litri, Senza Plastica",
-      "url": "https://www.amazon.it/dp/B0GTV447W6",
-      "immagine": "https://m.media-amazon.com/images/I/71uYCFWy+jL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 26.48,
-      "prezzo_abituale": 32.99,
-      "minimo_storico": 26.48,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Prezzaffari 26,48€); media 90 giorni 30,04€.",
-      "trovata_il": "2026-12-11T11:54:15+01:00"
     }
   ]
 }
