@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T08:31:28+01:00",
+  "aggiornato": "2026-12-16T08:31:51+01:00",
   "offerte": [
+    {
+      "id": "B0C3HCD34R",
+      "titolo": "Soundcore di Anker Q20i, Cuffie Bluetooth over-ear con cancellazione del rumore",
+      "url": "https://www.amazon.it/dp/B0C3HCD34R",
+      "immagine": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 27.99,
+      "prezzo_abituale": 33.61,
+      "minimo_storico": 27.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (prec. 29,99 €); listino 49,99 €.",
+      "trovata_il": "2026-12-16T08:31:51+01:00"
+    },
     {
       "id": "B0C2C8YG8B",
       "titolo": "Insta360 X3 - Videocamera 360°, sensore da 1/2\", 5.7K",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Prezzo più basso degli ultimi 30 giorni secondo Amazon: prima era 3.299€.",
-      "trovata_il": "2026-12-10T21:40:17+01:00"
-    },
-    {
-      "id": "B08XZH4X1N",
-      "titolo": "Sodastream Duo gasatore per acqua frizzante, nero",
-      "url": "https://www.amazon.it/dp/B08XZH4X1N",
-      "immagine": "https://m.media-amazon.com/images/I/417wEylkzQL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109.99,
-      "prezzo_abituale": 152.78,
-      "minimo_storico": 109.9,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel: minimo 109,90€, media 152,78€).",
       "trovata_il": "2026-12-10T21:40:17+01:00"
     }
   ]
