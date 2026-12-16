@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T14:46:17+01:00",
+  "aggiornato": "2026-12-16T15:02:54+01:00",
   "offerte": [
+    {
+      "id": "B0D47FMZH3",
+      "titolo": "Corsair TC500 LUXE Sedia Gaming, tessuto traspirante, braccioli regolabili, Shadow",
+      "url": "https://www.amazon.it/dp/B0D47FMZH3",
+      "immagine": "https://m.media-amazon.com/images/I/71IZu9B+bFL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 266.96,
+      "prezzo_abituale": 498.22,
+      "minimo_storico": 266.96,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): -46% sulla media 90 giorni di 498,22 €; fino alla settimana scorsa a 472,25 €.",
+      "trovata_il": "2026-12-16T15:02:54+01:00"
+    },
     {
       "id": "B0H7R6M1RN",
       "titolo": "EA SPORTS FC 27 Edizione Standard Nintendo Switch, cartuccia fisica, italiano",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-40% sulla media di 90 giorni (158,23€); pari al minimo degli ultimi 12 mesi (Prezzaffari).",
-      "trovata_il": "2026-12-11T03:09:59+01:00"
-    },
-    {
-      "id": "B0F5FMRKPC",
-      "titolo": "Amazon Alexa Tablet 11, 8 GB RAM, 128 GB (altra colorazione)",
-      "url": "https://www.amazon.it/dp/B0F5FMRKPC",
-      "immagine": "https://m.media-amazon.com/images/I/71pQAV-vKqL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 229,
-      "prezzo_abituale": 379.99,
-      "minimo_storico": 229,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo dei 30 giorni (229,99€); media 90 giorni 340,66€ (Prezzaffari).",
       "trovata_il": "2026-12-11T03:09:59+01:00"
     }
   ]
