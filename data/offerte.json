@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T22:22:37+01:00",
+  "aggiornato": "2026-12-16T22:51:23+01:00",
   "offerte": [
+    {
+      "id": "B0FW4ZR3G5",
+      "titolo": "Haier X Serie 5 Asciugatrice a Pompa di Calore 8 Kg, Classe D, Bianca",
+      "url": "https://www.amazon.it/dp/B0FW4ZR3G5",
+      "immagine": "https://m.media-amazon.com/images/I/712XimRsGCL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 399,
+      "prezzo_abituale": 599,
+      "minimo_storico": 398.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (398,99 € su Camel); sotto il minimo 30 gg (399,99 €).",
+      "trovata_il": "2026-12-16T22:51:23+01:00"
+    },
     {
       "id": "B0GMR656DG",
       "titolo": "SONGMICS Macchina del Ghiaccio Autopulente Portatile, 12 kg in 24 ore",
@@ -2979,21 +2994,6 @@
       "venditore": "SoundPEATS EU (spedito da Amazon)",
       "nota": "Nuovo minimo storico secondo Prezzaffari (media 90 giorni 34,58€); listino 39,99€ (-44%). Variante Lilla.",
       "trovata_il": "2026-12-11T17:11:23+01:00"
-    },
-    {
-      "id": "B0FWCPVZZ4",
-      "titolo": "MSI MAG 322UPA QD-OLED E16 Monitor Gaming 32\" 4K UHD",
-      "url": "https://www.amazon.it/dp/B0FWCPVZZ4",
-      "immagine": "https://m.media-amazon.com/images/I/81klWPJDnDL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 599,
-      "prezzo_abituale": 640.23,
-      "minimo_storico": 599,
-      "sconto_percentuale": 6,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (segnalato da Scontiamolo); minimo 30 giorni su Amazon 640,23€. Monitor QD-OLED 4K uscito da poco.",
-      "trovata_il": "2026-12-11T16:09:37+01:00"
     }
   ]
 }
