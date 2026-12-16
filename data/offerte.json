@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T22:51:23+01:00",
+  "aggiornato": "2026-12-16T23:31:50+01:00",
   "offerte": [
+    {
+      "id": "B0H3R5JN52",
+      "titolo": "ASUS ZenScreen MB16AHVE Monitor Portatile 15,6\" IPS FHD",
+      "url": "https://www.amazon.it/dp/B0H3R5JN52",
+      "immagine": "https://m.media-amazon.com/images/I/81Nup451Z+L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 119,
+      "minimo_storico": 109,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (scontiamolo); Camel ultimo prezzo 114 €.",
+      "trovata_il": "2026-12-16T23:31:50+01:00"
+    },
+    {
+      "id": "B0DWXR9QNH",
+      "titolo": "GMKtec G3 Ultra Mini PC Intel 7505, 16 GB, SSD 512 GB, Wi-Fi 6",
+      "url": "https://www.amazon.it/dp/B0DWXR9QNH",
+      "immagine": "https://m.media-amazon.com/images/I/717Ff-NrsKL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 319.96,
+      "prezzo_abituale": 399.99,
+      "minimo_storico": 319.96,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "GMK-XINXTEC (spedito da Amazon)",
+      "nota": "Minimo storico (scontiamolo); uguale al minimo 30 gg di Amazon.",
+      "trovata_il": "2026-12-16T23:31:50+01:00"
+    },
     {
       "id": "B0FW4ZR3G5",
       "titolo": "Haier X Serie 5 Asciugatrice a Pompa di Calore 8 Kg, Classe D, Bianca",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico per il modello 2026 (minimo 30 giorni 45€, listino 59,99€: -35%). Stesso prezzo anche in Rosa (B0HBRN7DTG).",
       "trovata_il": "2026-12-11T17:31:21+01:00"
-    },
-    {
-      "id": "B0D2VH915C",
-      "titolo": "Edifier W830NB - Cuffie wireless Over Ear con ANC -45dB, 94 ore, LDAC Hi-Res",
-      "url": "https://www.amazon.it/dp/B0D2VH915C",
-      "immagine": "https://m.media-amazon.com/images/I/61ddX0qTurL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 48.99,
-      "prezzo_abituale": 67.36,
-      "minimo_storico": 48.99,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "EdifierDirect IT (spedito da Amazon)",
-      "nota": "Pari al minimo storico (CamelCamelCamel, media 67,36€); listino 79,99€ (-39%).",
-      "trovata_il": "2026-12-11T17:18:11+01:00"
-    },
-    {
-      "id": "B0GDDKJGJZ",
-      "titolo": "SoundPEATS C30 Cuffie Bluetooth Hi-Res LDAC, ANC ibrido (Lilla)",
-      "url": "https://www.amazon.it/dp/B0GDDKJGJZ",
-      "immagine": "https://m.media-amazon.com/images/I/5163W1TvwUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 22.55,
-      "prezzo_abituale": 34.58,
-      "minimo_storico": 22.55,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "SoundPEATS EU (spedito da Amazon)",
-      "nota": "Nuovo minimo storico secondo Prezzaffari (media 90 giorni 34,58€); listino 39,99€ (-44%). Variante Lilla.",
-      "trovata_il": "2026-12-11T17:11:23+01:00"
     }
   ]
 }
