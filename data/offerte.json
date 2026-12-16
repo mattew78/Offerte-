@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T11:07:21+01:00",
+  "aggiornato": "2026-12-16T11:19:09+01:00",
   "offerte": [
+    {
+      "id": "B0HGFQ3R39",
+      "titolo": "Midea Lavasciuga 8/6 kg, Classe A-10%, 1400 giri, Silent Inverter Motor",
+      "url": "https://www.amazon.it/dp/B0HGFQ3R39",
+      "immagine": "https://m.media-amazon.com/images/I/716cTFqWj+L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 339.9,
+      "prezzo_abituale": 464.84,
+      "minimo_storico": 339.9,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (prodotto recente, storico breve); prima 464,84 €.",
+      "trovata_il": "2026-12-16T11:19:09+01:00"
+    },
     {
       "id": "B0FLYG4TX7",
       "titolo": "RAY-BAN Meta Headliner Gen 2 - Occhiali Smart Unisex - Nero opaco",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 106,98€, listino 119,99€).",
       "trovata_il": "2026-12-10T23:55:25+01:00"
-    },
-    {
-      "id": "B0D45QGV1H",
-      "titolo": "Philips Lumea Series 9900 epilatore a luce pulsata IPL con SenseIQ e SkinAI",
-      "url": "https://www.amazon.it/dp/B0D45QGV1H",
-      "immagine": "https://m.media-amazon.com/images/I/713CQ-4uvqL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 349,
-      "prezzo_abituale": 459.56,
-      "minimo_storico": 349,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: prima 399,99€, media 459,56€; listino 649,99€).",
-      "trovata_il": "2026-12-10T23:23:47+01:00"
     }
   ]
 }
