@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T12:31:12+01:00",
+  "aggiornato": "2026-12-16T13:25:21+01:00",
   "offerte": [
+    {
+      "id": "B09CD51F28",
+      "titolo": "ASUS PRIME AP303 TG WHT, Case ATX Bianco, Pannello in Vetro Temperato",
+      "url": "https://www.amazon.it/dp/B09CD51F28",
+      "immagine": "https://m.media-amazon.com/images/I/81POjAQpxFL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 66.95,
+      "prezzo_abituale": 115.9,
+      "minimo_storico": 66.95,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), media 90 giorni 97,86 €. Case ATX compatto da 44 litri.",
+      "trovata_il": "2026-12-16T13:25:21+01:00"
+    },
     {
       "id": "B0B2MQTHL7",
       "titolo": "JBL Quantum TWS, Auricolari Esports Gaming True Wireless con cancellazione del rumore, Nero",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (47,99€ su CamelCamelCamel, media 54,07€); -42% sul listino di 84,99€.",
       "trovata_il": "2026-12-11T01:48:02+01:00"
-    },
-    {
-      "id": "B0FPRCXJMB",
-      "titolo": "DJI ROMO A robot aspirapolvere e lavapavimenti, 25.000 Pa",
-      "url": "https://www.amazon.it/dp/B0FPRCXJMB",
-      "immagine": "https://m.media-amazon.com/images/I/61yW6t+zkoL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 599,
-      "prezzo_abituale": 883.91,
-      "minimo_storico": 599,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente era 651,58€ (CamelCamelCamel, media 883,91€); listino 1.359€.",
-      "trovata_il": "2026-12-11T01:38:01+01:00"
     }
   ]
 }
