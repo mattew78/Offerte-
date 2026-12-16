@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T13:25:21+01:00",
+  "aggiornato": "2026-12-16T13:38:45+01:00",
   "offerte": [
+    {
+      "id": "B0CH92B3S2",
+      "titolo": "GIGABYTE B650M D3HP, scheda madre AMD AM5 mATX, supporta Ryzen serie 9000/8000/7000, DDR5",
+      "url": "https://www.amazon.it/dp/B0CH92B3S2",
+      "immagine": "https://m.media-amazon.com/images/I/717dNLOQHPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 106.2,
+      "prezzo_abituale": 120.51,
+      "minimo_storico": 106.2,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari), media 90 giorni 120,51 €. Listino 138,40 €.",
+      "trovata_il": "2026-12-16T13:38:45+01:00"
+    },
     {
       "id": "B09CD51F28",
       "titolo": "ASUS PRIME AP303 TG WHT, Case ATX Bianco, Pannello in Vetro Temperato",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 179,99€ su CamelCamelCamel, media 252,06€); listino 329,99€.",
       "trovata_il": "2026-12-11T02:22:28+01:00"
-    },
-    {
-      "id": "B0DJBV2671",
-      "titolo": "Canon PIXMA TR4756i stampante multifunzione WiFi con fax",
-      "url": "https://www.amazon.it/dp/B0DJBV2671",
-      "immagine": "https://m.media-amazon.com/images/I/51NoNkQTJGL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49,
-      "prezzo_abituale": 54.07,
-      "minimo_storico": 47.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (47,99€ su CamelCamelCamel, media 54,07€); -42% sul listino di 84,99€.",
-      "trovata_il": "2026-12-11T01:48:02+01:00"
     }
   ]
 }
