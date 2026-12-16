@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T07:49:07+01:00",
+  "aggiornato": "2026-12-16T08:21:16+01:00",
   "offerte": [
+    {
+      "id": "B0DQPT2SR9",
+      "titolo": "Technics EAH-AZ100E-S Auricolari wireless con cancellazione del rumore, Argento",
+      "url": "https://www.amazon.it/dp/B0DQPT2SR9",
+      "immagine": "https://m.media-amazon.com/images/I/71Lq+ezdNmL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 283.31,
+      "minimo_storico": 199,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (CamelCamelCamel min 239 €, media 283 €); minimo 30 giorni Amazon 199 €.",
+      "trovata_il": "2026-12-16T08:21:16+01:00"
+    },
     {
       "id": "B0FY3HS4NK",
       "titolo": "DREAME AP10 Purificatore d'aria per animali domestici, CADR 430 m³/h",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 69,99€, media 86,43€).",
       "trovata_il": "2026-12-10T21:05:30+01:00"
-    },
-    {
-      "id": "B0DCBB2YTR",
-      "titolo": "Anker Laptop Power Bank 25000 mAh, 3 porte USB-C 165 W",
-      "url": "https://www.amazon.it/dp/B0DCBB2YTR",
-      "immagine": "https://m.media-amazon.com/images/I/31FDhRgId1L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 74.99,
-      "prezzo_abituale": 89.7,
-      "minimo_storico": 71.89,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 71,89€, media 89,70€).",
-      "trovata_il": "2026-12-10T20:46:59+01:00"
     }
   ]
 }
