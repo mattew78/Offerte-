@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-16T18:03:57+01:00",
+  "aggiornato": "2026-12-16T18:19:02+01:00",
   "offerte": [
+    {
+      "id": "B0G5ZXFXNH",
+      "titolo": "GIGABYTE X870E AORUS PRO X3D Scheda Madre AM5 (Ryzen 9000, Wi-Fi 7, LAN 5GbE, USB4)",
+      "url": "https://www.amazon.it/dp/B0G5ZXFXNH",
+      "immagine": "https://m.media-amazon.com/images/I/41ArsSrXX6L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 384.99,
+      "prezzo_abituale": 425.47,
+      "minimo_storico": 384.99,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: CamelCamelCamel min Amazon 403,77 €, media 425,47 €; segnalata da Telefonino.net.",
+      "trovata_il": "2026-12-16T18:19:02+01:00"
+    },
+    {
+      "id": "B09FL2971Z",
+      "titolo": "TECLAST P30T Tablet 10\" 120Hz Android 16, 128GB, con custodia",
+      "url": "https://www.amazon.it/dp/B09FL2971Z",
+      "immagine": "https://m.media-amazon.com/images/I/413xK9HweUL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.99,
+      "prezzo_abituale": 112.79,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Teclast Shop (spedito da Amazon)",
+      "nota": "Al minimo storico (Prezzaffari: 99,99 €, media 90 gg 112,79 €); segnalata da tecnofferte.",
+      "trovata_il": "2026-12-16T18:19:02+01:00"
+    },
+    {
+      "id": "B0F29Y67ZR",
+      "titolo": "HUAWEI WATCH FIT 4 Smartwatch AMOLED 1,82\", GPS, fino a 10 giorni di batteria",
+      "url": "https://www.amazon.it/dp/B0F29Y67ZR",
+      "immagine": "https://m.media-amazon.com/images/I/41LOw7lUZTL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.9,
+      "prezzo_abituale": 119.41,
+      "minimo_storico": 103.55,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (CamelCamelCamel min Amazon 103,55 €, media 119,41 €, listino 169 €).",
+      "trovata_il": "2026-12-16T18:19:02+01:00"
+    },
     {
       "id": "B0FYH71H42",
       "titolo": "Ninja AirCrisp Friggitrice ad Aria 4,7 L, 3 funzioni, Nero, AF110EU",
@@ -2949,51 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (31,39€, Camel); media 47,93€.",
       "trovata_il": "2026-12-11T11:54:15+01:00"
-    },
-    {
-      "id": "B0CMQTW6MH",
-      "titolo": "SEVERIN Affettatrice Pieghevole con Motore DC 100W, Salvaspazio - AS 3912",
-      "url": "https://www.amazon.it/dp/B0CMQTW6MH",
-      "immagine": "https://m.media-amazon.com/images/I/61qNLpQPwVL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 35.99,
-      "prezzo_abituale": 46.67,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (34,99€, Prezzaffari); listino 59,99€, media 90 giorni 46,67€.",
-      "trovata_il": "2026-12-11T10:37:41+01:00"
-    },
-    {
-      "id": "B0FSD5H7WM",
-      "titolo": "Avatar: Frontiers of Pandora From the Ashes Edition (Xbox Series X)",
-      "url": "https://www.amazon.it/dp/B0FSD5H7WM",
-      "immagine": "https://m.media-amazon.com/images/I/812x4KjmjvL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 25.49,
-      "prezzo_abituale": 34.75,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (24,99€, Prezzaffari); media 90 giorni 34,73€.",
-      "trovata_il": "2026-12-11T10:37:41+01:00"
-    },
-    {
-      "id": "B07TX8MT4F",
-      "titolo": "De'Longhi Lattissima One - Macchina da Caffè a Capsule con Montalatte Automatico",
-      "url": "https://www.amazon.it/dp/B07TX8MT4F",
-      "immagine": "https://m.media-amazon.com/images/I/71F98kgaPaL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 164.31,
-      "prezzo_abituale": 279.9,
-      "minimo_storico": 164.31,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Camel: precedente 220,90€); prezzo più basso 30 giorni Amazon 279,90€.",
-      "trovata_il": "2026-12-11T10:08:32+01:00"
     }
   ]
 }
