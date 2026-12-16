@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T08:21:16+01:00",
+  "aggiornato": "2026-12-16T08:31:28+01:00",
   "offerte": [
+    {
+      "id": "B0C2C8YG8B",
+      "titolo": "Insta360 X3 - Videocamera 360°, sensore da 1/2\", 5.7K",
+      "url": "https://www.amazon.it/dp/B0C2C8YG8B",
+      "immagine": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 229,
+      "prezzo_abituale": 292.21,
+      "minimo_storico": 229,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
+      "nota": "Minimo storico (Prezzaffari); media 90 giorni 292 €, minimo 30 giorni 259 €.",
+      "trovata_il": "2026-12-16T08:31:28+01:00"
+    },
     {
       "id": "B0DQPT2SR9",
       "titolo": "Technics EAH-AZ100E-S Auricolari wireless con cancellazione del rumore, Argento",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel: minimo 109,90€, media 152,78€).",
       "trovata_il": "2026-12-10T21:40:17+01:00"
-    },
-    {
-      "id": "B0FKHG4Z46",
-      "titolo": "Belkin UltraCharge caricatore wireless magnetico pieghevole 3 in 1 Qi2 25 W",
-      "url": "https://www.amazon.it/dp/B0FKHG4Z46",
-      "immagine": "https://m.media-amazon.com/images/I/31UTw0BsGyL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 67.99,
-      "prezzo_abituale": 86.43,
-      "minimo_storico": 67.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 69,99€, media 86,43€).",
-      "trovata_il": "2026-12-10T21:05:30+01:00"
     }
   ]
 }
