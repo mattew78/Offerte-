@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T11:37:43+01:00",
+  "aggiornato": "2026-12-16T12:31:12+01:00",
   "offerte": [
+    {
+      "id": "B0B2MQTHL7",
+      "titolo": "JBL Quantum TWS, Auricolari Esports Gaming True Wireless con cancellazione del rumore, Nero",
+      "url": "https://www.amazon.it/dp/B0B2MQTHL7",
+      "immagine": "https://m.media-amazon.com/images/I/51eMMRSLaaL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 53.99,
+      "prezzo_abituale": 140.71,
+      "minimo_storico": 53.99,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico, ben sotto il precedente di 79,99 € (CamelCamelCamel, media 140,71 €). I canali lo segnalano come errore di prezzo: potrebbe sparire presto.",
+      "trovata_il": "2026-12-16T12:31:12+01:00"
+    },
     {
       "id": "B0FQGG37N4",
       "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm in alluminio Jet Black, cinturino Sport nero M/L",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente era 651,58€ (CamelCamelCamel, media 883,91€); listino 1.359€.",
       "trovata_il": "2026-12-11T01:38:01+01:00"
-    },
-    {
-      "id": "B0F5FLXDXB",
-      "titolo": "Amazon Alexa Tablet 11, 8 GB RAM, 128 GB, schermo 2,5K da 11\"",
-      "url": "https://www.amazon.it/dp/B0F5FLXDXB",
-      "immagine": "https://m.media-amazon.com/images/I/71ZnLnXNUUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 229,
-      "prezzo_abituale": 379.99,
-      "minimo_storico": 229,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo dei 30 giorni (229,99€); media 90 giorni 340,93€ (Prezzaffari).",
-      "trovata_il": "2026-12-11T00:50:56+01:00"
     }
   ]
 }
