@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T04:06:02+01:00",
+  "aggiornato": "2026-12-16T04:35:29+01:00",
   "offerte": [
+    {
+      "id": "B0DHLV4P1B",
+      "titolo": "Videocamera Blink Outdoor 4 - Videocamera di sicurezza smart HD wireless",
+      "url": "https://www.amazon.it/dp/B0DHLV4P1B",
+      "immagine": "https://m.media-amazon.com/images/I/61vNQupyR6L._SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.99,
+      "prezzo_abituale": 61.04,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 59,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (24,99 €), media CamelCamelCamel 61,04 €, listino 79,99 €.",
+      "trovata_il": "2026-12-16T04:35:29+01:00"
+    },
     {
       "id": "B0FJY1CCQW",
       "titolo": "Battlefield 6 Standard Edition Xbox Series X",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 229€, media 284,39€).",
       "trovata_il": "2026-12-10T19:09:54+01:00"
-    },
-    {
-      "id": "B0CV15FP74",
-      "titolo": "Stellar Blade - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0CV15FP74",
-      "immagine": "https://m.media-amazon.com/images/I/51lgyzXT5hL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 35.9,
-      "prezzo_abituale": 69.71,
-      "minimo_storico": 35.9,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 39,99€, media 69,71€).",
-      "trovata_il": "2026-12-10T18:53:54+01:00"
     }
   ]
 }
