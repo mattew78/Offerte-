@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T05:05:14+01:00",
+  "aggiornato": "2026-12-16T05:18:47+01:00",
   "offerte": [
+    {
+      "id": "B0G58PVGSN",
+      "titolo": "Samsung Magnet Wireless Battery Pack 5.000 mAh",
+      "url": "https://www.amazon.it/dp/B0G58PVGSN",
+      "immagine": "https://m.media-amazon.com/images/I/514uwNRm-zL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.9,
+      "prezzo_abituale": 51.49,
+      "minimo_storico": 34.9,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 39,99 € su CamelCamelCamel, media 51,49 €).",
+      "trovata_il": "2026-12-16T05:18:47+01:00"
+    },
+    {
+      "id": "B0BT7XXYTB",
+      "titolo": "Sennheiser HD 660S2 Cuffie Stereo con Cavo da Audiofili",
+      "url": "https://www.amazon.it/dp/B0BT7XXYTB",
+      "immagine": "https://m.media-amazon.com/images/I/81EVN1kWYjL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 369,
+      "prezzo_abituale": 495.53,
+      "minimo_storico": 369,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "STEREODROM",
+      "nota": "Sotto il minimo storico Amazon (377,01 €), media 495,53 €. Venditore terzo: negozio hi-fi italiano.",
+      "trovata_il": "2026-12-16T05:18:47+01:00"
+    },
     {
       "id": "B0GPDKPDTM",
       "titolo": "Kenwood Multi Tasker Impastatrice Planetaria, Ciotola 4,3L, Bianca",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (CamelCamelCamel: minimo 48,34€, media 69,44€).",
       "trovata_il": "2026-12-10T19:36:10+01:00"
-    },
-    {
-      "id": "B0F9PKNWS1",
-      "titolo": "BLUETTI Elite 100 V2 centrale elettrica portatile 1024 Wh LFP",
-      "url": "https://www.amazon.it/dp/B0F9PKNWS1",
-      "immagine": "https://m.media-amazon.com/images/I/31P5ROa5O1L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 499,
-      "prezzo_abituale": 672.2,
-      "minimo_storico": 498.99,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "BLUETTI-IT",
-      "nota": "Al minimo storico (CamelCamelCamel: minimo 498,99€, media 672,20€).",
-      "trovata_il": "2026-12-10T19:36:10+01:00"
-    },
-    {
-      "id": "B09F3RYX8T",
-      "titolo": "Bosch BGBS2RD1 aspirapolvere con sacco 700 W, accessori inclusi",
-      "url": "https://www.amazon.it/dp/B09F3RYX8T",
-      "immagine": "https://m.media-amazon.com/images/I/31O6zOKjM0L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 66.84,
-      "prezzo_abituale": 86.56,
-      "minimo_storico": 66.84,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: precedente 74,99€, media 86,56€).",
-      "trovata_il": "2026-12-10T19:17:11+01:00"
     }
   ]
 }
