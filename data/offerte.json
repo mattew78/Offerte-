@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T20:53:31+01:00",
+  "aggiornato": "2026-12-16T21:04:14+01:00",
   "offerte": [
+    {
+      "id": "B07LDH3TWM",
+      "titolo": "GLORIOUS Model O Mouse da Gaming Cablato 67g (Nero Opaco)",
+      "url": "https://www.amazon.it/dp/B07LDH3TWM",
+      "immagine": "https://m.media-amazon.com/images/I/71gPyCyreBL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 38.01,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 38.01,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: TracciaPrezzo indicava min 60 € (media 30 gg 94 €); listino Amazon 59,99 €.",
+      "trovata_il": "2026-12-16T21:04:14+01:00"
+    },
     {
       "id": "B0HD7NDBWB",
       "titolo": "Anker Nano Stazione di Ricarica 150W da Viaggio con 4 USB-C e 2 USB-A",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon (55,50€ del 2019; media 67,23€). -40% sul listino 99,99€.",
       "trovata_il": "2026-12-11T13:47:57+01:00"
-    },
-    {
-      "id": "B0B7X9BPBH",
-      "titolo": "SteelSeries Arctis Nova 1X - Cuffie da gaming multisistema (Xbox, PS5, PC)",
-      "url": "https://www.amazon.it/dp/B0B7X9BPBH",
-      "immagine": "https://m.media-amazon.com/images/I/71zEgFdRDoL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 64.52,
-      "minimo_storico": 42.49,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (precedente 42,49€ secondo CamelCamelCamel; media 64,52€).",
-      "trovata_il": "2026-12-11T13:37:49+01:00"
     }
   ]
 }
