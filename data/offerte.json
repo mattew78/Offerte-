@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T20:37:25+01:00",
+  "aggiornato": "2026-12-16T20:53:31+01:00",
   "offerte": [
+    {
+      "id": "B0HD7NDBWB",
+      "titolo": "Anker Nano Stazione di Ricarica 150W da Viaggio con 4 USB-C e 2 USB-A",
+      "url": "https://www.amazon.it/dp/B0HD7NDBWB",
+      "immagine": "https://m.media-amazon.com/images/I/61BiEPG2+LL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.98,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 59.98,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Minimo storico (scontiamolo); sotto il minimo 30 gg di Amazon (59,99 €).",
+      "trovata_il": "2026-12-16T20:53:31+01:00"
+    },
     {
       "id": "B0BNZ5V1TF",
       "titolo": "Anker 547 Hub USB-C 7 in 2, HDMI 4K, 2 porte USB-A",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (precedente 42,49€ secondo CamelCamelCamel; media 64,52€).",
-      "trovata_il": "2026-12-11T13:37:49+01:00"
-    },
-    {
-      "id": "B0B7X8392G",
-      "titolo": "SteelSeries Arctis Nova 1 - Cuffie da gaming multisistema",
-      "url": "https://www.amazon.it/dp/B0B7X8392G",
-      "immagine": "https://m.media-amazon.com/images/I/714zmb7dPbL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 54.63,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (39,99€ secondo CamelCamelCamel; media 54,63€).",
       "trovata_il": "2026-12-11T13:37:49+01:00"
     }
   ]
