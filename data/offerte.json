@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T17:17:50+01:00",
+  "aggiornato": "2026-12-16T17:52:10+01:00",
   "offerte": [
+    {
+      "id": "B0DX27WKBG",
+      "titolo": "G3 Ferrari G10208 Energiko Fornello a Induzione 2000W",
+      "url": "https://www.amazon.it/dp/B0DX27WKBG",
+      "immagine": "https://m.media-amazon.com/images/I/21Qyg2c8ZfL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 45.5,
+      "prezzo_abituale": 58.66,
+      "minimo_storico": 45.5,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (Camel) a 45,50 €, uguale al minimo di novembre 2025; media 58,66 €, listino 69,99 €.",
+      "trovata_il": "2026-12-16T17:52:10+01:00"
+    },
     {
       "id": "B0GSXBQP7Y",
       "titolo": "EA Sports UFC 6 Standard Edition PlayStation 5",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari); media 90 giorni 136,15€, minimo 30 giorni Amazon 122,90€.",
-      "trovata_il": "2026-12-11T09:51:50+01:00"
-    },
-    {
-      "id": "B0CRT6HQ82",
-      "titolo": "Soundcore di Anker Sport X20, Cuffie Bluetooth In Ear Sport con ANC, IP68",
-      "url": "https://www.amazon.it/dp/B0CRT6HQ82",
-      "immagine": "https://m.media-amazon.com/images/I/51dhkN5TYiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 51.99,
-      "prezzo_abituale": 59.79,
-      "minimo_storico": 51.99,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Al minimo storico (Prezzaffari); minimo 30 giorni 54,99€.",
       "trovata_il": "2026-12-11T09:51:50+01:00"
     }
   ]
