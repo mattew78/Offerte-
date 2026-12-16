@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T21:04:14+01:00",
+  "aggiornato": "2026-12-16T21:18:05+01:00",
   "offerte": [
+    {
+      "id": "B0H39KWGCT",
+      "titolo": "Candy Forno a Microonde con Grill 20 Litri, 700W, Bianco",
+      "url": "https://www.amazon.it/dp/B0H39KWGCT",
+      "immagine": "https://m.media-amazon.com/images/I/71O16OxCeFL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89,
+      "prezzo_abituale": 109.99,
+      "minimo_storico": 89,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (scontiamolo); sotto il minimo 30 gg di Amazon (98 €).",
+      "trovata_il": "2026-12-16T21:18:05+01:00"
+    },
     {
       "id": "B07LDH3TWM",
       "titolo": "GLORIOUS Model O Mouse da Gaming Cablato 67g (Nero Opaco)",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico Amazon (24,63€ secondo CamelCamelCamel; media 35€). -40% sul listino 44,99€.",
-      "trovata_il": "2026-12-11T13:47:57+01:00"
-    },
-    {
-      "id": "B07FNHV4MW",
-      "titolo": "Logitech MX Vertical Mouse Wireless Ergonomico",
-      "url": "https://www.amazon.it/dp/B07FNHV4MW",
-      "immagine": "https://m.media-amazon.com/images/I/61iiZ-gDYEL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.58,
-      "prezzo_abituale": 67.23,
-      "minimo_storico": 55.5,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico Amazon (55,50€ del 2019; media 67,23€). -40% sul listino 99,99€.",
       "trovata_il": "2026-12-11T13:47:57+01:00"
     }
   ]
