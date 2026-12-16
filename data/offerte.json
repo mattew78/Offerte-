@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T08:31:51+01:00",
+  "aggiornato": "2026-12-16T08:48:16+01:00",
   "offerte": [
+    {
+      "id": "B0DD2HYX6L",
+      "titolo": "Amazon Ember serie QLED da 50\" con Fire TV, smart TV 4K Ultra HD, HDR10+",
+      "url": "https://www.amazon.it/dp/B0DD2HYX6L",
+      "immagine": "https://m.media-amazon.com/images/I/71ajwhlc3ML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399.99,
+      "prezzo_abituale": 507.67,
+      "minimo_storico": 399.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari); media 90 giorni 507,67 €, listino 699,99 €.",
+      "trovata_il": "2026-12-16T08:48:16+01:00"
+    },
     {
       "id": "B0C3HCD34R",
       "titolo": "Soundcore di Anker Q20i, Cuffie Bluetooth over-ear con cancellazione del rumore",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Prezzo più basso mai registrato (Prezzaffari; media 90 giorni 38,20€).",
       "trovata_il": "2026-12-10T21:53:52+01:00"
-    },
-    {
-      "id": "B0H9MMYZM1",
-      "titolo": "ASUS ROG Strix G16 G615LR notebook gaming 16\" IPS 300 Hz, Intel Core Ultra",
-      "url": "https://www.amazon.it/dp/B0H9MMYZM1",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 2449,
-      "prezzo_abituale": 3299,
-      "minimo_storico": 2449,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso degli ultimi 30 giorni secondo Amazon: prima era 3.299€.",
-      "trovata_il": "2026-12-10T21:40:17+01:00"
     }
   ]
 }
