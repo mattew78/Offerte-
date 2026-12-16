@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T09:33:00+01:00",
+  "aggiornato": "2026-12-16T10:04:16+01:00",
   "offerte": [
+    {
+      "id": "B0GT9BQ2MR",
+      "titolo": "HUAWEI WATCH FIT 5 Smartwatch, Schermo AMOLED HD da 1,82\", Argento",
+      "url": "https://www.amazon.it/dp/B0GT9BQ2MR",
+      "immagine": "https://m.media-amazon.com/images/I/714K3M6vMtL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139,
+      "prezzo_abituale": 173.65,
+      "minimo_storico": 139,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima era 159 € (10/11, Prezzaffari); media 90 giorni 173,65 €, listino 199 €.",
+      "trovata_il": "2026-12-16T10:04:16+01:00"
+    },
     {
       "id": "B0HKJKJWN2",
       "titolo": "roborock F25 Steam Set Aspirapolvere lavapavimenti a vapore senza fili, 25.000 Pa",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel, media 111,66€; listino 149,99€).",
-      "trovata_il": "2026-12-10T23:05:07+01:00"
-    },
-    {
-      "id": "B0CH3RJWH2",
-      "titolo": "ASUS TUF Gaming M3 Gen II mouse gaming cablato",
-      "url": "https://www.amazon.it/dp/B0CH3RJWH2",
-      "immagine": "https://m.media-amazon.com/images/I/815fm88gq2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.9,
-      "prezzo_abituale": 26.32,
-      "minimo_storico": 24.9,
-      "sconto_percentuale": 5,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel: 24,90€).",
       "trovata_il": "2026-12-10T23:05:07+01:00"
     }
   ]
