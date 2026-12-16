@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-15T23:33:10+01:00",
+  "aggiornato": "2026-12-16T04:06:02+01:00",
   "offerte": [
+    {
+      "id": "B0FJY1CCQW",
+      "titolo": "Battlefield 6 Standard Edition Xbox Series X",
+      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
+      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 17.72,
+      "prezzo_abituale": 46.66,
+      "minimo_storico": 17.72,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 20,60 € su CamelCamelCamel, media 46,66 €).",
+      "trovata_il": "2026-12-16T04:06:02+01:00"
+    },
     {
       "id": "B0F5HVK17Y",
       "titolo": "LG QNED AI 55 Pollici, Serie QNED84 2025 Smart TV 4K - 55QNED84A6C",
@@ -900,21 +915,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prec. 70,95€, CamelCamelCamel); listino 99,99€, media 81,35€.",
       "trovata_il": "2026-12-12T18:03:04+01:00"
-    },
-    {
-      "id": "B0FJY1CCQW",
-      "titolo": "Battlefield 6 Standard Edition - Xbox Series X",
-      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
-      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 18.89,
-      "prezzo_abituale": 46.66,
-      "minimo_storico": 18.89,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 19,19€ il 3/12; Camel min 20,60€), media Amazon 46,66€.",
-      "trovata_il": "2026-12-12T17:33:52+01:00"
     },
     {
       "id": "B09WPQQS8V",
