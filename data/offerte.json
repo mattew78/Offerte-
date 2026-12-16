@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T16:41:35+01:00",
+  "aggiornato": "2026-12-16T17:05:40+01:00",
   "offerte": [
+    {
+      "id": "B07FMM2W12",
+      "titolo": "Philips Avent DECT Audio Baby Monitor, audio bidirezionale, nessuna interferenza, SCD723/26",
+      "url": "https://www.amazon.it/dp/B07FMM2W12",
+      "immagine": "https://m.media-amazon.com/images/I/71YQZfxeMuL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.99,
+      "prezzo_abituale": 76.64,
+      "minimo_storico": 43.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (Prezzaffari 43,99 €), -41% sulla media 90 gg di 76,64 €; era 89,97 € fino a inizio novembre.",
+      "trovata_il": "2026-12-16T17:05:40+01:00"
+    },
     {
       "id": "B0F9PW6K14",
       "titolo": "Moulinex Blendeo+ Frullatore 1,5 L, Lame Zelkrom, Smart Lock, 450W, 2 velocità, LM2C08F0",
@@ -2979,21 +2994,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Minimo storico (Prezzaffari). Amazon indica 699,99€ come prezzo più basso degli ultimi 30 giorni (-61%); media 90 giorni 587,63€.",
       "trovata_il": "2026-12-11T09:31:52+01:00"
-    },
-    {
-      "id": "B0DZDG4MGW",
-      "titolo": "Canon SELPHY CP1500 stampante fotografica portatile con kit carta (54 fogli), nero",
-      "url": "https://www.amazon.it/dp/B0DZDG4MGW",
-      "immagine": "https://m.media-amazon.com/images/I/613NjX6D2iL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 169.9,
-      "minimo_storico": 109,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (109€ secondo Prezzaffari); media 90 giorni 155,92€, ieri era a 168,99€.",
-      "trovata_il": "2026-12-11T08:33:35+01:00"
     }
   ]
 }
