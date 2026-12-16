@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T18:19:02+01:00",
+  "aggiornato": "2026-12-16T18:40:37+01:00",
   "offerte": [
+    {
+      "id": "B0FQWJ4BVM",
+      "titolo": "Metroid Prime 4: Beyond - Nintendo Switch 2 Edition (Ed. Italiana, versione su scheda)",
+      "url": "https://www.amazon.it/dp/B0FQWJ4BVM",
+      "immagine": "https://m.media-amazon.com/images/I/51IZ45H9D6L._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 58.59,
+      "minimo_storico": 38.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "IN TRADE S.R.L.",
+      "nota": "Vicino al minimo storico (CamelCamelCamel min Amazon 38,99 €, media 58,59 €; Amazon ora 41,99 €). Venduto da IN TRADE.",
+      "trovata_il": "2026-12-16T18:40:37+01:00"
+    },
     {
       "id": "B0G5ZXFXNH",
       "titolo": "GIGABYTE X870E AORUS PRO X3D Scheda Madre AM5 (Ryzen 9000, Wi-Fi 7, LAN 5GbE, USB4)",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (Prezzaffari 26,48€); media 90 giorni 30,04€.",
-      "trovata_il": "2026-12-11T11:54:15+01:00"
-    },
-    {
-      "id": "B0DB5G5QC5",
-      "titolo": "Logitech ERGO M575S mouse trackball wireless",
-      "url": "https://www.amazon.it/dp/B0DB5G5QC5",
-      "immagine": "https://m.media-amazon.com/images/I/51FUC8H2ChL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 33.38,
-      "prezzo_abituale": 47.93,
-      "minimo_storico": 31.39,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (31,39€, Camel); media 47,93€.",
       "trovata_il": "2026-12-11T11:54:15+01:00"
     }
   ]
