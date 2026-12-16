@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T15:21:48+01:00",
+  "aggiornato": "2026-12-16T15:39:47+01:00",
   "offerte": [
+    {
+      "id": "B0C6KKQ7ND",
+      "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
+      "url": "https://www.amazon.it/dp/B0C6KKQ7ND",
+      "immagine": "https://m.media-amazon.com/images/I/51N55KOWRiL._AC_SL1200_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 62.99,
+      "prezzo_abituale": 77.55,
+      "minimo_storico": 62.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (prima 65,99 €, CamelCamelCamel), media 77,55 €.",
+      "trovata_il": "2026-12-16T15:39:47+01:00"
+    },
+    {
+      "id": "B0FGHZNCMX",
+      "titolo": "TCL PlayCube Mini Proiettore DLP con batteria, 750 lumen, Google TV, Netflix integrato",
+      "url": "https://www.amazon.it/dp/B0FGHZNCMX",
+      "immagine": "https://m.media-amazon.com/images/I/71rFLjbHb7L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 499.99,
+      "prezzo_abituale": 708.13,
+      "minimo_storico": 499.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "TCL Projector Official (spedito da Amazon)",
+      "nota": "Al minimo storico (CamelCamelCamel), media 708,13 €.",
+      "trovata_il": "2026-12-16T15:39:47+01:00"
+    },
     {
       "id": "B0G26N7D9N",
       "titolo": "Ninja CREAMi, Gelatiera con 7 Programmi, 1,4L, 2 Vasetti, Grigio",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico, quasi metà del precedente (48,44€ su CamelCamelCamel); minimo 30 giorni 47,63€, prezzo mediano 68,38€.",
       "trovata_il": "2026-12-11T03:39:15+01:00"
-    },
-    {
-      "id": "B0FPNXHJVX",
-      "titolo": "Beats Powerbeats Fit auricolari wireless, Rosa energico",
-      "url": "https://www.amazon.it/dp/B0FPNXHJVX",
-      "immagine": "https://m.media-amazon.com/images/I/416xSiZtJxL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 172.65,
-      "minimo_storico": 109,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel, media 172,65€); listino 229,95€.",
-      "trovata_il": "2026-12-11T03:39:15+01:00"
-    },
-    {
-      "id": "B007NUV7MA",
-      "titolo": "CHERRY MW 3000 mouse wireless ergonomico per destrimani",
-      "url": "https://www.amazon.it/dp/B007NUV7MA",
-      "immagine": "https://m.media-amazon.com/images/I/71bp0Q4eSuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 15.99,
-      "prezzo_abituale": 31.07,
-      "minimo_storico": 15.99,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (CamelCamelCamel, media 31,07€).",
-      "trovata_il": "2026-12-11T03:22:21+01:00"
     }
   ]
 }
