@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T21:54:14+01:00",
+  "aggiornato": "2026-12-16T22:22:37+01:00",
   "offerte": [
+    {
+      "id": "B0GMR656DG",
+      "titolo": "SONGMICS Macchina del Ghiaccio Autopulente Portatile, 12 kg in 24 ore",
+      "url": "https://www.amazon.it/dp/B0GMR656DG",
+      "immagine": "https://m.media-amazon.com/images/I/71F9pvKmlyL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 67.89,
+      "prezzo_abituale": 77.32,
+      "minimo_storico": 67.89,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 71,99 € su Camel); listino 79,99 €.",
+      "trovata_il": "2026-12-16T22:22:37+01:00"
+    },
     {
       "id": "B0FLYG9C4N",
       "titolo": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (segnalato da Scontiamolo); minimo 30 giorni su Amazon 640,23€. Monitor QD-OLED 4K uscito da poco.",
       "trovata_il": "2026-12-11T16:09:37+01:00"
-    },
-    {
-      "id": "B0C2RSJHS6",
-      "titolo": "Amazon Echo Spot | Sveglia intelligente con audio di qualità | Blu",
-      "url": "https://www.amazon.it/dp/B0C2RSJHS6",
-      "immagine": "https://m.media-amazon.com/images/I/710jervy6dL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": 49.9,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (precedente 49,90€ secondo Prezzaffari); prezzo abituale 119,99€, minimo 30 giorni 49,99€.",
-      "trovata_il": "2026-12-11T15:55:33+01:00"
     }
   ]
 }
