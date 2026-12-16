@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T15:39:47+01:00",
+  "aggiornato": "2026-12-16T15:53:16+01:00",
   "offerte": [
+    {
+      "id": "B0FS25DTXM",
+      "titolo": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2 (Viola)",
+      "url": "https://www.amazon.it/dp/B0FS25DTXM",
+      "immagine": "https://m.media-amazon.com/images/I/71-eoRpVznL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 62.39,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima il minimo era 54,99 € (CamelCamelCamel), media 62,39 €.",
+      "trovata_il": "2026-12-16T15:53:16+01:00"
+    },
+    {
+      "id": "B08WQ16H4N",
+      "titolo": "TP-Link TL-SG108-M2 Switch 8 Porte 2.5Gbps, Plug & Play, Silenzioso",
+      "url": "https://www.amazon.it/dp/B08WQ16H4N",
+      "immagine": "https://m.media-amazon.com/images/I/518uC+XyEEL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 59.99,
+      "prezzo_abituale": 97.22,
+      "minimo_storico": 59.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "TP-Link IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (CamelCamelCamel); prezzo medio Amazon 97,22 €.",
+      "trovata_il": "2026-12-16T15:53:16+01:00"
+    },
     {
       "id": "B0C6KKQ7ND",
       "titolo": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva",
@@ -2964,36 +2994,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Di nuovo al minimo storico (21,99€, Prezzaffari); media 90 giorni 25,27€, listino 39,99€.",
       "trovata_il": "2026-12-11T03:51:04+01:00"
-    },
-    {
-      "id": "B0FNWCYLZN",
-      "titolo": "Soundcore P31i di Anker, cuffie Bluetooth con cancellazione adattiva del rumore",
-      "url": "https://www.amazon.it/dp/B0FNWCYLZN",
-      "immagine": "https://m.media-amazon.com/images/I/51nHT2kQ1bL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 26.65,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (precedente 25,49€, Prezzaffari); media 90 giorni 26,65€. Il listino di 69,99€ è gonfiato.",
-      "trovata_il": "2026-12-11T03:51:04+01:00"
-    },
-    {
-      "id": "B0FHHYDTSS",
-      "titolo": "Russell Hobbs bollitore elettrico Brontë Stone 1,7 L, 2400 W (26751-70)",
-      "url": "https://www.amazon.it/dp/B0FHHYDTSS",
-      "immagine": "https://m.media-amazon.com/images/I/5126ZesLbVL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 26.29,
-      "prezzo_abituale": 68.38,
-      "minimo_storico": 26.29,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico, quasi metà del precedente (48,44€ su CamelCamelCamel); minimo 30 giorni 47,63€, prezzo mediano 68,38€.",
-      "trovata_il": "2026-12-11T03:39:15+01:00"
     }
   ]
 }
