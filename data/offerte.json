@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T10:33:18+01:00",
+  "aggiornato": "2026-12-16T11:07:21+01:00",
   "offerte": [
+    {
+      "id": "B0FLYG4TX7",
+      "titolo": "RAY-BAN Meta Headliner Gen 2 - Occhiali Smart Unisex - Nero opaco",
+      "url": "https://www.amazon.it/dp/B0FLYG4TX7",
+      "immagine": "https://m.media-amazon.com/images/I/51rUODifE3L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 224,
+      "prezzo_abituale": 449,
+      "minimo_storico": 224,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Metà prezzo: -33% anche sul minimo degli ultimi 30 giorni (335 €), probabile minimo storico.",
+      "trovata_il": "2026-12-16T11:07:21+01:00"
+    },
+    {
+      "id": "B0HJB6JTHP",
+      "titolo": "Apple Watch SE 3 GPS 40 mm Smartwatch",
+      "url": "https://www.amazon.it/dp/B0HJB6JTHP",
+      "immagine": "https://m.media-amazon.com/images/I/71u5UerwyTL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 219,
+      "prezzo_abituale": 234.28,
+      "minimo_storico": 219,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); listino 279 €, media 90 giorni 234,28 €.",
+      "trovata_il": "2026-12-16T11:07:21+01:00"
+    },
     {
       "id": "B0F635Z5TS",
       "titolo": "Samsung Soundbar HW-B46CF/ZF Serie B, 3 Speaker, Wireless, Dolby 2ch, Audio 2.1 canali",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (CamelCamelCamel: prima 399,99€, media 459,56€; listino 649,99€).",
       "trovata_il": "2026-12-10T23:23:47+01:00"
-    },
-    {
-      "id": "B0B1324W2T",
-      "titolo": "Philips Sonicare DiamondClean 9000 spazzolino elettrico sonico con app",
-      "url": "https://www.amazon.it/dp/B0B1324W2T",
-      "immagine": "https://m.media-amazon.com/images/I/71TMxGmBbfL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 119.99,
-      "prezzo_abituale": 184.87,
-      "minimo_storico": 119.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: prima 127,99€, media 184,87€).",
-      "trovata_il": "2026-12-10T23:05:07+01:00"
-    },
-    {
-      "id": "B0DC74WHYV",
-      "titolo": "Philips OneBlade Pro 360 regolabarba elettrico viso e corpo",
-      "url": "https://www.amazon.it/dp/B0DC74WHYV",
-      "immagine": "https://m.media-amazon.com/images/I/71lHs9ZiRiL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 65.99,
-      "prezzo_abituale": 102.27,
-      "minimo_storico": 65.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (CamelCamelCamel: prima 71,24€, media 102,27€).",
-      "trovata_il": "2026-12-10T23:05:07+01:00"
     }
   ]
 }
