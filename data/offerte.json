@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T16:19:22+01:00",
+  "aggiornato": "2026-12-16T16:41:35+01:00",
   "offerte": [
+    {
+      "id": "B0F9PW6K14",
+      "titolo": "Moulinex Blendeo+ Frullatore 1,5 L, Lame Zelkrom, Smart Lock, 450W, 2 velocità, LM2C08F0",
+      "url": "https://www.amazon.it/dp/B0F9PW6K14",
+      "immagine": "https://m.media-amazon.com/images/I/419MZT9+pCL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 25.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 25.98,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari min 25,98 €), -32% sulla media 90 gg di 38,20 €; prezzo abituale 39,99 €.",
+      "trovata_il": "2026-12-16T16:41:35+01:00"
+    },
     {
       "id": "B0FZPQF3C6",
       "titolo": "Ring Videocamera 2K con proiettori (Floodlight Camera 2K, ultimo modello), nero",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (109€ secondo Prezzaffari); media 90 giorni 155,92€, ieri era a 168,99€.",
       "trovata_il": "2026-12-11T08:33:35+01:00"
-    },
-    {
-      "id": "B0GR74VWBH",
-      "titolo": "Hisense 75UR9S Smart TV 75\" RGB MiniLED 4000 nit 180Hz 4K HDR Dolby Vision",
-      "url": "https://www.amazon.it/dp/B0GR74VWBH",
-      "immagine": "https://m.media-amazon.com/images/I/8190sghdwxL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1599,
-      "prezzo_abituale": 1764.51,
-      "minimo_storico": 1599,
-      "sconto_percentuale": 9,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente su CamelCamelCamel era 1.623,15€ (agosto). Listino 2.999€.",
-      "trovata_il": "2026-12-11T08:20:47+01:00"
     }
   ]
 }
