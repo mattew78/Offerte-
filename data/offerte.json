@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T18:48:56+01:00",
+  "aggiornato": "2026-12-17T19:18:33+01:00",
   "offerte": [
+    {
+      "id": "B0FBH27WGW",
+      "titolo": "Samsung Galaxy Watch8 40mm BT Dark Gray, Galaxy AI [Versione Italiana]",
+      "url": "https://www.amazon.it/dp/B0FBH27WGW",
+      "immagine": "https://m.media-amazon.com/images/I/61Apzq2nKAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 267.31,
+      "minimo_storico": 199,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 226,60 € il 03/12, CamelCamelCamel), media 267 €.",
+      "trovata_il": "2026-12-17T19:18:33+01:00"
+    },
     {
       "id": "B0GWMXTZKK",
       "titolo": "Samsung 42\" QE42S92HAEXZT OLED 4K LaserSlim Smart TV Vision AI 2026",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico per un tablet appena uscito.",
       "trovata_il": "2026-12-12T11:52:39+01:00"
-    },
-    {
-      "id": "B0DM6J84LM",
-      "titolo": "Ninja Blast Max, Frullatore Portatile da 570ml, 3 Funzioni, Grigio",
-      "url": "https://www.amazon.it/dp/B0DM6J84LM",
-      "immagine": "https://m.media-amazon.com/images/I/619d70tC8xL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 65.99,
-      "prezzo_abituale": 88.86,
-      "minimo_storico": 65.99,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (media CamelCamelCamel 88,86€, listino 99,99€).",
-      "trovata_il": "2026-12-12T11:39:37+01:00"
     }
   ]
 }
