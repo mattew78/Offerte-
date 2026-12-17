@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T23:39:00+01:00",
+  "aggiornato": "2026-12-18T00:04:22+01:00",
   "offerte": [
+    {
+      "id": "B0FCDNWDGK",
+      "titolo": "ANNO 117: Pax Romana - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0FCDNWDGK",
+      "immagine": "https://m.media-amazon.com/images/I/8183WD3pssL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 21.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 21.99,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico su Amazon (precedente 24,77 €, media 90 gg 31,57 €, -45% sul listino).",
+      "trovata_il": "2026-12-18T00:04:22+01:00"
+    },
     {
       "id": "B0HPKJSSCH",
       "titolo": "Tognana Iridea Macchina Caffè Espresso 5 in 1, Champagne (Capsule Nespresso, A Modo Mio, Dolce Gusto, Cialde ESE e Macinato)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Torna al minimo storico Amazon (294,40€, Camel dic 2025); media 350,90€, minimo 30 giorni 399,90€.",
       "trovata_il": "2026-12-12T19:16:52+01:00"
-    },
-    {
-      "id": "B0DDYDLPJ4",
-      "titolo": "Datacolor Spyder - Calibratore monitor per grafici e fotografi (OLED e LED), SP2024",
-      "url": "https://www.amazon.it/dp/B0DDYDLPJ4",
-      "immagine": "https://m.media-amazon.com/images/I/31E-I5fKOZL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 119,
-      "prezzo_abituale": 163.85,
-      "minimo_storico": 119,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prec. 127€, CamelCamelCamel); media 163,85€, listino 189€.",
-      "trovata_il": "2026-12-12T19:06:44+01:00"
     }
   ]
 }
