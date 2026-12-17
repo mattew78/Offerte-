@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T20:38:52+01:00",
+  "aggiornato": "2026-12-17T20:52:14+01:00",
   "offerte": [
+    {
+      "id": "B0GSZVPW5C",
+      "titolo": "roborock F25 Steam Set aspirapolvere e lavapavimenti senza fili",
+      "url": "https://www.amazon.it/dp/B0GSZVPW5C",
+      "immagine": "https://m.media-amazon.com/images/I/61gmkIkkkUL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 329,
+      "prezzo_abituale": 559.01,
+      "minimo_storico": 329,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 469 €, CamelCamelCamel), media 559 €.",
+      "trovata_il": "2026-12-17T20:52:14+01:00"
+    },
     {
       "id": "B0GJYJQHSN",
       "titolo": "Soundcore di Anker Sleep A30, auricolari Bluetooth per dormire con ANC",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: su CamelCamelCamel era 599€ ad agosto.",
       "trovata_il": "2026-12-12T14:08:12+01:00"
-    },
-    {
-      "id": "B0FQGRG73S",
-      "titolo": "Apple Watch Ultra 3 GPS + Cellular, cassa 49 mm in titanio naturale, cinturino Ocean blu salmastro",
-      "url": "https://www.amazon.it/dp/B0FQGRG73S",
-      "immagine": "https://m.media-amazon.com/images/I/411Icc9Lf6L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 709,
-      "prezzo_abituale": 880.82,
-      "minimo_storico": 749,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (precedente 749€, media CamelCamelCamel 880,82€).",
-      "trovata_il": "2026-12-12T12:40:41+01:00"
     }
   ]
 }
