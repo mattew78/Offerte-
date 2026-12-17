@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T20:18:21+01:00",
+  "aggiornato": "2026-12-17T20:18:43+01:00",
   "offerte": [
+    {
+      "id": "B0CQ55VQH8",
+      "titolo": "Soundcore di Anker Boom 2, cassa Bluetooth portatile per esterni 80W, IPX7",
+      "url": "https://www.amazon.it/dp/B0CQ55VQH8",
+      "immagine": "https://m.media-amazon.com/images/I/71gKTVVfqoL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (79,99 € a giugno, CamelCamelCamel); di solito 129,99 €.",
+      "trovata_il": "2026-12-17T20:18:43+01:00"
+    },
     {
       "id": "B0D5YWBP5N",
       "titolo": "Ring Intercom di Amazon + Ring videocamera interna HD",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (precedente 179,99€, media CamelCamelCamel 204,99€).",
       "trovata_il": "2026-12-12T12:24:41+01:00"
-    },
-    {
-      "id": "B0DB899XLS",
-      "titolo": "Trust Yuno Mouse Ergonomico Senza Filo, Mouse Verticale Ricaricabile, Nero",
-      "url": "https://www.amazon.it/dp/B0DB899XLS",
-      "immagine": "https://m.media-amazon.com/images/I/315oXNF8xLL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 24.25,
-      "minimo_storico": 18.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (18,99€), sotto il minimo dei 30 giorni (21,79€).",
-      "trovata_il": "2026-12-12T12:05:01+01:00"
     }
   ]
 }
