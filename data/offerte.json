@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T21:51:47+01:00",
+  "aggiornato": "2026-12-17T23:06:10+01:00",
   "offerte": [
+    {
+      "id": "B0GR74VWBH",
+      "titolo": "Hisense 75UR9S Smart TV 75\" RGB MiniLED 4000 nit 180Hz 4K HDR Dolby Vision",
+      "url": "https://www.amazon.it/dp/B0GR74VWBH",
+      "immagine": "https://m.media-amazon.com/images/I/8190sghdwxL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1578,
+      "prezzo_abituale": 1764.51,
+      "minimo_storico": 1578,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (sceso ulteriormente rispetto ai 1.599 € dell'11/12; media 1.764,51 €, listino 2.999 €).",
+      "trovata_il": "2026-12-17T23:06:10+01:00"
+    },
     {
       "id": "B0H8XW43S5",
       "titolo": "EA SPORTS FC 27 Ultimate Edition PC | Codice EA App",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 109,59€ (media 115,04€).",
       "trovata_il": "2026-12-12T15:07:25+01:00"
-    },
-    {
-      "id": "B0GFN72RL1",
-      "titolo": "Soundcore di Anker Boom Go 3i, cassa Bluetooth portatile IP68, 15W",
-      "url": "https://www.amazon.it/dp/B0GFN72RL1",
-      "immagine": "https://m.media-amazon.com/images/I/81GR8j62iWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 42.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 42.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (prima 47,49€ su CamelCamelCamel), media 53,42€.",
-      "trovata_il": "2026-12-12T14:48:55+01:00"
     }
   ]
 }
