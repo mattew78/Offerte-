@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T03:23:40+01:00",
+  "aggiornato": "2026-12-17T04:33:04+01:00",
   "offerte": [
+    {
+      "id": "B07ZD1WBN7",
+      "titolo": "Klarstein Planetaria Professionale 5 Litri 1300 W, Impastatrice per pizza e dolci",
+      "url": "https://www.amazon.it/dp/B07ZD1WBN7",
+      "immagine": "https://m.media-amazon.com/images/I/41YZEfTRfQL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 54.99,
+      "prezzo_abituale": 76.01,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Klarstein Italia (venduto e spedito)",
+      "nota": "Offerta a tempo: nuovo minimo storico (min. precedente CamelCamelCamel 69 €), -28% sul minimo dei 30 giorni (76,01 €).",
+      "trovata_il": "2026-12-17T04:33:04+01:00"
+    },
     {
       "id": "B0G58PLNYG",
       "titolo": "Samsung Magnet Wireless Charger 25W Qi2, Dark Gray",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari: media 90 giorni 168,82€); prezzo consigliato 199,95€.",
-      "trovata_il": "2026-12-11T18:49:52+01:00"
-    },
-    {
-      "id": "B0CQMDMSGL",
-      "titolo": "Philips Airfryer 3000 Doppio Cestello 9L con Kit Colazione",
-      "url": "https://www.amazon.it/dp/B0CQMDMSGL",
-      "immagine": "https://m.media-amazon.com/images/I/51fuByr-EwL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 119.99,
-      "prezzo_abituale": 173.14,
-      "minimo_storico": 119.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico (Prezzaffari: media 90 giorni 173,14€; a fine novembre era a 198€).",
       "trovata_il": "2026-12-11T18:49:52+01:00"
     }
   ]
