@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T16:03:27+01:00",
+  "aggiornato": "2026-12-17T16:32:03+01:00",
   "offerte": [
+    {
+      "id": "B09H2XVPDZ",
+      "titolo": "Klarstein macchina per espresso 1,8L con portafiltro e montalatte",
+      "url": "https://www.amazon.it/dp/B09H2XVPDZ",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89.99,
+      "prezzo_abituale": 158.07,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Klarstein Italia",
+      "nota": "Nuovo minimo storico: prima il minimo era 126,89€, media 158€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-17T16:32:03+01:00"
+    },
     {
       "id": "B0GF446459",
       "titolo": "Garmin Venu X1 51mm, smartwatch GPS AMOLED 2\", French Grey",
@@ -2981,20 +2996,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico (precedente 31,99€).",
       "trovata_il": "2026-12-12T10:17:41+01:00"
-    },
-    {
-      "id": "B0HNNQH9GX",
-      "titolo": "Midea Asciugatrice a Pompa di Calore 8 kg Classe A++ Asciugatura Rapida 35'",
-      "url": "https://www.amazon.it/dp/B0HNNQH9GX",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 359.9,
-      "prezzo_abituale": 429.9,
-      "minimo_storico": 359.9,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per un modello nuovo (min 30 gg 359,90€).",
-      "trovata_il": "2026-12-12T10:03:22+01:00"
     }
   ]
 }
