@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T04:33:04+01:00",
+  "aggiornato": "2026-12-17T05:46:47+01:00",
   "offerte": [
+    {
+      "id": "B0CCYPDLCQ",
+      "titolo": "ghd Gold, Piastra Professionale per capelli 26 mm",
+      "url": "https://www.amazon.it/dp/B0CCYPDLCQ",
+      "immagine": "https://m.media-amazon.com/images/I/81NLXTkm3rL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 145.99,
+      "prezzo_abituale": 179.61,
+      "minimo_storico": 139.89,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (139,89 €), sotto il minimo degli ultimi 12 mesi (149,99 €); media CamelCamelCamel 179,61 €.",
+      "trovata_il": "2026-12-17T05:46:47+01:00"
+    },
+    {
+      "id": "B0BDTMC9N5",
+      "titolo": "REVLON SmoothStay 25 mm Piastra per capelli con infusione di olio di cocco",
+      "url": "https://www.amazon.it/dp/B0BDTMC9N5",
+      "immagine": "https://m.media-amazon.com/images/I/31xUEWBYmhL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.49,
+      "prezzo_abituale": 27.22,
+      "minimo_storico": 19.49,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari; -28% sulla media degli ultimi 90 giorni (27,22 €).",
+      "trovata_il": "2026-12-17T05:46:47+01:00"
+    },
     {
       "id": "B07ZD1WBN7",
       "titolo": "Klarstein Planetaria Professionale 5 Litri 1300 W, Impastatrice per pizza e dolci",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (CamelCamelCamel, media 13,82€); listino 19,95€.",
       "trovata_il": "2026-12-11T20:08:46+01:00"
-    },
-    {
-      "id": "B0D9WWDR5H",
-      "titolo": "Oura Ring 4 Stealth - Smart Ring (misura 15)",
-      "url": "https://www.amazon.it/dp/B0D9WWDR5H",
-      "immagine": "https://m.media-amazon.com/images/I/61mbTUZZXcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199,
-      "prezzo_abituale": 253.5,
-      "minimo_storico": 199,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato: minimo 30 giorni 253,50€, su Amazon era 329€ a novembre 2025. Richiede abbonamento Oura.",
-      "trovata_il": "2026-12-11T19:39:52+01:00"
-    },
-    {
-      "id": "B0GZW45TP9",
-      "titolo": "Bose QuietComfort Earbuds Auricolari Wireless con Cancellazione del Rumore (Rose Mallow)",
-      "url": "https://www.amazon.it/dp/B0GZW45TP9",
-      "immagine": "https://m.media-amazon.com/images/I/51DCP9Wb7XL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 168.82,
-      "minimo_storico": 109,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari: media 90 giorni 168,82€); prezzo consigliato 199,95€.",
-      "trovata_il": "2026-12-11T18:49:52+01:00"
     }
   ]
 }
