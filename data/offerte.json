@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T09:48:24+01:00",
+  "aggiornato": "2026-12-17T10:05:04+01:00",
   "offerte": [
+    {
+      "id": "B07TTH5TMW",
+      "titolo": "SwitchBot Hub Mini, telecomando intelligente IR Wi-Fi per dispositivi a infrarossi",
+      "url": "https://www.amazon.it/dp/B07TTH5TMW",
+      "immagine": "https://m.media-amazon.com/images/I/3130pNWS68L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 38.89,
+      "minimo_storico": 23.17,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "SwitchBot (spedito da Amazon)",
+      "nota": "Vicino al minimo storico (Camel: min 23,17€, media Amazon 38,89€, min venduto da Amazon 32,11€). Listino 35€.",
+      "trovata_il": "2026-12-17T10:05:04+01:00"
+    },
+    {
+      "id": "B0H8BJLD9R",
+      "titolo": "EA SPORTS FC 27 Standard Edition Xbox Series X|S e Xbox One - Codice download",
+      "url": "https://www.amazon.it/dp/B0H8BJLD9R",
+      "immagine": "https://m.media-amazon.com/images/I/51HS0mQNGrL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 31.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 31.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU",
+      "nota": "Codice digitale venduto da Amazon a 31,99€ (-60% sul prezzo di lancio 79,99€); prezzo più basso visto finora (prima 37,99€).",
+      "trovata_il": "2026-12-17T10:05:04+01:00"
+    },
     {
       "id": "B0DWFW56NX",
       "titolo": "DREAME A2 3000 Robot Tagliaerba senza RTK, per 3000 m²",
@@ -2964,36 +2994,6 @@
       "venditore": "SwitchBot (spedito da Amazon)",
       "nota": "Al minimo storico di 18€ (CamelCamelCamel); media 29,61€, era 27,58€ a fine novembre.",
       "trovata_il": "2026-12-12T02:53:43+01:00"
-    },
-    {
-      "id": "B0D1RHN5WW",
-      "titolo": "Krups Nespresso Pixie, macchina per caffè a capsule, Titan, XN306TK",
-      "url": "https://www.amazon.it/dp/B0D1RHN5WW",
-      "immagine": "https://m.media-amazon.com/images/I/71kpE8URiPL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109,
-      "prezzo_abituale": 141,
-      "minimo_storico": 108,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon. A 1€ dal minimo storico (108€, CamelCamelCamel); media 132€, era 141€ a inizio dicembre.",
-      "trovata_il": "2026-12-12T02:20:43+01:00"
-    },
-    {
-      "id": "B0FPNX9SCT",
-      "titolo": "Beats Powerbeats Fit Auricolari wireless - Arancione scintilla",
-      "url": "https://www.amazon.it/dp/B0FPNX9SCT",
-      "immagine": "https://m.media-amazon.com/images/I/51mGGGqDFVL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 229.95,
-      "minimo_storico": 109,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon. Minimo storico (Prezzaffari), stabile da metà novembre; prima 229,95€, media 90 giorni 196,41€.",
-      "trovata_il": "2026-12-12T00:48:34+01:00"
     }
   ]
 }
