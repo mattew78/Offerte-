@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T08:09:24+01:00",
+  "aggiornato": "2026-12-17T08:36:42+01:00",
   "offerte": [
+    {
+      "id": "B0G5Q7465Y",
+      "titolo": "MSI PRO MP251A E14L Monitor PC 24,5\" FHD IPS, 144 Hz, 1 ms",
+      "url": "https://www.amazon.it/dp/B0G5Q7465Y",
+      "immagine": "https://m.media-amazon.com/images/I/71mDyZjaIwL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79,
+      "prezzo_abituale": 87.63,
+      "minimo_storico": 79,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (Prezzaffari e Selecta): 79 € contro media 90 giorni di 87,63 € e minimo 30 giorni Amazon di 83 €. Offerta lampo.",
+      "trovata_il": "2026-12-17T08:36:42+01:00"
+    },
     {
       "id": "B0H26W59PS",
       "titolo": "Samsung 75\" QE75QN72HAUXZT Neo QLED 4K QD Mini LED Smart TV Vision AI 2026",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (CamelCamelCamel), media 57€; listino 64,95€ (-43%).",
       "trovata_il": "2026-12-11T23:06:08+01:00"
-    },
-    {
-      "id": "B001QB4I8C",
-      "titolo": "Severin Bistecchiera Elettrica / Piastra per Panini e Tostapane 800W (mod. 2394)",
-      "url": "https://www.amazon.it/dp/B001QB4I8C",
-      "immagine": "https://m.media-amazon.com/images/I/218IIR8gnqL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 18.99,
-      "prezzo_abituale": 26.9,
-      "minimo_storico": 18.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon. Minimo storico (CamelCamelCamel), media Amazon 26,90€; listino 39,99€.",
-      "trovata_il": "2026-12-11T22:54:52+01:00"
     }
   ]
 }
