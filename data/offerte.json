@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T06:06:23+01:00",
+  "aggiornato": "2026-12-17T06:20:05+01:00",
   "offerte": [
+    {
+      "id": "B0DCXF7WHT",
+      "titolo": "Batteria ricaricabile GoPro Enduro (HERO13 Black) - Accessorio ufficiale GoPro",
+      "url": "https://www.amazon.it/dp/B0DCXF7WHT",
+      "immagine": "https://m.media-amazon.com/images/I/31l8JlHgx3L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.9,
+      "prezzo_abituale": 34.9,
+      "minimo_storico": 12.9,
+      "sconto_percentuale": 63,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "12,90 € contro 34,99 € di listino e 34,90 € rilevati da CamelCamelCamel su Amazon; storico scarso, ma è il prezzo più basso visto.",
+      "trovata_il": "2026-12-17T06:20:05+01:00"
+    },
+    {
+      "id": "B0BT4TPJLK",
+      "titolo": "Razer Ornata V3 Tenkeyless - Tastiera gaming compatta a basso profilo",
+      "url": "https://www.amazon.it/dp/B0BT4TPJLK",
+      "immagine": "https://m.media-amazon.com/images/I/41kc4ttqTjL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 50,
+      "prezzo_abituale": 74.88,
+      "minimo_storico": 50,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico secondo Prezzaffari (prima stabile a 61,23 €); -33% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-17T06:20:05+01:00"
+    },
     {
       "id": "B0C9V91171",
       "titolo": "Philips Asciugacapelli Serie 5000 ThermoShield, agli ioni (BHD510/20)",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon. Torna al minimo storico di 38,49€ (Prezzaffari); fino a ieri era 52,99€, media a 90 giorni 48,97€.",
       "trovata_il": "2026-12-11T21:36:07+01:00"
-    },
-    {
-      "id": "B0C573BR6H",
-      "titolo": "Kärcher WD 6 P S V-30/8/35/T aspiratore solidi e liquidi 30 L con presa per elettroutensili",
-      "url": "https://www.amazon.it/dp/B0C573BR6H",
-      "immagine": "https://m.media-amazon.com/images/I/61A36Jx-3rL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 187.99,
-      "prezzo_abituale": 267.58,
-      "minimo_storico": 187.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon. Nuovo minimo storico: il precedente minimo Amazon era 218,39€ (luglio 2026), la media è 267,58€ (CamelCamelCamel). Offerta a tempo.",
-      "trovata_il": "2026-12-11T21:23:13+01:00"
-    },
-    {
-      "id": "B0GMK3F8B6",
-      "titolo": "Amazon Echo Dot (ultimo modello), altoparlante intelligente con Alexa",
-      "url": "https://www.amazon.it/dp/B0GMK3F8B6",
-      "immagine": "https://m.media-amazon.com/images/I/71nuhpGOSQL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 104.99,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon. Al minimo registrato (54,99€, stabile dal 23/11 su CamelCamelCamel); -48% sul prezzo di listino 104,99€.",
-      "trovata_il": "2026-12-11T20:50:48+01:00"
     }
   ]
 }
