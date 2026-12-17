@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T11:22:38+01:00",
+  "aggiornato": "2026-12-17T11:55:11+01:00",
   "offerte": [
+    {
+      "id": "B0CJ3H9XD9",
+      "titolo": "Sony INZONE H5 Cuffie wireless da gaming, PC/PS5, 360 Spatial Sound, 28h",
+      "url": "https://www.amazon.it/dp/B0CJ3H9XD9",
+      "immagine": "https://m.media-amazon.com/images/I/31a3-OQ2boL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.0,
+      "prezzo_abituale": 136.05,
+      "minimo_storico": 89.0,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (89 € del 22/06/2026, CamelCamelCamel; media 136,05 €, listino 149 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T11:55:11+01:00"
+    },
     {
       "id": "B082KJCR7N",
       "titolo": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico: CamelCamelCamel registra un minimo Amazon di 429€ e una media di 639€; listino 649€.",
-      "trovata_il": "2026-12-12T08:22:52+01:00"
-    },
-    {
-      "id": "B0F9Z46NPP",
-      "titolo": "Belkin caricatore wireless 2 in 1 Qi2 15 W con MagSafe per iPhone e AirPods, bianco",
-      "url": "https://www.amazon.it/dp/B0F9Z46NPP",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 36.99,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 36.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (CamelCamelCamel aveva 37,99€ a ottobre); listino 59,99€.",
       "trovata_il": "2026-12-12T08:22:52+01:00"
     }
   ]
