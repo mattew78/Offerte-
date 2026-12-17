@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T09:39:45+01:00",
+  "aggiornato": "2026-12-17T09:48:24+01:00",
   "offerte": [
+    {
+      "id": "B0DWFW56NX",
+      "titolo": "DREAME A2 3000 Robot Tagliaerba senza RTK, per 3000 m²",
+      "url": "https://www.amazon.it/dp/B0DWFW56NX",
+      "immagine": "https://m.media-amazon.com/images/I/4158DsM+s5L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 949.0,
+      "prezzo_abituale": 1803.26,
+      "minimo_storico": 949.0,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (Camel: prima 1.099€, media 1.803€). Listino 1.999€.",
+      "trovata_il": "2026-12-17T09:48:24+01:00"
+    },
     {
       "id": "B0F8BZXKHD",
       "titolo": "Swiffer Duster, Ricariche Piumini Catturapolvere, 36 Panni, Giga Pack",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon. Minimo storico (Prezzaffari), stabile da metà novembre; prima 229,95€, media 90 giorni 196,41€.",
       "trovata_il": "2026-12-12T00:48:34+01:00"
-    },
-    {
-      "id": "B0H498C4FS",
-      "titolo": "Bose Lifestyle Ultra, diffusore home wireless con audio TrueSpatial (Nero)",
-      "url": "https://www.amazon.it/dp/B0H498C4FS",
-      "immagine": "https://m.media-amazon.com/images/I/7157AoBi6iL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299,
-      "prezzo_abituale": 349.9,
-      "minimo_storico": 299,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon. Nuovo minimo storico (Prezzaffari); media 90 giorni 345,14€, minimo 30 giorni Amazon 349,90€.",
-      "trovata_il": "2026-12-12T00:47:44+01:00"
     }
   ]
 }
