@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-17T11:06:21+01:00",
+  "aggiornato": "2026-12-17T11:22:38+01:00",
   "offerte": [
+    {
+      "id": "B082KJCR7N",
+      "titolo": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
+      "url": "https://www.amazon.it/dp/B082KJCR7N",
+      "immagine": "https://m.media-amazon.com/images/I/61DY8t5vk2L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 244.5,
+      "prezzo_abituale": 380.8,
+      "minimo_storico": 244.5,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90 gg 380,80 €; minimo 30 gg Amazon 362 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T11:22:38+01:00"
+    },
+    {
+      "id": "B0HJ9XPBQJ",
+      "titolo": "Apple Watch Ultra 4 GPS + Cellular 49 mm",
+      "url": "https://www.amazon.it/dp/B0HJ9XPBQJ",
+      "immagine": "https://m.media-amazon.com/images/I/71j88d3VcHL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 799.0,
+      "prezzo_abituale": 879.26,
+      "minimo_storico": 799.0,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 849 € (Prezzaffari, media 90 gg 879 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T11:22:38+01:00"
+    },
+    {
+      "id": "B0FX4GQ5L2",
+      "titolo": "Anker Caricatore USB C 50W, Adattatore a 4 Porte",
+      "url": "https://www.amazon.it/dp/B0FX4GQ5L2",
+      "immagine": "https://m.media-amazon.com/images/I/619Hed1D-pL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.99,
+      "prezzo_abituale": 29.66,
+      "minimo_storico": 24.99,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (24,99 € del 10/11, Prezzaffari; media 90 gg 29,66 €).",
+      "trovata_il": "2026-12-17T11:22:38+01:00"
+    },
     {
       "id": "B0FJFXT7TZ",
       "titolo": "Google Pixel Watch 4 (45 mm) LTE - Smartwatch Android con tracker fitness e Gemini",
@@ -2949,51 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (CamelCamelCamel aveva 37,99€ a ottobre); listino 59,99€.",
       "trovata_il": "2026-12-12T08:22:52+01:00"
-    },
-    {
-      "id": "B08HMWZBXC",
-      "titolo": "Soundcore di Anker Q30, cuffie Bluetooth over-ear con cancellazione del rumore",
-      "url": "https://www.amazon.it/dp/B08HMWZBXC",
-      "immagine": "https://m.media-amazon.com/images/I/31+F96dyM7L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 46.99,
-      "prezzo_abituale": 83.99,
-      "minimo_storico": 46.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Venditore terzo (store Anker) su Amazon.it",
-      "nota": "Nuovo minimo storico: prima 48,69€ (Camel/Prezzaffari), media 90 giorni 53€.",
-      "trovata_il": "2026-12-12T07:51:26+01:00"
-    },
-    {
-      "id": "B0H448LDSH",
-      "titolo": "Xiaomi TV 43\" 2026 HD Smart TV Fire TV Dolby Audio L43MB",
-      "url": "https://www.amazon.it/dp/B0H448LDSH",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 259,
-      "prezzo_abituale": 329,
-      "minimo_storico": 259,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico segnalato su Telegram (CamelCamelCamel registrava 279€ ad agosto). Disponibilità altalenante.",
-      "trovata_il": "2026-12-12T07:51:26+01:00"
-    },
-    {
-      "id": "B0H26RB46K",
-      "titolo": "Xiaomi TV FX Mini LED 43\" QD Mini LED Smart TV 4K UHD, Fire TV",
-      "url": "https://www.amazon.it/dp/B0H26RB46K",
-      "immagine": "https://m.media-amazon.com/images/I/41qbMJk5o0L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 293,
-      "prezzo_abituale": 349,
-      "minimo_storico": 293,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (segnalato su Telegram; CamelCamelCamel registrava 309€ a luglio), prezzo più basso dei 30 giorni.",
-      "trovata_il": "2026-12-12T06:21:42+01:00"
     }
   ]
 }
