@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T16:53:19+01:00",
+  "aggiornato": "2026-12-17T17:47:14+01:00",
   "offerte": [
+    {
+      "id": "B0GHRK2RTC",
+      "titolo": "Samsung HW-Q800H soundbar wireless Dolby Atmos, Q-Symphony, SpaceFit Sound Pro",
+      "url": "https://www.amazon.it/dp/B0GHRK2RTC",
+      "immagine": "https://m.media-amazon.com/images/I/51QO7uoMJjL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299.9,
+      "prezzo_abituale": 451.05,
+      "minimo_storico": 299.9,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari); media a 90 giorni 451€.",
+      "trovata_il": "2026-12-17T17:47:14+01:00"
+    },
     {
       "id": "B0HBWYTRGX",
       "titolo": "Dreame T15 Pro Heat-A lavapavimenti senza fili, lavaggio ad acqua calda 90 °C, 30.000 Pa",
@@ -2981,21 +2996,6 @@
       "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
       "nota": "Minimo storico.",
       "trovata_il": "2026-12-12T10:52:12+01:00"
-    },
-    {
-      "id": "B0FQGGJ916",
-      "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm alluminio Jet Black, cinturino Sport nero S/M",
-      "url": "https://www.amazon.it/dp/B0FQGGJ916",
-      "immagine": "https://m.media-amazon.com/images/I/31z3cUDoe+L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 459,
-      "prezzo_abituale": 545.73,
-      "minimo_storico": 474,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (precedente 474€, media CamelCamelCamel 545,73€).",
-      "trovata_il": "2026-12-12T10:17:41+01:00"
     }
   ]
 }
