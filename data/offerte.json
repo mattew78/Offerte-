@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T11:55:11+01:00",
+  "aggiornato": "2026-12-17T12:02:16+01:00",
   "offerte": [
+    {
+      "id": "B0GR4GR5QH",
+      "titolo": "Soundcore di Anker Space 2, Cuffie Bluetooth Over Ear con ANC 3.0, LDAC, 50h",
+      "url": "https://www.amazon.it/dp/B0GR4GR5QH",
+      "immagine": "https://m.media-amazon.com/images/I/31PTUAaVIyL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 93.99,
+      "prezzo_abituale": 103.99,
+      "minimo_storico": 93.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT",
+      "nota": "Pari al minimo storico (93,99 € del 07/12/2026, Prezzaffari; media 90 gg 103,99 €, min. 30 gg Amazon 99 €, listino 129,99 €). Offerta a tempo, venduto da AnkerDirect IT.",
+      "trovata_il": "2026-12-17T12:02:16+01:00"
+    },
     {
       "id": "B0CJ3H9XD9",
       "titolo": "Sony INZONE H5 Cuffie wireless da gaming, PC/PS5, 360 Spatial Sound, 28h",
@@ -2979,21 +2994,6 @@
       "venditore": "Xiaomi Official Store EU (spedito da Amazon)",
       "nota": "Minimo storico (Prezzaffari), media 90 giorni 62,25€.",
       "trovata_il": "2026-12-12T08:51:14+01:00"
-    },
-    {
-      "id": "B0DPZTS99T",
-      "titolo": "Mova P50 Pro Ultra robot aspirapolvere lavapavimenti (by Dreame)",
-      "url": "https://www.amazon.it/dp/B0DPZTS99T",
-      "immagine": "",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 398,
-      "prezzo_abituale": 639,
-      "minimo_storico": 398,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: CamelCamelCamel registra un minimo Amazon di 429€ e una media di 639€; listino 649€.",
-      "trovata_il": "2026-12-12T08:22:52+01:00"
     }
   ]
 }
