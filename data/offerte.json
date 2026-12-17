@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T15:36:28+01:00",
+  "aggiornato": "2026-12-17T16:03:27+01:00",
   "offerte": [
+    {
+      "id": "B0GF446459",
+      "titolo": "Garmin Venu X1 51mm, smartwatch GPS AMOLED 2\", French Grey",
+      "url": "https://www.amazon.it/dp/B0GF446459",
+      "immagine": "https://m.media-amazon.com/images/I/71-RiHQ4bUL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 376.61,
+      "prezzo_abituale": 699.99,
+      "minimo_storico": 376.61,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: -46% sul listino 699,99€, sceso da 418,46€ del 12/12.",
+      "trovata_il": "2026-12-17T16:03:27+01:00"
+    },
     {
       "id": "B0D41JQTF8",
       "titolo": "Edifier W800BT Pro Cuffie Bluetooth con cancellazione attiva del rumore ibrida",
@@ -2805,21 +2820,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico (prima 47,49€ su CamelCamelCamel), media 53,42€.",
       "trovata_il": "2026-12-12T14:48:55+01:00"
-    },
-    {
-      "id": "B0GF446459",
-      "titolo": "Garmin Venu X1 51mm, smartwatch GPS AMOLED 2\", French Grey",
-      "url": "https://www.amazon.it/dp/B0GF446459",
-      "immagine": "https://m.media-amazon.com/images/I/71-RiHQ4bUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 418.46,
-      "prezzo_abituale": 699.99,
-      "minimo_storico": 418.46,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul listino 699,99€; a fine novembre era a circa 560€: probabile nuovo minimo.",
-      "trovata_il": "2026-12-12T14:08:12+01:00"
     },
     {
       "id": "B0H26TKHL5",
