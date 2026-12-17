@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T12:02:16+01:00",
+  "aggiornato": "2026-12-17T13:08:13+01:00",
   "offerte": [
+    {
+      "id": "B07GXS35PG",
+      "titolo": "BISSELL SpotClean ProHeat Lavatappeti 330W 36988",
+      "url": "https://www.amazon.it/dp/B07GXS35PG",
+      "immagine": "https://m.media-amazon.com/images/I/41n33PwVS0L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 143.79,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (99,99 € del 2020, CamelCamelCamel; media 143,79 €, min. 30 gg Amazon 119,99 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T13:08:13+01:00"
+    },
     {
       "id": "B0GR4GR5QH",
       "titolo": "Soundcore di Anker Space 2, Cuffie Bluetooth Over Ear con ANC 3.0, LDAC, 50h",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), media 90 giorni 614,35€.",
-      "trovata_il": "2026-12-12T08:51:14+01:00"
-    },
-    {
-      "id": "B0H86XV213",
-      "titolo": "Xiaomi Smart Band 11, autonomia 21 giorni, nero",
-      "url": "https://www.amazon.it/dp/B0H86XV213",
-      "immagine": "https://m.media-amazon.com/images/I/61rfkIZKcBL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 54.99,
-      "prezzo_abituale": 62.25,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Xiaomi Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico (Prezzaffari), media 90 giorni 62,25€.",
       "trovata_il": "2026-12-12T08:51:14+01:00"
     }
   ]
