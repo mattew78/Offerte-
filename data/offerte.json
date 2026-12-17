@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T20:52:14+01:00",
+  "aggiornato": "2026-12-17T21:51:47+01:00",
   "offerte": [
+    {
+      "id": "B0H8XW43S5",
+      "titolo": "EA SPORTS FC 27 Ultimate Edition PC | Codice EA App",
+      "url": "https://www.amazon.it/dp/B0H8XW43S5",
+      "immagine": "https://m.media-amazon.com/images/I/61qcLl+BcQL._AC_SL1200_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Codice PC venduto da Amazon a -60% sul prezzo ufficiale; storico non disponibile (la versione Xbox aveva min30 82,49 €).",
+      "trovata_il": "2026-12-17T21:51:47+01:00"
+    },
     {
       "id": "B0GSZVPW5C",
       "titolo": "roborock F25 Steam Set aspirapolvere e lavapavimenti senza fili",
@@ -2985,21 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico (prima 47,49€ su CamelCamelCamel), media 53,42€.",
       "trovata_il": "2026-12-12T14:48:55+01:00"
-    },
-    {
-      "id": "B0H26TKHL5",
-      "titolo": "Xiaomi TV FX Mini LED 65\" QD Mini LED 4K, Fire TV, HDR10+ (2026)",
-      "url": "https://www.amazon.it/dp/B0H26TKHL5",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 569,
-      "prezzo_abituale": 649,
-      "minimo_storico": 569,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: su CamelCamelCamel era 599€ ad agosto.",
-      "trovata_il": "2026-12-12T14:08:12+01:00"
     }
   ]
 }
