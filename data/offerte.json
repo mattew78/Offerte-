@@ -13,7 +13,8 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 20,60 € (CamelCamelCamel, media 46,66 €). Già segnalato a 19,99 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-17T14:06:27+01:00"
+      "trovata_il": "2026-12-17T14:06:27+01:00",
+      "immagine": "https://m.media-amazon.com/images/I/51Y9LMfTHUL._SL500_.jpg"
     },
     {
       "id": "B0F2LK6WH7",
@@ -27,7 +28,8 @@
       "tipo": "offerta",
       "venditore": "Genialpix",
       "nota": "Nuovo minimo: sotto i 674,84 € già segnalati (min. Amazon 784,30 €, terzi 715,80 €, media Amazon 930,74 €; CamelCamelCamel). Venditore Genialpix.",
-      "trovata_il": "2026-12-17T14:06:27+01:00"
+      "trovata_il": "2026-12-17T14:06:27+01:00",
+      "immagine": "https://m.media-amazon.com/images/I/310b6F5KgZL._SL500_.jpg"
     },
     {
       "id": "B07GXS35PG",
