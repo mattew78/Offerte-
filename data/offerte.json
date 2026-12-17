@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T20:18:43+01:00",
+  "aggiornato": "2026-12-17T20:38:52+01:00",
   "offerte": [
+    {
+      "id": "B0GJYJQHSN",
+      "titolo": "Soundcore di Anker Sleep A30, auricolari Bluetooth per dormire con ANC",
+      "url": "https://www.amazon.it/dp/B0GJYJQHSN",
+      "immagine": "https://m.media-amazon.com/images/I/4127v17n5IL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 159.99,
+      "prezzo_abituale": 183.15,
+      "minimo_storico": 159.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (159,99 € a giugno, CamelCamelCamel); media 183 €, listino 249,99 €.",
+      "trovata_il": "2026-12-17T20:38:52+01:00"
+    },
     {
       "id": "B0CQ55VQH8",
       "titolo": "Soundcore di Anker Boom 2, cassa Bluetooth portatile per esterni 80W, IPX7",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (precedente 749€, media CamelCamelCamel 880,82€).",
       "trovata_il": "2026-12-12T12:40:41+01:00"
-    },
-    {
-      "id": "B0H3Z5XGF5",
-      "titolo": "5G CPE C7 Router SIM, WiFi 6 AX3000, fino a 5,8 Gbps, 2x Gigabit LAN",
-      "url": "https://www.amazon.it/dp/B0H3Z5XGF5",
-      "immagine": "https://m.media-amazon.com/images/I/31xxeVQfLjL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 165.99,
-      "prezzo_abituale": 204.99,
-      "minimo_storico": 179.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (precedente 179,99€, media CamelCamelCamel 204,99€).",
-      "trovata_il": "2026-12-12T12:24:41+01:00"
     }
   ]
 }
