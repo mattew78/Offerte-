@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-16T23:31:50+01:00",
+  "aggiornato": "2026-12-17T02:40:05+01:00",
   "offerte": [
+    {
+      "id": "B08FDLQ265",
+      "titolo": "MSI Clutch GM08 Mouse Gaming USB, sensore PAW 3519 4200 DPI",
+      "url": "https://www.amazon.it/dp/B08FDLQ265",
+      "immagine": "https://m.media-amazon.com/images/I/81s3BPCdInL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 24.98,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (Camel), -40% sulla media di 24,98 €.",
+      "trovata_il": "2026-12-17T02:40:05+01:00"
+    },
     {
       "id": "B0H3R5JN52",
       "titolo": "ASUS ZenScreen MB16AHVE Monitor Portatile 15,6\" IPS FHD",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Prezzaffari: media 90 giorni 959,52€); minimo 30 giorni 829€, al lancio 1.049€.",
       "trovata_il": "2026-12-11T17:48:15+01:00"
-    },
-    {
-      "id": "B0HBRCHBG7",
-      "titolo": "Sony WH-CH530 Cuffie Bluetooth Wireless - Blu cobalto",
-      "url": "https://www.amazon.it/dp/B0HBRCHBG7",
-      "immagine": "https://m.media-amazon.com/images/I/618t-NRYgeL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39,
-      "prezzo_abituale": 45,
-      "minimo_storico": 39,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per il modello 2026 (minimo 30 giorni 45€, listino 59,99€: -35%). Stesso prezzo anche in Rosa (B0HBRN7DTG).",
-      "trovata_il": "2026-12-11T17:31:21+01:00"
     }
   ]
 }
