@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T17:47:14+01:00",
+  "aggiornato": "2026-12-17T18:33:30+01:00",
   "offerte": [
+    {
+      "id": "B0FLB3B6TB",
+      "titolo": "Amazon Alexa Tablet 8 (nuovo), 4 GB RAM, 128 GB, display 8,7\", Grafite",
+      "url": "https://www.amazon.it/dp/B0FLB3B6TB",
+      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139.0,
+      "prezzo_abituale": 224.22,
+      "minimo_storico": 139.0,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media a 90 giorni 224€, listino 279,99€.",
+      "trovata_il": "2026-12-17T18:33:30+01:00"
+    },
     {
       "id": "B0GHRK2RTC",
       "titolo": "Samsung HW-Q800H soundbar wireless Dolby Atmos, Q-Symphony, SpaceFit Sound Pro",
@@ -2981,20 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sotto il minimo dei 30 giorni (599€): minimo storico per questo modello 2026.",
-      "trovata_il": "2026-12-12T10:52:12+01:00"
-    },
-    {
-      "id": "B0H4Q8YCNN",
-      "titolo": "UGREEN Nexode Zapix 65W Caricatore USB C con Cavo USB C 1 m",
-      "url": "https://www.amazon.it/dp/B0H4Q8YCNN",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.99,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "UGREEN GROUP LIMITED UK (spedito da Amazon)",
-      "nota": "Minimo storico.",
       "trovata_il": "2026-12-12T10:52:12+01:00"
     }
   ]
