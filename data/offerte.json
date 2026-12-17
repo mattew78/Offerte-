@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T05:46:47+01:00",
+  "aggiornato": "2026-12-17T06:06:23+01:00",
   "offerte": [
+    {
+      "id": "B0C9V91171",
+      "titolo": "Philips Asciugacapelli Serie 5000 ThermoShield, agli ioni (BHD510/20)",
+      "url": "https://www.amazon.it/dp/B0C9V91171",
+      "immagine": "https://m.media-amazon.com/images/I/41hyfCW-vtL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 26.67,
+      "prezzo_abituale": 47.53,
+      "minimo_storico": 26.67,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente era 33,60 € (CamelCamelCamel), media 47,53 €.",
+      "trovata_il": "2026-12-17T06:06:23+01:00"
+    },
+    {
+      "id": "B0D7J5NJ2R",
+      "titolo": "ghd air, Asciugacapelli Professionale a Ioni 2100 W, Nero",
+      "url": "https://www.amazon.it/dp/B0D7J5NJ2R",
+      "immagine": "https://m.media-amazon.com/images/I/41OdMUoTBhL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 100.59,
+      "prezzo_abituale": 123.43,
+      "minimo_storico": 97.6,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (97,60 €), minimo degli ultimi 12 mesi; media CamelCamelCamel 123,43 €.",
+      "trovata_il": "2026-12-17T06:06:23+01:00"
+    },
     {
       "id": "B0CCYPDLCQ",
       "titolo": "ghd Gold, Piastra Professionale per capelli 26 mm",
@@ -1215,21 +1245,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prec. 351,99 € su CamelCamelCamel, media 420,86 €).",
       "trovata_il": "2026-12-16T06:05:50+01:00"
-    },
-    {
-      "id": "B0C9V91171",
-      "titolo": "Philips Asciugacapelli Serie 5000, tecnologia ThermoShield, agli ioni",
-      "url": "https://www.amazon.it/dp/B0C9V91171",
-      "immagine": "https://m.media-amazon.com/images/I/716FbgBbcVL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 30.9,
-      "prezzo_abituale": 47.53,
-      "minimo_storico": 30.9,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 33,60 € su CamelCamelCamel, media 47,53 €).",
-      "trovata_il": "2026-12-16T05:53:32+01:00"
     },
     {
       "id": "B0FNQ6PFHZ",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon. Al minimo registrato (54,99€, stabile dal 23/11 su CamelCamelCamel); -48% sul prezzo di listino 104,99€.",
       "trovata_il": "2026-12-11T20:50:48+01:00"
-    },
-    {
-      "id": "B0DJ17GWGT",
-      "titolo": "Cellularline Power Bank 10000 mAh con USB-C In/Out + 2 porte USB-A, Nero",
-      "url": "https://www.amazon.it/dp/B0DJ17GWGT",
-      "immagine": "https://m.media-amazon.com/images/I/71b+w6qlh6L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 11.69,
-      "prezzo_abituale": 13.82,
-      "minimo_storico": 11.69,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (CamelCamelCamel, media 13,82€); listino 19,95€.",
-      "trovata_il": "2026-12-11T20:08:46+01:00"
     }
   ]
 }
