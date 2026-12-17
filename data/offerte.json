@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T16:32:03+01:00",
+  "aggiornato": "2026-12-17T16:53:19+01:00",
   "offerte": [
+    {
+      "id": "B0HBWYTRGX",
+      "titolo": "Dreame T15 Pro Heat-A lavapavimenti senza fili, lavaggio ad acqua calda 90 °C, 30.000 Pa",
+      "url": "https://www.amazon.it/dp/B0HBWYTRGX",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 339.0,
+      "prezzo_abituale": 456.11,
+      "minimo_storico": 339.0,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna al minimo storico (339€ del 26/11); media a 90 giorni 456€.",
+      "trovata_il": "2026-12-17T16:53:19+01:00"
+    },
     {
       "id": "B09H2XVPDZ",
       "titolo": "Klarstein macchina per espresso 1,8L con portafiltro e montalatte",
@@ -2980,21 +2995,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (precedente 474€, media CamelCamelCamel 545,73€).",
-      "trovata_il": "2026-12-12T10:17:41+01:00"
-    },
-    {
-      "id": "B0GWH4ZZ7T",
-      "titolo": "Anker Nano Hub USB C 8 in 1, Hub per Doppio Monitor 4K@60Hz",
-      "url": "https://www.amazon.it/dp/B0GWH4ZZ7T",
-      "immagine": "https://m.media-amazon.com/images/I/41dTGf7s12L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 27.99,
-      "prezzo_abituale": 35.89,
-      "minimo_storico": 31.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (precedente 31,99€).",
       "trovata_il": "2026-12-12T10:17:41+01:00"
     }
   ]
