@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T15:07:57+01:00",
+  "aggiornato": "2026-12-17T15:36:28+01:00",
   "offerte": [
+    {
+      "id": "B0D41JQTF8",
+      "titolo": "Edifier W800BT Pro Cuffie Bluetooth con cancellazione attiva del rumore ibrida",
+      "url": "https://www.amazon.it/dp/B0D41JQTF8",
+      "immagine": "https://m.media-amazon.com/images/I/31aOjT1kPmL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39.99,
+      "prezzo_abituale": 49.79,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "EdifierDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (39,99 €, CamelCamelCamel; media 49,79 €, listino 54,99 €). Venduto dallo store ufficiale Edifier, spedito da Amazon.",
+      "trovata_il": "2026-12-17T15:36:28+01:00"
+    },
     {
       "id": "B0D6NLHV8N",
       "titolo": "JBL Quantum 100M2 Cuffie Gaming Over Ear con filo",
@@ -2980,21 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico per un modello nuovo (min 30 gg 359,90€).",
       "trovata_il": "2026-12-12T10:03:22+01:00"
-    },
-    {
-      "id": "B07RBMXVG2",
-      "titolo": "PNY 128GB Elite C10 U1 A1 microSDXC Scheda di Memoria Flash + Adattatore",
-      "url": "https://www.amazon.it/dp/B07RBMXVG2",
-      "immagine": "https://m.media-amazon.com/images/I/71RZNwAPk1L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.99,
-      "prezzo_abituale": 25.47,
-      "minimo_storico": 17.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (media CamelCamelCamel 25,47€, min 30 gg 23,90€).",
-      "trovata_il": "2026-12-12T09:54:20+01:00"
     }
   ]
 }
