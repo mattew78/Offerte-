@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T14:46:25+01:00",
+  "aggiornato": "2026-12-17T15:07:57+01:00",
   "offerte": [
+    {
+      "id": "B0D6NLHV8N",
+      "titolo": "JBL Quantum 100M2 Cuffie Gaming Over Ear con filo",
+      "url": "https://www.amazon.it/dp/B0D6NLHV8N",
+      "immagine": "https://m.media-amazon.com/images/I/31UwcHLXXvL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 24.9,
+      "prezzo_abituale": 30.48,
+      "minimo_storico": 24.9,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: precedente minimo Amazon 26,40 € (CamelCamelCamel, media 30,48 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T15:07:57+01:00"
+    },
+    {
+      "id": "B09NBW6KWV",
+      "titolo": "HP 240 Mouse Empire Wireless Bluetooth 5.1",
+      "url": "https://www.amazon.it/dp/B09NBW6KWV",
+      "immagine": "https://m.media-amazon.com/images/I/31wN6aFWL6L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.3,
+      "prezzo_abituale": 12.51,
+      "minimo_storico": 9.3,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: precedente minimo Amazon 9,49 € (CamelCamelCamel, media 12,51 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T15:07:57+01:00"
+    },
     {
       "id": "B0FLDLL2GJ",
       "titolo": "Amazon Kindle Colorsoft 16 GB + custodia in tessuto + caricatore 9 W",
@@ -2965,35 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (media CamelCamelCamel 25,47€, min 30 gg 23,90€).",
       "trovata_il": "2026-12-12T09:54:20+01:00"
-    },
-    {
-      "id": "B0HJZ3P9VG",
-      "titolo": "Xiaomi Watch S5 41mm Smartwatch, Batteria 14 Giorni, GPS, NFC Google Wallet",
-      "url": "https://www.amazon.it/dp/B0HJZ3P9VG",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 203.99,
-      "prezzo_abituale": 239.99,
-      "minimo_storico": 203.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Xiaomi Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico per un modello appena uscito.",
-      "trovata_il": "2026-12-12T09:54:20+01:00"
-    },
-    {
-      "id": "B0DR2TXYW7",
-      "titolo": "Girmi MX04 frullatore a immersione 400 W",
-      "url": "https://www.amazon.it/dp/B0DR2TXYW7",
-      "immagine": "",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 12.34,
-      "prezzo_abituale": 21.65,
-      "minimo_storico": 12.34,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 12,38€ su CamelCamelCamel), media 21,65€.",
-      "trovata_il": "2026-12-12T09:40:46+01:00"
     }
   ]
 }
