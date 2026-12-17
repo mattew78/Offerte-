@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T20:02:05+01:00",
+  "aggiornato": "2026-12-17T20:18:21+01:00",
   "offerte": [
+    {
+      "id": "B0D5YWBP5N",
+      "titolo": "Ring Intercom di Amazon + Ring videocamera interna HD",
+      "url": "https://www.amazon.it/dp/B0D5YWBP5N",
+      "immagine": "https://m.media-amazon.com/images/I/613Cya2POPL._SL1200_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 54.98,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 59,99 € (CamelCamelCamel), media 116,65 €; -45% sul minimo dei 30 giorni mostrato da Amazon (54,98 €).",
+      "trovata_il": "2026-12-17T20:18:21+01:00"
+    },
     {
       "id": "B0F8BL1HVS",
       "titolo": "Hogwarts Legacy - Nintendo Switch 2",
@@ -2984,20 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (18,99€), sotto il minimo dei 30 giorni (21,79€).",
-      "trovata_il": "2026-12-12T12:05:01+01:00"
-    },
-    {
-      "id": "B0H4T4XB6X",
-      "titolo": "RayNeo iO Occhiali Smart con display, assistente IA, teleprompter, 33g",
-      "url": "https://www.amazon.it/dp/B0H4T4XB6X",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 509.14,
-      "prezzo_abituale": 699,
-      "minimo_storico": 509.14,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "RayNeo Direct (spedito da Amazon)",
-      "nota": "Minimo storico per un prodotto nuovo.",
       "trovata_il": "2026-12-12T12:05:01+01:00"
     }
   ]
