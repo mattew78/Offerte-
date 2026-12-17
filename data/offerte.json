@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T10:52:42+01:00",
+  "aggiornato": "2026-12-17T11:06:21+01:00",
   "offerte": [
+    {
+      "id": "B0FJFXT7TZ",
+      "titolo": "Google Pixel Watch 4 (45 mm) LTE - Smartwatch Android con tracker fitness e Gemini",
+      "url": "https://www.amazon.it/dp/B0FJFXT7TZ",
+      "immagine": "https://m.media-amazon.com/images/I/41BX3NH1UeL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 282.99,
+      "prezzo_abituale": 526.23,
+      "minimo_storico": 282.99,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 419 € (CamelCamelCamel, media 526 €, listino 549 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T11:06:21+01:00"
+    },
+    {
+      "id": "B0G931B3RP",
+      "titolo": "Ninja Friggitrice ad aria 6,2 L AF170EU, cestello grande, digitale",
+      "url": "https://www.amazon.it/dp/B0G931B3RP",
+      "immagine": "https://m.media-amazon.com/images/I/51tPa7Rt4xL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89.99,
+      "prezzo_abituale": 105.51,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 99,90 € (CamelCamelCamel, media 105,51 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T11:06:21+01:00"
+    },
     {
       "id": "B0BX4H22WJ",
       "titolo": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS - PS5",
@@ -2964,36 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (segnalato su Telegram; CamelCamelCamel registrava 309€ a luglio), prezzo più basso dei 30 giorni.",
       "trovata_il": "2026-12-12T06:21:42+01:00"
-    },
-    {
-      "id": "B07VDM482D",
-      "titolo": "Ardes KOOKIE ONE Fornello elettrico a induzione 2000 W, piastra singola, display touch",
-      "url": "https://www.amazon.it/dp/B07VDM482D",
-      "immagine": "https://m.media-amazon.com/images/I/3156eUmgbkL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 38.89,
-      "prezzo_abituale": 46.69,
-      "minimo_storico": 38.89,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon: il precedente era 39,90€ (CamelCamelCamel), media 46,69€.",
-      "trovata_il": "2026-12-12T05:40:17+01:00"
-    },
-    {
-      "id": "B0CL6YY7D7",
-      "titolo": "Bosch TCG3323 Bistecchiera, 2000 Watt, 5 livelli di temperatura, Nero",
-      "url": "https://www.amazon.it/dp/B0CL6YY7D7",
-      "immagine": "https://m.media-amazon.com/images/I/31XDMGUJU0L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 70.64,
-      "prezzo_abituale": 82.86,
-      "minimo_storico": 70.64,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (CamelCamelCamel), media 82,86€; il listino 189,90€ è gonfiato.",
-      "trovata_il": "2026-12-12T05:19:07+01:00"
     }
   ]
 }
