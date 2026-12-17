@@ -1,6 +1,34 @@
 {
-  "aggiornato": "2026-12-17T13:08:13+01:00",
+  "aggiornato": "2026-12-17T14:06:27+01:00",
   "offerte": [
+    {
+      "id": "B0FJY1CCQW",
+      "titolo": "Battlefield 6 Standard Edition XBOX Series X",
+      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
+      "categoria": "Videogiochi e console",
+      "prezzo": 17.72,
+      "prezzo_abituale": 46.66,
+      "minimo_storico": 17.72,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 20,60 € (CamelCamelCamel, media 46,66 €). Già segnalato a 19,99 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-17T14:06:27+01:00"
+    },
+    {
+      "id": "B0F2LK6WH7",
+      "titolo": "Canon EOS R50 V mirrorless vlog 24,2MP + RF-S 14-30mm",
+      "url": "https://www.amazon.it/dp/B0F2LK6WH7",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 671.71,
+      "prezzo_abituale": 930.74,
+      "minimo_storico": 671.71,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Genialpix",
+      "nota": "Nuovo minimo: sotto i 674,84 € già segnalati (min. Amazon 784,30 €, terzi 715,80 €, media Amazon 930,74 €; CamelCamelCamel). Venditore Genialpix.",
+      "trovata_il": "2026-12-17T14:06:27+01:00"
+    },
     {
       "id": "B07GXS35PG",
       "titolo": "BISSELL SpotClean ProHeat Lavatappeti 330W 36988",
@@ -1667,21 +1695,6 @@
       "trovata_il": "2026-12-16T04:35:29+01:00"
     },
     {
-      "id": "B0FJY1CCQW",
-      "titolo": "Battlefield 6 Standard Edition Xbox Series X",
-      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
-      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 17.72,
-      "prezzo_abituale": 46.66,
-      "minimo_storico": 17.72,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 20,60 € su CamelCamelCamel, media 46,66 €).",
-      "trovata_il": "2026-12-16T04:06:02+01:00"
-    },
-    {
       "id": "B0F5HVK17Y",
       "titolo": "LG QNED AI 55 Pollici, Serie QNED84 2025 Smart TV 4K - 55QNED84A6C",
       "url": "https://www.amazon.it/dp/B0F5HVK17Y",
@@ -2978,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), media 90 giorni 617,89€.",
-      "trovata_il": "2026-12-12T08:51:14+01:00"
-    },
-    {
-      "id": "B0GS6C584C",
-      "titolo": "Xiaomi 17T smartphone 12+256GB, teleobiettivo Leica 5x, Violet",
-      "url": "https://www.amazon.it/dp/B0GS6C584C",
-      "immagine": "https://m.media-amazon.com/images/I/61jLEwQwX0L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 549.9,
-      "prezzo_abituale": 614.35,
-      "minimo_storico": 549.9,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), media 90 giorni 614,35€.",
       "trovata_il": "2026-12-12T08:51:14+01:00"
     }
   ]
