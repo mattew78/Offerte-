@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-17T10:05:04+01:00",
+  "aggiornato": "2026-12-17T10:24:29+01:00",
   "offerte": [
+    {
+      "id": "B0FC254WQH",
+      "titolo": "Amazon Kindle Scribe 64 GB (ultimo modello) - Schermo 11'' effetto carta, luce frontale",
+      "url": "https://www.amazon.it/dp/B0FC254WQH",
+      "immagine": "https://m.media-amazon.com/images/I/31PmMlO48XL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 399.0,
+      "prezzo_abituale": 569.99,
+      "minimo_storico": 399.0,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: Camel min Amazon 434€ (ago 2026), media 515,73€, listino 569,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-17T10:24:29+01:00"
+    },
+    {
+      "id": "B0DBHPZLCC",
+      "titolo": "Soundcore di Anker Liberty 4 Pro, auricolari Bluetooth wireless con ANC",
+      "url": "https://www.amazon.it/dp/B0DBHPZLCC",
+      "immagine": "https://m.media-amazon.com/images/I/31cNGcCQumL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (Camel min 89,99€, media 112,22€); listino 129,99€. Minimo 30gg Amazon 89,99€.",
+      "trovata_il": "2026-12-17T10:24:29+01:00"
+    },
     {
       "id": "B07TTH5TMW",
       "titolo": "SwitchBot Hub Mini, telecomando intelligente IR Wi-Fi per dispositivi a infrarossi",
@@ -2964,36 +2994,6 @@
       "venditore": "Optimizon Retail (spedito da Amazon)",
       "nota": "Scende da 169€ a 159,49€, a un passo dal minimo storico di 157,99€ (CamelCamelCamel); media 205,59€.",
       "trovata_il": "2026-12-12T03:10:52+01:00"
-    },
-    {
-      "id": "B0853TQ457",
-      "titolo": "Girmi TS03 tostiera 750 W, piastre antiaderenti",
-      "url": "https://www.amazon.it/dp/B0853TQ457",
-      "immagine": "https://m.media-amazon.com/images/I/61+tMlRtdNL._AC_SL1024_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 15.21,
-      "prezzo_abituale": 20.36,
-      "minimo_storico": 15.21,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon, al minimo storico (CamelCamelCamel); media 20,36€.",
-      "trovata_il": "2026-12-12T03:10:52+01:00"
-    },
-    {
-      "id": "B07B7NXV4R",
-      "titolo": "SwitchBot Bot, interruttore robot intelligente (controllo app Bluetooth o timer)",
-      "url": "https://www.amazon.it/dp/B07B7NXV4R",
-      "immagine": "https://m.media-amazon.com/images/I/71hmmAVrNUL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 18,
-      "prezzo_abituale": 29.61,
-      "minimo_storico": 18,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "SwitchBot (spedito da Amazon)",
-      "nota": "Al minimo storico di 18€ (CamelCamelCamel); media 29,61€, era 27,58€ a fine novembre.",
-      "trovata_il": "2026-12-12T02:53:43+01:00"
     }
   ]
 }
