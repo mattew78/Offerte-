@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T10:24:29+01:00",
+  "aggiornato": "2026-12-17T10:51:15+01:00",
   "offerte": [
+    {
+      "id": "B0HJ68BP16",
+      "titolo": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 16GB RAM, 512GB SSD",
+      "url": "https://www.amazon.it/dp/B0HJ68BP16",
+      "immagine": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SL1080_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 629.0,
+      "prezzo_abituale": 922.4,
+      "minimo_storico": 629.0,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): media 90gg 874,29 €, prezzo più basso 30gg mostrato da Amazon 922,40 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-17T10:51:15+01:00"
+    },
     {
       "id": "B0FC254WQH",
       "titolo": "Amazon Kindle Scribe 64 GB (ultimo modello) - Schermo 11'' effetto carta, luce frontale",
@@ -2978,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Nuovo minimo storico: il precedente era 119€ (CamelCamelCamel), media 148,27€.",
-      "trovata_il": "2026-12-12T03:10:52+01:00"
-    },
-    {
-      "id": "B0B1QPMNYR",
-      "titolo": "Marshall Acton III altoparlante Bluetooth, Nero",
-      "url": "https://www.amazon.it/dp/B0B1QPMNYR",
-      "immagine": "https://m.media-amazon.com/images/I/815nga8GBqL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 159.49,
-      "prezzo_abituale": 205.59,
-      "minimo_storico": 157.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Optimizon Retail (spedito da Amazon)",
-      "nota": "Scende da 169€ a 159,49€, a un passo dal minimo storico di 157,99€ (CamelCamelCamel); media 205,59€.",
       "trovata_il": "2026-12-12T03:10:52+01:00"
     }
   ]
