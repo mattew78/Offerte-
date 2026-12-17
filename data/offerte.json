@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T14:06:27+01:00",
+  "aggiornato": "2026-12-17T14:17:13+01:00",
   "offerte": [
+    {
+      "id": "B0FKHGNR2M",
+      "titolo": "Belkin UltraCharge Pro Caricatore Wireless 3 in 1 con Qi2 25W",
+      "url": "https://www.amazon.it/dp/B0FKHGNR2M",
+      "immagine": "https://m.media-amazon.com/images/I/41B7bi+0gML._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89.99,
+      "prezzo_abituale": 118.61,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente minimo Amazon era 110,02 € (CamelCamelCamel, media 118,61 €, listino 119,99 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T14:17:13+01:00"
+    },
     {
       "id": "B0FJY1CCQW",
       "titolo": "Battlefield 6 Standard Edition XBOX Series X",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Di nuovo al minimo storico (Prezzaffari); la settimana scorsa costava 29,44€, media 90 giorni 21,26€.",
       "trovata_il": "2026-12-12T09:24:58+01:00"
-    },
-    {
-      "id": "B0H75Y47N1",
-      "titolo": "Lenovo IdeaPad Slim 3 notebook 15\" IPS, Intel Core 5 320",
-      "url": "https://www.amazon.it/dp/B0H75Y47N1",
-      "immagine": "https://m.media-amazon.com/images/I/61UG1WrfGTL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 499,
-      "prezzo_abituale": 617.89,
-      "minimo_storico": 499,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), media 90 giorni 617,89€.",
-      "trovata_il": "2026-12-12T08:51:14+01:00"
     }
   ]
 }
