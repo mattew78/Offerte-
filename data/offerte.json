@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T06:20:05+01:00",
+  "aggiornato": "2026-12-17T08:09:24+01:00",
   "offerte": [
+    {
+      "id": "B0H26W59PS",
+      "titolo": "Samsung 75\" QE75QN72HAUXZT Neo QLED 4K QD Mini LED Smart TV Vision AI 2026",
+      "url": "https://www.amazon.it/dp/B0H26W59PS",
+      "immagine": "https://m.media-amazon.com/images/I/714MuQcCaaL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 999,
+      "prezzo_abituale": 1144.85,
+      "minimo_storico": 999,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico (Prezzaffari): 999 € contro media 90 giorni di 1.144,85 € e minimo 30 giorni Amazon di 1.042 €; listino 1.699 €.",
+      "trovata_il": "2026-12-17T08:09:24+01:00"
+    },
     {
       "id": "B0DCXF7WHT",
       "titolo": "Batteria ricaricabile GoPro Enduro (HERO13 Black) - Accessorio ufficiale GoPro",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon. Minimo storico (CamelCamelCamel), media Amazon 26,90€; listino 39,99€.",
       "trovata_il": "2026-12-11T22:54:52+01:00"
-    },
-    {
-      "id": "B0B8W3JR26",
-      "titolo": "Logitech Lift per Mac, mouse ergonomico verticale senza fili (Bianco)",
-      "url": "https://www.amazon.it/dp/B0B8W3JR26",
-      "immagine": "https://m.media-amazon.com/images/I/51H3dJvxkrL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 38.49,
-      "prezzo_abituale": 52.99,
-      "minimo_storico": 38.49,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon. Torna al minimo storico di 38,49€ (Prezzaffari); fino a ieri era 52,99€, media a 90 giorni 48,97€.",
-      "trovata_il": "2026-12-11T21:36:07+01:00"
     }
   ]
 }
