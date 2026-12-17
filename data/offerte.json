@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T14:17:13+01:00",
+  "aggiornato": "2026-12-17T14:46:25+01:00",
   "offerte": [
+    {
+      "id": "B0FLDLL2GJ",
+      "titolo": "Amazon Kindle Colorsoft 16 GB + custodia in tessuto + caricatore 9 W",
+      "url": "https://www.amazon.it/dp/B0FLDLL2GJ",
+      "immagine": "https://m.media-amazon.com/images/I/41wNlyan6BL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 196.18,
+      "prezzo_abituale": 257.51,
+      "minimo_storico": 196.18,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico del bundle: precedente minimo Amazon 222,27 € (CamelCamelCamel, media 257,51 €, listino 367,97 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-17T14:46:25+01:00"
+    },
     {
       "id": "B0FKHGNR2M",
       "titolo": "Belkin UltraCharge Pro Caricatore Wireless 3 in 1 con Qi2 25W",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 12,38€ su CamelCamelCamel), media 21,65€.",
       "trovata_il": "2026-12-12T09:40:46+01:00"
-    },
-    {
-      "id": "B0DDXVMV2N",
-      "titolo": "SONOFF ZBMINIR2 interruttore smart Zigbee senza neutro, 2 pezzi",
-      "url": "https://www.amazon.it/dp/B0DDXVMV2N",
-      "immagine": "https://m.media-amazon.com/images/I/51KABU0PI1L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.91,
-      "prezzo_abituale": 23.48,
-      "minimo_storico": 14.91,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Di nuovo al minimo storico (Prezzaffari); la settimana scorsa costava 29,44€, media 90 giorni 21,26€.",
-      "trovata_il": "2026-12-12T09:24:58+01:00"
     }
   ]
 }
