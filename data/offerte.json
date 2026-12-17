@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T10:52:04+01:00",
+  "aggiornato": "2026-12-17T10:52:42+01:00",
   "offerte": [
+    {
+      "id": "B0BX4H22WJ",
+      "titolo": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS - PS5",
+      "url": "https://www.amazon.it/dp/B0BX4H22WJ",
+      "immagine": "https://m.media-amazon.com/images/I/81q1OG3x0+L.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 15.89,
+      "prezzo_abituale": 18.11,
+      "minimo_storico": 15.89,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "EVERGAME (spedito da Amazon); Amazon a 15,90 €",
+      "nota": "Minimo storico (Prezzaffari: precedente minimo 15,90 €, media 90gg 18,11 €).",
+      "trovata_il": "2026-12-17T10:52:42+01:00"
+    },
     {
       "id": "B0F9PP643T",
       "titolo": "PELONIS Torre Riscaldante Elettrica 2000W con Telecomando, Oscillazione 75°, Modalità ECO",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (CamelCamelCamel), media 82,86€; il listino 189,90€ è gonfiato.",
       "trovata_il": "2026-12-12T05:19:07+01:00"
-    },
-    {
-      "id": "B0D9KN4KYB",
-      "titolo": "Samsung Auricolari EO-IC100 con connettore USB Type-C, Nero",
-      "url": "https://www.amazon.it/dp/B0D9KN4KYB",
-      "immagine": "https://m.media-amazon.com/images/I/315S9BIWP-L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 11.55,
-      "prezzo_abituale": 16.67,
-      "minimo_storico": 11.55,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel), media 16,67€; listino 29,90€.",
-      "trovata_il": "2026-12-12T05:10:26+01:00"
     }
   ]
 }
