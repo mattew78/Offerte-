@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-17T08:36:42+01:00",
+  "aggiornato": "2026-12-17T09:39:45+01:00",
   "offerte": [
+    {
+      "id": "B0F8BZXKHD",
+      "titolo": "Swiffer Duster, Ricariche Piumini Catturapolvere, 36 Panni, Giga Pack",
+      "url": "https://www.amazon.it/dp/B0F8BZXKHD",
+      "immagine": "https://m.media-amazon.com/images/I/71fKQ-oioiL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 17.89,
+      "prezzo_abituale": 34.29,
+      "minimo_storico": 17.8,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "17,89 € contro media 90 giorni di 34,29 € (Prezzaffari); a un passo dal minimo storico di 17,80 €.",
+      "trovata_il": "2026-12-17T09:39:45+01:00"
+    },
     {
       "id": "B0G5Q7465Y",
       "titolo": "MSI PRO MP251A E14L Monitor PC 24,5\" FHD IPS, 144 Hz, 1 ms",
@@ -2979,21 +2994,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon. Nuovo minimo storico (Prezzaffari); media 90 giorni 345,14€, minimo 30 giorni Amazon 349,90€.",
       "trovata_il": "2026-12-12T00:47:44+01:00"
-    },
-    {
-      "id": "B0F5B56X84",
-      "titolo": "CMF by Nothing Buds Pro 2 Auricolari wireless ANC 50dB, 6 microfoni (Grigio Scuro)",
-      "url": "https://www.amazon.it/dp/B0F5B56X84",
-      "immagine": "https://m.media-amazon.com/images/I/41zB0CL9SaL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 36.95,
-      "prezzo_abituale": 57.0,
-      "minimo_storico": 36.95,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel), media 57€; listino 64,95€ (-43%).",
-      "trovata_il": "2026-12-11T23:06:08+01:00"
     }
   ]
 }
