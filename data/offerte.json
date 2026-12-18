@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T17:21:01+01:00",
+  "aggiornato": "2026-12-18T17:34:28+01:00",
   "offerte": [
+    {
+      "id": "B08CND46TY",
+      "titolo": "OtterBox cavo USB-A a Lightning 1 m Premium intrecciato, Bianco",
+      "url": "https://www.amazon.it/dp/B08CND46TY",
+      "immagine": "https://m.media-amazon.com/images/I/71X8TN1X5BL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 4.7,
+      "prezzo_abituale": 6.16,
+      "minimo_storico": 4.7,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico oggi (CamelCamelCamel); a novembre era 9,49€.",
+      "trovata_il": "2026-12-18T17:34:28+01:00"
+    },
     {
       "id": "B0H2D9VXW1",
       "titolo": "Samsung Peakform Band per Galaxy Watch Ultra2 / Watch Ultra, Camel",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (scontiamolo); sotto il minimo 30 gg di Amazon (98 €).",
       "trovata_il": "2026-12-16T21:18:05+01:00"
-    },
-    {
-      "id": "B07LDH3TWM",
-      "titolo": "GLORIOUS Model O Mouse da Gaming Cablato 67g (Nero Opaco)",
-      "url": "https://www.amazon.it/dp/B07LDH3TWM",
-      "immagine": "https://m.media-amazon.com/images/I/71gPyCyreBL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 38.01,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 38.01,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: TracciaPrezzo indicava min 60 € (media 30 gg 94 €); listino Amazon 59,99 €.",
-      "trovata_il": "2026-12-16T21:04:14+01:00"
     }
   ]
 }
