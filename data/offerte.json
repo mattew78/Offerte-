@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T03:42:40+01:00",
+  "aggiornato": "2026-12-18T03:50:36+01:00",
   "offerte": [
+    {
+      "id": "B0C9JXCH8M",
+      "titolo": "LG F4R3010NSWW Lavatrice 10 kg Serie R3, Classe A-10%, AI DD, Vapore",
+      "url": "https://www.amazon.it/dp/B0C9JXCH8M",
+      "immagine": "https://m.media-amazon.com/images/I/71aSzv1LkQL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 354.36,
+      "prezzo_abituale": 401.18,
+      "minimo_storico": 354.36,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo Amazon registrato da CamelCamelCamel (361,15 €, nov 2025). -12% sulla media (401,18 €), -35% sul prezzo consigliato (549 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T03:50:36+01:00"
+    },
+    {
+      "id": "B0H35XVN2N",
+      "titolo": "SANMEIHO Set Coltelli da Cucina 11 Pezzi con Ceppo Magnetico a 2 Livelli",
+      "url": "https://www.amazon.it/dp/B0H35XVN2N",
+      "immagine": "https://m.media-amazon.com/images/I/81wAFeEUU6L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 171.47,
+      "prezzo_abituale": 248.35,
+      "minimo_storico": 171.47,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari; -31% sulla media di 90 giorni (248,35 €) e sotto il prezzo più basso degli ultimi 30 giorni (180,49 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-18T03:50:36+01:00"
+    },
     {
       "id": "B0GV5YVVCD",
       "titolo": "Amazon Kindle Paperwhite da 16 GB (ultimo modello): ora più sottile e leggero, schermo da 7”, luce calda, con pubblicità - Grafite",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Praticamente al minimo storico (59,90 €); listino 79,99 €.",
       "trovata_il": "2026-12-16T09:33:00+01:00"
-    },
-    {
-      "id": "B0FG2HNTMK",
-      "titolo": "eufy by Anker E25 Robot aspirapolvere HydroJet con rullo mop, 20000 Pa, Bianco",
-      "url": "https://www.amazon.it/dp/B0FG2HNTMK",
-      "immagine": "https://m.media-amazon.com/images/I/51uCTxhq+yL._AC_SL1344_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 499,
-      "prezzo_abituale": 692.63,
-      "minimo_storico": 499,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (CamelCamelCamel min 579 €, media 693 €; minimo 30 giorni 529 €).",
-      "trovata_il": "2026-12-16T09:22:03+01:00"
-    },
-    {
-      "id": "B09TLFHZ3R",
-      "titolo": "Taurus Amazing – Ferro da stiro a vapore 3000W, colpo vapore 200 g/min",
-      "url": "https://www.amazon.it/dp/B09TLFHZ3R",
-      "immagine": "https://m.media-amazon.com/images/I/61UvpvTD+QL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 42.99,
-      "prezzo_abituale": 71.99,
-      "minimo_storico": 42.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% rispetto al prezzo più basso degli ultimi 30 giorni (71,99 €).",
-      "trovata_il": "2026-12-16T09:02:28+01:00"
     }
   ]
 }
