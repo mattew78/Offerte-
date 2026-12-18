@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-18T02:23:17+01:00",
+  "aggiornato": "2026-12-18T02:42:28+01:00",
   "offerte": [
+    {
+      "id": "B0FS26MCHL",
+      "titolo": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2, Blu",
+      "url": "https://www.amazon.it/dp/B0FS26MCHL",
+      "immagine": "https://m.media-amazon.com/images/I/71rca9mk5iL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.99,
+      "prezzo_abituale": 64.99,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (-15 € rispetto al precedente minimo Amazon di 54,99 €, media 63,05 €, -38% sul listino). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T02:42:28+01:00"
+    },
+    {
+      "id": "B0F5FWK5BG",
+      "titolo": "Nuovo Amazon Alexa Tablet 11, 8 GB di RAM, 64 GB, schermo 2,5K, Ametista",
+      "url": "https://www.amazon.it/dp/B0F5FWK5BG",
+      "immagine": "https://m.media-amazon.com/images/I/61tjnEhJ-7L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 329.99,
+      "minimo_storico": 199,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo consigliato di 329,99 € (risparmio 130,99 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T02:42:28+01:00"
+    },
+    {
+      "id": "B0BCH4MCDZ",
+      "titolo": "Kenwood Passaverdura KAT20.000GY in metallo con griglie, accessorio robot da cucina",
+      "url": "https://www.amazon.it/dp/B0BCH4MCDZ",
+      "immagine": "https://m.media-amazon.com/images/I/71EIX6PE8YL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.9,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 79.9,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (-39% rispetto al prezzo abituale e di listino di 129,99 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T02:42:28+01:00"
+    },
     {
       "id": "B0GX6YM1GG",
       "titolo": "Amazon Echo Show 8 (ultimo modello), Grafite + Ring Videocitofono a batteria (ultimo modello)",
@@ -2955,51 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Pari al minimo storico (79,99 €); media CamelCamelCamel 101,95 €, listino 129,99 €.",
       "trovata_il": "2026-12-16T05:05:14+01:00"
-    },
-    {
-      "id": "B0DHLV4P1B",
-      "titolo": "Videocamera Blink Outdoor 4 - Videocamera di sicurezza smart HD wireless",
-      "url": "https://www.amazon.it/dp/B0DHLV4P1B",
-      "immagine": "https://m.media-amazon.com/images/I/61vNQupyR6L._SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 61.04,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 59,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (24,99 €), media CamelCamelCamel 61,04 €, listino 79,99 €.",
-      "trovata_il": "2026-12-16T04:35:29+01:00"
-    },
-    {
-      "id": "B0F5HVK17Y",
-      "titolo": "LG QNED AI 55 Pollici, Serie QNED84 2025 Smart TV 4K - 55QNED84A6C",
-      "url": "https://www.amazon.it/dp/B0F5HVK17Y",
-      "immagine": "https://m.media-amazon.com/images/I/81-a9-ATq3L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 429,
-      "prezzo_abituale": 515.74,
-      "minimo_storico": 429,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto i 449€ di giugno (CamelCamelCamel); media Amazon 515,74€.",
-      "trovata_il": "2026-12-15T23:33:10+01:00"
-    },
-    {
-      "id": "B0CK1971VB",
-      "titolo": "Telecomando vocale Alexa per Fire TV, realizzato da Amazon",
-      "url": "https://www.amazon.it/dp/B0CK1971VB",
-      "immagine": "https://m.media-amazon.com/images/I/51GZSgllHGL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.99,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (CamelCamelCamel): -50% sul prezzo pieno di 29,99€, media 24,89€.",
-      "trovata_il": "2026-12-15T23:09:41+01:00"
     }
   ]
 }
