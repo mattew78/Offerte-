@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T09:22:29+01:00",
+  "aggiornato": "2026-12-18T09:35:52+01:00",
   "offerte": [
+    {
+      "id": "B096KWVQCR",
+      "titolo": "Corsair VIRTUOSO RGB WIRELESS XT, Nero | Bluetooth, Dolby Atmos, Microfono Omnidirezionale, PC, Mac, PS5, PS4, Switch",
+      "url": "https://www.amazon.it/dp/B096KWVQCR",
+      "immagine": "https://m.media-amazon.com/images/I/71oiXXKieEL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.9,
+      "prezzo_abituale": 209.99,
+      "minimo_storico": 147.59,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Prezzaffari (147,59 €, 22/09/2026); -29% sul prezzo mediano Amazon (209,99 €), nelle ultime settimane era a 209,99-228,47 €. Segnalato da HDblog. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T09:35:52+01:00"
+    },
+    {
+      "id": "B0DPHSFY9T",
+      "titolo": "roborock Qrevo Edge S5A Robot Aspirapolvere Lavapavimenti, Antigroviglio, 18.500 Pa, Stazione Tutto in Uno",
+      "url": "https://www.amazon.it/dp/B0DPHSFY9T",
+      "immagine": "https://m.media-amazon.com/images/I/619xjRMbkSL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 489,
+      "prezzo_abituale": 841.69,
+      "minimo_storico": 489,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "Minimo storico Prezzaffari, -42% sulla media degli ultimi 90 giorni (841,69 €); prima della settimana del 14/12 costava 830-980 €. Camel: minimo precedente 499,99 € (giugno 2026). Venduto da Roborock Official EU, spedito da Amazon.",
+      "trovata_il": "2026-12-18T09:35:52+01:00"
+    },
     {
       "id": "B07TKGGJ1T",
       "titolo": "Lexar NS100 2,5\" SATA III 6Gb/s SSD Interno 128GB, fino a 520 MB/s Lettura",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Camel): 43,50 € venduto da Amazon, prima 45,90 € (min 30 gg); media 57,62 €, lancio 79,88 €.",
       "trovata_il": "2026-12-16T17:17:50+01:00"
-    },
-    {
-      "id": "B0FSD8HM9N",
-      "titolo": "Avatar: Frontiers of Pandora From the Ashes Edition (PS5)",
-      "url": "https://www.amazon.it/dp/B0FSD8HM9N",
-      "immagine": "https://m.media-amazon.com/images/I/51xJrsi+hKL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 23.99,
-      "prezzo_abituale": 29.48,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (Camel) a 23,99 €, prima 24,97 €; media 29,48 €, listino 39,99 €.",
-      "trovata_il": "2026-12-16T17:17:50+01:00"
-    },
-    {
-      "id": "B07FMM2W12",
-      "titolo": "Philips Avent DECT Audio Baby Monitor, audio bidirezionale, nessuna interferenza, SCD723/26",
-      "url": "https://www.amazon.it/dp/B07FMM2W12",
-      "immagine": "https://m.media-amazon.com/images/I/71YQZfxeMuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 76.64,
-      "minimo_storico": 43.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (Prezzaffari 43,99 €), -41% sulla media 90 gg di 76,64 €; era 89,97 € fino a inizio novembre.",
-      "trovata_il": "2026-12-16T17:05:40+01:00"
     }
   ]
 }
