@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T09:35:52+01:00",
+  "aggiornato": "2026-12-18T09:55:22+01:00",
   "offerte": [
+    {
+      "id": "B0B7P9R373",
+      "titolo": "Sennheiser Cuffie Wireless RS 120-W, On-Ear per un Ascolto TV, 3 Modalità Audio, Controllo del Volume, Portata del Segnale di 60 m, Combinazione Trasmettitore, Caricatore, Colore Nero",
+      "url": "https://www.amazon.it/dp/B0B7P9R373",
+      "immagine": "https://m.media-amazon.com/images/I/81St4oGwsIL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.9,
+      "prezzo_abituale": 94.76,
+      "minimo_storico": 78.98,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Camel (78,98 €, ottobre 2024); il 26/11 era a 85,29 €. -38% sul prezzo consigliato (129,90 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T09:55:22+01:00"
+    },
+    {
+      "id": "B0HCW8ZZGZ",
+      "titolo": "MONSGA Aspirapolvere Senza Fili 50kPa, 50 Min, Autoportante con LED",
+      "url": "https://www.amazon.it/dp/B0HCW8ZZGZ",
+      "immagine": "https://m.media-amazon.com/images/I/71jHI4rQqsL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 74.99,
+      "prezzo_abituale": 122.95,
+      "minimo_storico": 74.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Prezzaffari (dall'08/12); -39% sul prezzo più basso degli ultimi 30 giorni (122,95 €), prima costava 122,95-145,85 €. Offerta a tempo fino al 20/12. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T09:55:22+01:00"
+    },
     {
       "id": "B096KWVQCR",
       "titolo": "Corsair VIRTUOSO RGB WIRELESS XT, Nero | Bluetooth, Dolby Atmos, Microfono Omnidirezionale, PC, Mac, PS5, PS4, Switch",
@@ -2970,36 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Minimo storico (Prezzaffari) a 17,99 €, media 90 giorni 19,38 €; listino 29,99 € poco realistico.",
       "trovata_il": "2026-12-16T18:03:03+01:00"
-    },
-    {
-      "id": "B0DX27WKBG",
-      "titolo": "G3 Ferrari G10208 Energiko Fornello a Induzione 2000W",
-      "url": "https://www.amazon.it/dp/B0DX27WKBG",
-      "immagine": "https://m.media-amazon.com/images/I/21Qyg2c8ZfL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 45.5,
-      "prezzo_abituale": 58.66,
-      "minimo_storico": 45.5,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (Camel) a 45,50 €, uguale al minimo di novembre 2025; media 58,66 €, listino 69,99 €.",
-      "trovata_il": "2026-12-16T17:52:10+01:00"
-    },
-    {
-      "id": "B0GSXBQP7Y",
-      "titolo": "EA Sports UFC 6 Standard Edition PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0GSXBQP7Y",
-      "immagine": "https://m.media-amazon.com/images/I/81svzGfWXEL.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 43.5,
-      "prezzo_abituale": 57.62,
-      "minimo_storico": 43.5,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Camel): 43,50 € venduto da Amazon, prima 45,90 € (min 30 gg); media 57,62 €, lancio 79,88 €.",
-      "trovata_il": "2026-12-16T17:17:50+01:00"
     }
   ]
 }
