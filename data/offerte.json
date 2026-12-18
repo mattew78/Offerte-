@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T15:37:12+01:00",
+  "aggiornato": "2026-12-18T15:55:34+01:00",
   "offerte": [
+    {
+      "id": "B0C5QXCP7Z",
+      "titolo": "Ring videocamera esterna a batteria (Stick Up Cam)",
+      "url": "https://www.amazon.it/dp/B0C5QXCP7Z",
+      "immagine": "https://m.media-amazon.com/images/I/61QrgD6QgYL._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduta da Amazon a 34,99 € contro 79,99 € abituali (-56%). È al minimo degli ultimi 12 mesi.",
+      "trovata_il": "2026-12-18T15:55:34+01:00"
+    },
+    {
+      "id": "B086QLM9BV",
+      "titolo": "Ring Videocitofono Pro 1536p HD cablato e alimentatore",
+      "url": "https://www.amazon.it/dp/B086QLM9BV",
+      "immagine": "https://m.media-amazon.com/images/I/519HoqfU1qL._SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 229.99,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 65,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 79,99 € contro 229,99 € di listino. Fino a inizio novembre costava 99,99 € e la media degli ultimi 90 giorni è 91,53 €.",
+      "trovata_il": "2026-12-18T15:55:34+01:00"
+    },
     {
       "id": "B0DTTYLFJL",
       "titolo": "DJI Osmo 360 Combo Adventure, Camera 360° 8K con sensore da 1\", 3 batterie",
@@ -2970,36 +3000,6 @@
       "venditore": "Ezviz Direct (spedito da Amazon)",
       "nota": "Minimo storico (TracciaPrezzo: min 39,99 €, media 90 gg 43,74 €, listino 49,99 €).",
       "trovata_il": "2026-12-16T19:52:34+01:00"
-    },
-    {
-      "id": "B0CP7ZR134",
-      "titolo": "The Last of Us Parte II Remastered - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0CP7ZR134",
-      "immagine": "https://m.media-amazon.com/images/I/81EWJFQdvpL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.99,
-      "prezzo_abituale": 38.33,
-      "minimo_storico": 29.9,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (TracciaPrezzo: min 29,90 €, media 90 gg 38,33 €).",
-      "trovata_il": "2026-12-16T19:26:08+01:00"
-    },
-    {
-      "url": "https://www.amazon.it/dp/B0FPG4JGGX",
-      "immagine": "https://m.media-amazon.com/images/I/61U8gi8uKKL._SL500_.jpg",
-      "tipo": "offerta",
-      "trovata_il": "2026-12-16T19:10:42+01:00",
-      "id": "B0FPG4JGGX",
-      "titolo": "Klarstein Velaire Piano Induzione con Cappa Integrata 80 cm, 4 Zone, 7.400 W",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 479.99,
-      "prezzo_abituale": 759.19,
-      "minimo_storico": 479.99,
-      "sconto_percentuale": 37,
-      "venditore": "Klarstein Italia (spedito da Amazon)",
-      "nota": "Minimo storico (scontiamolo); -37% sul minimo 30 gg di Amazon (759,19 €)."
     }
   ]
 }
