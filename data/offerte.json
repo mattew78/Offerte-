@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T19:52:31+01:00",
+  "aggiornato": "2026-12-18T20:01:15+01:00",
   "offerte": [
+    {
+      "id": "B0H5B8WRRV",
+      "titolo": "EZVIZ C8c 3MP telecamera Wi-Fi da esterno, confezione da 2",
+      "url": "https://www.amazon.it/dp/B0H5B8WRRV",
+      "immagine": "https://m.media-amazon.com/images/I/51F4U3wxVEL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 86.99,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 8,
+      "tipo": "offerta",
+      "venditore": "Ezviz Direct (spedito da Amazon)",
+      "nota": "Prezzo più basso mai registrato (Prezzaffari), media 90 giorni 86,99 €; listino 99,99 €.",
+      "trovata_il": "2026-12-18T20:01:15+01:00"
+    },
     {
       "id": "B0GY821XYL",
       "titolo": "Baseus MC2 Cuffie Open-Ear, auricolari a clip",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (scontiamolo); Camel ultimo prezzo 114 €.",
-      "trovata_il": "2026-12-16T23:31:50+01:00"
-    },
-    {
-      "id": "B0DWXR9QNH",
-      "titolo": "GMKtec G3 Ultra Mini PC Intel 7505, 16 GB, SSD 512 GB, Wi-Fi 6",
-      "url": "https://www.amazon.it/dp/B0DWXR9QNH",
-      "immagine": "https://m.media-amazon.com/images/I/717Ff-NrsKL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 319.96,
-      "prezzo_abituale": 399.99,
-      "minimo_storico": 319.96,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "GMK-XINXTEC (spedito da Amazon)",
-      "nota": "Minimo storico (scontiamolo); uguale al minimo 30 gg di Amazon.",
       "trovata_il": "2026-12-16T23:31:50+01:00"
     }
   ]
