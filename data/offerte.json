@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T18:07:27+01:00",
+  "aggiornato": "2026-12-18T18:38:21+01:00",
   "offerte": [
+    {
+      "id": "B0776YHCJM",
+      "titolo": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition per PC, volante force feedback brushless 40W",
+      "url": "https://www.amazon.it/dp/B0776YHCJM",
+      "immagine": "https://m.media-amazon.com/images/I/81WKnMvIYZL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 218.68,
+      "prezzo_abituale": 435.51,
+      "minimo_storico": 218.68,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo, nuovo minimo storico Amazon (prima 356,98 €, CamelCamelCamel); -28% sul minimo dei 30 giorni (301,99 €).",
+      "trovata_il": "2026-12-18T18:38:21+01:00"
+    },
     {
       "id": "B0FBH25WV3",
       "titolo": "Samsung Galaxy Watch8 40mm BT Silver, Galaxy AI [Versione Italiana]",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prec. 1.869 € su Camel); listino 1.989 €.",
-      "trovata_il": "2026-12-16T21:54:14+01:00"
-    },
-    {
-      "id": "B0DBP6HQLH",
-      "titolo": "Amazon Basics Caricabatterie da Parete Nano GaN USB-C 65W",
-      "url": "https://www.amazon.it/dp/B0DBP6HQLH",
-      "immagine": "https://m.media-amazon.com/images/I/416KF-nRczL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.66,
-      "prezzo_abituale": 19.51,
-      "minimo_storico": 13.66,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (tecnofferte); sotto il minimo 30 gg di Amazon (14,63 €).",
       "trovata_il": "2026-12-16T21:54:14+01:00"
     }
   ]
