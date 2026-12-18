@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T07:36:58+01:00",
+  "aggiornato": "2026-12-18T07:55:11+01:00",
   "offerte": [
+    {
+      "id": "B0FXBG3TPG",
+      "titolo": "MySims: Bundle Relax PS5 | Videogiochi | Italiano",
+      "url": "https://www.amazon.it/dp/B0FXBG3TPG",
+      "immagine": "https://m.media-amazon.com/images/I/81ePRFJuraL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 9.99,
+      "prezzo_abituale": 19.9,
+      "minimo_storico": 9.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon precedente era 15,60 €, la media 24,07 €, l'ultimo prezzo 19,90 € (12/12). Sconto del 50% sul prezzo recente (-75% sul listino di 39,99 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T07:55:11+01:00"
+    },
     {
       "id": "B015E7RVFA",
       "titolo": "Bionaire BU7500 Umidificatore digitale a ultrasuoni, serbatoio 2,7 l, display digitale, silenzioso, autonomia fino a 8 h",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari): -46% sulla media 90 giorni di 498,22 €; fino alla settimana scorsa a 472,25 €.",
       "trovata_il": "2026-12-16T15:02:54+01:00"
-    },
-    {
-      "id": "B0H7R6M1RN",
-      "titolo": "EA SPORTS FC 27 Edizione Standard Nintendo Switch, cartuccia fisica, italiano",
-      "url": "https://www.amazon.it/dp/B0H7R6M1RN",
-      "immagine": "https://m.media-amazon.com/images/I/81liIud26lL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.99,
-      "prezzo_abituale": 49.61,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 34,99 €), media Amazon 49,61 € (CamelCamelCamel).",
-      "trovata_il": "2026-12-16T14:46:17+01:00"
     }
   ]
 }
