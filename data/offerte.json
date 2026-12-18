@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T23:06:38+01:00",
+  "aggiornato": "2026-12-18T23:34:40+01:00",
   "offerte": [
+    {
+      "id": "B09H2XVPDZ",
+      "titolo": "KLARSTEIN Macchina per Espresso 1,8L con Portafiltro e Montalatte",
+      "url": "https://www.amazon.it/dp/B09H2XVPDZ",
+      "immagine": "https://m.media-amazon.com/images/I/61CGB9FuTlL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89.99,
+      "prezzo_abituale": 172.98,
+      "minimo_storico": 89.99,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Klarstein Italia",
+      "nota": "Nuovo minimo storico (prec. 126,89€ su CamelCamelCamel); -48% sul prezzo mediano Amazon 172,98€.",
+      "trovata_il": "2026-12-18T23:34:40+01:00"
+    },
     {
       "id": "B0D94R1HYT",
       "titolo": "Hoover Telios Aspirapolvere Traino Silenzioso con Sacco | Bocchetta Parquet",
@@ -2535,21 +2550,6 @@
       "venditore": "Amazon",
       "nota": "Torna al minimo storico (339€ del 26/11); media a 90 giorni 456€.",
       "trovata_il": "2026-12-17T16:53:19+01:00"
-    },
-    {
-      "id": "B09H2XVPDZ",
-      "titolo": "Klarstein macchina per espresso 1,8L con portafiltro e montalatte",
-      "url": "https://www.amazon.it/dp/B09H2XVPDZ",
-      "immagine": "https://m.media-amazon.com/images/I/61CGB9FuTlL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 89.99,
-      "prezzo_abituale": 158.07,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Klarstein Italia",
-      "nota": "Nuovo minimo storico: prima il minimo era 126,89€, media 158€ (CamelCamelCamel).",
-      "trovata_il": "2026-12-17T16:32:03+01:00"
     },
     {
       "id": "B0GF446459",
