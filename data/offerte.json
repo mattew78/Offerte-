@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T04:30:50+01:00",
+  "aggiornato": "2026-12-18T04:42:15+01:00",
   "offerte": [
+    {
+      "id": "B0FWCZ2Z51",
+      "titolo": "DREAME D20 Robot Aspirapolvere Lavapavimenti, 13.000 Pa, DuoBrush per Peli (Bianco Classico)",
+      "url": "https://www.amazon.it/dp/B0FWCZ2Z51",
+      "immagine": "https://m.media-amazon.com/images/I/61KCawglxKL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 134.0,
+      "prezzo_abituale": 197.0,
+      "minimo_storico": 134.0,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Tornato al minimo storico di 134 € (Prezzaffari, 26-30/11/2026), dopo essere stato a 197 € nelle settimane del 7 e 14/12. -32% sul prezzo mediano Amazon (197 €) ed è anche il prezzo più basso degli ultimi 30 giorni. Venduto da Amazon.",
+      "trovata_il": "2026-12-18T04:42:15+01:00"
+    },
+    {
+      "id": "B0H37KS2K1",
+      "titolo": "Call of Duty: Modern Warfare 4 - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0H37KS2K1",
+      "immagine": "https://m.media-amazon.com/images/I/61162YUTlrL._AC_SL1075_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 54.99,
+      "prezzo_abituale": 77.89,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo precedente di 55,99 € e sotto il prezzo più basso degli ultimi 30 giorni (64,78 €). -29% sulla media di 90 giorni (77,89 €) e -31% sul prezzo consigliato (79,99 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-18T04:42:15+01:00"
+    },
     {
       "id": "B0HD8TJTZH",
       "titolo": "Sony BRAVIA 6 OLED TV, 55 pollici",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (prodotto recente, storico breve); prima 464,84 €.",
       "trovata_il": "2026-12-16T11:19:09+01:00"
-    },
-    {
-      "id": "B0FLYG4TX7",
-      "titolo": "RAY-BAN Meta Headliner Gen 2 - Occhiali Smart Unisex - Nero opaco",
-      "url": "https://www.amazon.it/dp/B0FLYG4TX7",
-      "immagine": "https://m.media-amazon.com/images/I/51rUODifE3L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 224,
-      "prezzo_abituale": 449,
-      "minimo_storico": 224,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Metà prezzo: -33% anche sul minimo degli ultimi 30 giorni (335 €), probabile minimo storico.",
-      "trovata_il": "2026-12-16T11:07:21+01:00"
-    },
-    {
-      "id": "B0HJB6JTHP",
-      "titolo": "Apple Watch SE 3 GPS 40 mm Smartwatch",
-      "url": "https://www.amazon.it/dp/B0HJB6JTHP",
-      "immagine": "https://m.media-amazon.com/images/I/71u5UerwyTL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 219,
-      "prezzo_abituale": 234.28,
-      "minimo_storico": 219,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); listino 279 €, media 90 giorni 234,28 €.",
-      "trovata_il": "2026-12-16T11:07:21+01:00"
     }
   ]
 }
