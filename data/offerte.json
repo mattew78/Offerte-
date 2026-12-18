@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T04:06:52+01:00",
+  "aggiornato": "2026-12-18T04:30:50+01:00",
   "offerte": [
+    {
+      "id": "B0HD8TJTZH",
+      "titolo": "Sony BRAVIA 6 OLED TV, 55 pollici",
+      "url": "https://www.amazon.it/dp/B0HD8TJTZH",
+      "immagine": "https://m.media-amazon.com/images/I/81sUl5PzFrL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 899.49,
+      "prezzo_abituale": 1082.63,
+      "minimo_storico": 899.0,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico: 899 € dal 22/11/2026 secondo Prezzaffari (ora 899,49 €); -17% sulla media di 90 giorni (1.082,63 €) e -31% sul prezzo consigliato (1.299 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T04:30:50+01:00"
+    },
     {
       "id": "B0F3LYNQK4",
       "titolo": "Amazon Echo Dot (5ª gen.), Edizione Limitata Roma",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari); listino 279 €, media 90 giorni 234,28 €.",
       "trovata_il": "2026-12-16T11:07:21+01:00"
-    },
-    {
-      "id": "B0F635Z5TS",
-      "titolo": "Samsung Soundbar HW-B46CF/ZF Serie B, 3 Speaker, Wireless, Dolby 2ch, Audio 2.1 canali",
-      "url": "https://www.amazon.it/dp/B0F635Z5TS",
-      "immagine": "https://m.media-amazon.com/images/I/51nBz6gLGvL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 128.76,
-      "minimo_storico": 109,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); media 90 giorni 128,76 €, a novembre 149 €.",
-      "trovata_il": "2026-12-16T10:33:18+01:00"
     }
   ]
 }
