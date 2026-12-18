@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T22:56:21+01:00",
+  "aggiornato": "2026-12-18T23:06:38+01:00",
   "offerte": [
+    {
+      "id": "B0D94R1HYT",
+      "titolo": "Hoover Telios Aspirapolvere Traino Silenzioso con Sacco | Bocchetta Parquet",
+      "url": "https://www.amazon.it/dp/B0D94R1HYT",
+      "immagine": "https://m.media-amazon.com/images/I/71zzf2lk+RL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 69.99,
+      "prezzo_abituale": 131.99,
+      "minimo_storico": 69.99,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-47% sul prezzo mediano Amazon (131,99€); visto a 109,99€ su Amazon in passato.",
+      "trovata_il": "2026-12-18T23:06:38+01:00"
+    },
     {
       "id": "B0DFMQ81GM",
       "titolo": "Samsung Book Cover Keyboard Slim per Galaxy Tab S9 | S9 FE | S10 FE | S10 Lite, Nero",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (97,60 €), minimo degli ultimi 12 mesi; media CamelCamelCamel 123,43 €.",
       "trovata_il": "2026-12-17T06:06:23+01:00"
-    },
-    {
-      "id": "B0CCYPDLCQ",
-      "titolo": "ghd Gold, Piastra Professionale per capelli 26 mm",
-      "url": "https://www.amazon.it/dp/B0CCYPDLCQ",
-      "immagine": "https://m.media-amazon.com/images/I/81NLXTkm3rL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 145.99,
-      "prezzo_abituale": 179.61,
-      "minimo_storico": 139.89,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (139,89 €), sotto il minimo degli ultimi 12 mesi (149,99 €); media CamelCamelCamel 179,61 €.",
-      "trovata_il": "2026-12-17T05:46:47+01:00"
     }
   ]
 }
