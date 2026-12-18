@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T14:09:08+01:00",
+  "aggiornato": "2026-12-18T15:19:30+01:00",
   "offerte": [
+    {
+      "id": "B0H62NRX69",
+      "titolo": "Google Pixel 11 - Smartphone Android sbloccato - Verde pistacchio, 256GB",
+      "url": "https://www.amazon.it/dp/B0H62NRX69",
+      "immagine": "https://m.media-amazon.com/images/I/71HwAKfR0hL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 625,
+      "prezzo_abituale": 999,
+      "minimo_storico": 625,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon: 625 € contro 999 € di listino. È il prezzo più basso visto per il Pixel 11 da 256GB (il nero era a 679 €).",
+      "trovata_il": "2026-12-18T15:19:30+01:00"
+    },
     {
       "id": "B09RQ6RZRR",
       "titolo": "GRID Legends: Standard | Xbox One/Series X|S - Codice download",
@@ -2985,21 +3000,6 @@
       "sconto_percentuale": 25,
       "venditore": "Amazon",
       "nota": "Minimo storico (Telefonino.net), venduto da Amazon."
-    },
-    {
-      "url": "https://www.amazon.it/dp/B088NRLMPV",
-      "immagine": "",
-      "tipo": "offerta",
-      "trovata_il": "2026-12-16T19:10:42+01:00",
-      "id": "B088NRLMPV",
-      "titolo": "Anker Cavo USB-C 60W 1,8 m, confezione da 2, nylon intrecciato",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 8.99,
-      "prezzo_abituale": 10.99,
-      "minimo_storico": 8.99,
-      "sconto_percentuale": 18,
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico (erroreofferte)."
     }
   ]
 }
