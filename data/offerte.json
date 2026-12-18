@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-18T18:38:21+01:00",
+  "aggiornato": "2026-12-18T19:18:46+01:00",
   "offerte": [
+    {
+      "id": "B09WNDX7KD",
+      "titolo": "Sniper Elite 5 - PlayStation 5 - Deluxe Edition",
+      "url": "https://www.amazon.it/dp/B09WNDX7KD",
+      "immagine": "https://m.media-amazon.com/images/I/81J-jD3Aa6L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 20.25,
+      "prezzo_abituale": 66.43,
+      "minimo_storico": 20.25,
+      "sconto_percentuale": 70,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 32,80 €, CamelCamelCamel), media 66 €; minimo 30 giorni 31,16 €.",
+      "trovata_il": "2026-12-18T19:18:46+01:00"
+    },
+    {
+      "id": "B0H62MZ69L",
+      "titolo": "Google Pixel 11 256GB Viola glicine, smartphone Android sbloccato",
+      "url": "https://www.amazon.it/dp/B0H62MZ69L",
+      "immagine": "https://m.media-amazon.com/images/I/71JJ6Ykk4bL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 625,
+      "prezzo_abituale": 999,
+      "minimo_storico": 625,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (stesso prezzo della variante Verde pistacchio); prezzo di lancio 999 €.",
+      "trovata_il": "2026-12-18T19:18:46+01:00"
+    },
+    {
+      "id": "B0HJBHN5DD",
+      "titolo": "Apple Watch SE 3 GPS 44 mm",
+      "url": "https://www.amazon.it/dp/B0HJBHN5DD",
+      "immagine": "https://m.media-amazon.com/images/I/71POH1gJ+yL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 249,
+      "prezzo_abituale": 272.55,
+      "minimo_storico": 249,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna al minimo storico di 249 € (ottobre 2026, Prezzaffari); listino 309 €.",
+      "trovata_il": "2026-12-18T19:18:46+01:00"
+    },
     {
       "id": "B0776YHCJM",
       "titolo": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition per PC, volante force feedback brushless 40W",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (398,99 € su Camel); sotto il minimo 30 gg (399,99 €).",
       "trovata_il": "2026-12-16T22:51:23+01:00"
-    },
-    {
-      "id": "B0GMR656DG",
-      "titolo": "SONGMICS Macchina del Ghiaccio Autopulente Portatile, 12 kg in 24 ore",
-      "url": "https://www.amazon.it/dp/B0GMR656DG",
-      "immagine": "https://m.media-amazon.com/images/I/71F9pvKmlyL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 67.89,
-      "prezzo_abituale": 77.32,
-      "minimo_storico": 67.89,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 71,99 € su Camel); listino 79,99 €.",
-      "trovata_il": "2026-12-16T22:22:37+01:00"
-    },
-    {
-      "id": "B0FLYG9C4N",
-      "titolo": "Bose QuietComfort Headphones Cuffie con Cancellazione del Rumore Wireless",
-      "url": "https://www.amazon.it/dp/B0FLYG9C4N",
-      "immagine": "https://m.media-amazon.com/images/I/51EqSJkNhmL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 186,
-      "prezzo_abituale": 256.99,
-      "minimo_storico": 186,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 189,95 € su Camel); media Amazon 257 €.",
-      "trovata_il": "2026-12-16T21:54:14+01:00"
-    },
-    {
-      "id": "B0FQG846V4",
-      "titolo": "Apple iPhone 17 Pro Max 1 TB, Arancione cosmico",
-      "url": "https://www.amazon.it/dp/B0FQG846V4",
-      "immagine": "https://m.media-amazon.com/images/I/71YBR7rf6sL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1799,
-      "prezzo_abituale": 1963.25,
-      "minimo_storico": 1799,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 1.869 € su Camel); listino 1.989 €.",
-      "trovata_il": "2026-12-16T21:54:14+01:00"
     }
   ]
 }
