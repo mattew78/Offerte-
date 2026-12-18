@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T21:18:32+01:00",
+  "aggiornato": "2026-12-18T21:47:22+01:00",
   "offerte": [
+    {
+      "id": "B0GWN1QVKV",
+      "titolo": "Samsung 48\" QE48S92HAEXZT OLED 4K LaserSlim Smart TV Vision AI 2026",
+      "url": "https://www.amazon.it/dp/B0GWN1QVKV",
+      "immagine": "https://m.media-amazon.com/images/I/71icHb1a09L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 849,
+      "prezzo_abituale": 1011.45,
+      "minimo_storico": 900,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 849€ (prima 900€ su CamelCamelCamel, listino 1.499€). Venduto da Amazon.",
+      "trovata_il": "2026-12-18T21:47:22+01:00"
+    },
     {
       "id": "B0F75D5GTM",
       "titolo": "Amazon Ember Serie 2 da 32\" con Fire TV (ultimo modello), Smart TV HD",
@@ -2985,21 +3000,6 @@
       "venditore": "Klarstein Italia (venduto e spedito)",
       "nota": "Offerta a tempo: nuovo minimo storico (min. precedente CamelCamelCamel 69 €), -28% sul minimo dei 30 giorni (76,01 €).",
       "trovata_il": "2026-12-17T04:33:04+01:00"
-    },
-    {
-      "id": "B0G58PLNYG",
-      "titolo": "Samsung Magnet Wireless Charger 25W Qi2, Dark Gray",
-      "url": "https://www.amazon.it/dp/B0G58PLNYG",
-      "immagine": "https://m.media-amazon.com/images/I/71tVb33nXqL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 25.99,
-      "prezzo_abituale": 35.96,
-      "minimo_storico": 25.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "GSMFIT",
-      "nota": "Nuovo minimo storico (prec. 27,99 € su Camel), media 35,96 €.",
-      "trovata_il": "2026-12-17T03:23:40+01:00"
     }
   ]
 }
