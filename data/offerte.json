@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T16:52:04+01:00",
+  "aggiornato": "2026-12-18T17:12:01+01:00",
   "offerte": [
+    {
+      "id": "B0FBGR4LRT",
+      "titolo": "Samsung Sport Band cinturino in gomma (M/L) per Galaxy Watch8 | Watch8 Classic, Mint",
+      "url": "https://www.amazon.it/dp/B0FBGR4LRT",
+      "immagine": "https://m.media-amazon.com/images/I/41UVVYZHujL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.5,
+      "prezzo_abituale": 48.9,
+      "minimo_storico": 9.5,
+      "sconto_percentuale": 81,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cinturino originale Samsung venduto da Amazon a 9,50 €. CamelCamelCamel lo dava a 48,90 € da Amazon il 18/11 (listino 54,90 €). La versione S/M era stata segnalata a 18,29 €.",
+      "trovata_il": "2026-12-18T17:12:01+01:00"
+    },
     {
       "id": "B0FHJ1MM7V",
       "titolo": "Samsung Odyssey OLED G60SF (S27FG602SU) Monitor Gaming 27\" QHD QD-OLED 500Hz",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Minimo storico (TracciaPrezzo: media 90 gg 33,89 €, listino 39,99 €).",
-      "trovata_il": "2026-12-16T20:37:25+01:00"
-    },
-    {
-      "id": "B0979PJFD8",
-      "titolo": "Mario Party Superstars - Nintendo Switch (Ed. Italiana)",
-      "url": "https://www.amazon.it/dp/B0979PJFD8",
-      "immagine": "https://m.media-amazon.com/images/I/81FZLBJFSZS._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 35.99,
-      "prezzo_abituale": 49.93,
-      "minimo_storico": 35.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (TracciaPrezzo: min precedente 39,99 €, media 30 gg 49,93 €).",
       "trovata_il": "2026-12-16T20:37:25+01:00"
     }
   ]
