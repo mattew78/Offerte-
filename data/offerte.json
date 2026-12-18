@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T16:33:50+01:00",
+  "aggiornato": "2026-12-18T16:52:04+01:00",
   "offerte": [
+    {
+      "id": "B0FHJ1MM7V",
+      "titolo": "Samsung Odyssey OLED G60SF (S27FG602SU) Monitor Gaming 27\" QHD QD-OLED 500Hz",
+      "url": "https://www.amazon.it/dp/B0FHJ1MM7V",
+      "immagine": "https://m.media-amazon.com/images/I/616TTFaSmoL._AC_SL1005_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 599.9,
+      "prezzo_abituale": 774.68,
+      "minimo_storico": 638.1,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 599,90 € (il minimo su CamelCamelCamel era 638,10 €, la media 775 €). È anche sotto il minimo degli ultimi 30 giorni (643,50 €).",
+      "trovata_il": "2026-12-18T16:52:04+01:00"
+    },
     {
       "id": "B0GFN1VZ3C",
       "titolo": "Samsung Clip Case with Carabiner per Galaxy Buds4 | Buds4 Pro, Black",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (TracciaPrezzo: min precedente 39,99 €, media 30 gg 49,93 €).",
       "trovata_il": "2026-12-16T20:37:25+01:00"
-    },
-    {
-      "id": "B0F8HP8PH9",
-      "titolo": "Edifier G2000 Pro Casse Gaming 2.0 RGB, 64W di picco, Bianco",
-      "url": "https://www.amazon.it/dp/B0F8HP8PH9",
-      "immagine": "https://m.media-amazon.com/images/I/61+-hTqPZAL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 94.99,
-      "prezzo_abituale": 159.99,
-      "minimo_storico": 94.99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "EdifierDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico (scontiamolo), -41% su 159,99 €.",
-      "trovata_il": "2026-12-16T20:16:46+01:00"
     }
   ]
 }
