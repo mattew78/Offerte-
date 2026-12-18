@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T08:10:43+01:00",
+  "aggiornato": "2026-12-18T08:22:32+01:00",
   "offerte": [
+    {
+      "id": "B07X37DT9M",
+      "titolo": "Blink Mini - Videocamera di sicurezza intelligente per interni, video HD 1080p, rilevazione di movimento, compatibile con Alexa (Bianco)",
+      "url": "https://www.amazon.it/dp/B07X37DT9M",
+      "immagine": "https://m.media-amazon.com/images/I/51bri3W8bxL._SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 22.6,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico: su CamelCamelCamel il minimo Amazon è 14,99 €, la media 22,60 € (-34%). -42% sul listino di 25,99 €. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T08:22:32+01:00"
+    },
     {
       "id": "B09VPQY8KD",
       "titolo": "Pokémon Scarlatto - Videogioco Nintendo Switch - Ed. Italiana - Versione su scheda",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (CamelCamelCamel), media Amazon 191,28 €.",
-      "trovata_il": "2026-12-16T15:21:48+01:00"
-    },
-    {
-      "id": "B0GWRR1R13",
-      "titolo": "Lagostina Ingenio Inox, Set Pentole e Padelle Antiaderente, 20 Pezzi",
-      "url": "https://www.amazon.it/dp/B0GWRR1R13",
-      "immagine": "https://m.media-amazon.com/images/I/81JSq8FlHoL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 169.9,
-      "prezzo_abituale": 245.96,
-      "minimo_storico": 169.9,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 179,99 €, CamelCamelCamel), media Amazon 245,96 €.",
       "trovata_il": "2026-12-16T15:21:48+01:00"
     }
   ]
