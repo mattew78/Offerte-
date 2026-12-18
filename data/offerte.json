@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T04:42:15+01:00",
+  "aggiornato": "2026-12-18T05:00:31+01:00",
   "offerte": [
+    {
+      "id": "B08KVR5DDQ",
+      "titolo": "Nikon Z5 + Lexar SD 64 GB 667x Pro Fotocamera Mirrorless Full Frame 24.3 MP",
+      "url": "https://www.amazon.it/dp/B08KVR5DDQ",
+      "immagine": "https://m.media-amazon.com/images/I/71M9SXqOC8L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 799.0,
+      "prezzo_abituale": 1146.47,
+      "minimo_storico": 799.0,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Tornata al minimo storico di 799 € (Prezzaffari, 22-30/11/2026), dopo essere stata a 1.146,47 € nelle settimane del 7 e 14/12. -30% sul prezzo recente ed è anche il prezzo più basso degli ultimi 30 giorni. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:00:31+01:00"
+    },
+    {
+      "id": "B0CCYJ79HR",
+      "titolo": "Electrolux Serie 600 Forno da Incasso Ventilato SteamCrisp 72 L, LOC5H40X2",
+      "url": "https://www.amazon.it/dp/B0CCYJ79HR",
+      "immagine": "https://m.media-amazon.com/images/I/71abic3Ao7L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.9,
+      "prezzo_abituale": 437.76,
+      "minimo_storico": 299.9,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo precedente di 334,99 € (CamelCamelCamel, 08/07/2025) e sotto il prezzo più basso degli ultimi 30 giorni (326,80 €). -31% sulla media Amazon (437,76 €). Offerta a tempo, venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:00:31+01:00"
+    },
     {
       "id": "B0FWCZ2Z51",
       "titolo": "DREAME D20 Robot Aspirapolvere Lavapavimenti, 13.000 Pa, DuoBrush per Peli (Bianco Classico)",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima era 479 € (CamelCamelCamel); media 554 €, listino 529 €.",
       "trovata_il": "2026-12-16T11:37:43+01:00"
-    },
-    {
-      "id": "B0D4DS7NZZ",
-      "titolo": "Logitech MX Keys S, Tastiera Wireless, Profilo Basso, Tasti Programmabili, Retroilluminazione",
-      "url": "https://www.amazon.it/dp/B0D4DS7NZZ",
-      "immagine": "https://m.media-amazon.com/images/I/51+bb+scpEL._AC_SL1001_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 139.57,
-      "prezzo_abituale": 152.1,
-      "minimo_storico": 139.57,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima era 142,99 € (CamelCamelCamel); media 152,10 €.",
-      "trovata_il": "2026-12-16T11:37:43+01:00"
-    },
-    {
-      "id": "B0HGFQ3R39",
-      "titolo": "Midea Lavasciuga 8/6 kg, Classe A-10%, 1400 giri, Silent Inverter Motor",
-      "url": "https://www.amazon.it/dp/B0HGFQ3R39",
-      "immagine": "https://m.media-amazon.com/images/I/716cTFqWj+L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 339.9,
-      "prezzo_abituale": 464.84,
-      "minimo_storico": 339.9,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prodotto recente, storico breve); prima 464,84 €.",
-      "trovata_il": "2026-12-16T11:19:09+01:00"
     }
   ]
 }
