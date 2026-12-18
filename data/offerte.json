@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T05:17:33+01:00",
+  "aggiornato": "2026-12-18T05:30:01+01:00",
   "offerte": [
+    {
+      "id": "B0F5HXK3DJ",
+      "titolo": "Polaroid Ora generazione 3 Instant Camera - Polaroid x MoMA Limited Edition",
+      "url": "https://www.amazon.it/dp/B0F5HXK3DJ",
+      "immagine": "https://m.media-amazon.com/images/I/417vzC1nxcL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.99,
+      "prezzo_abituale": 130.9,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Prezzaffari (79,99 € dalla settimana del 14/12/2026; minimo precedente 99,99 € ad agosto 2026) e pari al prezzo più basso degli ultimi 30 giorni. -39% sulla media 90 giorni (130,90 €), -43% sul prezzo consigliato (139,99 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:30:01+01:00"
+    },
     {
       "id": "B0H37J7426",
       "titolo": "Call of Duty: Modern Warfare 4 - XBOX Series X | Disco fisico",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), media 90 giorni 558,63 €. Listino 649 € (-30%).",
       "trovata_il": "2026-12-16T14:24:57+01:00"
-    },
-    {
-      "id": "B0CH92B3S2",
-      "titolo": "GIGABYTE B650M D3HP, scheda madre AMD AM5 mATX, supporta Ryzen serie 9000/8000/7000, DDR5",
-      "url": "https://www.amazon.it/dp/B0CH92B3S2",
-      "immagine": "https://m.media-amazon.com/images/I/717dNLOQHPL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 106.2,
-      "prezzo_abituale": 120.51,
-      "minimo_storico": 106.2,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), media 90 giorni 120,51 €. Listino 138,40 €.",
-      "trovata_il": "2026-12-16T13:38:45+01:00"
     }
   ]
 }
