@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T10:42:02+01:00",
+  "aggiornato": "2026-12-18T10:59:51+01:00",
   "offerte": [
+    {
+      "id": "B0DLBR23TH",
+      "titolo": "Klarstein Delicatessa Piano cottura a induzione 45 cm, 3 zone, 6600 W, con Booster, controllo touch a scorrimento, vetroceramica nera",
+      "url": "https://www.amazon.it/dp/B0DLBR23TH",
+      "immagine": "https://m.media-amazon.com/images/I/41gxLf2k7RL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 134.83,
+      "prezzo_abituale": 233.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Klarstein Italia",
+      "nota": "134,83 € contro 233,99 € sul sito ufficiale Klarstein (-42%) e contro un prezzo mediano Amazon di 268,99 € (-50%); -35% rispetto al prezzo più basso degli ultimi 30 giorni su Amazon (208,14 €). Venduto da Klarstein Italia (97% valutazioni positive). Possibile prezzo promozionale temporaneo.",
+      "trovata_il": "2026-12-18T10:59:51+01:00"
+    },
     {
       "id": "B0DTTMYBRH",
       "titolo": "Polaroid - NOW Gen3 - Fotocamera istantanea - Pacchetto fotocamera + pellicola a colori (16 foto) Nero (6560)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (CamelCamelCamel min Amazon 103,55 €, media 119,41 €, listino 169 €).",
       "trovata_il": "2026-12-16T18:19:02+01:00"
-    },
-    {
-      "id": "B0FYH71H42",
-      "titolo": "Ninja AirCrisp Friggitrice ad Aria 4,7 L, 3 funzioni, Nero, AF110EU",
-      "url": "https://www.amazon.it/dp/B0FYH71H42",
-      "immagine": "https://m.media-amazon.com/images/I/51riuZmyM1L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 69.99,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari) a 69,99 €, prima 79,99-96,99 €; segnalata da HWUpgrade.",
-      "trovata_il": "2026-12-16T18:03:57+01:00"
     }
   ]
 }
