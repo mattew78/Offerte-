@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T07:55:11+01:00",
+  "aggiornato": "2026-12-18T08:10:43+01:00",
   "offerte": [
+    {
+      "id": "B09VPQY8KD",
+      "titolo": "Pokémon Scarlatto - Videogioco Nintendo Switch - Ed. Italiana - Versione su scheda",
+      "url": "https://www.amazon.it/dp/B09VPQY8KD",
+      "immagine": "https://m.media-amazon.com/images/I/61xN+7SBVAL._AC_SL1000_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 35.99,
+      "prezzo_abituale": 46.51,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico: su CamelCamelCamel il minimo Amazon è 34,99 € (ago 2024), la media 46,51 €. -36% sul listino di 55,90 €. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T08:10:43+01:00"
+    },
     {
       "id": "B0FXBG3TPG",
       "titolo": "MySims: Bundle Relax PS5 | Videogiochi | Italiano",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 179,99 €, CamelCamelCamel), media Amazon 245,96 €.",
       "trovata_il": "2026-12-16T15:21:48+01:00"
-    },
-    {
-      "id": "B0D47FMZH3",
-      "titolo": "Corsair TC500 LUXE Sedia Gaming, tessuto traspirante, braccioli regolabili, Shadow",
-      "url": "https://www.amazon.it/dp/B0D47FMZH3",
-      "immagine": "https://m.media-amazon.com/images/I/71IZu9B+bFL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 266.96,
-      "prezzo_abituale": 498.22,
-      "minimo_storico": 266.96,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari): -46% sulla media 90 giorni di 498,22 €; fino alla settimana scorsa a 472,25 €.",
-      "trovata_il": "2026-12-16T15:02:54+01:00"
     }
   ]
 }
