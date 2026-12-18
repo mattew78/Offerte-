@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T09:55:22+01:00",
+  "aggiornato": "2026-12-18T10:22:41+01:00",
   "offerte": [
+    {
+      "id": "B0F457MQCQ",
+      "titolo": "XIAOMI TV F 65 2025, 65 pollici (165 cm), 4K UHD, Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2, HDR10, MEMC, Modalità Game Boost 120Hz",
+      "url": "https://www.amazon.it/dp/B0F457MQCQ",
+      "immagine": "https://m.media-amazon.com/images/I/61QrrO-osoL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 359,
+      "prezzo_abituale": 405.01,
+      "minimo_storico": 359,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Tornato al minimo storico (359 €, novembre/dicembre 2025; Camel e Prezzaffari); nelle ultime settimane era a 429 €. -11% sulla media degli ultimi 90 giorni (405,01 €). Offerta del giorno su Amazon. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T10:22:41+01:00"
+    },
     {
       "id": "B0B7P9R373",
       "titolo": "Sennheiser Cuffie Wireless RS 120-W, On-Ear per un Ascolto TV, 3 Modalità Audio, Controllo del Volume, Portata del Segnale di 60 m, Combinazione Trasmettitore, Caricatore, Colore Nero",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari) a 66,99 €, media 90 giorni 78,83 €, minimo 30gg Amazon 70,99 €.",
-      "trovata_il": "2026-12-16T18:03:03+01:00"
-    },
-    {
-      "id": "B0FH6WFL66",
-      "titolo": "Anker Nano 45W Caricatore USB-C, ricarica rapida, compatto e pieghevole (bianco)",
-      "url": "https://www.amazon.it/dp/B0FH6WFL66",
-      "immagine": "https://m.media-amazon.com/images/I/71rPejuBvML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.99,
-      "prezzo_abituale": 19.38,
-      "minimo_storico": 17.99,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico (Prezzaffari) a 17,99 €, media 90 giorni 19,38 €; listino 29,99 € poco realistico.",
       "trovata_il": "2026-12-16T18:03:03+01:00"
     }
   ]
