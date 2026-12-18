@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T15:55:34+01:00",
+  "aggiornato": "2026-12-18T16:33:50+01:00",
   "offerte": [
+    {
+      "id": "B0GFN1VZ3C",
+      "titolo": "Samsung Clip Case with Carabiner per Galaxy Buds4 | Buds4 Pro, Black",
+      "url": "https://www.amazon.it/dp/B0GFN1VZ3C",
+      "immagine": "https://m.media-amazon.com/images/I/61YolP+BzuL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.6,
+      "prezzo_abituale": 39.9,
+      "minimo_storico": 11.6,
+      "sconto_percentuale": 71,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Custodia originale Samsung venduta da Amazon a 11,60 € contro 39,90 € di listino. La versione grigia costa 17,95 €. Non c'è uno storico prezzi.",
+      "trovata_il": "2026-12-18T16:33:50+01:00"
+    },
     {
       "id": "B0C5QXCP7Z",
       "titolo": "Ring videocamera esterna a batteria (Stick Up Cam)",
@@ -2985,21 +3000,6 @@
       "venditore": "EdifierDirect IT (spedito da Amazon)",
       "nota": "Minimo storico (scontiamolo), -41% su 159,99 €.",
       "trovata_il": "2026-12-16T20:16:46+01:00"
-    },
-    {
-      "id": "B0H5BW3DKM",
-      "titolo": "EZVIZ C8c 2K 3MP Telecamera Wi-Fi da Esterno",
-      "url": "https://www.amazon.it/dp/B0H5BW3DKM",
-      "immagine": "https://m.media-amazon.com/images/I/61uNge8cw4L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 43.74,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Ezviz Direct (spedito da Amazon)",
-      "nota": "Minimo storico (TracciaPrezzo: min 39,99 €, media 90 gg 43,74 €, listino 49,99 €).",
-      "trovata_il": "2026-12-16T19:52:34+01:00"
     }
   ]
 }
