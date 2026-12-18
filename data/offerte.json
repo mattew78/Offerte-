@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T05:50:35+01:00",
+  "aggiornato": "2026-12-18T07:36:58+01:00",
   "offerte": [
+    {
+      "id": "B015E7RVFA",
+      "titolo": "Bionaire BU7500 Umidificatore digitale a ultrasuoni, serbatoio 2,7 l, display digitale, silenzioso, autonomia fino a 8 h",
+      "url": "https://www.amazon.it/dp/B015E7RVFA",
+      "immagine": "https://m.media-amazon.com/images/I/81BJu-3oklL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.99,
+      "prezzo_abituale": 53.38,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 63,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo (già richiesta al 90%): -63% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (53,38 €). Minimo Amazon su CamelCamelCamel 52,54 € (dati fermi al 2020). Venduto e spedito da Amazon. Può finire a breve.",
+      "trovata_il": "2026-12-18T07:36:58+01:00"
+    },
     {
       "id": "B0GTRSJR8C",
       "titolo": "Beats Cavo da USB-C a USB-C da 240 W, ricarica rapida, 3 m - Nero nucleare",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 34,99 €), media Amazon 49,61 € (CamelCamelCamel).",
       "trovata_il": "2026-12-16T14:46:17+01:00"
-    },
-    {
-      "id": "B08F7R6DRC",
-      "titolo": "Braun Serie 9 Pro+ Rasoio Elettrico Barba, 9617psi Argento",
-      "url": "https://www.amazon.it/dp/B08F7R6DRC",
-      "immagine": "https://m.media-amazon.com/images/I/81tnFMMa-cL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 279.99,
-      "prezzo_abituale": 462.89,
-      "minimo_storico": 249.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sulla media Amazon (CamelCamelCamel 462,89 €); minimo storico 249,99 € (nov 2025).",
-      "trovata_il": "2026-12-16T14:33:26+01:00"
     }
   ]
 }
