@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T17:12:01+01:00",
+  "aggiornato": "2026-12-18T17:21:01+01:00",
   "offerte": [
+    {
+      "id": "B0H2D9VXW1",
+      "titolo": "Samsung Peakform Band per Galaxy Watch Ultra2 / Watch Ultra, Camel",
+      "url": "https://www.amazon.it/dp/B0H2D9VXW1",
+      "immagine": "https://m.media-amazon.com/images/I/71-lPjfzhCL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 33.2,
+      "prezzo_abituale": 68.93,
+      "minimo_storico": 33.2,
+      "sconto_percentuale": 52,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 49,67€ su CamelCamelCamel); minimo 30gg 38,26€.",
+      "trovata_il": "2026-12-18T17:21:01+01:00"
+    },
+    {
+      "id": "B0H2D5C6MS",
+      "titolo": "Samsung Marine Band per Galaxy Watch Ultra2 / Watch Ultra, Blue",
+      "url": "https://www.amazon.it/dp/B0H2D5C6MS",
+      "immagine": "https://m.media-amazon.com/images/I/61hCH1DIxfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 35.91,
+      "prezzo_abituale": 89.9,
+      "minimo_storico": 35.91,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Ulteriore ribasso: era 48,38€ alla scorsa segnalazione; prezzo più basso visto.",
+      "trovata_il": "2026-12-18T17:21:01+01:00"
+    },
     {
       "id": "B0FBGR4LRT",
       "titolo": "Samsung Sport Band cinturino in gomma (M/L) per Galaxy Watch8 | Watch8 Classic, Mint",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: TracciaPrezzo indicava min 60 € (media 30 gg 94 €); listino Amazon 59,99 €.",
       "trovata_il": "2026-12-16T21:04:14+01:00"
-    },
-    {
-      "id": "B0HD7NDBWB",
-      "titolo": "Anker Nano Stazione di Ricarica 150W da Viaggio con 4 USB-C e 2 USB-A",
-      "url": "https://www.amazon.it/dp/B0HD7NDBWB",
-      "immagine": "https://m.media-amazon.com/images/I/61BiEPG2+LL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.98,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 59.98,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico (scontiamolo); sotto il minimo 30 gg di Amazon (59,99 €).",
-      "trovata_il": "2026-12-16T20:53:31+01:00"
-    },
-    {
-      "id": "B0BNZ5V1TF",
-      "titolo": "Anker 547 Hub USB-C 7 in 2, HDMI 4K, 2 porte USB-A",
-      "url": "https://www.amazon.it/dp/B0BNZ5V1TF",
-      "immagine": "https://m.media-amazon.com/images/I/610lHxgUkQL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 26.99,
-      "prezzo_abituale": 33.89,
-      "minimo_storico": 26.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Minimo storico (TracciaPrezzo: media 90 gg 33,89 €, listino 39,99 €).",
-      "trovata_il": "2026-12-16T20:37:25+01:00"
     }
   ]
 }
