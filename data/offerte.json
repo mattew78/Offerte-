@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T12:52:41+01:00",
+  "aggiornato": "2026-12-18T13:20:16+01:00",
   "offerte": [
+    {
+      "id": "B0CVLH4T52",
+      "titolo": "BenQ PD3225U Monitor 32\" 4K UHD IPS Black per Mac, Thunderbolt 3, Display P3, KVM",
+      "url": "https://www.amazon.it/dp/B0CVLH4T52",
+      "immagine": "https://m.media-amazon.com/images/I/41uBg5CjWmL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 699,
+      "prezzo_abituale": 964.72,
+      "minimo_storico": 699,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 699 € contro un minimo Amazon precedente di 889 € e un prezzo medio di 964,72 € su CamelCamelCamel (-28%). Listino 1199 €.",
+      "trovata_il": "2026-12-18T13:20:16+01:00"
+    },
     {
       "id": "B076NHXL1M",
       "titolo": "Fellowes Professional Series 8043701 braccio doppio per monitor con base",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (segnalato da erroreofferte); sotto il minimo 30 gg di Amazon (15,07 €).",
       "trovata_il": "2026-12-16T18:52:20+01:00"
-    },
-    {
-      "id": "B0FQWJ4BVM",
-      "titolo": "Metroid Prime 4: Beyond - Nintendo Switch 2 Edition (Ed. Italiana, versione su scheda)",
-      "url": "https://www.amazon.it/dp/B0FQWJ4BVM",
-      "immagine": "https://m.media-amazon.com/images/I/51IZ45H9D6L._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 58.59,
-      "minimo_storico": 38.99,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "IN TRADE S.R.L.",
-      "nota": "Vicino al minimo storico (CamelCamelCamel min Amazon 38,99 €, media 58,59 €; Amazon ora 41,99 €). Venduto da IN TRADE.",
-      "trovata_il": "2026-12-16T18:40:37+01:00"
     }
   ]
 }
