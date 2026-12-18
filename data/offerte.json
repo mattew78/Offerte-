@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T08:51:57+01:00",
+  "aggiornato": "2026-12-18T09:05:30+01:00",
   "offerte": [
+    {
+      "id": "B09BZBCKZ1",
+      "titolo": "ASUS Vivobook 15 M1502UA, notebook 15,6\" FHD IPS, AMD Ryzen 5, 16 GB RAM, 512 GB SSD, Windows 11 Home (Blu)",
+      "url": "https://www.amazon.it/dp/B09BZBCKZ1",
+      "immagine": "https://m.media-amazon.com/images/I/711JLeWIPHL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 579,
+      "prezzo_abituale": 885.65,
+      "minimo_storico": 579,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari, dal 17/12): media 90 giorni 885,65 € (-35%). Offerta a tempo, -36% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (899 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T09:05:30+01:00"
+    },
     {
       "id": "B0G64R7XTM",
       "titolo": "UGREEN FineTrack DUO 2, tracker per iOS Find My e Android Find Hub",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), -35% rispetto alla media 90 gg di 169,63 €.",
-      "trovata_il": "2026-12-16T16:19:22+01:00"
-    },
-    {
-      "id": "B07N8N6C85",
-      "titolo": "Cosori Friggitrice ad Aria 5,7 L, 13 Funzioni, 1700W, Nero",
-      "url": "https://www.amazon.it/dp/B07N8N6C85",
-      "immagine": "https://m.media-amazon.com/images/I/81WB3lxyLnL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.99,
-      "prezzo_abituale": 86.67,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Prezzaffari/Amazon min 30 gg 79,99 €), media 90 gg 86,67 €.",
       "trovata_il": "2026-12-16T16:19:22+01:00"
     }
   ]
