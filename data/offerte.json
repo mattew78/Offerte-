@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T10:59:51+01:00",
+  "aggiornato": "2026-12-18T12:22:36+01:00",
   "offerte": [
+    {
+      "id": "B0F9PRSRVS",
+      "titolo": "PELONIS Mini termoventilatore in ceramica 2000 W, 3 livelli + ventola, protezione surriscaldamento e ribaltamento",
+      "url": "https://www.amazon.it/dp/B0F9PRSRVS",
+      "immagine": null,
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 21.99,
+      "prezzo_abituale": 50.54,
+      "minimo_storico": 21.99,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo: 21,99 € contro un prezzo mediano di 50,54 € (-56%) e -15% sotto il minimo degli ultimi 30 giorni (25,99 €). Nuovo prezzo più basso.",
+      "trovata_il": "2026-12-18T12:22:36+01:00"
+    },
     {
       "id": "B0DLBR23TH",
       "titolo": "Klarstein Delicatessa Piano cottura a induzione 45 cm, 3 zone, 6600 W, con Booster, controllo touch a scorrimento, vetroceramica nera",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Teclast Shop (spedito da Amazon)",
       "nota": "Al minimo storico (Prezzaffari: 99,99 €, media 90 gg 112,79 €); segnalata da tecnofferte.",
-      "trovata_il": "2026-12-16T18:19:02+01:00"
-    },
-    {
-      "id": "B0F29Y67ZR",
-      "titolo": "HUAWEI WATCH FIT 4 Smartwatch AMOLED 1,82\", GPS, fino a 10 giorni di batteria",
-      "url": "https://www.amazon.it/dp/B0F29Y67ZR",
-      "immagine": "https://m.media-amazon.com/images/I/41LOw7lUZTL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.9,
-      "prezzo_abituale": 119.41,
-      "minimo_storico": 103.55,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (CamelCamelCamel min Amazon 103,55 €, media 119,41 €, listino 169 €).",
       "trovata_il": "2026-12-16T18:19:02+01:00"
     }
   ]
