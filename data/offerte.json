@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T21:47:22+01:00",
+  "aggiornato": "2026-12-18T22:05:07+01:00",
   "offerte": [
+    {
+      "id": "B0GXB9CXYS",
+      "titolo": "Candy Forno a Microonde 20 Litri, 700W, Bianco",
+      "url": "https://www.amazon.it/dp/B0GXB9CXYS",
+      "immagine": "https://m.media-amazon.com/images/I/71IvC1j+sgL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 59,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 59€ invece di 79,99€, venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T22:05:07+01:00"
+    },
     {
       "id": "B0GWN1QVKV",
       "titolo": "Samsung 48\" QE48S92HAEXZT OLED 4K LaserSlim Smart TV Vision AI 2026",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Prezzaffari; -28% sulla media degli ultimi 90 giorni (27,22 €).",
       "trovata_il": "2026-12-17T05:46:47+01:00"
-    },
-    {
-      "id": "B07ZD1WBN7",
-      "titolo": "Klarstein Planetaria Professionale 5 Litri 1300 W, Impastatrice per pizza e dolci",
-      "url": "https://www.amazon.it/dp/B07ZD1WBN7",
-      "immagine": "https://m.media-amazon.com/images/I/41YZEfTRfQL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 54.99,
-      "prezzo_abituale": 76.01,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Klarstein Italia (venduto e spedito)",
-      "nota": "Offerta a tempo: nuovo minimo storico (min. precedente CamelCamelCamel 69 €), -28% sul minimo dei 30 giorni (76,01 €).",
-      "trovata_il": "2026-12-17T04:33:04+01:00"
     }
   ]
 }
