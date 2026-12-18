@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T12:22:36+01:00",
+  "aggiornato": "2026-12-18T12:36:09+01:00",
   "offerte": [
+    {
+      "id": "B0BW4H5VZR",
+      "titolo": "Electrolux Serie 700 Scopa Elettrica senza Fili con Mocio, EP71B14WET",
+      "url": "https://www.amazon.it/dp/B0BW4H5VZR",
+      "immagine": "https://m.media-amazon.com/images/I/71sZwrefbUL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 202.3,
+      "prezzo_abituale": 341.92,
+      "minimo_storico": 202.3,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "202,30 €: nuovo minimo, sotto i 219,99 € già segnalati a novembre. Prezzo medio Amazon su CamelCamelCamel 341,92 € (-41%), minimo lì registrato 299,99 €. Listino 429,99 €.",
+      "trovata_il": "2026-12-18T12:36:09+01:00"
+    },
     {
       "id": "B0F9PRSRVS",
       "titolo": "PELONIS Mini termoventilatore in ceramica 2000 W, 3 livelli + ventola, protezione surriscaldamento e ribaltamento",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: CamelCamelCamel min Amazon 403,77 €, media 425,47 €; segnalata da Telefonino.net.",
-      "trovata_il": "2026-12-16T18:19:02+01:00"
-    },
-    {
-      "id": "B09FL2971Z",
-      "titolo": "TECLAST P30T Tablet 10\" 120Hz Android 16, 128GB, con custodia",
-      "url": "https://www.amazon.it/dp/B09FL2971Z",
-      "immagine": "https://m.media-amazon.com/images/I/413xK9HweUL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.99,
-      "prezzo_abituale": 112.79,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Teclast Shop (spedito da Amazon)",
-      "nota": "Al minimo storico (Prezzaffari: 99,99 €, media 90 gg 112,79 €); segnalata da tecnofferte.",
       "trovata_il": "2026-12-16T18:19:02+01:00"
     }
   ]
