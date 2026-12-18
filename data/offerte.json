@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T20:49:43+01:00",
+  "aggiornato": "2026-12-18T21:18:32+01:00",
   "offerte": [
+    {
+      "id": "B0F75D5GTM",
+      "titolo": "Amazon Ember Serie 2 da 32\" con Fire TV (ultimo modello), Smart TV HD",
+      "url": "https://www.amazon.it/dp/B0F75D5GTM",
+      "immagine": "https://m.media-amazon.com/images/I/61fduIQMLyL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 159.99,
+      "prezzo_abituale": 279.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Smart TV Amazon 32\" a 159,99€ invece di 279,99€ (-43%), venduto da Amazon.",
+      "trovata_il": "2026-12-18T21:18:32+01:00"
+    },
     {
       "id": "B0F9KDG3GG",
       "titolo": "Panasonic RB-F10DE-C cuffie wireless open-ear, Beige",
@@ -2985,21 +3000,6 @@
       "venditore": "GSMFIT",
       "nota": "Nuovo minimo storico (prec. 27,99 € su Camel), media 35,96 €.",
       "trovata_il": "2026-12-17T03:23:40+01:00"
-    },
-    {
-      "id": "B08FDLQ265",
-      "titolo": "MSI Clutch GM08 Mouse Gaming USB, sensore PAW 3519 4200 DPI",
-      "url": "https://www.amazon.it/dp/B08FDLQ265",
-      "immagine": "https://m.media-amazon.com/images/I/81s3BPCdInL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.99,
-      "prezzo_abituale": 24.98,
-      "minimo_storico": 14.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (Camel), -40% sulla media di 24,98 €.",
-      "trovata_il": "2026-12-17T02:40:05+01:00"
     }
   ]
 }
