@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T05:30:01+01:00",
+  "aggiornato": "2026-12-18T05:50:35+01:00",
   "offerte": [
+    {
+      "id": "B0GTRSJR8C",
+      "titolo": "Beats Cavo da USB-C a USB-C da 240 W, ricarica rapida, 3 m - Nero nucleare",
+      "url": "https://www.amazon.it/dp/B0GTRSJR8C",
+      "immagine": "https://m.media-amazon.com/images/I/71dPRbtj5HL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24,
+      "prezzo_abituale": 34.95,
+      "minimo_storico": 24,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Prezzaffari (24 € nella settimana del 14/12/2026; prima stabile a 33,90-34,95 € da ottobre). -31% sulla media 90 giorni (34,57 €) e sul prezzo consigliato (34,95 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:50:35+01:00"
+    },
     {
       "id": "B0F5HXK3DJ",
       "titolo": "Polaroid Ora generazione 3 Instant Camera - Polaroid x MoMA Limited Edition",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "-40% sulla media Amazon (CamelCamelCamel 462,89 €); minimo storico 249,99 € (nov 2025).",
       "trovata_il": "2026-12-16T14:33:26+01:00"
-    },
-    {
-      "id": "B0GGC342WJ",
-      "titolo": "Google Pixel 10a 256 GB, 7 anni di aggiornamenti, oltre 30 ore di autonomia",
-      "url": "https://www.amazon.it/dp/B0GGC342WJ",
-      "immagine": "https://m.media-amazon.com/images/I/61BXg8mkxsL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 455,
-      "prezzo_abituale": 558.63,
-      "minimo_storico": 455,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), media 90 giorni 558,63 €. Listino 649 € (-30%).",
-      "trovata_il": "2026-12-16T14:24:57+01:00"
     }
   ]
 }
