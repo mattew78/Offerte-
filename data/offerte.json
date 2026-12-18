@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T19:18:46+01:00",
+  "aggiornato": "2026-12-18T19:52:31+01:00",
   "offerte": [
+    {
+      "id": "B0GY821XYL",
+      "titolo": "Baseus MC2 Cuffie Open-Ear, auricolari a clip",
+      "url": "https://www.amazon.it/dp/B0GY821XYL",
+      "immagine": "https://m.media-amazon.com/images/I/51DNK4Bp7aL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 59.87,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Baseus Brand Store (spedito da Amazon)",
+      "nota": "Prezzo più basso mai registrato (Prezzaffari), media 90 giorni 59,87 €; listino 89,99 €.",
+      "trovata_il": "2026-12-18T19:52:31+01:00"
+    },
     {
       "id": "B09WNDX7KD",
       "titolo": "Sniper Elite 5 - PlayStation 5 - Deluxe Edition",
@@ -2985,21 +3000,6 @@
       "venditore": "GMK-XINXTEC (spedito da Amazon)",
       "nota": "Minimo storico (scontiamolo); uguale al minimo 30 gg di Amazon.",
       "trovata_il": "2026-12-16T23:31:50+01:00"
-    },
-    {
-      "id": "B0FW4ZR3G5",
-      "titolo": "Haier X Serie 5 Asciugatrice a Pompa di Calore 8 Kg, Classe D, Bianca",
-      "url": "https://www.amazon.it/dp/B0FW4ZR3G5",
-      "immagine": "https://m.media-amazon.com/images/I/712XimRsGCL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 399,
-      "prezzo_abituale": 599,
-      "minimo_storico": 398.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (398,99 € su Camel); sotto il minimo 30 gg (399,99 €).",
-      "trovata_il": "2026-12-16T22:51:23+01:00"
     }
   ]
 }
