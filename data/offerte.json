@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-18T05:00:31+01:00",
+  "aggiornato": "2026-12-18T05:17:33+01:00",
   "offerte": [
+    {
+      "id": "B0H37J7426",
+      "titolo": "Call of Duty: Modern Warfare 4 - XBOX Series X | Disco fisico",
+      "url": "https://www.amazon.it/dp/B0H37J7426",
+      "immagine": "https://m.media-amazon.com/images/I/61V7a0M5QYL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 54.99,
+      "prezzo_abituale": 78.27,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il minimo precedente di 55,99 € (Prezzaffari, 14/12/2026) e sotto il prezzo più basso degli ultimi 30 giorni (64,79 €). -30% sulla media 90 giorni (78,27 €). Offerta a tempo, venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:17:33+01:00"
+    },
+    {
+      "id": "B0DQLVR8SD",
+      "titolo": "Oral-B Testine di Ricambio iO Ultimate Clean, Nere, 8 Ricambi",
+      "url": "https://www.amazon.it/dp/B0DQLVR8SD",
+      "immagine": "https://m.media-amazon.com/images/I/81BhvtDFYgL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 34.99,
+      "prezzo_abituale": 70.88,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (CamelCamelCamel, 34,99 € dall'08/12/2026) e prezzo più basso degli ultimi 30 giorni. -51% sulla media Amazon (70,88 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:17:33+01:00"
+    },
+    {
+      "id": "B0B6GM2431",
+      "titolo": "Oral-B iO 9, 2 Spazzolini Elettrici, 3 Testine, Custodia, Nero/Rosa",
+      "url": "https://www.amazon.it/dp/B0B6GM2431",
+      "immagine": "https://m.media-amazon.com/images/I/81wQOOhD00L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 289.99,
+      "prezzo_abituale": 421.9,
+      "minimo_storico": 286.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 286,99 € (CamelCamelCamel, 23/06/2026) e pari al prezzo più basso degli ultimi 30 giorni. -31% sulla media Amazon (421,90 €). Confezione da 2 spazzolini, venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T05:17:33+01:00"
+    },
     {
       "id": "B08KVR5DDQ",
       "titolo": "Nikon Z5 + Lexar SD 64 GB 667x Pro Fotocamera Mirrorless Full Frame 24.3 MP",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), media 90 giorni 120,51 €. Listino 138,40 €.",
       "trovata_il": "2026-12-16T13:38:45+01:00"
-    },
-    {
-      "id": "B09CD51F28",
-      "titolo": "ASUS PRIME AP303 TG WHT, Case ATX Bianco, Pannello in Vetro Temperato",
-      "url": "https://www.amazon.it/dp/B09CD51F28",
-      "immagine": "https://m.media-amazon.com/images/I/81POjAQpxFL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 66.95,
-      "prezzo_abituale": 115.9,
-      "minimo_storico": 66.95,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), media 90 giorni 97,86 €. Case ATX compatto da 44 litri.",
-      "trovata_il": "2026-12-16T13:25:21+01:00"
-    },
-    {
-      "id": "B0B2MQTHL7",
-      "titolo": "JBL Quantum TWS, Auricolari Esports Gaming True Wireless con cancellazione del rumore, Nero",
-      "url": "https://www.amazon.it/dp/B0B2MQTHL7",
-      "immagine": "https://m.media-amazon.com/images/I/51eMMRSLaaL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 53.99,
-      "prezzo_abituale": 140.71,
-      "minimo_storico": 53.99,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico, ben sotto il precedente di 79,99 € (CamelCamelCamel, media 140,71 €). I canali lo segnalano come errore di prezzo: potrebbe sparire presto.",
-      "trovata_il": "2026-12-16T12:31:12+01:00"
-    },
-    {
-      "id": "B0FQGG37N4",
-      "titolo": "Apple Watch Series 11 GPS + Cellular, cassa 42 mm in alluminio Jet Black, cinturino Sport nero M/L",
-      "url": "https://www.amazon.it/dp/B0FQGG37N4",
-      "immagine": "https://m.media-amazon.com/images/I/61QkVRoBiBL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 459,
-      "prezzo_abituale": 554.33,
-      "minimo_storico": 459,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima era 479 € (CamelCamelCamel); media 554 €, listino 529 €.",
-      "trovata_il": "2026-12-16T11:37:43+01:00"
     }
   ]
 }
