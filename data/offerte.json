@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T09:05:30+01:00",
+  "aggiornato": "2026-12-18T09:07:21+01:00",
   "offerte": [
+    {
+      "id": "B0FL7NNGRG",
+      "titolo": "Logitech G G321 LIGHTSPEED, cuffia gaming wireless con microfono - Nero",
+      "url": "https://www.amazon.it/dp/B0FL7NNGRG",
+      "immagine": "https://m.media-amazon.com/images/I/71yLbvA4jrL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.99,
+      "prezzo_abituale": 52.46,
+      "minimo_storico": 36.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon era 40,55 € (giugno 2026), la media 52,46 € (-29%); ieri su Trovaprezzi era a 39,99 €. -47% sul prezzo consigliato di 69,99 €. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T09:07:21+01:00"
+    },
     {
       "id": "B09BZBCKZ1",
       "titolo": "ASUS Vivobook 15 M1502UA, notebook 15,6\" FHD IPS, AMD Ryzen 5, 16 GB RAM, 512 GB SSD, Windows 11 Home (Blu)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (Prezzaffari min 25,98 €), -32% sulla media 90 gg di 38,20 €; prezzo abituale 39,99 €.",
       "trovata_il": "2026-12-16T16:41:35+01:00"
-    },
-    {
-      "id": "B0FZPQF3C6",
-      "titolo": "Ring Videocamera 2K con proiettori (Floodlight Camera 2K, ultimo modello), nero",
-      "url": "https://www.amazon.it/dp/B0FZPQF3C6",
-      "immagine": "https://m.media-amazon.com/images/I/51Gcocv105L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 169.63,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), -35% rispetto alla media 90 gg di 169,63 €.",
-      "trovata_il": "2026-12-16T16:19:22+01:00"
     }
   ]
 }
