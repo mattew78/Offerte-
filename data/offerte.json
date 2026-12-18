@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T13:20:16+01:00",
+  "aggiornato": "2026-12-18T13:41:24+01:00",
   "offerte": [
+    {
+      "id": "B076X3HXWQ",
+      "titolo": "Cooler Master Devastator 3 (cl-clm-k-devast3) kit tastiera e mouse gaming",
+      "url": "https://www.amazon.it/dp/B076X3HXWQ",
+      "immagine": "https://m.media-amazon.com/images/I/61HyD-KEsFL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.9,
+      "prezzo_abituale": 27.61,
+      "minimo_storico": 13.9,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "13,90 € contro un prezzo mediano di 27,61 € (-50%). Nuovo minimo: su CamelCamelCamel il minimo Amazon era 21,36 € e la media 36,41 €.",
+      "trovata_il": "2026-12-18T13:41:24+01:00"
+    },
     {
       "id": "B0CVLH4T52",
       "titolo": "BenQ PD3225U Monitor 32\" 4K UHD IPS Black per Mac, Thunderbolt 3, Display P3, KVM",
@@ -2985,21 +3000,6 @@
       "sconto_percentuale": 36,
       "venditore": "Mrbon EU (spedito da Amazon)",
       "nota": "Minimo storico (scontiamolo), -36%."
-    },
-    {
-      "id": "B0G8JG71F7",
-      "titolo": "Amazon Basics Canalina Passacavi per Gestione Cavi Sotto la Scrivania e TV a Parete",
-      "url": "https://www.amazon.it/dp/B0G8JG71F7",
-      "immagine": "https://m.media-amazon.com/images/I/61MwmEzqtCL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.96,
-      "prezzo_abituale": 19.94,
-      "minimo_storico": 13.96,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (segnalato da erroreofferte); sotto il minimo 30 gg di Amazon (15,07 €).",
-      "trovata_il": "2026-12-16T18:52:20+01:00"
     }
   ]
 }
