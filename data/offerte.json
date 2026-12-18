@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-18T03:13:32+01:00",
+  "aggiornato": "2026-12-18T03:25:45+01:00",
   "offerte": [
+    {
+      "id": "B0H83D9JC5",
+      "titolo": "LG Wallpaper W6 OLED evo AI TV 83 pollici Smart TV 4K 2026 - OLED83W69LA",
+      "url": "https://www.amazon.it/dp/B0H83D9JC5",
+      "immagine": "https://m.media-amazon.com/images/I/81hLoKaM-2L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 3650.9,
+      "prezzo_abituale": 4351.2,
+      "minimo_storico": 3650.9,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo di 3.749 € (1/12) e sotto il minimo dei 30 giorni (3.749 €). -16% sulla media di 4.351,20 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-18T03:25:45+01:00"
+    },
+    {
+      "id": "B0HHJF7N5S",
+      "titolo": "MONSGA 10000Pa Robot Aspirapolvere Lavapavimenti, Anti-Groviglio",
+      "url": "https://www.amazon.it/dp/B0HHJF7N5S",
+      "immagine": "https://m.media-amazon.com/images/I/711FhmVRabL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 189.51,
+      "prezzo_abituale": 224.45,
+      "minimo_storico": 189.51,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Tornato al minimo storico di 189,51 € (19/11), pari al minimo degli ultimi 30 giorni; -16% sulla media di 224,45 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-18T03:25:45+01:00"
+    },
+    {
+      "id": "B0GH5FW4GZ",
+      "titolo": "ECOVACS WINBOT Mini 2 Robot Lavavetri",
+      "url": "https://www.amazon.it/dp/B0GH5FW4GZ",
+      "immagine": "https://m.media-amazon.com/images/I/51kMInMZFiL._AC_SL1371_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 172.55,
+      "prezzo_abituale": 196.53,
+      "minimo_storico": 171.47,
+      "sconto_percentuale": 12,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 171,47 € (6/10), più basso dei 179,55 € già segnalati il 10/12. Venduto da Amazon.",
+      "trovata_il": "2026-12-18T03:25:45+01:00"
+    },
     {
       "id": "B07V5KK3PD",
       "titolo": "Norton 360 Deluxe 2026 | Antivirus 5 dispositivi | 15 mesi rinnovo automatico | Digital Download",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico per il modello appena uscito (prima 249,90 €).",
       "trovata_il": "2026-12-16T09:02:28+01:00"
-    },
-    {
-      "id": "B0DD2HYX6L",
-      "titolo": "Amazon Ember serie QLED da 50\" con Fire TV, smart TV 4K Ultra HD, HDR10+",
-      "url": "https://www.amazon.it/dp/B0DD2HYX6L",
-      "immagine": "https://m.media-amazon.com/images/I/71ajwhlc3ML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399.99,
-      "prezzo_abituale": 507.67,
-      "minimo_storico": 399.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Prezzaffari); media 90 giorni 507,67 €, listino 699,99 €.",
-      "trovata_il": "2026-12-16T08:48:16+01:00"
-    },
-    {
-      "id": "B0C3HCD34R",
-      "titolo": "Soundcore di Anker Q20i, Cuffie Bluetooth over-ear con cancellazione del rumore",
-      "url": "https://www.amazon.it/dp/B0C3HCD34R",
-      "immagine": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 27.99,
-      "prezzo_abituale": 33.61,
-      "minimo_storico": 27.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (prec. 29,99 €); listino 49,99 €.",
-      "trovata_il": "2026-12-16T08:31:51+01:00"
-    },
-    {
-      "id": "B0C2C8YG8B",
-      "titolo": "Insta360 X3 - Videocamera 360°, sensore da 1/2\", 5.7K",
-      "url": "https://www.amazon.it/dp/B0C2C8YG8B",
-      "immagine": "https://m.media-amazon.com/images/I/61RldGH-ESL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 229,
-      "prezzo_abituale": 292.21,
-      "minimo_storico": 229,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Minimo storico (Prezzaffari); media 90 giorni 292 €, minimo 30 giorni 259 €.",
-      "trovata_il": "2026-12-16T08:31:28+01:00"
     }
   ]
 }
