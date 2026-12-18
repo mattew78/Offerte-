@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T03:25:45+01:00",
+  "aggiornato": "2026-12-18T03:42:40+01:00",
   "offerte": [
+    {
+      "id": "B0GV5YVVCD",
+      "titolo": "Amazon Kindle Paperwhite da 16 GB (ultimo modello): ora più sottile e leggero, schermo da 7”, luce calda, con pubblicità - Grafite",
+      "url": "https://www.amazon.it/dp/B0GV5YVVCD",
+      "immagine": "https://m.media-amazon.com/images/I/71kydFRnryL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 174.99,
+      "prezzo_abituale": 208.31,
+      "minimo_storico": 174.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari; -17% sul prezzo più basso degli ultimi 30 giorni (209,99 €) e -16% sulla media di 90 giorni (208,31 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-18T03:42:40+01:00"
+    },
     {
       "id": "B0H83D9JC5",
       "titolo": "LG Wallpaper W6 OLED evo AI TV 83 pollici Smart TV 4K 2026 - OLED83W69LA",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-40% rispetto al prezzo più basso degli ultimi 30 giorni (71,99 €).",
-      "trovata_il": "2026-12-16T09:02:28+01:00"
-    },
-    {
-      "id": "B0H4GYHGZQ",
-      "titolo": "REDMI Note 17, Smartphone 6+256GB, Black, batteria 7700 mAh",
-      "url": "https://www.amazon.it/dp/B0H4GYHGZQ",
-      "immagine": "https://m.media-amazon.com/images/I/61Ho28YMxwL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 239.9,
-      "prezzo_abituale": 299.9,
-      "minimo_storico": 239.9,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per il modello appena uscito (prima 249,90 €).",
       "trovata_il": "2026-12-16T09:02:28+01:00"
     }
   ]
