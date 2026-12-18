@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T17:48:34+01:00",
+  "aggiornato": "2026-12-18T18:07:27+01:00",
   "offerte": [
+    {
+      "id": "B0FBH25WV3",
+      "titolo": "Samsung Galaxy Watch8 40mm BT Silver, Galaxy AI [Versione Italiana]",
+      "url": "https://www.amazon.it/dp/B0FBH25WV3",
+      "immagine": "https://m.media-amazon.com/images/I/612DpzvB9TL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 259.99,
+      "minimo_storico": 199,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 221,20 € a maggio 2026, CamelCamelCamel), media 260 €.",
+      "trovata_il": "2026-12-18T18:07:27+01:00"
+    },
     {
       "id": "B00PS0EJUY",
       "titolo": "D-Link DMS-107/E Switch non gestito multi-gigabit 7 porte (2x 2,5G + 5x 1G), fanless",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (tecnofferte); sotto il minimo 30 gg di Amazon (14,63 €).",
-      "trovata_il": "2026-12-16T21:54:14+01:00"
-    },
-    {
-      "id": "B0CJLJHS3T",
-      "titolo": "OBSBOT Tail Air NDI 4K Webcam con Tracciamento IA PTZ",
-      "url": "https://www.amazon.it/dp/B0CJLJHS3T",
-      "immagine": "https://m.media-amazon.com/images/I/51z-paQgWsL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 465,
-      "prezzo_abituale": 579,
-      "minimo_storico": 465,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "OBSBOT Official Store (spedito da Amazon)",
-      "nota": "Minimo storico (scontiamolo); Camel ultimo prezzo terzi 490 €.",
       "trovata_il": "2026-12-16T21:54:14+01:00"
     }
   ]
