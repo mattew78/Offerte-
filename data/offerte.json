@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T17:34:28+01:00",
+  "aggiornato": "2026-12-18T17:48:34+01:00",
   "offerte": [
+    {
+      "id": "B00PS0EJUY",
+      "titolo": "D-Link DMS-107/E Switch non gestito multi-gigabit 7 porte (2x 2,5G + 5x 1G), fanless",
+      "url": "https://www.amazon.it/dp/B00PS0EJUY",
+      "immagine": "https://m.media-amazon.com/images/I/51TNa8XXToL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 53.99,
+      "prezzo_abituale": 127.2,
+      "minimo_storico": 53.99,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 56,49€ su CamelCamelCamel).",
+      "trovata_il": "2026-12-18T17:48:34+01:00"
+    },
     {
       "id": "B08CND46TY",
       "titolo": "OtterBox cavo USB-A a Lightning 1 m Premium intrecciato, Bianco",
@@ -2985,21 +3000,6 @@
       "venditore": "OBSBOT Official Store (spedito da Amazon)",
       "nota": "Minimo storico (scontiamolo); Camel ultimo prezzo terzi 490 €.",
       "trovata_il": "2026-12-16T21:54:14+01:00"
-    },
-    {
-      "id": "B0H39KWGCT",
-      "titolo": "Candy Forno a Microonde con Grill 20 Litri, 700W, Bianco",
-      "url": "https://www.amazon.it/dp/B0H39KWGCT",
-      "immagine": "https://m.media-amazon.com/images/I/71O16OxCeFL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 89,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": 89,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (scontiamolo); sotto il minimo 30 gg di Amazon (98 €).",
-      "trovata_il": "2026-12-16T21:18:05+01:00"
     }
   ]
 }
