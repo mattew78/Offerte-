@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-18T02:56:32+01:00",
+  "aggiornato": "2026-12-18T03:13:32+01:00",
   "offerte": [
+    {
+      "id": "B07V5KK3PD",
+      "titolo": "Norton 360 Deluxe 2026 | Antivirus 5 dispositivi | 15 mesi rinnovo automatico | Digital Download",
+      "url": "https://www.amazon.it/dp/B07V5KK3PD",
+      "immagine": "https://m.media-amazon.com/images/I/61E2brQ7LAL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 13.98,
+      "prezzo_abituale": 48.04,
+      "minimo_storico": 13.98,
+      "sconto_percentuale": 71,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU S.à.r.l.",
+      "nota": "Download digitale venduto da Amazon Media EU a 13,98 €: sotto il minimo storico Amazon registrato da Camel (24,99 €), media Amazon 48,04 €, -77% sul prezzo consigliato 59,99 €. Il 10/12 era già sceso a 13,98 € per poi tornare a 28,55 €: l'offerta può sparire.",
+      "trovata_il": "2026-12-18T03:13:32+01:00"
+    },
+    {
+      "id": "B0D72VQTQ4",
+      "titolo": "Tineco PURE ONE Station 5 Plus Aspirapolvere Senza Fili con Base, 220AW",
+      "url": "https://www.amazon.it/dp/B0D72VQTQ4",
+      "immagine": "https://m.media-amazon.com/images/I/61FQwNxXHZL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 227.05,
+      "prezzo_abituale": 374.83,
+      "minimo_storico": 227.05,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Tineco (spedito da Amazon)",
+      "nota": "Minimo storico (Camel, dal 14/12), -39% sulla media di 374,83 € e -51% sul prezzo consigliato di 459 €. Venduto da Tineco, spedito da Amazon.",
+      "trovata_il": "2026-12-18T03:13:32+01:00"
+    },
+    {
+      "id": "B0H7K2HNQZ",
+      "titolo": "The Crew Motorfest (Nintendo Switch 2 - Scheda di accesso)",
+      "url": "https://www.amazon.it/dp/B0H7K2HNQZ",
+      "immagine": "https://m.media-amazon.com/images/I/813W-hZrSRL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.99,
+      "prezzo_abituale": 45.69,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari), sotto il minimo degli ultimi 30 giorni (39,99 €); -34% sulla media 90 gg (45,69 €), -40% sul prezzo consigliato (49,99 €). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-18T03:13:32+01:00"
+    },
     {
       "id": "B0GSH6FCBN",
       "titolo": "Amazon Fire TV Stick 4K (nuova generazione) con telecomando vocale",
@@ -2955,51 +3000,6 @@
       "venditore": "Insta360 Official Store EU (spedito da Amazon)",
       "nota": "Minimo storico (Prezzaffari); media 90 giorni 292 €, minimo 30 giorni 259 €.",
       "trovata_il": "2026-12-16T08:31:28+01:00"
-    },
-    {
-      "id": "B0DQPT2SR9",
-      "titolo": "Technics EAH-AZ100E-S Auricolari wireless con cancellazione del rumore, Argento",
-      "url": "https://www.amazon.it/dp/B0DQPT2SR9",
-      "immagine": "https://m.media-amazon.com/images/I/71Lq+ezdNmL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199,
-      "prezzo_abituale": 283.31,
-      "minimo_storico": 199,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (CamelCamelCamel min 239 €, media 283 €); minimo 30 giorni Amazon 199 €.",
-      "trovata_il": "2026-12-16T08:21:16+01:00"
-    },
-    {
-      "id": "B0FY3HS4NK",
-      "titolo": "DREAME AP10 Purificatore d'aria per animali domestici, CADR 430 m³/h",
-      "url": "https://www.amazon.it/dp/B0FY3HS4NK",
-      "immagine": "https://m.media-amazon.com/images/I/61+TvSf4qhL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 129,
-      "prezzo_abituale": 149,
-      "minimo_storico": 129,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prec. 149 €, minimo 30 giorni Amazon); listino 399 €.",
-      "trovata_il": "2026-12-16T07:49:07+01:00"
-    },
-    {
-      "id": "B0FNWFXG2W",
-      "titolo": "Soundcore di Anker P31i Cuffie Bluetooth con cancellazione adattiva del rumore",
-      "url": "https://www.amazon.it/dp/B0FNWFXG2W",
-      "immagine": "https://m.media-amazon.com/images/I/41eIAZOZIeL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (prec. 25,99 €, minimo 30 giorni).",
-      "trovata_il": "2026-12-16T07:49:07+01:00"
     }
   ]
 }
