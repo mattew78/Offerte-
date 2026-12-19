@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T11:05:39+01:00",
+  "aggiornato": "2026-12-19T11:17:34+01:00",
   "offerte": [
+    {
+      "id": "B08KKPH9FS",
+      "titolo": "Dying Light 2 Stay Human - PlayStation 4",
+      "url": "https://www.amazon.it/dp/B08KKPH9FS",
+      "immagine": "https://m.media-amazon.com/images/I/61dlM71-wsS._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 10.92,
+      "prezzo_abituale": 19.45,
+      "minimo_storico": 10.92,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo, nuovo minimo storico: il precedente su CamelCamelCamel era 11,60€; prezzo mediano 19,45€.",
+      "trovata_il": "2026-12-19T11:17:34+01:00"
+    },
     {
       "id": "B0DHZXX7C5",
       "titolo": "Monster Hunter Wilds - Xbox Series X",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (89 € del 22/06/2026, CamelCamelCamel; media 136,05 €, listino 149 €). Venduto da Amazon.",
       "trovata_il": "2026-12-17T11:55:11+01:00"
-    },
-    {
-      "id": "B082KJCR7N",
-      "titolo": "OAKLEY Meta HSTN - Occhiali Smart Unisex - Sport & Lifestyle - Nero",
-      "url": "https://www.amazon.it/dp/B082KJCR7N",
-      "immagine": "https://m.media-amazon.com/images/I/61DY8t5vk2L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 244.5,
-      "prezzo_abituale": 380.8,
-      "minimo_storico": 244.5,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90 gg 380,80 €; minimo 30 gg Amazon 362 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T11:22:38+01:00"
     }
   ]
 }
