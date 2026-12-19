@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T07:37:49+01:00",
+  "aggiornato": "2026-12-19T08:06:01+01:00",
   "offerte": [
+    {
+      "id": "B0DGHJL1R1",
+      "titolo": "Apple Custodia MagSafe in silicone per iPhone 16 Pro Max - Prugna",
+      "url": "https://www.amazon.it/dp/B0DGHJL1R1",
+      "immagine": "https://m.media-amazon.com/images/I/61NUcPZAp2L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39,
+      "prezzo_abituale": 59,
+      "minimo_storico": 39,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari 12 mesi 39€; minimo Amazon CamelCamelCamel 44,99€, media 54,16€).",
+      "trovata_il": "2026-12-19T08:06:01+01:00"
+    },
+    {
+      "id": "B0FQG2FSN7",
+      "titolo": "Apple Watch SE 3 GPS + Cellular, cassa 44 mm alluminio galassia, cinturino Sport M/L",
+      "url": "https://www.amazon.it/dp/B0FQG2FSN7",
+      "immagine": "https://m.media-amazon.com/images/I/31G+PumShGL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 312,
+      "prezzo_abituale": 342.04,
+      "minimo_storico": 312,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel, media 342,04€), sotto il minimo 30 giorni di 329€.",
+      "trovata_il": "2026-12-19T08:06:01+01:00"
+    },
     {
       "id": "B0H4SGCYVG",
       "titolo": "RayNeo iO Occhiali Smart con display, assistente IA, teleprompter, 33g",
@@ -2970,36 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Al minimo storico (Camel min 89,99€, media 112,22€); listino 129,99€. Minimo 30gg Amazon 89,99€.",
       "trovata_il": "2026-12-17T10:24:29+01:00"
-    },
-    {
-      "id": "B07TTH5TMW",
-      "titolo": "SwitchBot Hub Mini, telecomando intelligente IR Wi-Fi per dispositivi a infrarossi",
-      "url": "https://www.amazon.it/dp/B07TTH5TMW",
-      "immagine": "https://m.media-amazon.com/images/I/3130pNWS68L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 38.89,
-      "minimo_storico": 23.17,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "SwitchBot (spedito da Amazon)",
-      "nota": "Vicino al minimo storico (Camel: min 23,17€, media Amazon 38,89€, min venduto da Amazon 32,11€). Listino 35€.",
-      "trovata_il": "2026-12-17T10:05:04+01:00"
-    },
-    {
-      "id": "B0H8BJLD9R",
-      "titolo": "EA SPORTS FC 27 Standard Edition Xbox Series X|S e Xbox One - Codice download",
-      "url": "https://www.amazon.it/dp/B0H8BJLD9R",
-      "immagine": "https://m.media-amazon.com/images/I/51HS0mQNGrL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 31.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 31.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Codice digitale venduto da Amazon a 31,99€ (-60% sul prezzo di lancio 79,99€); prezzo più basso visto finora (prima 37,99€).",
-      "trovata_il": "2026-12-17T10:05:04+01:00"
     }
   ]
 }
