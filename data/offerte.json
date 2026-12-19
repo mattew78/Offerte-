@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T08:06:01+01:00",
+  "aggiornato": "2026-12-19T08:22:49+01:00",
   "offerte": [
+    {
+      "id": "B079Z3DSBK",
+      "titolo": "Logitech G X56 H.O.T.A.S. Controller Acceleratore e Joystick RGB",
+      "url": "https://www.amazon.it/dp/B079Z3DSBK",
+      "immagine": "https://m.media-amazon.com/images/I/31hvzafFtRL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 144.9,
+      "prezzo_abituale": 242.54,
+      "minimo_storico": 144.9,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 180,49€ (media 242,54€).",
+      "trovata_il": "2026-12-19T08:22:49+01:00"
+    },
+    {
+      "id": "B0DQWLT6HY",
+      "titolo": "Braun Rifinitore All-in-One Serie 5 AIO5545, accessori e custodia",
+      "url": "https://www.amazon.it/dp/B0DQWLT6HY",
+      "immagine": "https://m.media-amazon.com/images/I/41Kjhp-NT3L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 54.36,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico: il precedente minimo Amazon su CamelCamelCamel era 44,99€ (media 54,36€).",
+      "trovata_il": "2026-12-19T08:22:49+01:00"
+    },
     {
       "id": "B0DGHJL1R1",
       "titolo": "Apple Custodia MagSafe in silicone per iPhone 16 Pro Max - Prugna",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari): media 90gg 874,29 €, prezzo più basso 30gg mostrato da Amazon 922,40 €. Venduto da Amazon.",
       "trovata_il": "2026-12-17T10:51:15+01:00"
-    },
-    {
-      "id": "B0FC254WQH",
-      "titolo": "Amazon Kindle Scribe 64 GB (ultimo modello) - Schermo 11'' effetto carta, luce frontale",
-      "url": "https://www.amazon.it/dp/B0FC254WQH",
-      "immagine": "https://m.media-amazon.com/images/I/31PmMlO48XL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 399,
-      "prezzo_abituale": 569.99,
-      "minimo_storico": 399,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: Camel min Amazon 434€ (ago 2026), media 515,73€, listino 569,99€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-17T10:24:29+01:00"
-    },
-    {
-      "id": "B0DBHPZLCC",
-      "titolo": "Soundcore di Anker Liberty 4 Pro, auricolari Bluetooth wireless con ANC",
-      "url": "https://www.amazon.it/dp/B0DBHPZLCC",
-      "immagine": "https://m.media-amazon.com/images/I/31cNGcCQumL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Al minimo storico (Camel min 89,99€, media 112,22€); listino 129,99€. Minimo 30gg Amazon 89,99€.",
-      "trovata_il": "2026-12-17T10:24:29+01:00"
     }
   ]
 }
