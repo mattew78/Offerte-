@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T11:17:34+01:00",
+  "aggiornato": "2026-12-19T11:40:27+01:00",
   "offerte": [
+    {
+      "id": "B0F6VH6R37",
+      "titolo": "LG UHD AI 55\" Serie UA75 2025, Smart TV 4K (55UA75006LA)",
+      "url": "https://www.amazon.it/dp/B0F6VH6R37",
+      "immagine": "https://m.media-amazon.com/images/I/81UHSDDCEjL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 200,
+      "prezzo_abituale": 368.74,
+      "minimo_storico": 296,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon.it (venditore da verificare)",
+      "nota": "200€ contro un minimo storico di 296€ e una media di 368,74€ (CamelCamelCamel); listino 399€. Pochi pezzi disponibili, potrebbe sparire presto.",
+      "trovata_il": "2026-12-19T11:40:27+01:00"
+    },
+    {
+      "id": "B0CCYNPK3L",
+      "titolo": "ghd platinum+, piastra per capelli intelligente 26 mm",
+      "url": "https://www.amazon.it/dp/B0CCYNPK3L",
+      "immagine": "https://m.media-amazon.com/images/I/71Az7isyYhL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 179.99,
+      "prezzo_abituale": 216.69,
+      "minimo_storico": 179.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo -42% sul listino di 309€: pari al minimo storico di CamelCamelCamel (179,99€), con media 216,69€.",
+      "trovata_il": "2026-12-19T11:40:27+01:00"
+    },
     {
       "id": "B08KKPH9FS",
       "titolo": "Dying Light 2 Stay Human - PlayStation 4",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (99,99 € del 2020, CamelCamelCamel; media 143,79 €, min. 30 gg Amazon 119,99 €). Venduto da Amazon.",
       "trovata_il": "2026-12-17T13:08:13+01:00"
-    },
-    {
-      "id": "B0GR4GR5QH",
-      "titolo": "Soundcore di Anker Space 2, Cuffie Bluetooth Over Ear con ANC 3.0, LDAC, 50h",
-      "url": "https://www.amazon.it/dp/B0GR4GR5QH",
-      "immagine": "https://m.media-amazon.com/images/I/31PTUAaVIyL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 93.99,
-      "prezzo_abituale": 103.99,
-      "minimo_storico": 93.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT",
-      "nota": "Pari al minimo storico (93,99 € del 07/12/2026, Prezzaffari; media 90 gg 103,99 €, min. 30 gg Amazon 99 €, listino 129,99 €). Offerta a tempo, venduto da AnkerDirect IT.",
-      "trovata_il": "2026-12-17T12:02:16+01:00"
-    },
-    {
-      "id": "B0CJ3H9XD9",
-      "titolo": "Sony INZONE H5 Cuffie wireless da gaming, PC/PS5, 360 Spatial Sound, 28h",
-      "url": "https://www.amazon.it/dp/B0CJ3H9XD9",
-      "immagine": "https://m.media-amazon.com/images/I/31a3-OQ2boL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89,
-      "prezzo_abituale": 136.05,
-      "minimo_storico": 89,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (89 € del 22/06/2026, CamelCamelCamel; media 136,05 €, listino 149 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T11:55:11+01:00"
     }
   ]
 }
