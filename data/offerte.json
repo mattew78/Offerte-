@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T08:22:49+01:00",
+  "aggiornato": "2026-12-19T08:32:16+01:00",
   "offerte": [
+    {
+      "id": "B0GZPJF6M5",
+      "titolo": "Philips Sonicare Next-Generation DiamondClean 9900 Prestige, spazzolino elettrico",
+      "url": "https://www.amazon.it/dp/B0GZPJF6M5",
+      "immagine": "https://m.media-amazon.com/images/I/81Ujl-dDn2L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 279.99,
+      "prezzo_abituale": 411.32,
+      "minimo_storico": 279.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 298,99€ (media 411,32€); -49% sul listino 549,99€.",
+      "trovata_il": "2026-12-19T08:32:16+01:00"
+    },
+    {
+      "id": "B0C815WY3Z",
+      "titolo": "Philips OneBlade 360 Face, regolabarba e rasoio elettrico con lama 360",
+      "url": "https://www.amazon.it/dp/B0C815WY3Z",
+      "immagine": "https://m.media-amazon.com/images/I/418SzmOvNGL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 32.99,
+      "prezzo_abituale": 47.69,
+      "minimo_storico": 32.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (CamelCamelCamel 32,99€, media 47,69€).",
+      "trovata_il": "2026-12-19T08:32:16+01:00"
+    },
     {
       "id": "B079Z3DSBK",
       "titolo": "Logitech G X56 H.O.T.A.S. Controller Acceleratore e Joystick RGB",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima 99,90 € (CamelCamelCamel, media 105,51 €). Venduto da Amazon.",
       "trovata_il": "2026-12-17T11:06:21+01:00"
-    },
-    {
-      "id": "B0F9PP643T",
-      "titolo": "PELONIS Torre Riscaldante Elettrica 2000W con Telecomando, Oscillazione 75°, Modalità ECO",
-      "url": "https://www.amazon.it/dp/B0F9PP643T",
-      "immagine": "https://m.media-amazon.com/images/I/71MgpbEIrbL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 42.72,
-      "prezzo_abituale": 45.38,
-      "minimo_storico": 42.72,
-      "sconto_percentuale": 6,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel, media 45,38 €); listino 86,99 € non realistico. Venduto da Amazon.",
-      "trovata_il": "2026-12-17T10:52:04+01:00"
-    },
-    {
-      "id": "B0HJ68BP16",
-      "titolo": "Lenovo IdeaPad Slim 3 14\" Notebook AMD Ryzen 5 125, 16GB RAM, 512GB SSD",
-      "url": "https://www.amazon.it/dp/B0HJ68BP16",
-      "immagine": "https://m.media-amazon.com/images/I/517h55ZDnrL._AC_SL1080_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 629,
-      "prezzo_abituale": 922.4,
-      "minimo_storico": 629,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari): media 90gg 874,29 €, prezzo più basso 30gg mostrato da Amazon 922,40 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-17T10:51:15+01:00"
     }
   ]
 }
