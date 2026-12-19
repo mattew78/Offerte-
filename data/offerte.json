@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T11:40:27+01:00",
+  "aggiornato": "2026-12-19T12:06:09+01:00",
   "offerte": [
+    {
+      "id": "B0GQVGK8XZ",
+      "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 128GB, 8GB RAM, Folio Stand e Tastiera inclusi",
+      "url": "https://www.amazon.it/dp/B0GQVGK8XZ",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299.0,
+      "prezzo_abituale": 379.0,
+      "minimo_storico": 299.0,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: 299 € contro minimo 30 giorni di 319 € e 359 € tracciati su CamelCamelCamel.",
+      "trovata_il": "2026-12-19T12:06:09+01:00"
+    },
     {
       "id": "B0F6VH6R37",
       "titolo": "LG UHD AI 55\" Serie UA75 2025, Smart TV 4K (55UA75006LA)",
@@ -240,21 +255,6 @@
       "venditore": "EdifierDirect IT (spedito da Amazon)",
       "nota": "Al minimo storico: sotto il precedente minimo CamelCamelCamel (59,99€), media 77,72€; -37% sul listino 89,99€.",
       "trovata_il": "2026-12-19T07:24:55+01:00"
-    },
-    {
-      "id": "B0GQVGK8XZ",
-      "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 128GB, RAM 8GB, Chrome OS, Folio Stand e Tastiera inclusi",
-      "url": "https://www.amazon.it/dp/B0GQVGK8XZ",
-      "immagine": "https://m.media-amazon.com/images/I/41hV4AiUYOL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299,
-      "prezzo_abituale": 379,
-      "minimo_storico": 299,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato: 299€ invece di 379€, sotto il prezzo più basso degli ultimi 30 giorni indicato da Amazon (319€).",
-      "trovata_il": "2026-12-19T06:20:27+01:00"
     },
     {
       "id": "B0H1LYVVMX",
