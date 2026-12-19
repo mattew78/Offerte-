@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T08:51:15+01:00",
+  "aggiornato": "2026-12-19T10:55:15+01:00",
   "offerte": [
+    {
+      "id": "B0GTQWMVJF",
+      "titolo": "HUAWEI WATCH FIT 5 Smartwatch, schermo AMOLED HD 1,82\", NFC, 5 ATM, Verde",
+      "url": "https://www.amazon.it/dp/B0GTQWMVJF",
+      "immagine": "https://m.media-amazon.com/images/I/616ivKzxc7L._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 90.9,
+      "prezzo_abituale": 179,
+      "minimo_storico": 90.9,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo -54% sul listino di 199€. Le offerte precedenti erano a 179€ (Telefonino), quindi è circa il 49% in meno: probabile minimo storico.",
+      "trovata_il": "2026-12-19T10:55:15+01:00"
+    },
     {
       "id": "B0GFNF7TZ9",
       "titolo": "Soundcore di Anker Boom Go 3i, cassa Bluetooth portatile impermeabile IP68",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima 849 € (Prezzaffari, media 90 gg 879 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T11:22:38+01:00"
-    },
-    {
-      "id": "B0FX4GQ5L2",
-      "titolo": "Anker Caricatore USB C 50W, Adattatore a 4 Porte",
-      "url": "https://www.amazon.it/dp/B0FX4GQ5L2",
-      "immagine": "https://m.media-amazon.com/images/I/619Hed1D-pL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 24.99,
-      "prezzo_abituale": 29.66,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Pari al minimo storico (24,99 € del 10/11, Prezzaffari; media 90 gg 29,66 €).",
       "trovata_il": "2026-12-17T11:22:38+01:00"
     }
   ]
