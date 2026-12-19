@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-18T23:34:40+01:00",
+  "aggiornato": "2026-12-19T02:17:41+01:00",
   "offerte": [
+    {
+      "id": "B0FNWJ4FV3",
+      "titolo": "Soundcore di Anker P31i Cuffie Bluetooth con Cancellazione Adattiva Rumore",
+      "url": "https://www.amazon.it/dp/B0FNWJ4FV3",
+      "immagine": "https://m.media-amazon.com/images/I/51WSpyxlyJL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 39.58,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: prec. 27,49€ su CamelCamelCamel, media 39,58€; listino 69,99€ (-66%).",
+      "trovata_il": "2026-12-19T02:17:41+01:00"
+    },
     {
       "id": "B09H2XVPDZ",
       "titolo": "KLARSTEIN Macchina per Espresso 1,8L con Portafiltro e Montalatte",
@@ -1169,21 +1184,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (-60% sul listino di 74,99 €, -17% sul minimo 30 giorni di 35,99 €, media 44,24 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0FNWJ4FV3",
-      "titolo": "Soundcore di Anker P31i Auricolari Bluetooth con Cancellazione Adattiva del Rumore",
-      "url": "https://www.amazon.it/dp/B0FNWJ4FV3",
-      "immagine": "https://m.media-amazon.com/images/I/51WSpyxlyJL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo (-8% sotto il minimo 30 giorni di 25,99 €, -66% sul listino). Venduto da AnkerDirect IT.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     },
     {
