@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T13:05:10+01:00",
+  "aggiornato": "2026-12-19T13:24:07+01:00",
   "offerte": [
+    {
+      "id": "B09F3L86ZJ",
+      "titolo": "Haier 3D 70 Serie 7 Frigorifero Combinato 3 Porte 483 Litri, No Frost, Nero",
+      "url": "https://www.amazon.it/dp/B09F3L86ZJ",
+      "immagine": "https://m.media-amazon.com/images/I/81R+vWzkaiL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 568.11,
+      "prezzo_abituale": 934.28,
+      "minimo_storico": 568.11,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 759,04 €, media 934,28 €.",
+      "trovata_il": "2026-12-19T13:24:07+01:00"
+    },
     {
       "id": "B0GLYJYVQ5",
       "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000, 2400W, 2 cestelli sovrapposti",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente minimo Amazon era 110,02 € (CamelCamelCamel, media 118,61 €, listino 119,99 €). Venduto da Amazon.",
       "trovata_il": "2026-12-17T14:17:13+01:00"
-    },
-    {
-      "id": "B0FJY1CCQW",
-      "titolo": "Battlefield 6 Standard Edition XBOX Series X",
-      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
-      "categoria": "Videogiochi e console",
-      "prezzo": 17.72,
-      "prezzo_abituale": 46.66,
-      "minimo_storico": 17.72,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 20,60 € (CamelCamelCamel, media 46,66 €). Già segnalato a 19,99 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-17T14:06:27+01:00",
-      "immagine": "https://m.media-amazon.com/images/I/51Y9LMfTHUL._SL500_.jpg"
     }
   ]
 }
