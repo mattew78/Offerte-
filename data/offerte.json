@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T03:22:26+01:00",
+  "aggiornato": "2026-12-19T05:23:19+01:00",
   "offerte": [
+    {
+      "id": "B0CGVSLM1C",
+      "titolo": "Google Pixel 8 Pro 512GB Obsidian Black, smartphone Android sbloccato",
+      "url": "https://www.amazon.it/dp/B0CGVSLM1C",
+      "immagine": "https://m.media-amazon.com/images/I/71HBgGfmUsL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 495.31,
+      "prezzo_abituale": 762.02,
+      "minimo_storico": 495.31,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo, nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 762,02€ (anche minimo 30 giorni). Pochi pezzi.",
+      "trovata_il": "2026-12-19T05:23:19+01:00"
+    },
+    {
+      "id": "B0DX75F4X9",
+      "titolo": "Girmi FG80 Friggitrice ad Aria 8 Litri, 2200 W, display digitale",
+      "url": "https://www.amazon.it/dp/B0DX75F4X9",
+      "immagine": "https://m.media-amazon.com/images/I/61SuFVIWOHL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 64,
+      "prezzo_abituale": 74.98,
+      "minimo_storico": 64,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico su Prezzaffari (media 90 giorni 70,29€); -47% sul listino 119,90€.",
+      "trovata_il": "2026-12-19T05:23:19+01:00"
+    },
     {
       "id": "B0FQTKPKYK",
       "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon.it",
       "nota": "12,90 € contro 34,99 € di listino e 34,90 € rilevati da CamelCamelCamel su Amazon; storico scarso, ma è il prezzo più basso visto.",
       "trovata_il": "2026-12-17T06:20:05+01:00"
-    },
-    {
-      "id": "B0BT4TPJLK",
-      "titolo": "Razer Ornata V3 Tenkeyless - Tastiera gaming compatta a basso profilo",
-      "url": "https://www.amazon.it/dp/B0BT4TPJLK",
-      "immagine": "https://m.media-amazon.com/images/I/41kc4ttqTjL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 50,
-      "prezzo_abituale": 74.88,
-      "minimo_storico": 50,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico secondo Prezzaffari (prima stabile a 61,23 €); -33% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-17T06:20:05+01:00"
-    },
-    {
-      "id": "B0C9V91171",
-      "titolo": "Philips Asciugacapelli Serie 5000 ThermoShield, agli ioni (BHD510/20)",
-      "url": "https://www.amazon.it/dp/B0C9V91171",
-      "immagine": "https://m.media-amazon.com/images/I/41hyfCW-vtL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 26.67,
-      "prezzo_abituale": 47.53,
-      "minimo_storico": 26.67,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente era 33,60 € (CamelCamelCamel), media 47,53 €.",
-      "trovata_il": "2026-12-17T06:06:23+01:00"
     }
   ]
 }
