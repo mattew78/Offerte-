@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T06:05:09+01:00",
+  "aggiornato": "2026-12-19T06:20:27+01:00",
   "offerte": [
+    {
+      "id": "B0GQVGK8XZ",
+      "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 128GB, RAM 8GB, Chrome OS, Folio Stand e Tastiera inclusi",
+      "url": "https://www.amazon.it/dp/B0GQVGK8XZ",
+      "immagine": "https://m.media-amazon.com/images/I/41hV4AiUYOL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299,
+      "prezzo_abituale": 379,
+      "minimo_storico": 299,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato: 299€ invece di 379€, sotto il prezzo più basso degli ultimi 30 giorni indicato da Amazon (319€).",
+      "trovata_il": "2026-12-19T06:20:27+01:00"
+    },
     {
       "id": "B0H1LYVVMX",
       "titolo": "Insta360 Luna Ultra Pack Endurance - Videocamera per vlog 8K con due obiettivi Leica, zoom 12x, sensore 1\"",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon.it",
       "nota": "Minimo storico (Prezzaffari e Selecta): 79 € contro media 90 giorni di 87,63 € e minimo 30 giorni Amazon di 83 €. Offerta lampo.",
       "trovata_il": "2026-12-17T08:36:42+01:00"
-    },
-    {
-      "id": "B0H26W59PS",
-      "titolo": "Samsung 75\" QE75QN72HAUXZT Neo QLED 4K QD Mini LED Smart TV Vision AI 2026",
-      "url": "https://www.amazon.it/dp/B0H26W59PS",
-      "immagine": "https://m.media-amazon.com/images/I/714MuQcCaaL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 999,
-      "prezzo_abituale": 1144.85,
-      "minimo_storico": 999,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico (Prezzaffari): 999 € contro media 90 giorni di 1.144,85 € e minimo 30 giorni Amazon di 1.042 €; listino 1.699 €.",
-      "trovata_il": "2026-12-17T08:09:24+01:00"
     }
   ]
 }
