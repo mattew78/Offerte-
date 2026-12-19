@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T08:32:16+01:00",
+  "aggiornato": "2026-12-19T08:51:15+01:00",
   "offerte": [
+    {
+      "id": "B0GFNF7TZ9",
+      "titolo": "Soundcore di Anker Boom Go 3i, cassa Bluetooth portatile impermeabile IP68",
+      "url": "https://www.amazon.it/dp/B0GFNF7TZ9",
+      "immagine": "https://m.media-amazon.com/images/I/41LF3CBCFJL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 42.99,
+      "prezzo_abituale": 55.26,
+      "minimo_storico": 42.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico (Prezzaffari; precedente minimo CamelCamelCamel 47,49€, media 55,26€); -39% sul listino 69,99€.",
+      "trovata_il": "2026-12-19T08:51:15+01:00"
+    },
+    {
+      "id": "B0H1MMQ5K9",
+      "titolo": "Candy Easy Pro Lavatrice Slim 7 kg, classe A, antracite",
+      "url": "https://www.amazon.it/dp/B0H1MMQ5K9",
+      "immagine": "https://m.media-amazon.com/images/I/41oHGQRSOYL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 249,
+      "prezzo_abituale": 279,
+      "minimo_storico": 249,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato: 249€, sotto il prezzo più basso degli ultimi 30 giorni indicato da Amazon (279€).",
+      "trovata_il": "2026-12-19T08:51:15+01:00"
+    },
     {
       "id": "B0GZPJF6M5",
       "titolo": "Philips Sonicare Next-Generation DiamondClean 9900 Prestige, spazzolino elettrico",
@@ -2970,36 +3000,6 @@
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Pari al minimo storico (24,99 € del 10/11, Prezzaffari; media 90 gg 29,66 €).",
       "trovata_il": "2026-12-17T11:22:38+01:00"
-    },
-    {
-      "id": "B0FJFXT7TZ",
-      "titolo": "Google Pixel Watch 4 (45 mm) LTE - Smartwatch Android con tracker fitness e Gemini",
-      "url": "https://www.amazon.it/dp/B0FJFXT7TZ",
-      "immagine": "https://m.media-amazon.com/images/I/41BX3NH1UeL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 282.99,
-      "prezzo_abituale": 526.23,
-      "minimo_storico": 282.99,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 419 € (CamelCamelCamel, media 526 €, listino 549 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T11:06:21+01:00"
-    },
-    {
-      "id": "B0G931B3RP",
-      "titolo": "Ninja Friggitrice ad aria 6,2 L AF170EU, cestello grande, digitale",
-      "url": "https://www.amazon.it/dp/B0G931B3RP",
-      "immagine": "https://m.media-amazon.com/images/I/51tPa7Rt4xL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 89.99,
-      "prezzo_abituale": 105.51,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 99,90 € (CamelCamelCamel, media 105,51 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T11:06:21+01:00"
     }
   ]
 }
