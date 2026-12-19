@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T06:20:27+01:00",
+  "aggiornato": "2026-12-19T07:24:55+01:00",
   "offerte": [
+    {
+      "id": "B0F6LTFTW9",
+      "titolo": "Edifier W820NB Plus Gen 2 Cuffie Wireless Over-Ear ANC, Grigio Scuro",
+      "url": "https://www.amazon.it/dp/B0F6LTFTW9",
+      "immagine": "https://m.media-amazon.com/images/I/31cV+2WaqnL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 56.98,
+      "prezzo_abituale": 77.72,
+      "minimo_storico": 56.98,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "EdifierDirect IT (spedito da Amazon)",
+      "nota": "Al minimo storico: sotto il precedente minimo CamelCamelCamel (59,99€), media 77,72€; -37% sul listino 89,99€.",
+      "trovata_il": "2026-12-19T07:24:55+01:00"
+    },
     {
       "id": "B0GQVGK8XZ",
       "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 128GB, RAM 8GB, Chrome OS, Folio Stand e Tastiera inclusi",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon.it",
       "nota": "17,89 € contro media 90 giorni di 34,29 € (Prezzaffari); a un passo dal minimo storico di 17,80 €.",
       "trovata_il": "2026-12-17T09:39:45+01:00"
-    },
-    {
-      "id": "B0G5Q7465Y",
-      "titolo": "MSI PRO MP251A E14L Monitor PC 24,5\" FHD IPS, 144 Hz, 1 ms",
-      "url": "https://www.amazon.it/dp/B0G5Q7465Y",
-      "immagine": "https://m.media-amazon.com/images/I/71mDyZjaIwL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79,
-      "prezzo_abituale": 87.63,
-      "minimo_storico": 79,
-      "sconto_percentuale": 10,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "Minimo storico (Prezzaffari e Selecta): 79 € contro media 90 giorni di 87,63 € e minimo 30 giorni Amazon di 83 €. Offerta lampo.",
-      "trovata_il": "2026-12-17T08:36:42+01:00"
     }
   ]
 }
