@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T02:17:41+01:00",
+  "aggiornato": "2026-12-19T03:22:26+01:00",
   "offerte": [
+    {
+      "id": "B0FQTKPKYK",
+      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa",
+      "url": "https://www.amazon.it/dp/B0FQTKPKYK",
+      "immagine": "https://m.media-amazon.com/images/I/61hb9AC8uaL._AC_SL1481_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 279.99,
+      "prezzo_abituale": 399.95,
+      "minimo_storico": 279.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics",
+      "nota": "Offerta a tempo, probabile nuovo minimo storico (Black Friday 299,99€, inizio dicembre 399,95€). Il -72% sul listino 999,99€ è gonfiato.",
+      "trovata_il": "2026-12-19T03:22:26+01:00"
+    },
     {
       "id": "B0FNWJ4FV3",
       "titolo": "Soundcore di Anker P31i Cuffie Bluetooth con Cancellazione Adattiva Rumore",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente era 33,60 € (CamelCamelCamel), media 47,53 €.",
-      "trovata_il": "2026-12-17T06:06:23+01:00"
-    },
-    {
-      "id": "B0D7J5NJ2R",
-      "titolo": "ghd air, Asciugacapelli Professionale a Ioni 2100 W, Nero",
-      "url": "https://www.amazon.it/dp/B0D7J5NJ2R",
-      "immagine": "https://m.media-amazon.com/images/I/41OdMUoTBhL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 100.59,
-      "prezzo_abituale": 123.43,
-      "minimo_storico": 97.6,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (97,60 €), minimo degli ultimi 12 mesi; media CamelCamelCamel 123,43 €.",
       "trovata_il": "2026-12-17T06:06:23+01:00"
     }
   ]
