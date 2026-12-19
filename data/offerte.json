@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T10:55:15+01:00",
+  "aggiornato": "2026-12-19T11:05:39+01:00",
   "offerte": [
+    {
+      "id": "B0DHZXX7C5",
+      "titolo": "Monster Hunter Wilds - Xbox Series X",
+      "url": "https://www.amazon.it/dp/B0DHZXX7C5",
+      "immagine": "https://m.media-amazon.com/images/I/81+358+yyHL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 15.4,
+      "prezzo_abituale": 29.89,
+      "minimo_storico": 15.4,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo, nuovo minimo storico: il precedente su CamelCamelCamel era 24,94€ e il prezzo mediano è 29,89€.",
+      "trovata_il": "2026-12-19T11:05:39+01:00"
+    },
     {
       "id": "B0GTQWMVJF",
       "titolo": "HUAWEI WATCH FIT 5 Smartwatch, schermo AMOLED HD 1,82\", NFC, 5 ATM, Verde",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari: mai registrato più basso, media 90 gg 380,80 €; minimo 30 gg Amazon 362 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T11:22:38+01:00"
-    },
-    {
-      "id": "B0HJ9XPBQJ",
-      "titolo": "Apple Watch Ultra 4 GPS + Cellular 49 mm",
-      "url": "https://www.amazon.it/dp/B0HJ9XPBQJ",
-      "immagine": "https://m.media-amazon.com/images/I/71j88d3VcHL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 799,
-      "prezzo_abituale": 879.26,
-      "minimo_storico": 799,
-      "sconto_percentuale": 9,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 849 € (Prezzaffari, media 90 gg 879 €). Venduto da Amazon.",
       "trovata_il": "2026-12-17T11:22:38+01:00"
     }
   ]
