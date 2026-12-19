@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T05:23:19+01:00",
+  "aggiornato": "2026-12-19T06:05:09+01:00",
   "offerte": [
+    {
+      "id": "B0H1LYVVMX",
+      "titolo": "Insta360 Luna Ultra Pack Endurance - Videocamera per vlog 8K con due obiettivi Leica, zoom 12x, sensore 1\"",
+      "url": "https://www.amazon.it/dp/B0H1LYVVMX",
+      "immagine": "https://m.media-amazon.com/images/I/31LOvI62qnL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 704,
+      "prezzo_abituale": 829,
+      "minimo_storico": 704,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
+      "nota": "Al minimo storico (segnalato su Telegram): 704€ invece di 829€. Amazon indica 704€ anche come prezzo più basso degli ultimi 30 giorni.",
+      "trovata_il": "2026-12-19T06:05:09+01:00"
+    },
     {
       "id": "B0CGVSLM1C",
       "titolo": "Google Pixel 8 Pro 512GB Obsidian Black, smartphone Android sbloccato",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon.it",
       "nota": "Minimo storico (Prezzaffari): 999 € contro media 90 giorni di 1.144,85 € e minimo 30 giorni Amazon di 1.042 €; listino 1.699 €.",
       "trovata_il": "2026-12-17T08:09:24+01:00"
-    },
-    {
-      "id": "B0DCXF7WHT",
-      "titolo": "Batteria ricaricabile GoPro Enduro (HERO13 Black) - Accessorio ufficiale GoPro",
-      "url": "https://www.amazon.it/dp/B0DCXF7WHT",
-      "immagine": "https://m.media-amazon.com/images/I/31l8JlHgx3L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 12.9,
-      "prezzo_abituale": 34.9,
-      "minimo_storico": 12.9,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon.it",
-      "nota": "12,90 € contro 34,99 € di listino e 34,90 € rilevati da CamelCamelCamel su Amazon; storico scarso, ma è il prezzo più basso visto.",
-      "trovata_il": "2026-12-17T06:20:05+01:00"
     }
   ]
 }
