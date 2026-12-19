@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T12:21:49+01:00",
+  "aggiornato": "2026-12-19T13:05:10+01:00",
   "offerte": [
+    {
+      "id": "B0GLYJYVQ5",
+      "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000, 2400W, 2 cestelli sovrapposti",
+      "url": "https://www.amazon.it/dp/B0GLYJYVQ5",
+      "immagine": "https://m.media-amazon.com/images/I/617EdzbuaVL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 76.99,
+      "prezzo_abituale": 86.83,
+      "minimo_storico": 76.99,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari: 76,99 € contro 81,99 € di minimo a 30 giorni e 86,83 € di media a 90 giorni.",
+      "trovata_il": "2026-12-19T13:05:10+01:00"
+    },
     {
       "id": "B0D3MSDRX7",
       "titolo": "Funko Fusion - PlayStation 5",
@@ -2985,21 +3000,6 @@
       "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 20,60 € (CamelCamelCamel, media 46,66 €). Già segnalato a 19,99 €. Venduto da Amazon.",
       "trovata_il": "2026-12-17T14:06:27+01:00",
       "immagine": "https://m.media-amazon.com/images/I/51Y9LMfTHUL._SL500_.jpg"
-    },
-    {
-      "id": "B0F2LK6WH7",
-      "titolo": "Canon EOS R50 V mirrorless vlog 24,2MP + RF-S 14-30mm",
-      "url": "https://www.amazon.it/dp/B0F2LK6WH7",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 671.71,
-      "prezzo_abituale": 930.74,
-      "minimo_storico": 671.71,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Genialpix",
-      "nota": "Nuovo minimo: sotto i 674,84 € già segnalati (min. Amazon 784,30 €, terzi 715,80 €, media Amazon 930,74 €; CamelCamelCamel). Venditore Genialpix.",
-      "trovata_il": "2026-12-17T14:06:27+01:00",
-      "immagine": "https://m.media-amazon.com/images/I/310b6F5KgZL._SL500_.jpg"
     }
   ]
 }
