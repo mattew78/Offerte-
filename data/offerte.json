@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-19T12:06:09+01:00",
+  "aggiornato": "2026-12-19T12:21:49+01:00",
   "offerte": [
+    {
+      "id": "B0D3MSDRX7",
+      "titolo": "Funko Fusion - PlayStation 5",
+      "url": "https://www.amazon.it/dp/B0D3MSDRX7",
+      "immagine": "https://m.media-amazon.com/images/I/81njK+nn9LL._AC_SX679_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 10.66,
+      "prezzo_abituale": 37.18,
+      "minimo_storico": 10.66,
+      "sconto_percentuale": 71,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Probabile minimo storico: -71% sulla media a 90 giorni (37,18 €), -35% sul minimo a 30 giorni (16,40 €). Al lancio costava 61 €.",
+      "trovata_il": "2026-12-19T12:21:49+01:00"
+    },
     {
       "id": "B0GQVGK8XZ",
       "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 128GB, 8GB RAM, Folio Stand e Tastiera inclusi",
@@ -2985,21 +3000,6 @@
       "nota": "Nuovo minimo: sotto i 674,84 € già segnalati (min. Amazon 784,30 €, terzi 715,80 €, media Amazon 930,74 €; CamelCamelCamel). Venditore Genialpix.",
       "trovata_il": "2026-12-17T14:06:27+01:00",
       "immagine": "https://m.media-amazon.com/images/I/310b6F5KgZL._SL500_.jpg"
-    },
-    {
-      "id": "B07GXS35PG",
-      "titolo": "BISSELL SpotClean ProHeat Lavatappeti 330W 36988",
-      "url": "https://www.amazon.it/dp/B07GXS35PG",
-      "immagine": "https://m.media-amazon.com/images/I/41n33PwVS0L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 143.79,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Pari al minimo storico Amazon (99,99 € del 2020, CamelCamelCamel; media 143,79 €, min. 30 gg Amazon 119,99 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T13:08:13+01:00"
     }
   ]
 }
