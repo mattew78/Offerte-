@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-22T19:20:35+01:00",
+  "aggiornato": "2026-12-22T19:48:27+01:00",
   "offerte": [
+    {
+      "id": "B0CG6NBJ61",
+      "titolo": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Ivory",
+      "url": "https://www.amazon.it/dp/B0CG6NBJ61",
+      "immagine": "https://m.media-amazon.com/images/I/610Jl4dUB7L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.99,
+      "prezzo_abituale": 196.94,
+      "minimo_storico": 149.99,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari); prima stabile a 174,97 €.",
+      "trovata_il": "2026-12-22T19:48:27+01:00"
+    },
+    {
+      "id": "B0FB5977CH",
+      "titolo": "Leggende Pokémon: Z-A Nintendo Switch 2 Edition - Versione su scheda",
+      "url": "https://www.amazon.it/dp/B0FB5977CH",
+      "immagine": "https://m.media-amazon.com/images/I/81tIU-7DVNL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 45.49,
+      "prezzo_abituale": 57.6,
+      "minimo_storico": 42.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 42,99 € (CamelCamelCamel), media 57,60 €.",
+      "trovata_il": "2026-12-22T19:48:27+01:00"
+    },
     {
       "id": "B0GZZTG9VS",
       "titolo": "roborock Qrevo 2 Pro Robot Aspirapolvere Lavapavimenti 25.000Pa, Bianco",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Sconto del 40% sul listino di 99,99 € (online attorno ai 73-74 € su Idealo).",
       "trovata_il": "2026-12-17T23:21:52+01:00"
-    },
-    {
-      "id": "B0GR74VWBH",
-      "titolo": "Hisense 75UR9S Smart TV 75\" RGB MiniLED 4000 nit 180Hz 4K HDR Dolby Vision",
-      "url": "https://www.amazon.it/dp/B0GR74VWBH",
-      "immagine": "https://m.media-amazon.com/images/I/8190sghdwxL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1578,
-      "prezzo_abituale": 1764.51,
-      "minimo_storico": 1578,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (sceso ulteriormente rispetto ai 1.599 € dell'11/12; media 1.764,51 €, listino 2.999 €).",
-      "trovata_il": "2026-12-17T23:06:10+01:00"
-    },
-    {
-      "id": "B0H8XW43S5",
-      "titolo": "EA SPORTS FC 27 Ultimate Edition PC | Codice EA App",
-      "url": "https://www.amazon.it/dp/B0H8XW43S5",
-      "immagine": "https://m.media-amazon.com/images/I/61qcLl+BcQL._AC_SL1200_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Codice PC venduto da Amazon a -60% sul prezzo ufficiale; storico non disponibile (la versione Xbox aveva min30 82,49 €).",
-      "trovata_il": "2026-12-17T21:51:47+01:00"
     }
   ]
 }
