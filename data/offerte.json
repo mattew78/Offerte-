@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-22T15:49:31+01:00",
+  "aggiornato": "2026-12-22T16:04:29+01:00",
   "offerte": [
+    {
+      "id": "B0H4LD74PC",
+      "titolo": "Lefant M210 Pro Omni Robot Lavapavimenti con Rullo 20.000Pa Nero",
+      "url": "https://www.amazon.it/dp/B0H4LD74PC",
+      "immagine": "https://m.media-amazon.com/images/I/71vBTQcC1-L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 219.99,
+      "prezzo_abituale": 553.62,
+      "minimo_storico": 219.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Minimo storico: media degli ultimi 90 giorni 553,62 € su Prezzaffari, listino 499,99 €.",
+      "trovata_il": "2026-12-22T16:04:29+01:00"
+    },
+    {
+      "id": "B0G4NBBZLG",
+      "titolo": "roborock Saros 20 Robot Aspirapolvere Lavapavimenti 36.000Pa",
+      "url": "https://www.amazon.it/dp/B0G4NBBZLG",
+      "immagine": "https://m.media-amazon.com/images/I/61575fRbYFL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 799,
+      "prezzo_abituale": 1257.23,
+      "minimo_storico": 799,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "Minimo storico: media 90 giorni 1.257 €, prima il minimo era 999 € (CamelCamelCamel).",
+      "trovata_il": "2026-12-22T16:04:29+01:00"
+    },
     {
       "id": "B0BZ8KNYFY",
       "titolo": "ARZOPA Cornice Digitale WiFi 15,6 Pollici 1920x1080 32GB",
@@ -2970,36 +3000,6 @@
       "venditore": "EdifierDirect IT (spedito da Amazon)",
       "nota": "Pari al minimo storico (39,99 €, CamelCamelCamel; media 49,79 €, listino 54,99 €). Venduto dallo store ufficiale Edifier, spedito da Amazon.",
       "trovata_il": "2026-12-17T15:36:28+01:00"
-    },
-    {
-      "id": "B0D6NLHV8N",
-      "titolo": "JBL Quantum 100M2 Cuffie Gaming Over Ear con filo",
-      "url": "https://www.amazon.it/dp/B0D6NLHV8N",
-      "immagine": "https://m.media-amazon.com/images/I/31UwcHLXXvL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.9,
-      "prezzo_abituale": 30.48,
-      "minimo_storico": 24.9,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: precedente minimo Amazon 26,40 € (CamelCamelCamel, media 30,48 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T15:07:57+01:00"
-    },
-    {
-      "id": "B09NBW6KWV",
-      "titolo": "HP 240 Mouse Empire Wireless Bluetooth 5.1",
-      "url": "https://www.amazon.it/dp/B09NBW6KWV",
-      "immagine": "https://m.media-amazon.com/images/I/31wN6aFWL6L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.3,
-      "prezzo_abituale": 12.51,
-      "minimo_storico": 9.3,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: precedente minimo Amazon 9,49 € (CamelCamelCamel, media 12,51 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T15:07:57+01:00"
     }
   ]
 }
