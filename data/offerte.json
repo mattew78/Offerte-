@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T22:19:34+01:00",
+  "aggiornato": "2026-12-22T22:54:14+01:00",
   "offerte": [
+    {
+      "id": "B086QKXW1M",
+      "titolo": "Ring Videocitofono Pro 1536p HD cablato (Wired Video Doorbell Pro)",
+      "url": "https://www.amazon.it/dp/B086QKXW1M",
+      "immagine": "https://m.media-amazon.com/images/I/613T5+o+8yL._SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 90.08,
+      "minimo_storico": 70.39,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (70,39 € il 29/11, Prezzaffari; 79,99 € su CamelCamelCamel); media 90 giorni 90,08 €, media storica 199,74 €.",
+      "trovata_il": "2026-12-22T22:54:14+01:00"
+    },
     {
       "id": "B0FRT2SGDL",
       "titolo": "JBL Endurance Run 3, Cuffie Sportive Wireless Bluetooth, Grigio/Nero",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Sconto del 44% sul listino (89,90 €), al miglior prezzo di mercato. Solo 7 pezzi rimasti.",
       "trovata_il": "2026-12-18T00:23:39+01:00"
-    },
-    {
-      "id": "B0HPKJSSCH",
-      "titolo": "Tognana Iridea Macchina Caffè Espresso 5 in 1, Champagne (Capsule Nespresso, A Modo Mio, Dolce Gusto, Cialde ESE e Macinato)",
-      "url": "https://www.amazon.it/dp/B0HPKJSSCH",
-      "immagine": "https://m.media-amazon.com/images/I/71uhhqIaS7L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.9,
-      "prezzo_abituale": 224.9,
-      "minimo_storico": 99.9,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto reale del 56% sul listino (224,90 €), miglior prezzo assoluto anche su Idealo. Pochi pezzi rimasti.",
-      "trovata_il": "2026-12-17T23:39:00+01:00"
     }
   ]
 }
