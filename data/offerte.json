@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T20:53:54+01:00",
+  "aggiornato": "2026-12-22T21:08:38+01:00",
   "offerte": [
+    {
+      "id": "B0DH59QTR6",
+      "titolo": "AOC Gaming Monitor AG346UCDAM 34\" curvo QD-OLED 3440x1440 175Hz",
+      "url": "https://www.amazon.it/dp/B0DH59QTR6",
+      "immagine": "https://m.media-amazon.com/images/I/71268JXMQeL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 519.76,
+      "prezzo_abituale": 638.07,
+      "minimo_storico": 519.76,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari); media CamelCamelCamel 638,07 €, listino 649 €.",
+      "trovata_il": "2026-12-22T21:08:38+01:00"
+    },
     {
       "id": "B09XPT4MRV",
       "titolo": "Custodia in tessuto per Amazon Kindle Scribe, con copertina pieghevole e aggancio magnetico",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico su Amazon (-40% rispetto al listino di 324 €; su Idealo parte da ~310 €).",
-      "trovata_il": "2026-12-17T23:21:52+01:00"
-    },
-    {
-      "id": "B0BCK3MDN1",
-      "titolo": "Braun PurShine WK1500BK Bollitore Elettrico 1,7 L, 2200 W, Base 360°, Nero",
-      "url": "https://www.amazon.it/dp/B0BCK3MDN1",
-      "immagine": "https://m.media-amazon.com/images/I/51xW94TsIrL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 25.59,
-      "prezzo_abituale": 47.9,
-      "minimo_storico": null,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 47% rispetto al listino di 47,90 € e ben sotto i migliori prezzi online (~34,50 € su Idealo).",
       "trovata_il": "2026-12-17T23:21:52+01:00"
     }
   ]
