@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-22T16:04:29+01:00",
+  "aggiornato": "2026-12-22T16:23:30+01:00",
   "offerte": [
+    {
+      "id": "B0FJY1CCQW",
+      "titolo": "Battlefield 6 Standard Edition Xbox Series X",
+      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
+      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 16.99,
+      "prezzo_abituale": 46.66,
+      "minimo_storico": 16.99,
+      "sconto_percentuale": 64,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: era 17,72 € il 16/12, media su CamelCamelCamel 46,66 €.",
+      "trovata_il": "2026-12-22T16:23:30+01:00"
+    },
+    {
+      "id": "B0GZLFC5ZL",
+      "titolo": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K 2026",
+      "url": "https://www.amazon.it/dp/B0GZLFC5ZL",
+      "immagine": "https://m.media-amazon.com/images/I/71GYAd66ZdL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 450.49,
+      "prezzo_abituale": 649,
+      "minimo_storico": 450.49,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: il prezzo più basso degli ultimi 30 giorni era 499 €, a luglio costava 649 €.",
+      "trovata_il": "2026-12-22T16:23:30+01:00"
+    },
     {
       "id": "B0H4LD74PC",
       "titolo": "Lefant M210 Pro Omni Robot Lavapavimenti con Rullo 20.000Pa Nero",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Torna al minimo storico (339€ del 26/11); media a 90 giorni 456€.",
       "trovata_il": "2026-12-17T16:53:19+01:00"
-    },
-    {
-      "id": "B0GF446459",
-      "titolo": "Garmin Venu X1 51mm, smartwatch GPS AMOLED 2\", French Grey",
-      "url": "https://www.amazon.it/dp/B0GF446459",
-      "immagine": "https://m.media-amazon.com/images/I/71-RiHQ4bUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 376.61,
-      "prezzo_abituale": 699.99,
-      "minimo_storico": 376.61,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: -46% sul listino 699,99€, sceso da 418,46€ del 12/12.",
-      "trovata_il": "2026-12-17T16:03:27+01:00"
-    },
-    {
-      "id": "B0D41JQTF8",
-      "titolo": "Edifier W800BT Pro Cuffie Bluetooth con cancellazione attiva del rumore ibrida",
-      "url": "https://www.amazon.it/dp/B0D41JQTF8",
-      "immagine": "https://m.media-amazon.com/images/I/31aOjT1kPmL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 49.79,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "EdifierDirect IT (spedito da Amazon)",
-      "nota": "Pari al minimo storico (39,99 €, CamelCamelCamel; media 49,79 €, listino 54,99 €). Venduto dallo store ufficiale Edifier, spedito da Amazon.",
-      "trovata_il": "2026-12-17T15:36:28+01:00"
     }
   ]
 }
