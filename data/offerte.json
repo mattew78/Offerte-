@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T17:37:06+01:00",
+  "aggiornato": "2026-12-22T18:38:56+01:00",
   "offerte": [
+    {
+      "id": "B0FBH34TNZ",
+      "titolo": "Samsung Galaxy Watch8 (Dark Gray, BT, 44mm), Galaxy AI [Versione Italiana]",
+      "url": "https://www.amazon.it/dp/B0FBH34TNZ",
+      "immagine": "https://m.media-amazon.com/images/I/61Apzq2nKAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 219,
+      "prezzo_abituale": 277.5,
+      "minimo_storico": 219,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il minimo precedente su CamelCamelCamel era 227,04 €, media 277,50 €.",
+      "trovata_il": "2026-12-22T18:38:56+01:00"
+    },
     {
       "id": "B0G7X5KZGL",
       "titolo": "Lefant Robot Aspirapolvere Lavapavimenti Grigio Morbido",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 39,99 €, CamelCamelCamel), media 50,95 €.",
       "trovata_il": "2026-12-17T20:02:05+01:00"
-    },
-    {
-      "id": "B0FBH27WGW",
-      "titolo": "Samsung Galaxy Watch8 40mm BT Dark Gray, Galaxy AI [Versione Italiana]",
-      "url": "https://www.amazon.it/dp/B0FBH27WGW",
-      "immagine": "https://m.media-amazon.com/images/I/61Apzq2nKAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199,
-      "prezzo_abituale": 267.31,
-      "minimo_storico": 199,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 226,60 € il 03/12, CamelCamelCamel), media 267 €.",
-      "trovata_il": "2026-12-17T19:18:33+01:00"
     }
   ]
 }
