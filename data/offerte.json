@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T16:23:30+01:00",
+  "aggiornato": "2026-12-22T17:10:58+01:00",
   "offerte": [
+    {
+      "id": "B0HMHLTBWH",
+      "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
+      "url": "https://www.amazon.it/dp/B0HMHLTBWH",
+      "immagine": "https://m.media-amazon.com/images/I/71vXZXbx-eL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 593.12,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 66,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: su Prezzaffari l'ultimo prezzo era 499,99 €, media degli ultimi 90 giorni 593,12 €.",
+      "trovata_il": "2026-12-22T17:10:58+01:00"
+    },
     {
       "id": "B0FJY1CCQW",
       "titolo": "Battlefield 6 Standard Edition Xbox Series X",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Prezzaffari); media a 90 giorni 451€.",
       "trovata_il": "2026-12-17T17:47:14+01:00"
-    },
-    {
-      "id": "B0HBWYTRGX",
-      "titolo": "Dreame T15 Pro Heat-A lavapavimenti senza fili, lavaggio ad acqua calda 90 °C, 30.000 Pa",
-      "url": "https://www.amazon.it/dp/B0HBWYTRGX",
-      "immagine": "https://m.media-amazon.com/images/I/61SFk89VWsL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 339,
-      "prezzo_abituale": 456.11,
-      "minimo_storico": 339,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Torna al minimo storico (339€ del 26/11); media a 90 giorni 456€.",
-      "trovata_il": "2026-12-17T16:53:19+01:00"
     }
   ]
 }
