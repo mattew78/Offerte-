@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T13:24:07+01:00",
+  "aggiornato": "2026-12-22T15:49:31+01:00",
   "offerte": [
+    {
+      "id": "B0BZ8KNYFY",
+      "titolo": "ARZOPA Cornice Digitale WiFi 15,6 Pollici 1920x1080 32GB",
+      "url": "https://www.amazon.it/dp/B0BZ8KNYFY",
+      "immagine": "https://m.media-amazon.com/images/I/714B8HM7raL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139.99,
+      "prezzo_abituale": 219.99,
+      "minimo_storico": 139.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "ARZOPA Global Official Store (spedito da Amazon)",
+      "nota": "Minimo storico: su Prezzaffari era 219,99 € fino a inizio dicembre, media 90 giorni 201,54 €.",
+      "trovata_il": "2026-12-22T15:49:31+01:00"
+    },
+    {
+      "id": "B0GSXFQTLH",
+      "titolo": "Monopoly: Star Wars Heroes vs Villains (Switch 2)",
+      "url": "https://www.amazon.it/dp/B0GSXFQTLH",
+      "immagine": "https://m.media-amazon.com/images/I/81LLGMCniYL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 9.99,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 9.99,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon a 9,99 € contro 29,99 € dal lancio (CamelCamelCamel ha solo quel prezzo): -67%.",
+      "trovata_il": "2026-12-22T15:49:31+01:00"
+    },
     {
       "id": "B09F3L86ZJ",
       "titolo": "Haier 3D 70 Serie 7 Frigorifero Combinato 3 Porte 483 Litri, No Frost, Nero",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: precedente minimo Amazon 9,49 € (CamelCamelCamel, media 12,51 €). Venduto da Amazon.",
       "trovata_il": "2026-12-17T15:07:57+01:00"
-    },
-    {
-      "id": "B0FLDLL2GJ",
-      "titolo": "Amazon Kindle Colorsoft 16 GB + custodia in tessuto + caricatore 9 W",
-      "url": "https://www.amazon.it/dp/B0FLDLL2GJ",
-      "immagine": "https://m.media-amazon.com/images/I/41wNlyan6BL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 196.18,
-      "prezzo_abituale": 257.51,
-      "minimo_storico": 196.18,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico del bundle: precedente minimo Amazon 222,27 € (CamelCamelCamel, media 257,51 €, listino 367,97 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T14:46:25+01:00"
-    },
-    {
-      "id": "B0FKHGNR2M",
-      "titolo": "Belkin UltraCharge Pro Caricatore Wireless 3 in 1 con Qi2 25W",
-      "url": "https://www.amazon.it/dp/B0FKHGNR2M",
-      "immagine": "https://m.media-amazon.com/images/I/41B7bi+0gML._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 118.61,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: il precedente minimo Amazon era 110,02 € (CamelCamelCamel, media 118,61 €, listino 119,99 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-17T14:17:13+01:00"
     }
   ]
 }
