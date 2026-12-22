@@ -1,6 +1,66 @@
 {
-  "aggiornato": "2026-12-22T17:10:58+01:00",
+  "aggiornato": "2026-12-22T17:37:06+01:00",
   "offerte": [
+    {
+      "id": "B0G7X5KZGL",
+      "titolo": "Lefant Robot Aspirapolvere Lavapavimenti Grigio Morbido",
+      "url": "https://www.amazon.it/dp/B0G7X5KZGL",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 126.33,
+      "prezzo_abituale": 369.99,
+      "minimo_storico": 89.98,
+      "sconto_percentuale": 66,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Media 369,99 € su CamelCamelCamel. Il minimo storico (89,98 €, giugno) resta più basso.",
+      "trovata_il": "2026-12-22T17:37:06+01:00"
+    },
+    {
+      "id": "B0FJY461CJ",
+      "titolo": "Battlefield 6 Standard Edition PS5",
+      "url": "https://www.amazon.it/dp/B0FJY461CJ",
+      "immagine": "https://m.media-amazon.com/images/I/81EAW8m3ktL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 16.99,
+      "prezzo_abituale": 45.28,
+      "minimo_storico": 16.99,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: era 18,99 € il 15/12, media 45,28 € su CamelCamelCamel.",
+      "trovata_il": "2026-12-22T17:37:06+01:00"
+    },
+    {
+      "id": "B0FCDNWDGK",
+      "titolo": "ANNO 117 Pax Romana PS5",
+      "url": "https://www.amazon.it/dp/B0FCDNWDGK",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.99,
+      "prezzo_abituale": 41.91,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 52,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: era 21,99 € il 18/12, media 41,91 €.",
+      "trovata_il": "2026-12-22T17:37:06+01:00"
+    },
+    {
+      "id": "B0H7X9JMGT",
+      "titolo": "Dune: Awakening Day One Edition PS5",
+      "url": "https://www.amazon.it/dp/B0H7X9JMGT",
+      "immagine": "https://m.media-amazon.com/images/I/8183WD3pssL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.99,
+      "prezzo_abituale": 40.99,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: media degli ultimi 90 giorni 40,99 € su Prezzaffari, prima era 29,99 €.",
+      "trovata_il": "2026-12-22T17:37:06+01:00"
+    },
     {
       "id": "B0HMHLTBWH",
       "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
@@ -2657,21 +2717,6 @@
       "trovata_il": "2026-12-18T00:23:39+01:00"
     },
     {
-      "id": "B0FCDNWDGK",
-      "titolo": "ANNO 117: Pax Romana - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0FCDNWDGK",
-      "immagine": "https://m.media-amazon.com/images/I/8183WD3pssL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 21.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 21.99,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico su Amazon (precedente 24,77 €, media 90 gg 31,57 €, -45% sul listino).",
-      "trovata_il": "2026-12-18T00:04:22+01:00"
-    },
-    {
       "id": "B0HPKJSSCH",
       "titolo": "Tognana Iridea Macchina Caffè Espresso 5 in 1, Champagne (Capsule Nespresso, A Modo Mio, Dolce Gusto, Cialde ESE e Macinato)",
       "url": "https://www.amazon.it/dp/B0HPKJSSCH",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Amazon (prima 226,60 € il 03/12, CamelCamelCamel), media 267 €.",
       "trovata_il": "2026-12-17T19:18:33+01:00"
-    },
-    {
-      "id": "B0GWMXTZKK",
-      "titolo": "Samsung 42\" QE42S92HAEXZT OLED 4K LaserSlim Smart TV Vision AI 2026",
-      "url": "https://www.amazon.it/dp/B0GWMXTZKK",
-      "immagine": "https://m.media-amazon.com/images/I/710YYyNybiL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 799,
-      "prezzo_abituale": 1019,
-      "minimo_storico": 799,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel), media 1.019 €, listino 949 €; TV OLED 42\" 2026.",
-      "trovata_il": "2026-12-17T18:48:56+01:00"
-    },
-    {
-      "id": "B0FLB3B6TB",
-      "titolo": "Amazon Alexa Tablet 8 (nuovo), 4 GB RAM, 128 GB, display 8,7\", Grafite",
-      "url": "https://www.amazon.it/dp/B0FLB3B6TB",
-      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 139,
-      "prezzo_abituale": 224.22,
-      "minimo_storico": 139,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); media a 90 giorni 224€, listino 279,99€.",
-      "trovata_il": "2026-12-17T18:33:30+01:00"
-    },
-    {
-      "id": "B0GHRK2RTC",
-      "titolo": "Samsung HW-Q800H soundbar wireless Dolby Atmos, Q-Symphony, SpaceFit Sound Pro",
-      "url": "https://www.amazon.it/dp/B0GHRK2RTC",
-      "immagine": "https://m.media-amazon.com/images/I/51QO7uoMJjL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.9,
-      "prezzo_abituale": 451.05,
-      "minimo_storico": 299.9,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Prezzaffari); media a 90 giorni 451€.",
-      "trovata_il": "2026-12-17T17:47:14+01:00"
     }
   ]
 }
