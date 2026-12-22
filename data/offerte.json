@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T21:24:37+01:00",
+  "aggiornato": "2026-12-22T21:38:11+01:00",
   "offerte": [
+    {
+      "id": "B0FPX9YMYV",
+      "titolo": "Nuki Smart Lock Go con Keypad, serratura elettronica, Matter e Wi-Fi",
+      "url": "https://www.amazon.it/dp/B0FPX9YMYV",
+      "immagine": "https://m.media-amazon.com/images/I/61p6ie883jL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 149,
+      "prezzo_abituale": 189.08,
+      "minimo_storico": 149,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Nuki Home Solutions (spedito da Amazon)",
+      "nota": "Al minimo storico (Prezzaffari); media 90 giorni 189,08 €, listino 209 €.",
+      "trovata_il": "2026-12-22T21:38:11+01:00"
+    },
     {
       "id": "B0DBB38QK1",
       "titolo": "Turtle Beach Stealth 700 PlayStation Cuffie da Gioco Wireless, Nero",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Prezzo Bomba",
       "nota": "Sconto del 43% sul listino (69,99 €), spedizione gratuita con consegna prima di Natale.",
-      "trovata_il": "2026-12-17T23:39:00+01:00"
-    },
-    {
-      "id": "B0FV3S8RNN",
-      "titolo": "JBL Tune 780NC Cuffie Over-Ear Wireless Bluetooth con ANC Adattivo, Nero",
-      "url": "https://www.amazon.it/dp/B0FV3S8RNN",
-      "immagine": "https://m.media-amazon.com/images/I/61t5sTVymTL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 76,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 76,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Scelta Amazon al -42% sul listino (129,99 €), sotto il miglior prezzo Idealo Italia (77 €).",
       "trovata_il": "2026-12-17T23:39:00+01:00"
     }
   ]
