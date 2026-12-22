@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T22:01:02+01:00",
+  "aggiornato": "2026-12-22T22:19:34+01:00",
   "offerte": [
+    {
+      "id": "B0FRT2SGDL",
+      "titolo": "JBL Endurance Run 3, Cuffie Sportive Wireless Bluetooth, Grigio/Nero",
+      "url": "https://www.amazon.it/dp/B0FRT2SGDL",
+      "immagine": "https://m.media-amazon.com/images/I/41JZ9s+fc6L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.99,
+      "prezzo_abituale": 30.28,
+      "minimo_storico": 22.49,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (22,49 €, Prezzaffari); media 90 giorni 30,28 €, listino 39,99 €.",
+      "trovata_il": "2026-12-22T22:19:34+01:00"
+    },
     {
       "id": "B0CV81MCRL",
       "titolo": "Kenwood Duo Prep CHP80.000SI, Tritatutto e Macinino 2-in-1",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto reale del 56% sul listino (224,90 €), miglior prezzo assoluto anche su Idealo. Pochi pezzi rimasti.",
-      "trovata_il": "2026-12-17T23:39:00+01:00"
-    },
-    {
-      "id": "B07PCZCHR2",
-      "titolo": "Razer Seiren X per PlayStation, Microfono USB a Condensatore da Streaming (PS4, PS5, PC)",
-      "url": "https://www.amazon.it/dp/B07PCZCHR2",
-      "immagine": "https://m.media-amazon.com/images/I/61-2u+PK6SL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.71,
-      "prezzo_abituale": 109.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 59,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 59% rispetto al listino di 109,99 € (ultimo pezzo venduto da Amazon).",
       "trovata_il": "2026-12-17T23:39:00+01:00"
     }
   ]
