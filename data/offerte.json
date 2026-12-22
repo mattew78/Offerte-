@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-22T21:48:14+01:00",
+  "aggiornato": "2026-12-22T21:49:43+01:00",
   "offerte": [
+    {
+      "id": "B0GJSLTZK3",
+      "titolo": "roborock F25 GT Gen2 Set Aspirapolvere e Lavapavimenti Senza Fili",
+      "url": "https://www.amazon.it/dp/B0GJSLTZK3",
+      "immagine": "https://m.media-amazon.com/images/I/61AVz1Oy8NL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 159,
+      "prezzo_abituale": 270.52,
+      "minimo_storico": 159,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): -41% sulla media a 90 giorni di 270,52 €; prezzo più basso degli ultimi 30 giorni indicato da Amazon: 309 €.",
+      "trovata_il": "2026-12-22T21:49:43+01:00"
+    },
+    {
+      "id": "B0H7RB3KW3",
+      "titolo": "EA SPORTS FC 27 Edizione Standard Xbox Series X (disco)",
+      "url": "https://www.amazon.it/dp/B0H7RB3KW3",
+      "immagine": "https://m.media-amazon.com/images/I/81g3hVQ3KOL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 39.9,
+      "prezzo_abituale": 65.13,
+      "minimo_storico": 39.9,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 39,99 €); media 90 giorni 65,13 € (Prezzaffari).",
+      "trovata_il": "2026-12-22T21:49:43+01:00"
+    },
     {
       "id": "B0BL87267W",
       "titolo": "Philips Air Performer 7000 2 in 1 Purificatore e ventilatore AMF765/10, 70 m²",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Scelta Amazon a metà prezzo (-51% rispetto al listino di 80,99 €), spedizione immediata.",
-      "trovata_il": "2026-12-17T23:39:00+01:00"
-    },
-    {
-      "id": "B0DWY222WJ",
-      "titolo": "Elden Ring Nightreign - Seekers Edition PS5",
-      "url": "https://www.amazon.it/dp/B0DWY222WJ",
-      "immagine": "https://m.media-amazon.com/images/I/810LNghKYYL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 27.9,
-      "prezzo_abituale": 54.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Scelta Amazon quasi a metà prezzo (-49% rispetto al listino di 54,99 €).",
-      "trovata_il": "2026-12-17T23:39:00+01:00"
-    },
-    {
-      "id": "B0GV1G8QRF",
-      "titolo": "Mova Aeroglass AF20 Pro Friggitrice ad Aria 8 in 1 in Vetro con Doppio Cestello (powered by Dreame)",
-      "url": "https://www.amazon.it/dp/B0GV1G8QRF",
-      "immagine": "https://m.media-amazon.com/images/I/71BwyaQdD6L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 78.99,
-      "prezzo_abituale": 139,
-      "minimo_storico": 78.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo degli ultimi 30 giorni su Amazon (78,99 € vs 79,00 €; -43% sul listino di 139 €).",
       "trovata_il": "2026-12-17T23:39:00+01:00"
     }
   ]
