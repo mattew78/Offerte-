@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-22T19:04:54+01:00",
+  "aggiornato": "2026-12-22T19:20:35+01:00",
   "offerte": [
+    {
+      "id": "B0GZZTG9VS",
+      "titolo": "roborock Qrevo 2 Pro Robot Aspirapolvere Lavapavimenti 25.000Pa, Bianco",
+      "url": "https://www.amazon.it/dp/B0GZZTG9VS",
+      "immagine": "https://m.media-amazon.com/images/I/51p69B0JmmL._AC_SL1267_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 379.99,
+      "prezzo_abituale": 616.83,
+      "minimo_storico": 379.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Roborock Official EU (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (Prezzaffari); media 90 giorni 616,83 €, minimo 30 giorni 399,99 €.",
+      "trovata_il": "2026-12-22T19:20:35+01:00"
+    },
+    {
+      "id": "B0H89ZH6ZN",
+      "titolo": "EA SPORTS FC 27 Ultimate Edition | Xbox Series X|S e Xbox One - Codice download",
+      "url": "https://www.amazon.it/dp/B0H89ZH6ZN",
+      "immagine": "https://m.media-amazon.com/images/I/61Q1WpGEm4L._AC_SL1254_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 43.99,
+      "prezzo_abituale": 110,
+      "minimo_storico": 43.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU",
+      "nota": "Codice digitale venduto da Amazon a -60% sul prezzo di lancio di 110 €.",
+      "trovata_il": "2026-12-22T19:20:35+01:00"
+    },
     {
       "id": "B0DBLXCSKH",
       "titolo": "Krups FDK Iconic Piastra per waffle 850 W, piastre in ceramica, FDK261",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Codice PC venduto da Amazon a -60% sul prezzo ufficiale; storico non disponibile (la versione Xbox aveva min30 82,49 €).",
       "trovata_il": "2026-12-17T21:51:47+01:00"
-    },
-    {
-      "id": "B0GSZVPW5C",
-      "titolo": "roborock F25 Steam Set aspirapolvere e lavapavimenti senza fili",
-      "url": "https://www.amazon.it/dp/B0GSZVPW5C",
-      "immagine": "https://m.media-amazon.com/images/I/61gmkIkkkUL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 329,
-      "prezzo_abituale": 559.01,
-      "minimo_storico": 329,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 469 €, CamelCamelCamel), media 559 €.",
-      "trovata_il": "2026-12-17T20:52:14+01:00"
-    },
-    {
-      "id": "B0GJYJQHSN",
-      "titolo": "Soundcore di Anker Sleep A30, auricolari Bluetooth per dormire con ANC",
-      "url": "https://www.amazon.it/dp/B0GJYJQHSN",
-      "immagine": "https://m.media-amazon.com/images/I/4127v17n5IL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 159.99,
-      "prezzo_abituale": 183.15,
-      "minimo_storico": 159.99,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Pari al minimo storico (159,99 € a giugno, CamelCamelCamel); media 183 €, listino 249,99 €.",
-      "trovata_il": "2026-12-17T20:38:52+01:00"
     }
   ]
 }
