@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T21:38:11+01:00",
+  "aggiornato": "2026-12-22T21:48:14+01:00",
   "offerte": [
+    {
+      "id": "B0BL87267W",
+      "titolo": "Philips Air Performer 7000 2 in 1 Purificatore e ventilatore AMF765/10, 70 m²",
+      "url": "https://www.amazon.it/dp/B0BL87267W",
+      "immagine": "https://m.media-amazon.com/images/I/31BifBWTq5L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 298.6,
+      "prezzo_abituale": 396.73,
+      "minimo_storico": 279.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (279,99 € nov 2024, CamelCamelCamel); media Amazon 396,73 €, listino 529,99 €.",
+      "trovata_il": "2026-12-22T21:48:14+01:00"
+    },
     {
       "id": "B0FPX9YMYV",
       "titolo": "Nuki Smart Lock Go con Keypad, serratura elettronica, Matter e Wi-Fi",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo degli ultimi 30 giorni su Amazon (78,99 € vs 79,00 €; -43% sul listino di 139 €).",
-      "trovata_il": "2026-12-17T23:39:00+01:00"
-    },
-    {
-      "id": "B0H1RDSW4S",
-      "titolo": "Captain Tsubasa 2: World Fighters - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0H1RDSW4S",
-      "immagine": "https://m.media-amazon.com/images/I/81ay7M-2arL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Prezzo Bomba",
-      "nota": "Sconto del 43% sul listino (69,99 €), spedizione gratuita con consegna prima di Natale.",
       "trovata_il": "2026-12-17T23:39:00+01:00"
     }
   ]
