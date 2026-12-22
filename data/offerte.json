@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T21:08:38+01:00",
+  "aggiornato": "2026-12-22T21:24:37+01:00",
   "offerte": [
+    {
+      "id": "B0DBB38QK1",
+      "titolo": "Turtle Beach Stealth 700 PlayStation Cuffie da Gioco Wireless, Nero",
+      "url": "https://www.amazon.it/dp/B0DBB38QK1",
+      "immagine": "https://m.media-amazon.com/images/I/81hEnMemEYL._SL500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 129.99,
+      "prezzo_abituale": 168.32,
+      "minimo_storico": 129.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 132,99 €, Prezzaffari); media 90 giorni 168,32 €.",
+      "trovata_il": "2026-12-22T21:24:37+01:00"
+    },
     {
       "id": "B0DH59QTR6",
       "titolo": "AOC Gaming Monitor AG346UCDAM 34\" curvo QD-OLED 3440x1440 175Hz",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Scelta Amazon al -42% sul listino (129,99 €), sotto il miglior prezzo Idealo Italia (77 €).",
       "trovata_il": "2026-12-17T23:39:00+01:00"
-    },
-    {
-      "id": "B0CVNKCGJP",
-      "titolo": "Kenwood Prospero+ KHC29A.O0SI Robot da Cucina, Ciotola in Acciaio Inox da 4,3 L, Set 10 Accessori",
-      "url": "https://www.amazon.it/dp/B0CVNKCGJP",
-      "immagine": "https://m.media-amazon.com/images/I/71l-u9h0dML._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 194.99,
-      "prezzo_abituale": 324,
-      "minimo_storico": 194.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Amazon (-40% rispetto al listino di 324 €; su Idealo parte da ~310 €).",
-      "trovata_il": "2026-12-17T23:21:52+01:00"
     }
   ]
 }
