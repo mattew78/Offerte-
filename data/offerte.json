@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T22:54:14+01:00",
+  "aggiornato": "2026-12-22T23:34:03+01:00",
   "offerte": [
+    {
+      "id": "B0F1Z5PQQW",
+      "titolo": "ASUS ROG CROSSHAIR X870E APEX, Scheda Madre AMD ATX, DDR5",
+      "url": "https://www.amazon.it/dp/B0F1Z5PQQW",
+      "immagine": "https://m.media-amazon.com/images/I/81vfAx-DlHL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 509,
+      "prezzo_abituale": 687.71,
+      "minimo_storico": 509,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): -26% sulla media a 90 giorni di 687,71 €.",
+      "trovata_il": "2026-12-22T23:34:03+01:00"
+    },
     {
       "id": "B086QKXW1M",
       "titolo": "Ring Videocitofono Pro 1536p HD cablato (Wired Video Doorbell Pro)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 48% sul listino (44,90 €), miglior prezzo anche rispetto a Idealo (24,90 €). Scelta Amazon.",
-      "trovata_il": "2026-12-18T00:23:39+01:00"
-    },
-    {
-      "id": "B0GHS26SK5",
-      "titolo": "Cecotec Aspirapolvere a Traino senza Sacco 2,5L Conga Rockstar Cyclonic Pro, 900W, 19 kPa",
-      "url": "https://www.amazon.it/dp/B0GHS26SK5",
-      "immagine": "https://m.media-amazon.com/images/I/71xClWpGsXL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.9,
-      "prezzo_abituale": 89.9,
-      "minimo_storico": 49.9,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 44% sul listino (89,90 €), al miglior prezzo di mercato. Solo 7 pezzi rimasti.",
       "trovata_il": "2026-12-18T00:23:39+01:00"
     }
   ]
