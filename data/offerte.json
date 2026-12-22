@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-22T19:48:27+01:00",
+  "aggiornato": "2026-12-22T20:39:59+01:00",
   "offerte": [
+    {
+      "id": "B0G6CZ9MFT",
+      "titolo": "UGREEN Nexode Mini Caricatore USB C 45W PPS GaN",
+      "url": "https://www.amazon.it/dp/B0G6CZ9MFT",
+      "immagine": "https://m.media-amazon.com/images/I/51FU7cRHe4L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 15.98,
+      "prezzo_abituale": 22.99,
+      "minimo_storico": 15.98,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "UGREEN (spedito da Amazon)",
+      "nota": "Nuovo minimo storico (prima 15,99 €, Prezzaffari); minimo 30 giorni 22,99 €.",
+      "trovata_il": "2026-12-22T20:39:59+01:00"
+    },
     {
       "id": "B0CG6NBJ61",
       "titolo": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Ivory",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 46% rispetto al listino di 129,90 €, sotto il miglior prezzo Black Friday online (~79 €).",
-      "trovata_il": "2026-12-17T23:21:52+01:00"
-    },
-    {
-      "id": "B0DK3W2XK3",
-      "titolo": "JBL Tune Beam 2 Auricolari Bluetooth True Wireless con Cancellazione del Rumore (ANC), IP54, Nero",
-      "url": "https://www.amazon.it/dp/B0DK3W2XK3",
-      "immagine": "https://m.media-amazon.com/images/I/51rT40sk3xL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 59.9,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 40% sul listino di 99,99 € (online attorno ai 73-74 € su Idealo).",
       "trovata_il": "2026-12-17T23:21:52+01:00"
     }
   ]
