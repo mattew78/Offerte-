@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T01:49:53+01:00",
+  "aggiornato": "2026-12-23T02:07:20+01:00",
   "offerte": [
+    {
+      "id": "B0HLG75WWV",
+      "titolo": "Tapo RV30 Max Turbo Robot Aspirapolvere Lavapavimenti con Mappatura 25000Pa",
+      "url": "https://www.amazon.it/dp/B0HLG75WWV",
+      "immagine": "https://m.media-amazon.com/images/I/61d7cizv7bL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 394.92,
+      "minimo_storico": 360.01,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima il prezzo più basso era 360,01 € (media 90 giorni 394,92 €, Prezzaffari). Prezzo più basso degli ultimi 30 giorni su Amazon: 399,99 €. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-23T02:07:20+01:00"
+    },
     {
       "id": "B07W6G822T",
       "titolo": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 45% sul listino (44,99 €). Amazon's Choice, venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:36:43+01:00"
-    },
-    {
-      "id": "B0CNVXXWJ8",
-      "titolo": "Braun FreeStyle 5 SI5016YL Ferro da Stiro a Vapore con Piastra SuperCeramic, Giallo",
-      "url": "https://www.amazon.it/dp/B0CNVXXWJ8",
-      "immagine": "https://m.media-amazon.com/images/I/5107lxUEHuL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 44.56,
-      "prezzo_abituale": 74.9,
-      "minimo_storico": 44.56,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 41% sul listino (74,90 €), batte il minimo degli ultimi 30 giorni (44,99 €). Amazon's Choice.",
       "trovata_il": "2026-12-18T00:36:43+01:00"
     }
   ]
