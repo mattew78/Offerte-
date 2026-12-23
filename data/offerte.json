@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T06:49:35+01:00",
+  "aggiornato": "2026-12-23T07:34:45+01:00",
   "offerte": [
+    {
+      "id": "B0F2J6B9ZK",
+      "titolo": "Oral-B iO 3 Spazzolino Elettrico, 1 Testina, custodia da viaggio",
+      "url": "https://www.amazon.it/dp/B0F2J6B9ZK",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.98,
+      "prezzo_abituale": 105.72,
+      "minimo_storico": 59.97,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Praticamente al minimo storico (59,97 €). Amazon indica 95 € come prezzo più basso degli ultimi 30 giorni (-37%); media 105,72 € su CamelCamelCamel.",
+      "trovata_il": "2026-12-23T07:34:45+01:00"
+    },
     {
       "id": "B0F8P59ZYS",
       "titolo": "iRobot soluzione detergente Roomba ad alta efficacia",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Sconto del 43% sul listino (139,00 €), aspirapolvere portatile brushless con accessori animali.",
       "trovata_il": "2026-12-18T01:12:00+01:00"
-    },
-    {
-      "id": "B0G61XXBDD",
-      "titolo": "Videocitofono 2K+ a pile Blink (ultimo modello), Vista a figura intera, 2K, IP65, Pile di lunga durata, Modulo di sincronizzazione di base richiesto (non incluso) – Supplementare",
-      "url": "https://www.amazon.it/dp/B0G61XXBDD",
-      "immagine": "https://m.media-amazon.com/images/I/512JiE5DxsL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 57% sul listino (69,99 €), al minimo degli ultimi 30 giorni. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:58:00+01:00"
     }
   ]
 }
