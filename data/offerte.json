@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-23T02:51:10+01:00",
+  "aggiornato": "2026-12-23T03:34:43+01:00",
   "offerte": [
+    {
+      "id": "B07W4DHCLM",
+      "titolo": "Logitech H390 Cuffia con Cavo per PC/Portatile (Bianco)",
+      "url": "https://www.amazon.it/dp/B07W4DHCLM",
+      "immagine": "https://m.media-amazon.com/images/I/61TMubX5b3L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.99,
+      "prezzo_abituale": 32.13,
+      "minimo_storico": 22.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari), media 90 giorni 32,13 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T03:34:43+01:00"
+    },
+    {
+      "id": "B0CZXFPV4S",
+      "titolo": "Bestron Sweet Dreams (Arancione)",
+      "url": "https://www.amazon.it/dp/B0CZXFPV4S",
+      "immagine": "https://m.media-amazon.com/images/I/81XyyXZPkpL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.67,
+      "prezzo_abituale": 23.78,
+      "minimo_storico": 15.67,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari), media 90 giorni 23,78 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T03:34:43+01:00"
+    },
     {
       "id": "B0CJLWYSFH",
       "titolo": "Haier Multi Beverage I-Master Serie 5, programmi multipli per caffè, cioccolata calda, tè e infusi, Nero",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 51% sul listino (99,99 €). Amazon's Choice, venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:36:43+01:00"
-    },
-    {
-      "id": "B07PJVCWC2",
-      "titolo": "Moulinex DD4521 Easychef Frullatore ad Immersione 2 in 1, 450W, Bicchiere 800ml e Tritatutto 500ml",
-      "url": "https://www.amazon.it/dp/B07PJVCWC2",
-      "immagine": "https://m.media-amazon.com/images/I/41RJxATAQZL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 27.8,
-      "prezzo_abituale": 51.99,
-      "minimo_storico": 27.8,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 47% sul listino (51,99 €). Amazon's Choice, venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:36:43+01:00"
-    },
-    {
-      "id": "B0D8BT4BRN",
-      "titolo": "Bose QuietComfort Earbuds Auricolari Wireless Bluetooth con ANC, Bianco Fumo",
-      "url": "https://www.amazon.it/dp/B0D8BT4BRN",
-      "immagine": "https://m.media-amazon.com/images/I/61SQij5URHL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 199.95,
-      "minimo_storico": 109,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 45% sul listino Bose (199,95 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T00:36:43+01:00"
     }
   ]
