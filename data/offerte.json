@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T08:35:44+01:00",
+  "aggiornato": "2026-12-23T09:02:32+01:00",
   "offerte": [
+    {
+      "id": "B0G346KJGS",
+      "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina, custodia e dentifricio, Nero",
+      "url": "https://www.amazon.it/dp/B0G346KJGS",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 69.98,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Non verificato",
+      "nota": "Nuovo minimo storico: prima 49,98 € (Amazon, CamelCamelCamel), media 69,98 €. Amazon indica 52,56 € come minimo degli ultimi 30 giorni (-24%).",
+      "trovata_il": "2026-12-23T09:02:32+01:00"
+    },
     {
       "id": "B0GQVH5YZT",
       "titolo": "Apple Custodia MagSafe in silicone per iPhone 17e - Blu salmastro",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 51% sul prezzo consigliato (80,99 €), 4,8★ su oltre 1.000 recensioni.",
-      "trovata_il": "2026-12-18T01:12:00+01:00"
-    },
-    {
-      "id": "B07HG1NWXY",
-      "titolo": "Braun TexStyle 3 SI3042VI Ferro da Stiro a Vapore, Piastra SuperCeramic, Getto 160 g/min, Viola",
-      "url": "https://www.amazon.it/dp/B07HG1NWXY",
-      "immagine": "https://m.media-amazon.com/images/I/51UlnUkfFcL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 34.99,
-      "prezzo_abituale": 57.9,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 40% sul listino (57,90 €) e -10% sotto il minimo degli ultimi 30 giorni (39,00 €).",
       "trovata_il": "2026-12-18T01:12:00+01:00"
     }
   ]
