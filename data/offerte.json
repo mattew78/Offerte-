@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-23T15:10:03+01:00",
+  "aggiornato": "2026-12-23T15:25:40+01:00",
   "offerte": [
+    {
+      "id": "B0HC7JV5DX",
+      "titolo": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e HDMI-ARC",
+      "url": "https://www.amazon.it/dp/B0HC7JV5DX",
+      "immagine": "https://m.media-amazon.com/images/I/61CL3jnC1DL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 249.95,
+      "prezzo_abituale": 299.95,
+      "minimo_storico": 249.95,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Primo sconto: minimo storico (prima sempre 299,95 €, anche come minimo 30 gg Amazon). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T15:25:40+01:00"
+    },
+    {
+      "id": "B0DGLBW7V7",
+      "titolo": "Cecotec Friggitrice ad Aria 6,5 L Cecofry&Grill Smokin' 6500, 2200W, con affumicatore",
+      "url": "https://www.amazon.it/dp/B0DGLBW7V7",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 56.9,
+      "prezzo_abituale": 66.73,
+      "minimo_storico": 56.9,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 59,90 €, media 66,73 € su CamelCamelCamel). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T15:25:40+01:00"
+    },
     {
       "id": "B0GLYRYKXJ",
       "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000 DuoSize Window, 2000W",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Confezione scorta da 16 testine originali (1,87 €/cad) al minimo degli ultimi 30 giorni (-57% sul listino di 69,99 €), venduto e spedito da Amazon (4,7★ su 562 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B0976YKYQD",
-      "titolo": "Oral-B Testine di Ricambio iO Ultimate Clean, Bianche, 4 Ricambi",
-      "url": "https://www.amazon.it/dp/B0976YKYQD",
-      "immagine": "https://m.media-amazon.com/images/I/712On4esT-L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "4 testine originali per serie iO al minimo degli ultimi 30 giorni (5,00 €/cad, -50% sul listino di 39,99 €), venduto e spedito da Amazon (4,5★ su 626 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B09TZWYF68",
-      "titolo": "HyperX Pulsefire Mat, Tappetino per Mouse da Gaming, Misura Medium",
-      "url": "https://www.amazon.it/dp/B09TZWYF68",
-      "immagine": "https://m.media-amazon.com/images/I/71Otg9z3fLL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 7.59,
-      "prezzo_abituale": 14.99,
-      "minimo_storico": 7.59,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Quasi a metà prezzo (-49% sul listino di 14,99 €), venduto e spedito da Amazon (4,5★ su 1.049 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
