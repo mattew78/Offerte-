@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T13:39:57+01:00",
+  "aggiornato": "2026-12-23T14:08:45+01:00",
   "offerte": [
+    {
+      "id": "B06XXGZRHF",
+      "titolo": "Rowenta Brush Activ Premium Care, spazzola ad aria calda, CF9540",
+      "url": "https://www.amazon.it/dp/B06XXGZRHF",
+      "immagine": "https://m.media-amazon.com/images/I/61JLOanpTuL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 66.9,
+      "minimo_storico": 31.84,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo delle ultime 2 settimane (66,90 €), vicino al minimo recente (38,94 € il 07/12; minimo storico 31,84 € nel 2022). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T14:08:45+01:00"
+    },
     {
       "id": "B0H2SD33YY",
       "titolo": "Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9110si Nero",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Alimentatore originale Samsung GaN 25W a -41% sul listino (22,90 €), venduto e spedito da Amazon (4,6★ su 1.728 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B0H95FDY39",
-      "titolo": "Ninja CRISPi Friggitrice ad aria 4 in 1, 3,8 l + 2,3 l, 1700 W, Stone Grey (FN201EUSD2)",
-      "url": "https://www.amazon.it/dp/B0H95FDY39",
-      "immagine": "https://m.media-amazon.com/images/I/71eyAJ5+gXL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109.99,
-      "prezzo_abituale": 179.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo degli ultimi 30 giorni (109,99 €, -39% sul listino di 179,99 €), con 2 contenitori in vetro e coperchi, venduto e spedito da Amazon (4,4★ su 178 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
