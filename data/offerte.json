@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T20:33:17+01:00",
+  "aggiornato": "2026-12-23T21:08:59+01:00",
   "offerte": [
+    {
+      "id": "B0GMH82CGG",
+      "titolo": "roborock Qrevo Edge 2, robot aspirapolvere e lavapavimenti 25.000 Pa, bianco",
+      "url": "https://www.amazon.it/dp/B0GMH82CGG",
+      "immagine": "https://m.media-amazon.com/images/I/61oXR12m2eL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 479.99,
+      "prezzo_abituale": 763.99,
+      "minimo_storico": 479.99,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Nuovo minimo storico: prima 549,99 € (Camel), media 763,99 €",
+      "trovata_il": "2026-12-23T21:08:59+01:00"
+    },
     {
       "id": "B08QNST4HV",
       "titolo": "It Takes Two (PS4/PS5), edizione italiana",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico verificato su TracciaPrezzo (prezzo abituale 340,68 €, listino 384,40 €). Disponibilità immediata.",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
-    },
-    {
-      "id": "B0DHHG7P99",
-      "titolo": "Rowenta X-Clean 10, Lavapavimenti Senza Fili GZ7540, Autonomia 60 min, Autopulizia e Asciugatura",
-      "url": "https://www.amazon.it/dp/B0DHHG7P99",
-      "immagine": "https://m.media-amazon.com/images/I/516Xz9sxgQL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 349.99,
-      "prezzo_abituale": 436.86,
-      "minimo_storico": 349.99,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (ribassato rispetto ai 359,99 € precedenti; media 436,86 €, listino 549,99 €).",
       "trovata_il": "2026-12-18T02:08:39+01:00"
     }
   ]
