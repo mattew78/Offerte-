@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T05:01:09+01:00",
+  "aggiornato": "2026-12-23T05:15:58+01:00",
   "offerte": [
+    {
+      "id": "B0FDW2GFT9",
+      "titolo": "XIAOMI 5 Robot aspirapolvere con lavaggio, 20000 Pa, navigazione dToF",
+      "url": "https://www.amazon.it/dp/B0FDW2GFT9",
+      "immagine": "https://m.media-amazon.com/images/I/61HNj9FX1RL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 347,
+      "prezzo_abituale": 521.12,
+      "minimo_storico": 347,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prima 462,02 € su CamelCamelCamel), media 521,12 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T05:15:58+01:00"
+    },
     {
       "id": "B0HGLMZTXR",
       "titolo": "Rowenta Express Steam, Ferro a Vapore, Piastra Microsteam 350, DW4347",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 47% sul listino (84,99 €), al minimo degli ultimi 30 giorni. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:58:00+01:00"
-    },
-    {
-      "id": "B0DQVFFXN2",
-      "titolo": "Braun Serie 3 Rasoio Elettrico Barba Proskin, 3040s Nero e Blu Notte",
-      "url": "https://www.amazon.it/dp/B0DQVFFXN2",
-      "immagine": "https://m.media-amazon.com/images/I/71jTOZGxylL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.19,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 69.19,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 47% sul listino (129,99 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T00:58:00+01:00"
     }
   ]
