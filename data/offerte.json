@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T17:35:23+01:00",
+  "aggiornato": "2026-12-23T20:02:12+01:00",
   "offerte": [
+    {
+      "id": "B0FJMJHTY4",
+      "titolo": "Moulinex Easy Press AT740H, tritatutto elettrico 600W, 500 ml",
+      "url": "https://www.amazon.it/dp/B0FJMJHTY4",
+      "immagine": "https://m.media-amazon.com/images/I/61k1v9jRQDL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 29.99,
+      "prezzo_abituale": 49.99,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-40% sul prezzo abituale 49,99 €, venduto e spedito da Amazon",
+      "trovata_il": "2026-12-23T20:02:12+01:00"
+    },
     {
       "id": "B07TP62GWK",
       "titolo": "TP-Link Deco E4 Sistema Mesh Wi-Fi AC1200, Router/Access Point, 1 pz",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Scelta Amazon, -43% sul prezzo consigliato (140,99 €), 4,8★ su 390 recensioni, microSD Express 256 GB compatibile Nintendo Switch 2.",
-      "trovata_il": "2026-12-18T01:55:00+01:00"
-    },
-    {
-      "id": "B0DFNWC8PW",
-      "titolo": "Amazon Ember Serie 4 da 50\" con Fire TV (Ultimo Modello), Smart TV 4K UHD, HDR10+, Dolby Audio, Telecomando Alexa",
-      "url": "https://www.amazon.it/dp/B0DFNWC8PW",
-      "immagine": "https://m.media-amazon.com/images/I/614up5PE-JL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 339.99,
-      "prezzo_abituale": 599.99,
-      "minimo_storico": 339.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Smart TV 4K UHD da 50\" con Fire TV integrata, -43% sul prezzo consigliato (599,99 €), oltre 400 acquistati nell'ultimo mese.",
       "trovata_il": "2026-12-18T01:55:00+01:00"
     }
   ]
