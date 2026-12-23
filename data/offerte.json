@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T05:15:58+01:00",
+  "aggiornato": "2026-12-23T06:48:55+01:00",
   "offerte": [
+    {
+      "id": "B0CKML3W6R",
+      "titolo": "Insta360 Ace Pro - Action cam 4K Co-coprogettata con Leica",
+      "url": "https://www.amazon.it/dp/B0CKML3W6R",
+      "immagine": "https://m.media-amazon.com/images/I/61Urtezh3AL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199,
+      "prezzo_abituale": 323.22,
+      "minimo_storico": 199,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Insta360 Direct Store (spedito da Amazon)",
+      "nota": "Al minimo storico (199 €, media 323,22 € su CamelCamelCamel; listino 329,99 €). Store ufficiale Insta360, spedito da Amazon.",
+      "trovata_il": "2026-12-23T06:48:55+01:00"
+    },
     {
       "id": "B0FDW2GFT9",
       "titolo": "XIAOMI 5 Robot aspirapolvere con lavaggio, 20000 Pa, navigazione dToF",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 53% sul listino (599,99 €), ultimi pezzi disponibili. Spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:58:00+01:00"
-    },
-    {
-      "id": "B0F9X78DHC",
-      "titolo": "Braun Serie 3 Rasoio Elettrico Barba Uomo 310s Nero e Blu Notte",
-      "url": "https://www.amazon.it/dp/B0F9X78DHC",
-      "immagine": "https://m.media-amazon.com/images/I/819oMg2vPiL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 44.99,
-      "prezzo_abituale": 84.99,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 47% sul listino (84,99 €), al minimo degli ultimi 30 giorni. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T00:58:00+01:00"
     }
   ]
