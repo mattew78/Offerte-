@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T15:48:45+01:00",
+  "aggiornato": "2026-12-23T17:20:33+01:00",
   "offerte": [
+    {
+      "id": "B0HJZ77YYP",
+      "titolo": "Fretta Estrattore di succo a freddo 200W, bocca 108 mm, 1 L, senza BPA",
+      "url": "https://www.amazon.it/dp/B0HJZ77YYP",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 159.99,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Fretta (marchio, venditore terzo)",
+      "nota": "Offerta a tempo: -50% sul prezzo più basso degli ultimi 30 giorni (159,99 €), 4,6 stelle su 924 recensioni",
+      "trovata_il": "2026-12-23T17:20:33+01:00"
+    },
     {
       "id": "B0FGPDXKP6",
       "titolo": "JVC Nearphones HA-NP1T cuffie wireless earcuff, Bluetooth 5.3, multipoint, 24h, Pearl Edition Salty Olive",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Rasoio elettrico Braun Series 5 Made in Germany, -41% sul prezzo consigliato (99,99 €), venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T01:55:00+01:00"
-    },
-    {
-      "id": "B0GQPXFFQS",
-      "titolo": "Oral-B Testine di Ricambio Pro Sensitive Clean, Bianche, 12 Ricambi",
-      "url": "https://www.amazon.it/dp/B0GQPXFFQS",
-      "immagine": "https://m.media-amazon.com/images/I/81Q5lelZrTL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 23.9,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 23.9,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo: 12 testine originali a 1,99 €/cad, -60% sul listino (59,99 €) e -15% sotto il minimo degli ultimi 30 giorni (27,99 €), 4,7★ su 2.561 recensioni.",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
 }
