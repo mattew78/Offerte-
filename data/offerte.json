@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T15:25:40+01:00",
+  "aggiornato": "2026-12-23T15:40:03+01:00",
   "offerte": [
+    {
+      "id": "B092JM5ZHW",
+      "titolo": "Ariete Tritatutto Vintage 438, tritaverdure e tritaghiaccio elettrico 400W, 600 ml, Verde",
+      "url": "https://www.amazon.it/dp/B092JM5ZHW",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 17.99,
+      "prezzo_abituale": 28.99,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 22,94 €, media 28,99 € su CamelCamelCamel; listino 35 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T15:40:03+01:00"
+    },
     {
       "id": "B0HC7JV5DX",
       "titolo": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e HDMI-ARC",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo degli ultimi 30 giorni (39,98 €, -69% sul listino di 129,99 €) con custodia inclusa, venduto e spedito da Amazon (4,4★ su 456 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B0GNN2W5S4",
-      "titolo": "Oral-B Testine di Ricambio Pro Precision Clean, Bianche, 16 Ricambi",
-      "url": "https://www.amazon.it/dp/B0GNN2W5S4",
-      "immagine": "https://m.media-amazon.com/images/I/81-o2p1gDVL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.99,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Confezione scorta da 16 testine originali (1,87 €/cad) al minimo degli ultimi 30 giorni (-57% sul listino di 69,99 €), venduto e spedito da Amazon (4,7★ su 562 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
