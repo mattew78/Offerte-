@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T02:07:20+01:00",
+  "aggiornato": "2026-12-23T02:51:10+01:00",
   "offerte": [
+    {
+      "id": "B0CJLWYSFH",
+      "titolo": "Haier Multi Beverage I-Master Serie 5, programmi multipli per caffè, cioccolata calda, tè e infusi, Nero",
+      "url": "https://www.amazon.it/dp/B0CJLWYSFH",
+      "immagine": "https://m.media-amazon.com/images/I/61cbwmljKOL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 73.04,
+      "prezzo_abituale": 96.76,
+      "minimo_storico": 79,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: il prezzo più basso di Amazon era 79 € e la media 96,76 € (CamelCamelCamel). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-23T02:51:10+01:00"
+    },
     {
       "id": "B0HLG75WWV",
       "titolo": "Tapo RV30 Max Turbo Robot Aspirapolvere Lavapavimenti con Mappatura 25000Pa",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 45% sul listino Bose (199,95 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:36:43+01:00"
-    },
-    {
-      "id": "B08G1RSDZJ",
-      "titolo": "Moulinex DJ5201 Moulinette Essential Tritatutto Compatto 300W, 400ml, 4 Lame, Bianco",
-      "url": "https://www.amazon.it/dp/B08G1RSDZJ",
-      "immagine": "https://m.media-amazon.com/images/I/61yzoeKsESL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 24.9,
-      "prezzo_abituale": 44.99,
-      "minimo_storico": 24.9,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 45% sul listino (44,99 €). Amazon's Choice, venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T00:36:43+01:00"
     }
   ]
