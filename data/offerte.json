@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T09:51:44+01:00",
+  "aggiornato": "2026-12-23T10:04:24+01:00",
   "offerte": [
+    {
+      "id": "B0FFNBS1GV",
+      "titolo": "Double Dragon Revive - Deluxe Edition",
+      "url": "https://www.amazon.it/dp/B0FFNBS1GV",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 21.22,
+      "prezzo_abituale": 26.96,
+      "minimo_storico": 20.49,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (20,49 € il 18/12, media 90 gg 26,96 € su Prezzaffari). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T10:04:24+01:00"
+    },
     {
       "id": "B0BX4H22WJ",
       "titolo": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS (PS5)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto reale del 51% sul listino (189,99 €), Amazon's Choice (4,4★ su 2.565 recensioni).",
-      "trovata_il": "2026-12-18T01:12:00+01:00"
-    },
-    {
-      "id": "B0BSFFJN93",
-      "titolo": "TP-Link Deco X50-PoE Sistema Mesh Wi-Fi 6 AX3000Mbps Dual-Band (1pz, porta 2.5 Gbps, PoE)",
-      "url": "https://www.amazon.it/dp/B0BSFFJN93",
-      "immagine": "https://m.media-amazon.com/images/I/511LklB+kuL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 89.99,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 89.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "TP-Link IT / Amazon",
-      "nota": "Sconto del 40% sul listino (149,99 €), al prezzo più basso degli ultimi 30 giorni. Amazon's Choice (4,5★ su 8.398 recensioni).",
       "trovata_il": "2026-12-18T01:12:00+01:00"
     }
   ]
