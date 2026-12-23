@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T00:10:24+01:00",
+  "aggiornato": "2026-12-23T01:49:53+01:00",
   "offerte": [
+    {
+      "id": "B07W6G822T",
+      "titolo": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
+      "url": "https://www.amazon.it/dp/B07W6G822T",
+      "immagine": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 26.2,
+      "prezzo_abituale": 35,
+      "minimo_storico": 24.63,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo degli ultimi 12 mesi, vicino al minimo storico (24,63 €, ott 2025); media Amazon 35 € (CamelCamelCamel). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-23T01:49:53+01:00"
+    },
     {
       "id": "B0D6BFBLTK",
       "titolo": "CORSAIR iCUE LINK TITAN 360 RX RGB Dissipatore CPU a liquido, Nero",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Sconto del 41% sul listino (74,90 €), batte il minimo degli ultimi 30 giorni (44,99 €). Amazon's Choice.",
       "trovata_il": "2026-12-18T00:36:43+01:00"
-    },
-    {
-      "id": "B0GWMW2FLR",
-      "titolo": "LG Mini RGB 55 Pollici, Serie MRGB87 2026 Smart TV 4K - 55MRGB87B6B",
-      "url": "https://www.amazon.it/dp/B0GWMW2FLR",
-      "immagine": "https://m.media-amazon.com/images/I/81oDj0fZ8tL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 582.3,
-      "prezzo_abituale": 1399,
-      "minimo_storico": 582.3,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico su Amazon (batte il precedente minimo di 599 € e i 610,99 € su Idealo, -58% sul listino). Solo 3 pezzi rimasti.",
-      "trovata_il": "2026-12-18T00:23:39+01:00"
     }
   ]
 }
