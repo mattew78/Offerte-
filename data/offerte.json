@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T17:20:33+01:00",
+  "aggiornato": "2026-12-23T17:35:23+01:00",
   "offerte": [
+    {
+      "id": "B07TP62GWK",
+      "titolo": "TP-Link Deco E4 Sistema Mesh Wi-Fi AC1200, Router/Access Point, 1 pz",
+      "url": "https://www.amazon.it/dp/B07TP62GWK",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (34,99 €, eguagliato), media storica 45,39 €",
+      "trovata_il": "2026-12-23T17:35:23+01:00"
+    },
     {
       "id": "B0HJZ77YYP",
       "titolo": "Fretta Estrattore di succo a freddo 200W, bocca 108 mm, 1 L, senza BPA",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Smart TV 4K UHD da 50\" con Fire TV integrata, -43% sul prezzo consigliato (599,99 €), oltre 400 acquistati nell'ultimo mese.",
-      "trovata_il": "2026-12-18T01:55:00+01:00"
-    },
-    {
-      "id": "B0FTGKKTR9",
-      "titolo": "Braun Rasoio Elettrico Uomo Series 5, 52-A1000s, Blu, Senza Fili, Impermeabile, Made in Germany",
-      "url": "https://www.amazon.it/dp/B0FTGKKTR9",
-      "immagine": "https://m.media-amazon.com/images/I/713aC9tfA-L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 59.49,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 59.49,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Rasoio elettrico Braun Series 5 Made in Germany, -41% sul prezzo consigliato (99,99 €), venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T01:55:00+01:00"
     }
   ]
