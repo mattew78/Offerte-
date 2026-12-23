@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-23T04:24:03+01:00",
+  "aggiornato": "2026-12-23T05:01:09+01:00",
   "offerte": [
+    {
+      "id": "B0HGLMZTXR",
+      "titolo": "Rowenta Express Steam, Ferro a Vapore, Piastra Microsteam 350, DW4347",
+      "url": "https://www.amazon.it/dp/B0HGLMZTXR",
+      "immagine": "https://m.media-amazon.com/images/I/71vQK3CHEGL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 58.4,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari), media 90 giorni 58,40 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T05:01:09+01:00"
+    },
+    {
+      "id": "B089MZNT66",
+      "titolo": "Bialetti Moka Induction 2 tazze Rossa",
+      "url": "https://www.amazon.it/dp/B089MZNT66",
+      "immagine": "https://m.media-amazon.com/images/I/51hQgDejnLL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 20.9,
+      "prezzo_abituale": 31.6,
+      "minimo_storico": 20.9,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari), la settimana scorsa costava 37,99 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T05:01:09+01:00"
+    },
+    {
+      "id": "B0GMHCMVCP",
+      "titolo": "Philips OneBlade Original 360 lame di ricambio, 5 pezzi",
+      "url": "https://www.amazon.it/dp/B0GMHCMVCP",
+      "immagine": "https://m.media-amazon.com/images/I/81QPHrsKLPL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 34.99,
+      "prezzo_abituale": 48.34,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Prezzaffari), media 90 giorni 48,34 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T05:01:09+01:00"
+    },
     {
       "id": "B0FNWFJ8KK",
       "titolo": "Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8cm Anti-Groviglio (Grigio Champagne)",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Sconto del 47% sul listino (129,99 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T00:58:00+01:00"
-    },
-    {
-      "id": "B0C5QD5LN4",
-      "titolo": "BINNUNE Cuffie Gaming Wireless per PC/Ps5/Ps4, 2,4GHz Wireless+5.3 Bluetooth, Cuffie con Microfono Riduzione del Rumore 7.1 Qualità Audio Senza Perdita di Bassa Latenza, Durata di Oltre 120+ Ore",
-      "url": "https://www.amazon.it/dp/B0C5QD5LN4",
-      "immagine": "https://m.media-amazon.com/images/I/61hRL+nYz8L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 27.99,
-      "prezzo_abituale": 49.99,
-      "minimo_storico": 27.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 44% sul listino (49,99 €) per cuffie gaming wireless 2,4 GHz + Bluetooth. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:58:00+01:00"
-    },
-    {
-      "id": "B08F7SPS7J",
-      "titolo": "Braun Serie 9 Pro+ Rasoio Elettrico Barba, Smartcare, 9665cc Grafite",
-      "url": "https://www.amazon.it/dp/B08F7SPS7J",
-      "immagine": "https://m.media-amazon.com/images/I/81afNnMBmvL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 329,
-      "prezzo_abituale": 559.99,
-      "minimo_storico": 329,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Top di gamma con stazione SmartCare al 41% di sconto sul listino (559,99 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:58:00+01:00"
-    },
-    {
-      "id": "B0B5XPR45B",
-      "titolo": "Oral-B iO 5 Spazzolino Elettrico con 1 Testina di Ricambio e Custodia, Nero",
-      "url": "https://www.amazon.it/dp/B0B5XPR45B",
-      "immagine": "https://m.media-amazon.com/images/I/81TMW1OzArL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 229.99,
-      "minimo_storico": 99.99,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 57% sul listino (229,99 €), vicinissimo al minimo storico. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:36:43+01:00"
     }
   ]
 }
