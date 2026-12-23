@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T21:08:59+01:00",
+  "aggiornato": "2026-12-23T21:34:36+01:00",
   "offerte": [
+    {
+      "id": "B0C9CPK4GL",
+      "titolo": "Anker Nano Power Bank 10000 mAh PD 30W con cavo USB-C integrato",
+      "url": "https://www.amazon.it/dp/B0C9CPK4GL",
+      "immagine": "https://m.media-amazon.com/images/I/21L6qUPSGHL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 37.76,
+      "minimo_storico": 28.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Vicino al minimo storico (28,99 € su Camel), listino 49,99 €",
+      "trovata_il": "2026-12-23T21:34:36+01:00"
+    },
     {
       "id": "B0GMH82CGG",
       "titolo": "roborock Qrevo Edge 2, robot aspirapolvere e lavapavimenti 25.000 Pa, bianco",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (ribassato rispetto ai 499 € precedenti; media 649 €, listino 619 €).",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
-    },
-    {
-      "id": "B08H21FRHR",
-      "titolo": "ASUS ROG THOR 1000W Platinum III, Alimentatore Gaming Modulare ATX 3.1, GaN MOSFET, Display OLED, Nero",
-      "url": "https://www.amazon.it/dp/B08H21FRHR",
-      "immagine": "https://m.media-amazon.com/images/I/81UobzlR4bL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 255.99,
-      "prezzo_abituale": 340.68,
-      "minimo_storico": 255.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico verificato su TracciaPrezzo (prezzo abituale 340,68 €, listino 384,40 €). Disponibilità immediata.",
       "trovata_il": "2026-12-18T02:08:39+01:00"
     }
   ]
