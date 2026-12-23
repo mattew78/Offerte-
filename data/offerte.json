@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T12:18:13+01:00",
+  "aggiornato": "2026-12-23T12:47:26+01:00",
   "offerte": [
+    {
+      "id": "B0GQVFJN6B",
+      "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 64GB, 4GB RAM, Chrome OS, Folio Stand e Tastiera inclusi",
+      "url": "https://www.amazon.it/dp/B0GQVFJN6B",
+      "immagine": "https://m.media-amazon.com/images/I/61Bg0BLpalL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 249,
+      "prezzo_abituale": 321.94,
+      "minimo_storico": 249,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (media 90 gg 321,94 € su Prezzaffari; minimo 30 gg Amazon 279 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T12:47:26+01:00"
+    },
     {
       "id": "B0GBXY2YKK",
       "titolo": "Cosori Twinfry Compact Friggitrice ad Aria 8,6 Litri, Air Fryer Ceramico",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Home & Cook - Italia (spedito da Amazon)",
       "nota": "Sconto reale del 43% sul minimo degli ultimi 30 giorni (34,99 €, listino 70,99 €), negozio ufficiale Rowenta spedito da Amazon (4,3★ su 1.982 recensioni).",
-      "trovata_il": "2026-12-18T01:26:00+01:00"
-    },
-    {
-      "id": "B0GCLM6XPY",
-      "titolo": "Oral-B iO 2, 2 Spazzolini Elettrici, 2 Testine di Ricambio, Nero e Rosa",
-      "url": "https://www.amazon.it/dp/B0GCLM6XPY",
-      "immagine": "https://m.media-amazon.com/images/I/81UbWZj8AVL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 68.89,
-      "prezzo_abituale": 199.99,
-      "minimo_storico": 68.89,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Confezione doppia al minimo degli ultimi 30 giorni (68,89 €, ~34,45 € a spazzolino, -66% sul listino di 199,99 €), venduto e spedito da Amazon (4,6★ su 249 recensioni).",
       "trovata_il": "2026-12-18T01:26:00+01:00"
     }
   ]
