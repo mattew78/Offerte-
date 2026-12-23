@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T03:50:59+01:00",
+  "aggiornato": "2026-12-23T04:24:03+01:00",
   "offerte": [
+    {
+      "id": "B0FNWFJ8KK",
+      "titolo": "Lefant M210P Robot Aspirapolvere Ultra Sottile 7,8cm Anti-Groviglio (Grigio Champagne)",
+      "url": "https://www.amazon.it/dp/B0FNWFJ8KK",
+      "immagine": "https://m.media-amazon.com/images/I/61x4w8Rw5cL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 99.99,
+      "prezzo_abituale": 199.99,
+      "minimo_storico": 85.4,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Metà del prezzo più basso degli ultimi 30 giorni (199,99 €). Minimo storico 85,40 € a dicembre 2025.",
+      "trovata_il": "2026-12-23T04:24:03+01:00"
+    },
     {
       "id": "B0D35MQ16X",
       "titolo": "Bissell CrossWave OmniFind Aspirapolvere Senza Fili 4006N",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 57% sul listino (229,99 €), vicinissimo al minimo storico. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:36:43+01:00"
-    },
-    {
-      "id": "B09K1HJLZK",
-      "titolo": "Ring Spotlight Cam Plus Plug-In Telecamera di Sicurezza Esterna con Faretti LED, 1080p HD",
-      "url": "https://www.amazon.it/dp/B09K1HJLZK",
-      "immagine": "https://m.media-amazon.com/images/I/51eJMT+f6FL._SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 69.99,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 69.99,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 53% sul listino ufficiale Ring (149,99 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T00:36:43+01:00"
     }
   ]
