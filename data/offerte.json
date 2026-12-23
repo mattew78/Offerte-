@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T15:40:03+01:00",
+  "aggiornato": "2026-12-23T15:48:45+01:00",
   "offerte": [
+    {
+      "id": "B0FGPDXKP6",
+      "titolo": "JVC Nearphones HA-NP1T cuffie wireless earcuff, Bluetooth 5.3, multipoint, 24h, Pearl Edition Salty Olive",
+      "url": "https://www.amazon.it/dp/B0FGPDXKP6",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 69.99,
+      "prezzo_abituale": 105.21,
+      "minimo_storico": 69.99,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: prima 105,21 € (minimo 30 gg), 137 € a inizio dicembre",
+      "trovata_il": "2026-12-23T15:48:45+01:00"
+    },
     {
       "id": "B092JM5ZHW",
       "titolo": "Ariete Tritatutto Vintage 438, tritaverdure e tritaghiaccio elettrico 400W, 600 ml, Verde",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta a tempo: 12 testine originali a 1,99 €/cad, -60% sul listino (59,99 €) e -15% sotto il minimo degli ultimi 30 giorni (27,99 €), 4,7★ su 2.561 recensioni.",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B0G347KNJ1",
-      "titolo": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina di Ricambio, Custodia da Viaggio, Nero",
-      "url": "https://www.amazon.it/dp/B0G347KNJ1",
-      "immagine": "https://m.media-amazon.com/images/I/81X3HlSZHyL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.98,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 39.98,
-      "sconto_percentuale": 69,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo degli ultimi 30 giorni (39,98 €, -69% sul listino di 129,99 €) con custodia inclusa, venduto e spedito da Amazon (4,4★ su 456 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
