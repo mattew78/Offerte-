@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-23T10:32:13+01:00",
+  "aggiornato": "2026-12-23T11:49:24+01:00",
   "offerte": [
+    {
+      "id": "B0H98QZQ2J",
+      "titolo": "ECOVACS X11S OMNICYCLONE Robot Aspirapolvere Lavapavimenti 30000 Pa",
+      "url": "https://www.amazon.it/dp/B0H98QZQ2J",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 649,
+      "prezzo_abituale": 849.61,
+      "minimo_storico": 649,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 699 €, media 90 gg 849,61 € su Prezzaffari). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T11:49:24+01:00"
+    },
+    {
+      "id": "B0GCFH4M8Q",
+      "titolo": "ECOVACS WINBOT W3 OMNI Robot Lavavetri con Stazione Multifunzione",
+      "url": "https://www.amazon.it/dp/B0GCFH4M8Q",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 399,
+      "prezzo_abituale": 506.61,
+      "minimo_storico": 399,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 416,13 € il 2/12, media 90 gg 506,61 € su Prezzaffari). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T11:49:24+01:00"
+    },
     {
       "id": "B0FR6HZLPQ",
       "titolo": "DRAGON QUEST VII Reimagined (PS5)",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Offerta a tempo: -70% sul listino ufficiale Samsung (64,90 €) e nuovo minimo sotto i 20,99 € degli ultimi 30 giorni (4,6★ su 121 recensioni).",
-      "trovata_il": "2026-12-18T01:26:00+01:00"
-    },
-    {
-      "id": "B0CH8PHK9M",
-      "titolo": "Samsung Galaxy S Pen EJ-PX510B Penna originale per Galaxy Tab S9 FE / S9 FE+ e Tab S10 FE / S10 FE+, Grigia",
-      "url": "https://www.amazon.it/dp/B0CH8PHK9M",
-      "immagine": "https://m.media-amazon.com/images/I/41SblPX6tuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 26.63,
-      "prezzo_abituale": 54.9,
-      "minimo_storico": 26.63,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Penna originale Samsung al 51% di sconto rispetto al listino di 54,90 € (4,2★ su 854 recensioni).",
-      "trovata_il": "2026-12-18T01:26:00+01:00"
-    },
-    {
-      "id": "B0H7JCYNRV",
-      "titolo": "Philips Sonicare for Kids Spazzolino Elettrico Sonico Smart con app, 2 testine, Rosa (HX6600/51)",
-      "url": "https://www.amazon.it/dp/B0H7JCYNRV",
-      "immagine": "https://m.media-amazon.com/images/I/71czsX1b54L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 44.99,
-      "prezzo_abituale": 79.99,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo degli ultimi 30 giorni (-44% sul listino di 79,99 €), Amazon's Choice (4,9★ su 63 recensioni).",
       "trovata_il": "2026-12-18T01:26:00+01:00"
     }
   ]
