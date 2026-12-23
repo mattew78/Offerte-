@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T06:48:55+01:00",
+  "aggiornato": "2026-12-23T06:49:35+01:00",
   "offerte": [
+    {
+      "id": "B0F8P59ZYS",
+      "titolo": "iRobot soluzione detergente Roomba ad alta efficacia",
+      "url": "https://www.amazon.it/dp/B0F8P59ZYS",
+      "immagine": "https://m.media-amazon.com/images/I/61CkL3xz0aL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 18.9,
+      "prezzo_abituale": 25.77,
+      "minimo_storico": 18.9,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico venduto da Amazon (prima 22,36 €, media 25,77 € su CamelCamelCamel).",
+      "trovata_il": "2026-12-23T06:49:35+01:00"
+    },
     {
       "id": "B0CKML3W6R",
       "titolo": "Insta360 Ace Pro - Action cam 4K Co-coprogettata con Leica",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 57% sul listino (69,99 €), al minimo degli ultimi 30 giorni. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T00:58:00+01:00"
-    },
-    {
-      "id": "B0H2S9QLCF",
-      "titolo": "Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia,Smartcare 9150cce Nero",
-      "url": "https://www.amazon.it/dp/B0H2S9QLCF",
-      "immagine": "https://m.media-amazon.com/images/I/810Ru3ew8TL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 282.39,
-      "prezzo_abituale": 599.99,
-      "minimo_storico": 282.39,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 53% sul listino (599,99 €), ultimi pezzi disponibili. Spedito da Amazon.",
       "trovata_il": "2026-12-18T00:58:00+01:00"
     }
   ]
