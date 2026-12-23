@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T14:51:34+01:00",
+  "aggiornato": "2026-12-23T15:10:03+01:00",
   "offerte": [
+    {
+      "id": "B0GLYRYKXJ",
+      "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000 DuoSize Window, 2000W",
+      "url": "https://www.amazon.it/dp/B0GLYRYKXJ",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 80.99,
+      "prezzo_abituale": 95.77,
+      "minimo_storico": 80.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 85,00 €, media 90 gg 95,77 € su Prezzaffari). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T15:10:03+01:00"
+    },
     {
       "id": "B085D7MF2Z",
       "titolo": "BaByliss Perfect Finish 1000W Spazzola Asciugacapelli",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Quasi a metà prezzo (-49% sul listino di 14,99 €), venduto e spedito da Amazon (4,5★ su 1.049 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B07T99CGDF",
-      "titolo": "Samsung EP-DA705BBEGWW Cavo USB Type-C, 1 m, 60 W, Nero",
-      "url": "https://www.amazon.it/dp/B07T99CGDF",
-      "immagine": "https://m.media-amazon.com/images/I/61TARYNvxnL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 7.5,
-      "prezzo_abituale": 12.9,
-      "minimo_storico": 7.5,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cavo originale Samsung USB-C 60W a -42% sul listino (12,90 €), venduto e spedito da Amazon (4,5★ su 16.227 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
