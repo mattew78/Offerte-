@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-23T12:47:26+01:00",
+  "aggiornato": "2026-12-23T13:39:57+01:00",
   "offerte": [
+    {
+      "id": "B0H2SD33YY",
+      "titolo": "Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9110si Nero",
+      "url": "https://www.amazon.it/dp/B0H2SD33YY",
+      "immagine": "https://m.media-amazon.com/images/I/81VHdpf+1mL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 237.71,
+      "prezzo_abituale": 358.27,
+      "minimo_storico": 237.71,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: su CamelCamelCamel minimo 305,73 €, media 358,27 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T13:39:57+01:00"
+    },
+    {
+      "id": "B0DQVFFXN2",
+      "titolo": "Braun Serie 3 Rasoio Elettrico Barba Proskin, 3040s Nero e Blu Notte",
+      "url": "https://www.amazon.it/dp/B0DQVFFXN2",
+      "immagine": "https://m.media-amazon.com/images/I/71jTOZGxylL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 65.69,
+      "prezzo_abituale": 96.08,
+      "minimo_storico": 65.69,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto il minimo dei 30 giorni (69,19 €) e sotto il prezzo già segnalato il 18/12. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T13:39:57+01:00"
+    },
     {
       "id": "B0GQVFJN6B",
       "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 64GB, 4GB RAM, Chrome OS, Folio Stand e Tastiera inclusi",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo degli ultimi 30 giorni (109,99 €, -39% sul listino di 179,99 €), con 2 contenitori in vetro e coperchi, venduto e spedito da Amazon (4,4★ su 178 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B0HJBHCSHY",
-      "titolo": "Apple Custodia MagSafe in tessuto TechWoven per iPhone 18 Pro Max, Nero",
-      "url": "https://www.amazon.it/dp/B0HJBHCSHY",
-      "immagine": "https://m.media-amazon.com/images/I/81X9NUcQi0L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 51.9,
-      "prezzo_abituale": 69,
-      "minimo_storico": 51.9,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per la custodia ufficiale Apple MagSafe TechWoven (-25% sul listino di 69,00 €), venduto e spedito da Amazon (4,7★ su 936 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B001D6BMBQ",
-      "titolo": "ROWENTA FIRST CLASS DA1510 Ferro da stiro da viaggio, 1000 W, doppia tensione, custodia inclusa",
-      "url": "https://www.amazon.it/dp/B001D6BMBQ",
-      "immagine": "https://m.media-amazon.com/images/I/61B5il-ofrL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.99,
-      "prezzo_abituale": 34.99,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Home & Cook - Italia (spedito da Amazon)",
-      "nota": "Sconto reale del 43% sul minimo degli ultimi 30 giorni (34,99 €, listino 70,99 €), negozio ufficiale Rowenta spedito da Amazon (4,3★ su 1.982 recensioni).",
-      "trovata_il": "2026-12-18T01:26:00+01:00"
     }
   ]
 }
