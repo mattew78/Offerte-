@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T09:22:29+01:00",
+  "aggiornato": "2026-12-23T09:40:37+01:00",
   "offerte": [
+    {
+      "id": "B0H6QCMXDC",
+      "titolo": "Hasbro Games Junior Collection (Nintendo Switch)",
+      "url": "https://www.amazon.it/dp/B0H6QCMXDC",
+      "immagine": "https://m.media-amazon.com/images/I/81OzNRnOhlL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Uscito a novembre 2026, di solito 37-40 € (idealo); miglior prezzo visto su idealo.it 29,70 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-23T09:40:37+01:00"
+    },
     {
       "id": "B0DZPCGF7T",
       "titolo": "ASUS ROG STRIX 1000P GAMING, Alimentatore Modulare per PC, Bianco",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "TP-Link IT / Amazon",
       "nota": "Sconto del 40% sul listino (149,99 €), al prezzo più basso degli ultimi 30 giorni. Amazon's Choice (4,5★ su 8.398 recensioni).",
-      "trovata_il": "2026-12-18T01:12:00+01:00"
-    },
-    {
-      "id": "B0C14GFQL8",
-      "titolo": "HyperX Cloud Auricolari Gaming, Connettore a 90 Gradi, Cavo Antigroviglio, Microfono Integrato (PC/Switch/Mobile)",
-      "url": "https://www.amazon.it/dp/B0C14GFQL8",
-      "immagine": "https://m.media-amazon.com/images/I/61u03PfnL4L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 39.99,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo al 50% di sconto (listino 39,99 €), sotto il minimo degli ultimi 30 giorni (21,20 €).",
       "trovata_il": "2026-12-18T01:12:00+01:00"
     }
   ]
