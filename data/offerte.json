@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-23T21:34:36+01:00",
+  "aggiornato": "2026-12-23T23:04:03+01:00",
   "offerte": [
+    {
+      "id": "B0GHP6916T",
+      "titolo": "SCUF OMEGA controller wireless ad alte prestazioni per PS5 – Nero",
+      "url": "https://www.amazon.it/dp/B0GHP6916T",
+      "immagine": "https://m.media-amazon.com/images/I/71Uo3C-UH2L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 199.99,
+      "prezzo_abituale": 239.99,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: primo calo dal prezzo fisso di 239,99 € (minimo 30 gg 239,99 €).",
+      "trovata_il": "2026-12-23T23:04:03+01:00"
+    },
+    {
+      "id": "B0H1WXMGH6",
+      "titolo": "Cuisinart ClearView Friggitrice ad aria 8,5 L con finestra 280°, 8-in-1",
+      "url": "https://www.amazon.it/dp/B0H1WXMGH6",
+      "immagine": "https://m.media-amazon.com/images/I/71KlBjDlMJL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 111.9,
+      "prezzo_abituale": 139.9,
+      "minimo_storico": 111.9,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: minimo 30 gg era 139,90 €.",
+      "trovata_il": "2026-12-23T23:04:03+01:00"
+    },
     {
       "id": "B0C9CPK4GL",
       "titolo": "Anker Nano Power Bank 10000 mAh PD 30W con cavo USB-C integrato",
@@ -2969,36 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico verificato su TracciaPrezzo (prezzo abituale 525,51 €, listino 499,99 €). Ultimi pezzi disponibili.",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
-    },
-    {
-      "id": "B0CWVLR5YV",
-      "titolo": "Hisense AX5125H Soundbar 5.1.2, 500W, Subwoofer Wireless e 2 Speaker Posteriori, Dolby Atmos e DTS:X",
-      "url": "https://www.amazon.it/dp/B0CWVLR5YV",
-      "immagine": "https://m.media-amazon.com/images/I/81I5CEl3ltL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 241.32,
-      "prezzo_abituale": 349,
-      "minimo_storico": 241.32,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico verificato su TracciaPrezzo (prezzo abituale 349 €). Disponibilità immediata.",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
-    },
-    {
-      "id": "B0FRMV3487",
-      "titolo": "MOVA Mobius 60 Robot Aspirapolvere Lavapavimenti, Nero (Powered by Dreame)",
-      "url": "https://www.amazon.it/dp/B0FRMV3487",
-      "immagine": "https://m.media-amazon.com/images/I/61mhUL1XUwL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 474.05,
-      "prezzo_abituale": 649,
-      "minimo_storico": 474.05,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (ribassato rispetto ai 499 € precedenti; media 649 €, listino 619 €).",
       "trovata_il": "2026-12-18T02:08:39+01:00"
     }
   ]
