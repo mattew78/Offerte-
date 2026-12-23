@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T07:34:45+01:00",
+  "aggiornato": "2026-12-23T08:35:44+01:00",
   "offerte": [
+    {
+      "id": "B0GQVH5YZT",
+      "titolo": "Apple Custodia MagSafe in silicone per iPhone 17e - Blu salmastro",
+      "url": "https://www.amazon.it/dp/B0GQVH5YZT",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 27.64,
+      "prezzo_abituale": 59,
+      "minimo_storico": 27.64,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Custodia originale Apple a -53% sul prezzo Apple di 59 €. A marzo Amazon la vendeva a 53 €. Venduta e spedita da Amazon.",
+      "trovata_il": "2026-12-23T08:35:44+01:00"
+    },
     {
       "id": "B0F2J6B9ZK",
       "titolo": "Oral-B iO 3 Spazzolino Elettrico, 1 Testina, custodia da viaggio",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Sconto del 40% sul listino (57,90 €) e -10% sotto il minimo degli ultimi 30 giorni (39,00 €).",
-      "trovata_il": "2026-12-18T01:12:00+01:00"
-    },
-    {
-      "id": "B0FL7WH1LZ",
-      "titolo": "Cecotec Conga Rockstar Micro + Animal Aspirapolvere a Mano Senza Fili, 200W, 20 kPa, Motore Brushless",
-      "url": "https://www.amazon.it/dp/B0FL7WH1LZ",
-      "immagine": "https://m.media-amazon.com/images/I/6129zTEk1EL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.9,
-      "prezzo_abituale": 139,
-      "minimo_storico": 79.9,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sconto del 43% sul listino (139,00 €), aspirapolvere portatile brushless con accessori animali.",
       "trovata_il": "2026-12-18T01:12:00+01:00"
     }
   ]
