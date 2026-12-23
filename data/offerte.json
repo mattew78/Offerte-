@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T11:49:24+01:00",
+  "aggiornato": "2026-12-23T12:18:13+01:00",
   "offerte": [
+    {
+      "id": "B0GBXY2YKK",
+      "titolo": "Cosori Twinfry Compact Friggitrice ad Aria 8,6 Litri, Air Fryer Ceramico",
+      "url": "https://www.amazon.it/dp/B0GBXY2YKK",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 142.49,
+      "prezzo_abituale": 165.38,
+      "minimo_storico": 142.49,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 149,99 €, media 90 gg 165,38 € su Prezzaffari). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T12:18:13+01:00"
+    },
     {
       "id": "B0H98QZQ2J",
       "titolo": "ECOVACS X11S OMNICYCLONE Robot Aspirapolvere Lavapavimenti 30000 Pa",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Confezione doppia al minimo degli ultimi 30 giorni (68,89 €, ~34,45 € a spazzolino, -66% sul listino di 199,99 €), venduto e spedito da Amazon (4,6★ su 249 recensioni).",
-      "trovata_il": "2026-12-18T01:26:00+01:00"
-    },
-    {
-      "id": "B0H2D5YJFW",
-      "titolo": "Samsung Silicone Ring Magnet Case per Galaxy Z Flip8, Cream",
-      "url": "https://www.amazon.it/dp/B0H2D5YJFW",
-      "immagine": "https://m.media-amazon.com/images/I/61MA-p9XlUL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 19.52,
-      "prezzo_abituale": 64.9,
-      "minimo_storico": 19.52,
-      "sconto_percentuale": 70,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo: -70% sul listino ufficiale Samsung (64,90 €) e nuovo minimo sotto i 20,99 € degli ultimi 30 giorni (4,6★ su 121 recensioni).",
       "trovata_il": "2026-12-18T01:26:00+01:00"
     }
   ]
