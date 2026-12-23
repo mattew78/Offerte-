@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-23T14:08:45+01:00",
+  "aggiornato": "2026-12-23T14:51:34+01:00",
   "offerte": [
+    {
+      "id": "B085D7MF2Z",
+      "titolo": "BaByliss Perfect Finish 1000W Spazzola Asciugacapelli",
+      "url": "https://www.amazon.it/dp/B085D7MF2Z",
+      "immagine": "https://m.media-amazon.com/images/I/71oTv-wq1gL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 29.89,
+      "prezzo_abituale": 39.9,
+      "minimo_storico": 29.89,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (prima 29,90 €, media 34,42 € su CamelCamelCamel; minimo 30 gg Amazon 39,90 €). Venduto da Amazon.",
+      "trovata_il": "2026-12-23T14:51:34+01:00"
+    },
     {
       "id": "B06XXGZRHF",
       "titolo": "Rowenta Brush Activ Premium Care, spazzola ad aria calda, CF9540",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Cavo originale Samsung USB-C 60W a -42% sul listino (12,90 €), venduto e spedito da Amazon (4,5★ su 16.227 recensioni).",
-      "trovata_il": "2026-12-18T01:41:00+01:00"
-    },
-    {
-      "id": "B0CBDWQVSF",
-      "titolo": "Samsung Caricabatterie Super Fast Charging 25W GaN (senza cavo), Bianco",
-      "url": "https://www.amazon.it/dp/B0CBDWQVSF",
-      "immagine": "https://m.media-amazon.com/images/I/51Vi36HCsBL._AC_SL1200_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.54,
-      "prezzo_abituale": 22.9,
-      "minimo_storico": 13.54,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Alimentatore originale Samsung GaN 25W a -41% sul listino (22,90 €), venduto e spedito da Amazon (4,6★ su 1.728 recensioni).",
       "trovata_il": "2026-12-18T01:41:00+01:00"
     }
   ]
