@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T09:18:43+01:00",
+  "aggiornato": "2026-12-24T09:36:24+01:00",
   "offerte": [
+    {
+      "id": "B082KLQBD5",
+      "titolo": "Oakley Meta HSTN - Occhiali Smart Unisex - Transparente",
+      "url": "https://www.amazon.it/dp/B082KLQBD5",
+      "immagine": "https://m.media-amazon.com/images/I/61rLxYwZCpL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 259.5,
+      "prezzo_abituale": 419,
+      "minimo_storico": 259.5,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -15% sul prezzo più basso degli ultimi 30 giorni (305,29 €), listino 419 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-24T09:36:24+01:00"
+    },
     {
       "id": "B0GQZQ9NZ4",
       "titolo": "HP OmniBook 5 16-bp0001slx, Ryzen AI 5 330, 16 GB RAM, 512 GB SSD, 16\" 2K OLED, Copilot+ PC",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo 30 giorni e -44% rispetto al listino di 249,99 €. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:23:17+01:00"
-    },
-    {
-      "id": "B0CZPJ1HFP",
-      "titolo": "Ninja Double Stack XL SL400EU, Friggitrice ad Aria Verticale 9,5L, 6 Funzioni, Grigio",
-      "url": "https://www.amazon.it/dp/B0CZPJ1HFP",
-      "immagine": "https://m.media-amazon.com/images/I/71GTPUFlAnL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 149,
-      "prezzo_abituale": 260.93,
-      "minimo_storico": 149,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo (-43% rispetto al prezzo abituale ~261 €, 21 € sotto il minimo delle altre colorazioni). Venduto e spedito da Amazon (spedizione in 1-2 mesi).",
       "trovata_il": "2026-12-18T02:23:17+01:00"
     }
   ]
