@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T17:42:14+01:00",
+  "aggiornato": "2026-12-24T18:35:28+01:00",
   "offerte": [
+    {
+      "id": "B0C7CY6QDV",
+      "titolo": "Air Pro Deumidificatore Digitale 20L/Dì con App WiFi, Serbatoio 4L",
+      "url": "https://www.amazon.it/dp/B0C7CY6QDV",
+      "immagine": "https://m.media-amazon.com/images/I/71H1R8wY96L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 109.99,
+      "prezzo_abituale": 189.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Prime Brands Group IT (spedito da Amazon)",
+      "nota": "Segnalato da Telegram AmDiscount alle 18:07. 109,99 € contro il prezzo più basso degli ultimi 30 giorni indicato da Amazon di 189,99 € (-42%); prezzo consigliato 199,99 € (-45%). CamelCamelCamel fermo a novembre 2024 (minimo registrato 159,99 € del 20/11/2023, media 183,32 €), Prezzaffari senza scheda: minimo storico precedente recente non verificabile. Offerta a tempo fino al 27/12 alle 23:45.",
+      "trovata_il": "2026-12-24T18:35:28+01:00"
+    },
     {
       "id": "B09S9PMN5T",
       "titolo": "Salind Localizzatore GPS 4G Magnetico per Auto, Barche e Altri Veicoli",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Prezzaffari; -31% sulla media di 90 giorni (248,35 €) e sotto il prezzo più basso degli ultimi 30 giorni (180,49 €). Venduto da Amazon.",
       "trovata_il": "2026-12-18T03:50:36+01:00"
-    },
-    {
-      "id": "B0GV5YVVCD",
-      "titolo": "Amazon Kindle Paperwhite da 16 GB (ultimo modello): ora più sottile e leggero, schermo da 7”, luce calda, con pubblicità - Grafite",
-      "url": "https://www.amazon.it/dp/B0GV5YVVCD",
-      "immagine": "https://m.media-amazon.com/images/I/71kydFRnryL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 174.99,
-      "prezzo_abituale": 208.31,
-      "minimo_storico": 174.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Prezzaffari; -17% sul prezzo più basso degli ultimi 30 giorni (209,99 €) e -16% sulla media di 90 giorni (208,31 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-18T03:42:40+01:00"
     }
   ]
 }
