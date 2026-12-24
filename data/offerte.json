@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-24T15:10:42+01:00",
+  "aggiornato": "2026-12-24T15:28:27+01:00",
   "offerte": [
+    {
+      "id": "B09MR2WT87",
+      "titolo": "Philips SPK7207 Mouse con cavo 1200 dpi, clic silenzioso",
+      "url": "https://www.amazon.it/dp/B09MR2WT87",
+      "immagine": "https://m.media-amazon.com/images/I/21w8v-TLWEL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 5.9,
+      "prezzo_abituale": 10.6,
+      "minimo_storico": 5.9,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -44% su 10,60 € (a novembre Amazon lo vendeva a 14,10 € secondo CamelCamelCamel). Venduto da Amazon.",
+      "trovata_il": "2026-12-24T15:28:27+01:00"
+    },
+    {
+      "id": "B0GH5QMCJG",
+      "titolo": "UGREEN Nexode Air 65W caricatore USB-C 2 porte",
+      "url": "https://www.amazon.it/dp/B0GH5QMCJG",
+      "immagine": "https://m.media-amazon.com/images/I/51u2N+Y-Y9L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "UGREEN GROUP LIMITED UK (store ufficiale)",
+      "nota": "Nuovo minimo storico: prima sempre a 39,99 € (Prezzaffari). Store ufficiale UGREEN.",
+      "trovata_il": "2026-12-24T15:28:27+01:00"
+    },
     {
       "id": "B0HJK1DX4W",
       "titolo": "MERCUSYS MA47BE Scheda di rete PCIe Wi-Fi 7 BE9300 con Bluetooth 5.4",
@@ -2961,36 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Praticamente al minimo storico (99,96 €; -58% sul listino di 239,99 €, media 147,37 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0D5D7GPR7",
-      "titolo": "Oral-B iO 9 Spazzolino Elettrico Nero con 3 Testine di Ricambio e Custodia",
-      "url": "https://www.amazon.it/dp/B0D5D7GPR7",
-      "immagine": "https://m.media-amazon.com/images/I/81MRPCGhvIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199.98,
-      "prezzo_abituale": 252.91,
-      "minimo_storico": 199.98,
-      "sconto_percentuale": 52,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (-52% sul listino di 419,99 €, media Amazon 252,91 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0DWKBMSWG",
-      "titolo": "Roborock Q10 S5+ Set Robot Aspirapolvere Lavapavimenti 10.000 Pa, Nero",
-      "url": "https://www.amazon.it/dp/B0DWKBMSWG",
-      "immagine": "https://m.media-amazon.com/images/I/61YKEp2EjrL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199,
-      "prezzo_abituale": 439.99,
-      "minimo_storico": 199,
-      "sconto_percentuale": 55,
-      "tipo": "offerta",
-      "venditore": "Roborock Official EU (spedito da Amazon)",
-      "nota": "Al minimo 30 giorni (-55% sul listino di 439,99 €). Venduto da Roborock Official EU e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
