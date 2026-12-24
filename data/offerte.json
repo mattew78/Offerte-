@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T11:53:07+01:00",
+  "aggiornato": "2026-12-24T13:17:40+01:00",
   "offerte": [
+    {
+      "id": "B0GJTMMWRS",
+      "titolo": "Apple AirTag (2a generazione) confezione da 4",
+      "url": "https://www.amazon.it/dp/B0GJTMMWRS",
+      "immagine": "https://m.media-amazon.com/images/I/41Rq+BSU0tL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 89,
+      "prezzo_abituale": 119,
+      "minimo_storico": 89,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna al minimo storico (89 € del 26/11); da settimane stabile a 119 €, media 90gg 109 €.",
+      "trovata_il": "2026-12-24T13:17:40+01:00"
+    },
     {
       "id": "B0H33F2KQ2",
       "titolo": "Energizer Alkaline Power, pile alcaline (confezione maxi)",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo 30 giorni (-41% sul listino di 169 €, precedente 119 €). Offerta a tempo su Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0C8187TV9",
-      "titolo": "Sony PS5 Marvel's Spider-Man 2",
-      "url": "https://www.amazon.it/dp/B0C8187TV9",
-      "immagine": "https://m.media-amazon.com/images/I/81qBiCSoegL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.97,
-      "prezzo_abituale": 56.47,
-      "minimo_storico": 39.9,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Praticamente al minimo storico (39,90 €; -50% sul listino di 79,99 €, media 56,47 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
