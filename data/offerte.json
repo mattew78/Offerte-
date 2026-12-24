@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-24T10:55:33+01:00",
+  "aggiornato": "2026-12-24T11:06:18+01:00",
   "offerte": [
+    {
+      "id": "B0FJB383LS",
+      "titolo": "Bialetti Tumbler Termico Stranger Things 600 ml, tappo con cannuccia, si illumina al buio",
+      "url": "https://www.amazon.it/dp/B0FJB383LS",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 9.9,
+      "prezzo_abituale": 29.9,
+      "minimo_storico": 9.9,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "-67% sul listino (29,90 €); Amazon lo vendeva a 28,69 € (CamelCamelCamel). Minimo storico, segnalato come errore di prezzo: potrebbe sparire presto.",
+      "trovata_il": "2026-12-24T11:06:18+01:00"
+    },
     {
       "id": "B00006J4FE",
       "titolo": "HAMA Presa multipla a 6 vie con interruttore",
@@ -2979,21 +2993,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "-40% sul prezzo consigliato di 329,99 € (risparmio 130,99 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:42:28+01:00"
-    },
-    {
-      "id": "B0BCH4MCDZ",
-      "titolo": "Kenwood Passaverdura KAT20.000GY in metallo con griglie, accessorio robot da cucina",
-      "url": "https://www.amazon.it/dp/B0BCH4MCDZ",
-      "immagine": "https://m.media-amazon.com/images/I/71EIX6PE8YL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.9,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 79.9,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (-39% rispetto al prezzo abituale e di listino di 129,99 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:42:28+01:00"
     }
   ]
