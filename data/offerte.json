@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-24T11:18:43+01:00",
+  "aggiornato": "2026-12-24T11:53:07+01:00",
   "offerte": [
+    {
+      "id": "B0H33F2KQ2",
+      "titolo": "Energizer Alkaline Power, pile alcaline (confezione maxi)",
+      "url": "https://www.amazon.it/dp/B0H33F2KQ2",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 28.79,
+      "prezzo_abituale": 39.98,
+      "minimo_storico": 28.79,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -28% sul minimo dei 30 giorni (39,98 €); con Iscriviti e risparmia scende a 24,47 € (-39%). Venduto da Amazon.",
+      "trovata_il": "2026-12-24T11:53:07+01:00"
+    },
     {
       "id": "B0BX98STTD",
       "titolo": "Lexar Scheda microSDXC 128 GB UHS-I con adattatore SD",
@@ -2978,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Praticamente al minimo storico (39,90 €; -50% sul listino di 79,99 €, media 56,47 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0FS26MCHL",
-      "titolo": "Turtle Beach Afterglow Wave Controller wireless RGB Nintendo Switch 2, Blu",
-      "url": "https://www.amazon.it/dp/B0FS26MCHL",
-      "immagine": "https://m.media-amazon.com/images/I/71rca9mk5iL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 64.99,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (-15 € rispetto al precedente minimo Amazon di 54,99 €, media 63,05 €, -38% sul listino). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:42:28+01:00"
     }
   ]
 }
