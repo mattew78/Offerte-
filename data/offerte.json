@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T16:55:23+01:00",
+  "aggiornato": "2026-12-24T17:11:47+01:00",
   "offerte": [
+    {
+      "id": "B0GLNVNGHJ",
+      "titolo": "ECOVACS X12 OMNICYCLONE Care Complete Robot Aspirapolvere Lavapavimenti",
+      "url": "https://www.amazon.it/dp/B0GLNVNGHJ",
+      "immagine": "https://m.media-amazon.com/images/I/71Nj3cHYNTL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 599.0,
+      "prezzo_abituale": 999.0,
+      "minimo_storico": 599.0,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
+      "nota": "Segnalato da Telegram minimostorico alle 17:04 come minimo storico. 599 € contro il prezzo abituale di 999 € tenuto da metà novembre a metà dicembre 2026 (-40%); minimo 30 giorni Amazon 994,79 € (-39,8%). Prezzaffari: minimo di sempre 599 € (02/11/2026, ripetuto nelle settimane del 02/11 e del 09/11), poi 999 € fino alla settimana del 14/12; media 90 giorni 940,90 €. Tornato al minimo storico nella settimana del 21/12, offerta a tempo.",
+      "trovata_il": "2026-12-24T17:11:47+01:00"
+    },
     {
       "id": "B0FWJCRZ6G",
       "titolo": "Wowlink 2026 Upgraded Mini Proiettore con WiFi 6 Bluetooth 5.4",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Tornato al minimo storico di 189,51 € (19/11), pari al minimo degli ultimi 30 giorni; -16% sulla media di 224,45 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-18T03:25:45+01:00"
-    },
-    {
-      "id": "B0GH5FW4GZ",
-      "titolo": "ECOVACS WINBOT Mini 2 Robot Lavavetri",
-      "url": "https://www.amazon.it/dp/B0GH5FW4GZ",
-      "immagine": "https://m.media-amazon.com/images/I/51kMInMZFiL._AC_SL1371_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 172.55,
-      "prezzo_abituale": 196.53,
-      "minimo_storico": 171.47,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico di 171,47 € (6/10), più basso dei 179,55 € già segnalati il 10/12. Venduto da Amazon.",
       "trovata_il": "2026-12-18T03:25:45+01:00"
     }
   ]
