@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T13:17:40+01:00",
+  "aggiornato": "2026-12-24T13:34:46+01:00",
   "offerte": [
+    {
+      "id": "B0GQVRDC2K",
+      "titolo": "Lenovo Duet Chromebook 11\" Touch, 128GB, 8GB RAM, con penna e tastiera",
+      "url": "https://www.amazon.it/dp/B0GQVRDC2K",
+      "immagine": "https://m.media-amazon.com/images/I/61Bg0BLpalL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 329,
+      "prezzo_abituale": 396.58,
+      "minimo_storico": 329,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): media 90gg 396,58 €, minimo 30gg Amazon 349 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-24T13:34:46+01:00"
+    },
     {
       "id": "B0GJTMMWRS",
       "titolo": "Apple AirTag (2a generazione) confezione da 4",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "AnkerDirect IT (spedito da Amazon)",
       "nota": "Al minimo 30 giorni (-46% sul listino di 699 €). Venduto da AnkerDirect IT e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0GTQNYGRL",
-      "titolo": "Dreame R10s Lite-A Aspirapolvere Senza Fili 25.000 Pa, Pieghevole",
-      "url": "https://www.amazon.it/dp/B0GTQNYGRL",
-      "immagine": "https://m.media-amazon.com/images/I/61CG2FxR3qL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99,
-      "prezzo_abituale": 169,
-      "minimo_storico": 99,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo 30 giorni (-41% sul listino di 169 €, precedente 119 €). Offerta a tempo su Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
