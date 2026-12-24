@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T19:19:46+01:00",
+  "aggiornato": "2026-12-24T19:36:54+01:00",
   "offerte": [
+    {
+      "id": "B0GV674LSF",
+      "titolo": "Amazon Kindle Paperwhite Signature Edition (ultimo modello), 32 GB, Grafite",
+      "url": "https://www.amazon.it/dp/B0GV674LSF",
+      "immagine": "https://m.media-amazon.com/images/I/7104LDRoeaL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 219.99,
+      "prezzo_abituale": 259.99,
+      "minimo_storico": 219.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari (media degli ultimi 90 giorni 255,05 €). 219,99 € contro i 259,99 € del prezzo più basso degli ultimi 30 giorni indicato da Amazon (-15%). Nelle Offerte del giorno di Amazon.",
+      "trovata_il": "2026-12-24T19:36:54+01:00"
+    },
     {
       "id": "B0HJL3MF5K",
       "titolo": "Proiettore 1080P 4K con WiFi 6 e Bluetooth, app integrate (2027 Upgraded)",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo precedente di 84,99 € (Prezzaffari, 23/11/2026) e sotto il prezzo più basso degli ultimi 30 giorni (84,99 €). -19% sulla media di 90 giorni (98,73 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-18T04:06:52+01:00"
-    },
-    {
-      "id": "B0H7LBJK7F",
-      "titolo": "Dyson Supersonic Origin™ Asciugacapelli",
-      "url": "https://www.amazon.it/dp/B0H7LBJK7F",
-      "immagine": "https://m.media-amazon.com/images/I/617lLTRg1PL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 215.0,
-      "prezzo_abituale": 281.09,
-      "minimo_storico": 215.0,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Prezzaffari; -24% sulla media di 90 giorni (281,09 €), sotto il prezzo più basso degli ultimi 30 giorni (227 €) e -28% sul prezzo consigliato (299 €). Venduto da Amazon.",
       "trovata_il": "2026-12-18T04:06:52+01:00"
     }
   ]
