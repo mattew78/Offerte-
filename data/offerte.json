@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T05:07:26+01:00",
+  "aggiornato": "2026-12-24T09:01:45+01:00",
   "offerte": [
+    {
+      "id": "B0BKQPRXC4",
+      "titolo": "Trust GXT Wezz 2.0 Casse PC Gaming con Illuminazione LED RGB, 12W",
+      "url": "https://www.amazon.it/dp/B0BKQPRXC4",
+      "immagine": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS3_bMFvtDR0H6WioOo0rEdL1NhTvwoRyWCJ1nzj4sIsElY08tQl47H1ZkCtZ-goZzc8aY7Kbvm-h4vmmgwvwKdGxM1NPNKtACBlE_reT1agdupNLHon99YoVpa",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.08,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 24.08,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima 26,99 € (Camel), media Amazon 32,96 €. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-24T09:01:45+01:00"
+    },
     {
       "id": "B0CQMHY4XZ",
       "titolo": "Ambi Pur 3Volution Profumatore Elettrico, 4 Ricariche, Giglio",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "ElectroSmart Italia (spedito da Amazon)",
       "nota": "Minimo storico verificato su TracciaPrezzo (-47% rispetto al prezzo abituale di 360 €). Spedito da Amazon, ultimi pezzi.",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
-    },
-    {
-      "id": "B0FTG49DJ6",
-      "titolo": "deleyCON Cavo HDMI 2.1 8K 10m Ultra High Speed 48 Gbps per PS5, Xbox, TV e Monitor 4K@120Hz",
-      "url": "https://www.amazon.it/dp/B0FTG49DJ6",
-      "immagine": "https://m.media-amazon.com/images/I/71ttw0boroL._SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.4,
-      "prezzo_abituale": 34.32,
-      "minimo_storico": 19.4,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "MEMORYKING (spedito da Amazon)",
-      "nota": "Sconto del 43% rispetto al prezzo abituale di 34,32 €. Spedito da Amazon, disponibilità immediata.",
       "trovata_il": "2026-12-18T02:08:39+01:00"
     }
   ]
