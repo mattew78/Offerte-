@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T15:53:43+01:00",
+  "aggiornato": "2026-12-24T16:13:06+01:00",
   "offerte": [
+    {
+      "id": "B0HCYYF2SW",
+      "titolo": "Dazzlewall Tela incorniciata 4 pezzi Babbo Natale e pupazzo di neve 20x25 cm",
+      "url": "https://www.amazon.it/dp/B0HCYYF2SW",
+      "immagine": "https://m.media-amazon.com/images/I/81RJxi1xBtL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 5.97,
+      "prezzo_abituale": 22.97,
+      "minimo_storico": 5.97,
+      "sconto_percentuale": 74,
+      "tipo": "errore_prezzo",
+      "venditore": "NymphFable Design (spedito da Amazon)",
+      "nota": "Segnalato come errore di prezzo: 5,97 € contro un prezzo mediano Amazon di 22,97 € (-74%); un altro venditore lo propone ancora a 23,22 €. Nessuno storico precedente disponibile (prodotto recente), quindi 22,97 € è il riferimento abituale. Venditore con 248 valutazioni, 100% positive, spedito da Amazon. Possibile correzione del prezzo in qualsiasi momento.",
+      "trovata_il": "2026-12-24T16:13:06+01:00"
+    },
     {
       "id": "B0GLN5CSZ2",
       "titolo": "Lefant M3 Ultra Robot Aspirapolvere Lavapavimenti con Mappatura 23.000Pa",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (-60% sul listino di 74,99 €, -17% sul minimo 30 giorni di 35,99 €, media 44,24 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0FM7BWR4Z",
-      "titolo": "Tineco PURE ONE S70 Aspirapolvere Senza Fili 260 AW, Arancione",
-      "url": "https://www.amazon.it/dp/B0FM7BWR4Z",
-      "immagine": "https://m.media-amazon.com/images/I/71DaGW3NcSL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 236.55,
-      "prezzo_abituale": 396.14,
-      "minimo_storico": 236.55,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (-53% sul listino di 499 €, -40% sulla media storica di 396,14 €, -5% sul minimo 30gg di 249 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
