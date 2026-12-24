@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T15:35:47+01:00",
+  "aggiornato": "2026-12-24T15:53:43+01:00",
   "offerte": [
+    {
+      "id": "B0GLN5CSZ2",
+      "titolo": "Lefant M3 Ultra Robot Aspirapolvere Lavapavimenti con Mappatura 23.000Pa",
+      "url": "https://www.amazon.it/dp/B0GLN5CSZ2",
+      "immagine": "https://m.media-amazon.com/images/I/716kmGvVT7L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.99,
+      "prezzo_abituale": 899.99,
+      "minimo_storico": 299.99,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Offerta a tempo: nuovo minimo storico a 299,99 €, sotto i minimi precedenti di 379,97-379,99 € (ottobre-dicembre). -67% sul prezzo più basso degli ultimi 30 giorni (899,99 €), prezzo abituale da settembre; media 90gg Prezzaffari 768,06 €. Venduto da Lefant Robotics, spedito da Amazon.",
+      "trovata_il": "2026-12-24T15:53:43+01:00"
+    },
     {
       "id": "B0H26W59PS",
       "titolo": "Samsung 75\" QE75QN72H Neo QLED 4K Mini LED Smart TV 2026",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (-53% sul listino di 499 €, -40% sulla media storica di 396,14 €, -5% sul minimo 30gg di 249 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0B12TTTF2",
-      "titolo": "Philips Sonicare DiamondClean 9000 Special Edition (HX9911/89) con 4 testine C3",
-      "url": "https://www.amazon.it/dp/B0B12TTTF2",
-      "immagine": "https://m.media-amazon.com/images/I/7143PSUfO9L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 129.99,
-      "prezzo_abituale": 183.88,
-      "minimo_storico": 129.99,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (-54% sul listino di 279,99 €, media Amazon 183,88 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
