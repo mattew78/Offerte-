@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-24T16:13:06+01:00",
+  "aggiornato": "2026-12-24T16:27:03+01:00",
   "offerte": [
+    {
+      "id": "B0HKHRFK8T",
+      "titolo": "[Apps integrate] Mini Proiettore 2027 Upgraded 4K con WiFi 6 Bluetooth 5.4",
+      "url": "https://www.amazon.it/dp/B0HKHRFK8T",
+      "immagine": "https://m.media-amazon.com/images/I/71wkWHi+zLL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 62.99,
+      "prezzo_abituale": 109.99,
+      "minimo_storico": 62.99,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "NOVAPOINT SP. Z O.O (spedito da Amazon)",
+      "nota": "Segnalato su Telegram (tecnofferte 16:21) come minimo storico: 62,99 € contro il prezzo più basso degli ultimi 30 giorni di 109,99 € (-43%); prezzo mediano Amazon 125,99 €, listino 125,99 €. Prodotto nuovo su Amazon nell'ultimo mese, quindi nessuno storico precedente: 62,99 € è il minimo visto finora. Venditore 5/5 (54 valutazioni, 100% positive), spedito da Amazon.",
+      "trovata_il": "2026-12-24T16:27:03+01:00"
+    },
+    {
+      "id": "B0B5B2X2ZY",
+      "titolo": "Oral-B iO 9 Spazzolino Elettrico, con 3 Testine di Ricambio, Custodia, Nero",
+      "url": "https://www.amazon.it/dp/B0B5B2X2ZY",
+      "immagine": "https://m.media-amazon.com/images/I/81iDaqyWOgL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 352.32,
+      "minimo_storico": 198,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico: 199,99 € contro minimi precedenti di 198,00 € (CamelCamelCamel, dic 2024) e 199,46 € (Tom's Hardware, lug 2026). -43% sulla media 90 giorni AmDiscount (352,32 €); -23% sul prezzo più basso degli ultimi 30 giorni (258,72 €). AmDiscount lo indica come minimo storico. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-24T16:27:03+01:00"
+    },
+    {
+      "id": "B0CBQ7KK1J",
+      "titolo": "Fohil Albero di Natale con Luce Solare per Esterni, 4 Alberi con Catene Luminose 80LED",
+      "url": "https://www.amazon.it/dp/B0CBQ7KK1J",
+      "immagine": "https://m.media-amazon.com/images/I/81LMPPYIfML._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 9.99,
+      "prezzo_abituale": 25.51,
+      "minimo_storico": 9.99,
+      "sconto_percentuale": 61,
+      "tipo": "errore_prezzo",
+      "venditore": "Ever Prosper (spedito da Amazon)",
+      "nota": "Segnalato da AmDiscount (16:18) come possibile errore di prezzo / prezzo mai visto: 9,99 € contro un prezzo mediano Amazon di 25,51 € (-61%); CamelCamelCamel registrava 28,49 € (set 2025). Nessun altro venditore disponibile. Venditore 4,5/5 (23 valutazioni, 91% positive), spedito da Amazon. Possibile correzione del prezzo in qualsiasi momento.",
+      "trovata_il": "2026-12-24T16:27:03+01:00"
+    },
     {
       "id": "B0HCYYF2SW",
       "titolo": "Dazzlewall Tela incorniciata 4 pezzi Babbo Natale e pupazzo di neve 20x25 cm",
@@ -2947,51 +2992,6 @@
       "venditore": "Amazon Media EU S.à.r.l.",
       "nota": "Download digitale venduto da Amazon Media EU a 13,98 €: sotto il minimo storico Amazon registrato da Camel (24,99 €), media Amazon 48,04 €, -77% sul prezzo consigliato 59,99 €. Il 10/12 era già sceso a 13,98 € per poi tornare a 28,55 €: l'offerta può sparire.",
       "trovata_il": "2026-12-18T03:13:32+01:00"
-    },
-    {
-      "id": "B0D72VQTQ4",
-      "titolo": "Tineco PURE ONE Station 5 Plus Aspirapolvere Senza Fili con Base, 220AW",
-      "url": "https://www.amazon.it/dp/B0D72VQTQ4",
-      "immagine": "https://m.media-amazon.com/images/I/61FQwNxXHZL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 227.05,
-      "prezzo_abituale": 374.83,
-      "minimo_storico": 227.05,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Tineco (spedito da Amazon)",
-      "nota": "Minimo storico (Camel, dal 14/12), -39% sulla media di 374,83 € e -51% sul prezzo consigliato di 459 €. Venduto da Tineco, spedito da Amazon.",
-      "trovata_il": "2026-12-18T03:13:32+01:00"
-    },
-    {
-      "id": "B0H7K2HNQZ",
-      "titolo": "The Crew Motorfest (Nintendo Switch 2 - Scheda di accesso)",
-      "url": "https://www.amazon.it/dp/B0H7K2HNQZ",
-      "immagine": "https://m.media-amazon.com/images/I/813W-hZrSRL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.99,
-      "prezzo_abituale": 45.69,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Prezzaffari), sotto il minimo degli ultimi 30 giorni (39,99 €); -34% sulla media 90 gg (45,69 €), -40% sul prezzo consigliato (49,99 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T03:13:32+01:00"
-    },
-    {
-      "id": "B0GSH6FCBN",
-      "titolo": "Amazon Fire TV Stick 4K (nuova generazione) con telecomando vocale",
-      "url": "https://www.amazon.it/dp/B0GSH6FCBN",
-      "immagine": "https://m.media-amazon.com/images/I/61EXM5UbNVL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 29.99,
-      "prezzo_abituale": 74.99,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (-60% sul listino di 74,99 €, -17% sul minimo 30 giorni di 35,99 €, media 44,24 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
 }
