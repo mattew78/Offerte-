@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-24T14:36:02+01:00",
+  "aggiornato": "2026-12-24T15:10:42+01:00",
   "offerte": [
+    {
+      "id": "B0HJK1DX4W",
+      "titolo": "MERCUSYS MA47BE Scheda di rete PCIe Wi-Fi 7 BE9300 con Bluetooth 5.4",
+      "url": "https://www.amazon.it/dp/B0HJK1DX4W",
+      "immagine": "https://m.media-amazon.com/images/I/71wbL0iA4uL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.99,
+      "prezzo_abituale": 56.45,
+      "minimo_storico": 44.99,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): media 90gg 56,45 €, minimo 30gg Amazon 49,99 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-24T15:10:42+01:00"
+    },
+    {
+      "id": "B0DQD457KX",
+      "titolo": "INIU Power Bank 10000mAh mini 45W ricarica rapida",
+      "url": "https://www.amazon.it/dp/B0DQD457KX",
+      "immagine": "https://m.media-amazon.com/images/I/61EMAl4Nz9L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 28.87,
+      "prezzo_abituale": 33.96,
+      "minimo_storico": 28.87,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): media 90gg 33,96 €, stabile a 30,39 € da settimane. Venduto da Amazon.",
+      "trovata_il": "2026-12-24T15:10:42+01:00"
+    },
     {
       "id": "B0HC3G4JJD",
       "titolo": "Samsung Galaxy S26 FE 256GB Pistachio (Versione Italiana)",
@@ -2961,36 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Roborock Official EU (spedito da Amazon)",
       "nota": "Al minimo 30 giorni (-55% sul listino di 439,99 €). Venduto da Roborock Official EU e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0G4NC8KN7",
-      "titolo": "Roborock Saros 20 Set Robot Aspirapolvere Lavapavimenti 36.000 Pa",
-      "url": "https://www.amazon.it/dp/B0G4NC8KN7",
-      "immagine": "https://m.media-amazon.com/images/I/61f10kKg8CL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 799,
-      "prezzo_abituale": 1499,
-      "minimo_storico": 799,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "Roborock Official EU (spedito da Amazon)",
-      "nota": "Al minimo 30 giorni (-47% sul listino di 1.499 €). Venduto da Roborock Official EU e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0HKJKJWN2",
-      "titolo": "Roborock F25 Steam Aspirapolvere Lavapavimenti a Vapore Senza Fili 25.000 Pa",
-      "url": "https://www.amazon.it/dp/B0HKJKJWN2",
-      "immagine": "https://m.media-amazon.com/images/I/51QUJ0JRNqL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 329,
-      "prezzo_abituale": 599,
-      "minimo_storico": 329,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo (-6% sotto il minimo 30 giorni di 349 €, -45% sul listino di 599 €). Offerta a tempo su Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
