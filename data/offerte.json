@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T01:48:22+01:00",
+  "aggiornato": "2026-12-24T05:07:26+01:00",
   "offerte": [
+    {
+      "id": "B0CQMHY4XZ",
+      "titolo": "Ambi Pur 3Volution Profumatore Elettrico, 4 Ricariche, Giglio",
+      "url": "https://www.amazon.it/dp/B0CQMHY4XZ",
+      "immagine": "https://m.media-amazon.com/images/I/81FiNXIAjTL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 14.99,
+      "prezzo_abituale": 24.51,
+      "minimo_storico": 14.99,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 14,99 € (prima 15,99 €), prezzo medio Amazon 24,51 € (Camel). Venduto da Amazon.",
+      "trovata_il": "2026-12-24T05:07:26+01:00"
+    },
     {
       "id": "B0GLYJYVQ5",
       "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000, 2400W, 2 cestelli sovrapposti",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "MEMORYKING (spedito da Amazon)",
       "nota": "Sconto del 43% rispetto al prezzo abituale di 34,32 €. Spedito da Amazon, disponibilità immediata.",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
-    },
-    {
-      "id": "B0F6PQQZVT",
-      "titolo": "Shark PowerDetect Clean & Empty Pet, Aspirapolvere Senza Filo Autosvuotante 2L, 70 min, Grigio (IP3225EUT)",
-      "url": "https://www.amazon.it/dp/B0F6PQQZVT",
-      "immagine": "https://m.media-amazon.com/images/I/71kTlWmaSWL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 349.99,
-      "prezzo_abituale": 525.51,
-      "minimo_storico": 349.99,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico verificato su TracciaPrezzo (prezzo abituale 525,51 €, listino 499,99 €). Ultimi pezzi disponibili.",
       "trovata_il": "2026-12-18T02:08:39+01:00"
     }
   ]
