@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-24T09:48:31+01:00",
+  "aggiornato": "2026-12-24T10:09:11+01:00",
   "offerte": [
+    {
+      "id": "B0GRJVBPH3",
+      "titolo": "OURA Ring 5 Silver - Misura 9",
+      "url": "https://www.amazon.it/dp/B0GRJVBPH3",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 299,
+      "prezzo_abituale": 429,
+      "minimo_storico": 299,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -9% sul minimo dei 30 giorni (329 €), listino 429 €. Venduto da Amazon. Verifica la misura prima dell'acquisto.",
+      "trovata_il": "2026-12-24T10:09:11+01:00"
+    },
     {
       "id": "B0FGJ67GYH",
       "titolo": "Lenor Ammorbidente Concentrato Essenze d'Italia, 216 lavaggi (8x27), Capri",
@@ -2982,21 +2996,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (-19 € rispetto al minimo 30gg di 158,99 €, -53% sul listino bundle). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:23:17+01:00"
-    },
-    {
-      "id": "B0D3JFFQ3K",
-      "titolo": "Beats Solo Buds Auricolari wireless Bluetooth - Viola artico",
-      "url": "https://www.amazon.it/dp/B0D3JFFQ3K",
-      "immagine": "https://m.media-amazon.com/images/I/41Nh+DX5ShL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49,
-      "prezzo_abituale": 89.95,
-      "minimo_storico": 49,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (-46% rispetto al listino di 89,95 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:23:17+01:00"
     }
   ]
