@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-24T21:10:03+01:00",
+  "aggiornato": "2026-12-24T21:53:40+01:00",
   "offerte": [
+    {
+      "id": "B0GSH6YP9V",
+      "titolo": "Blink Videocamera con faretto cablata Mini 2K+ (ultimo modello)",
+      "url": "https://www.amazon.it/dp/B0GSH6YP9V",
+      "immagine": "https://m.media-amazon.com/images/I/71AQMhdc6xL._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 43.99,
+      "prezzo_abituale": 87.11,
+      "minimo_storico": 43.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico; media 90 giorni 87,11 €, listino 109,99 €.",
+      "trovata_il": "2026-12-24T21:53:40+01:00"
+    },
+    {
+      "id": "B0FZPWYP5Q",
+      "titolo": "Ring Videocamera esterna 2K (ultimo modello), a batteria",
+      "url": "https://www.amazon.it/dp/B0FZPWYP5Q",
+      "immagine": "https://m.media-amazon.com/images/I/71lB5d+33eL._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (uguale al minimo 90 giorni); listino 99,99 €, media 30 giorni 72,25 €.",
+      "trovata_il": "2026-12-24T21:53:40+01:00"
+    },
     {
       "id": "B0GJ64QZCM",
       "titolo": "Cecotec Affettatrice Pieghevole Rock'nCut Shuriken ProBlades 150W, disco 170 mm, lama Solingen",
@@ -2962,36 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Tornato al minimo storico di 134 € (Prezzaffari, 26-30/11/2026), dopo essere stato a 197 € nelle settimane del 7 e 14/12. -32% sul prezzo mediano Amazon (197 €) ed è anche il prezzo più basso degli ultimi 30 giorni. Venduto da Amazon.",
       "trovata_il": "2026-12-18T04:42:15+01:00"
-    },
-    {
-      "id": "B0H37KS2K1",
-      "titolo": "Call of Duty: Modern Warfare 4 - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0H37KS2K1",
-      "immagine": "https://m.media-amazon.com/images/I/61162YUTlrL._AC_SL1075_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 54.99,
-      "prezzo_abituale": 77.89,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 29,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo precedente di 55,99 € e sotto il prezzo più basso degli ultimi 30 giorni (64,78 €). -29% sulla media di 90 giorni (77,89 €) e -31% sul prezzo consigliato (79,99 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-18T04:42:15+01:00"
-    },
-    {
-      "id": "B0HD8TJTZH",
-      "titolo": "Sony BRAVIA 6 OLED TV, 55 pollici",
-      "url": "https://www.amazon.it/dp/B0HD8TJTZH",
-      "immagine": "https://m.media-amazon.com/images/I/81sUl5PzFrL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 899.49,
-      "prezzo_abituale": 1082.63,
-      "minimo_storico": 899.0,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico: 899 € dal 22/11/2026 secondo Prezzaffari (ora 899,49 €); -17% sulla media di 90 giorni (1.082,63 €) e -31% sul prezzo consigliato (1.299 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T04:30:50+01:00"
     }
   ]
 }
