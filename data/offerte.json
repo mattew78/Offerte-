@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T18:35:28+01:00",
+  "aggiornato": "2026-12-24T19:09:14+01:00",
   "offerte": [
+    {
+      "id": "B0D8J8QC3Q",
+      "titolo": "HP 480 Mouse Comfort Bluetooth 5.3, 4000 DPI, 6 pulsanti programmabili, Nero",
+      "url": "https://www.amazon.it/dp/B0D8J8QC3Q",
+      "immagine": "https://m.media-amazon.com/images/I/71bKbNA+7hL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.99,
+      "prezzo_abituale": 19.99,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 14,99 € venduto e spedito da Amazon, contro i 19,99 € del prezzo più basso degli ultimi 30 giorni indicato da Amazon (-25%) e il minimo già pubblicato il 29/11. Prezzo consigliato 44,99 € (-67%). Segnalato da Telegram scontiamolo alle 19:00.",
+      "trovata_il": "2026-12-24T19:09:14+01:00"
+    },
     {
       "id": "B0C7CY6QDV",
       "titolo": "Air Pro Deumidificatore Digitale 20L/Dì con App WiFi, Serbatoio 4L",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo Amazon registrato da CamelCamelCamel (361,15 €, nov 2025). -12% sulla media (401,18 €), -35% sul prezzo consigliato (549 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T03:50:36+01:00"
-    },
-    {
-      "id": "B0H35XVN2N",
-      "titolo": "SANMEIHO Set Coltelli da Cucina 11 Pezzi con Ceppo Magnetico a 2 Livelli",
-      "url": "https://www.amazon.it/dp/B0H35XVN2N",
-      "immagine": "https://m.media-amazon.com/images/I/81wAFeEUU6L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 171.47,
-      "prezzo_abituale": 248.35,
-      "minimo_storico": 171.47,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Prezzaffari; -31% sulla media di 90 giorni (248,35 €) e sotto il prezzo più basso degli ultimi 30 giorni (180,49 €). Venduto da Amazon.",
       "trovata_il": "2026-12-18T03:50:36+01:00"
     }
   ]
