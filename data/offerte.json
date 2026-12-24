@@ -1,6 +1,19 @@
 {
-  "aggiornato": "2026-12-24T09:36:24+01:00",
+  "aggiornato": "2026-12-24T09:48:31+01:00",
   "offerte": [
+    {
+      "id": "B0FGJ67GYH",
+      "titolo": "Lenor Ammorbidente Concentrato Essenze d'Italia, 216 lavaggi (8x27), Capri",
+      "url": "https://www.amazon.it/dp/B0FGJ67GYH",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.99,
+      "prezzo_abituale": 33.82,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-53% sul prezzo mediano Amazon (33,82 €), -38% sul minimo dei 30 giorni (25,99 €). Con Iscriviti e risparmia 15,19 €.",
+      "trovata_il": "2026-12-24T09:48:31+01:00"
+    },
     {
       "id": "B082KLQBD5",
       "titolo": "Oakley Meta HSTN - Occhiali Smart Unisex - Transparente",
@@ -2984,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (-46% rispetto al listino di 89,95 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:23:17+01:00"
-    },
-    {
-      "id": "B095SXYZDK",
-      "titolo": "Netatmo Pack 3 Valvole Termostatiche WiFi Intelligenti (NBU-NAV-EU)",
-      "url": "https://www.amazon.it/dp/B095SXYZDK",
-      "immagine": "https://m.media-amazon.com/images/I/61gW6SQBoNL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 139.99,
-      "prezzo_abituale": 249.99,
-      "minimo_storico": 139.99,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo 30 giorni e -44% rispetto al listino di 249,99 €. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:23:17+01:00"
     }
   ]
