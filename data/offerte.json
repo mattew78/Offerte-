@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T13:34:46+01:00",
+  "aggiornato": "2026-12-24T14:36:02+01:00",
   "offerte": [
+    {
+      "id": "B0HC3G4JJD",
+      "titolo": "Samsung Galaxy S26 FE 256GB Pistachio (Versione Italiana)",
+      "url": "https://www.amazon.it/dp/B0HC3G4JJD",
+      "immagine": "https://m.media-amazon.com/images/I/71UMIZsFyBL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 599,
+      "prezzo_abituale": 666.55,
+      "minimo_storico": 599,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 599,90 € il 21/12, media 90gg 666,55 €, 649 € la settimana scorsa). Venduto da Amazon.",
+      "trovata_il": "2026-12-24T14:36:02+01:00"
+    },
     {
       "id": "B0GQVRDC2K",
       "titolo": "Lenovo Duet Chromebook 11\" Touch, 128GB, 8GB RAM, con penna e tastiera",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo (-6% sotto il minimo 30 giorni di 349 €, -45% sul listino di 599 €). Offerta a tempo su Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0FL7GXSCV",
-      "titolo": "eufy by Anker Omni C28 Robot Aspirapolvere HydroJet 5 in 1, Nero",
-      "url": "https://www.amazon.it/dp/B0FL7GXSCV",
-      "immagine": "https://m.media-amazon.com/images/I/61jq-gOJMkL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 379,
-      "prezzo_abituale": 699,
-      "minimo_storico": 379,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Al minimo 30 giorni (-46% sul listino di 699 €). Venduto da AnkerDirect IT e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
