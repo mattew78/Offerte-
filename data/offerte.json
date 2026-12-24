@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-24T11:06:18+01:00",
+  "aggiornato": "2026-12-24T11:18:43+01:00",
   "offerte": [
+    {
+      "id": "B0BX98STTD",
+      "titolo": "Lexar Scheda microSDXC 128 GB UHS-I con adattatore SD",
+      "url": "https://www.amazon.it/dp/B0BX98STTD",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 19.99,
+      "prezzo_abituale": 38.05,
+      "minimo_storico": 10.51,
+      "sconto_percentuale": 47,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-47% sulla media Amazon (38,05 € su CamelCamelCamel); a inizio dicembre era a 58,99 €. Listino 41,99 €.",
+      "trovata_il": "2026-12-24T11:18:43+01:00"
+    },
     {
       "id": "B0FJB383LS",
       "titolo": "Bialetti Tumbler Termico Stranger Things 600 ml, tappo con cannuccia, si illumina al buio",
@@ -2978,21 +2992,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (-15 € rispetto al precedente minimo Amazon di 54,99 €, media 63,05 €, -38% sul listino). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:42:28+01:00"
-    },
-    {
-      "id": "B0F5FWK5BG",
-      "titolo": "Nuovo Amazon Alexa Tablet 11, 8 GB di RAM, 64 GB, schermo 2,5K, Ametista",
-      "url": "https://www.amazon.it/dp/B0F5FWK5BG",
-      "immagine": "https://m.media-amazon.com/images/I/61tjnEhJ-7L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199,
-      "prezzo_abituale": 329.99,
-      "minimo_storico": 199,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul prezzo consigliato di 329,99 € (risparmio 130,99 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:42:28+01:00"
     }
   ]
