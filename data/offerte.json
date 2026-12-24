@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T21:53:40+01:00",
+  "aggiornato": "2026-12-24T23:52:07+01:00",
   "offerte": [
+    {
+      "id": "B0GY9Z9XTJ",
+      "titolo": "Scott Pilgrim EX - PS5",
+      "url": "https://www.amazon.it/dp/B0GY9Z9XTJ",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.99,
+      "prezzo_abituale": 33.67,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico; minimo 30 giorni 33,67 €, listino 39,99 € (-25%).",
+      "trovata_il": "2026-12-24T23:52:07+01:00"
+    },
     {
       "id": "B0GSH6YP9V",
       "titolo": "Blink Videocamera con faretto cablata Mini 2K+ (ultimo modello)",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il minimo precedente di 334,99 € (CamelCamelCamel, 08/07/2025) e sotto il prezzo più basso degli ultimi 30 giorni (326,80 €). -31% sulla media Amazon (437,76 €). Offerta a tempo, venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T05:00:31+01:00"
-    },
-    {
-      "id": "B0FWCZ2Z51",
-      "titolo": "DREAME D20 Robot Aspirapolvere Lavapavimenti, 13.000 Pa, DuoBrush per Peli (Bianco Classico)",
-      "url": "https://www.amazon.it/dp/B0FWCZ2Z51",
-      "immagine": "https://m.media-amazon.com/images/I/61KCawglxKL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 134.0,
-      "prezzo_abituale": 197.0,
-      "minimo_storico": 134.0,
-      "sconto_percentuale": 32,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Tornato al minimo storico di 134 € (Prezzaffari, 26-30/11/2026), dopo essere stato a 197 € nelle settimane del 7 e 14/12. -32% sul prezzo mediano Amazon (197 €) ed è anche il prezzo più basso degli ultimi 30 giorni. Venduto da Amazon.",
-      "trovata_il": "2026-12-18T04:42:15+01:00"
     }
   ]
 }
