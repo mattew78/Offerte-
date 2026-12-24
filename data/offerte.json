@@ -1,6 +1,34 @@
 {
-  "aggiornato": "2026-12-24T10:09:11+01:00",
+  "aggiornato": "2026-12-24T10:55:33+01:00",
   "offerte": [
+    {
+      "id": "B00006J4FE",
+      "titolo": "HAMA Presa multipla a 6 vie con interruttore",
+      "url": "https://www.amazon.it/dp/B00006J4FE",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 4.56,
+      "prezzo_abituale": 7.74,
+      "minimo_storico": 4.56,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon.it",
+      "nota": "Minimo storico: sotto il minimo Amazon di sempre secondo CamelCamelCamel (5,99 €), -41% sulla media (7,74 €).",
+      "trovata_il": "2026-12-24T10:55:33+01:00"
+    },
+    {
+      "id": "B0F7M271NQ",
+      "titolo": "Fairy Platinum Plus Pastiglie Lavastoviglie Tutto in Uno, 150 caps, Limone",
+      "url": "https://www.amazon.it/dp/B0F7M271NQ",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 28.99,
+      "prezzo_abituale": 49.95,
+      "minimo_storico": 24.13,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-42% sul minimo dei 30 giorni (49,95 €), listino 62,40 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-24T10:55:33+01:00"
+    },
     {
       "id": "B0GRJVBPH3",
       "titolo": "OURA Ring 5 Silver - Misura 9",
@@ -2967,36 +2995,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (-39% rispetto al prezzo abituale e di listino di 129,99 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:42:28+01:00"
-    },
-    {
-      "id": "B0GX6YM1GG",
-      "titolo": "Amazon Echo Show 8 (ultimo modello), Grafite + Ring Videocitofono a batteria (ultimo modello)",
-      "url": "https://www.amazon.it/dp/B0GX6YM1GG",
-      "immagine": "https://m.media-amazon.com/images/I/61d+Q+ffhEL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 139.99,
-      "prezzo_abituale": 299.98,
-      "minimo_storico": 139.99,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (-19 € rispetto al minimo 30gg di 158,99 €, -53% sul listino bundle). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:23:17+01:00"
-    },
-    {
-      "id": "B0HLQ7964T",
-      "titolo": "Amazon Echo Show 8 (ultimo modello), Grafite + Ring Videocamera esterna 2K a batteria (ultimo modello), Bianca",
-      "url": "https://www.amazon.it/dp/B0HLQ7964T",
-      "immagine": "https://m.media-amazon.com/images/I/51weARUc4+L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 139.99,
-      "prezzo_abituale": 299.98,
-      "minimo_storico": 139.99,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (-19 € rispetto al minimo 30gg di 158,99 €, -53% sul listino bundle). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:23:17+01:00"
     }
   ]
 }
