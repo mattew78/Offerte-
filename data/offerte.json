@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T19:09:14+01:00",
+  "aggiornato": "2026-12-24T19:19:46+01:00",
   "offerte": [
+    {
+      "id": "B0HJL3MF5K",
+      "titolo": "Proiettore 1080P 4K con WiFi 6 e Bluetooth, app integrate (2027 Upgraded)",
+      "url": "https://www.amazon.it/dp/B0HJL3MF5K",
+      "immagine": "https://m.media-amazon.com/images/I/71feS5iym5L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 62.99,
+      "prezzo_abituale": 109.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "NOVAPOINT SP. Z O.O (spedito da Amazon)",
+      "nota": "62,99 € contro i 109,99 € del prezzo più basso degli ultimi 30 giorni indicato da Amazon (-43%). Prezzo consigliato 125,99 € (-50%). Marca poco nota, 520 recensioni con media 4,4. Segnalato da Telegram scontiamolo alle 19:17.",
+      "trovata_il": "2026-12-24T19:19:46+01:00"
+    },
     {
       "id": "B0D8J8QC3Q",
       "titolo": "HP 480 Mouse Comfort Bluetooth 5.3, 4000 DPI, 6 pulsanti programmabili, Nero",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Prezzaffari; -24% sulla media di 90 giorni (281,09 €), sotto il prezzo più basso degli ultimi 30 giorni (227 €) e -28% sul prezzo consigliato (299 €). Venduto da Amazon.",
       "trovata_il": "2026-12-18T04:06:52+01:00"
-    },
-    {
-      "id": "B0C9JXCH8M",
-      "titolo": "LG F4R3010NSWW Lavatrice 10 kg Serie R3, Classe A-10%, AI DD, Vapore",
-      "url": "https://www.amazon.it/dp/B0C9JXCH8M",
-      "immagine": "https://m.media-amazon.com/images/I/71aSzv1LkQL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 354.36,
-      "prezzo_abituale": 401.18,
-      "minimo_storico": 354.36,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo Amazon registrato da CamelCamelCamel (361,15 €, nov 2025). -12% sulla media (401,18 €), -35% sul prezzo consigliato (549 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T03:50:36+01:00"
     }
   ]
 }
