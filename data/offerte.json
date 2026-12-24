@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T09:01:45+01:00",
+  "aggiornato": "2026-12-24T09:18:43+01:00",
   "offerte": [
+    {
+      "id": "B0GQZQ9NZ4",
+      "titolo": "HP OmniBook 5 16-bp0001slx, Ryzen AI 5 330, 16 GB RAM, 512 GB SSD, 16\" 2K OLED, Copilot+ PC",
+      "url": "https://www.amazon.it/dp/B0GQZQ9NZ4",
+      "immagine": "https://m.media-amazon.com/images/I/716dY3XljVL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 729.99,
+      "prezzo_abituale": 899,
+      "minimo_storico": 729.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: prezzo più basso degli ultimi 30 giorni 899 € (Amazon), ultimo prezzo Camel 849,99 €. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-24T09:18:43+01:00"
+    },
     {
       "id": "B0BKQPRXC4",
       "titolo": "Trust GXT Wezz 2.0 Casse PC Gaming con Illuminazione LED RGB, 12W",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo (-43% rispetto al prezzo abituale ~261 €, 21 € sotto il minimo delle altre colorazioni). Venduto e spedito da Amazon (spedizione in 1-2 mesi).",
       "trovata_il": "2026-12-18T02:23:17+01:00"
-    },
-    {
-      "id": "B0CVQDZWVX",
-      "titolo": "OnePlus Watch 2 con Wear OS4, Snapdragon W5, AMOLED 1,43\", GPS Dual Frequency",
-      "url": "https://www.amazon.it/dp/B0CVQDZWVX",
-      "immagine": "https://m.media-amazon.com/images/I/61C2mgRcMhL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 189.99,
-      "prezzo_abituale": 360,
-      "minimo_storico": 189.99,
-      "sconto_percentuale": 47,
-      "tipo": "offerta",
-      "venditore": "ElectroSmart Italia (spedito da Amazon)",
-      "nota": "Minimo storico verificato su TracciaPrezzo (-47% rispetto al prezzo abituale di 360 €). Spedito da Amazon, ultimi pezzi.",
-      "trovata_il": "2026-12-18T02:08:39+01:00"
     }
   ]
 }
