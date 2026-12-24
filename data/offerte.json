@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-24T17:41:54+01:00",
+  "aggiornato": "2026-12-24T17:42:14+01:00",
   "offerte": [
+    {
+      "id": "B09S9PMN5T",
+      "titolo": "Salind Localizzatore GPS 4G Magnetico per Auto, Barche e Altri Veicoli",
+      "url": "https://www.amazon.it/dp/B09S9PMN5T",
+      "immagine": "https://m.media-amazon.com/images/I/81ec+zc-QKL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 46.99,
+      "prezzo_abituale": 86.73,
+      "minimo_storico": 46.99,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "PAJ GPS (spedito da Amazon)",
+      "nota": "Segnalato da Telegram scontiamolo alle 17:32 come minimo storico. 46,99 € contro una media 90 giorni di 86,73 € (-46%) e contro il prezzo consigliato di 99,99 €, che era il prezzo effettivo per gran parte del 2026 (-53%). Minimo storico precedente 74,99 € (più volte tra gennaio e novembre 2026): il prezzo attuale è il 37% sotto quel minimo. Prezzaffari: minimo di sempre 46,99 €, a questo prezzo dalla settimana del 14/12. Offerta a tempo fino al 29/12.",
+      "trovata_il": "2026-12-24T17:42:14+01:00"
+    },
+    {
+      "id": "B0GP24SCNN",
+      "titolo": "moto buds 2 auricolari wireless ANC 55dB Hi-Res Audio PANTONE Carbon",
+      "url": "https://www.amazon.it/dp/B0GP24SCNN",
+      "immagine": "https://m.media-amazon.com/images/I/41ZlRRulGIL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.9,
+      "prezzo_abituale": 36.27,
+      "minimo_storico": 22.9,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Segnalato da Tuttoandroid il 24/12. Minimo storico secondo Prezzaffari: 22,90 € contro una media 90 giorni di 36,27 € (-37%). Minimo storico precedente 23,50 € (settimane del 23/11 e del 30/11/2026), prima 24,90 € (ottobre); prezzo abituale 29,90-39,99 € in autunno. A 22,90 € dalle settimane del 14/12 e del 21/12.",
+      "trovata_il": "2026-12-24T17:42:14+01:00"
+    },
     {
       "id": "B0GLNVNGHJ",
       "titolo": "ECOVACS X12 OMNICYCLONE Care Complete Robot Aspirapolvere Lavapavimenti",
@@ -14,7 +44,7 @@
       "tipo": "offerta",
       "venditore": "ECOVACS ROBOTICS ITALY (spedito da Amazon)",
       "nota": "Segnalato da Telegram minimostorico alle 17:04 come minimo storico. 599 € contro il prezzo abituale di 999 € tenuto da metà novembre a metà dicembre 2026 (-40%); minimo 30 giorni Amazon 994,79 € (-39,8%). Prezzaffari: minimo di sempre 599 € (02/11/2026, ripetuto nelle settimane del 02/11 e del 09/11), poi 999 € fino alla settimana del 14/12; media 90 giorni 940,90 €. Tornato al minimo storico nella settimana del 21/12, offerta a tempo.",
-      "trovata_il": "2026-12-24T17:41:54+01:00"
+      "trovata_il": "2026-12-24T17:11:47+01:00"
     },
     {
       "id": "B0FWJCRZ6G",
@@ -2962,36 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo Prezzaffari; -17% sul prezzo più basso degli ultimi 30 giorni (209,99 €) e -16% sulla media di 90 giorni (208,31 €). Venduto da Amazon.",
       "trovata_il": "2026-12-18T03:42:40+01:00"
-    },
-    {
-      "id": "B0H83D9JC5",
-      "titolo": "LG Wallpaper W6 OLED evo AI TV 83 pollici Smart TV 4K 2026 - OLED83W69LA",
-      "url": "https://www.amazon.it/dp/B0H83D9JC5",
-      "immagine": "https://m.media-amazon.com/images/I/81hLoKaM-2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 3650.9,
-      "prezzo_abituale": 4351.2,
-      "minimo_storico": 3650.9,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo di 3.749 € (1/12) e sotto il minimo dei 30 giorni (3.749 €). -16% sulla media di 4.351,20 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-18T03:25:45+01:00"
-    },
-    {
-      "id": "B0HHJF7N5S",
-      "titolo": "MONSGA 10000Pa Robot Aspirapolvere Lavapavimenti, Anti-Groviglio",
-      "url": "https://www.amazon.it/dp/B0HHJF7N5S",
-      "immagine": "https://m.media-amazon.com/images/I/711FhmVRabL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 189.51,
-      "prezzo_abituale": 224.45,
-      "minimo_storico": 189.51,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Tornato al minimo storico di 189,51 € (19/11), pari al minimo degli ultimi 30 giorni; -16% sulla media di 224,45 €. Venduto da Amazon.",
-      "trovata_il": "2026-12-18T03:25:45+01:00"
     }
   ]
 }
