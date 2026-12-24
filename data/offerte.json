@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T15:28:27+01:00",
+  "aggiornato": "2026-12-24T15:35:47+01:00",
   "offerte": [
+    {
+      "id": "B0H26W59PS",
+      "titolo": "Samsung 75\" QE75QN72H Neo QLED 4K Mini LED Smart TV 2026",
+      "url": "https://www.amazon.it/dp/B0H26W59PS",
+      "immagine": "https://m.media-amazon.com/images/I/714MuQcCaaL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 949,
+      "prezzo_abituale": 1128.61,
+      "minimo_storico": 949,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: scende da 999 € (minimo precedente, fermo da 3 settimane) a 949 €; media 90gg 1.128,61 €. Venduto da Amazon.",
+      "trovata_il": "2026-12-24T15:35:47+01:00"
+    },
     {
       "id": "B09MR2WT87",
       "titolo": "Philips SPK7207 Mouse con cavo 1200 dpi, clic silenzioso",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico (-54% sul listino di 279,99 €, media Amazon 183,88 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T02:56:32+01:00"
-    },
-    {
-      "id": "B0D5D3WBN5",
-      "titolo": "Oral-B iO 5 Spazzolino Elettrico Nero con 3 Testine di Ricambio e Custodia",
-      "url": "https://www.amazon.it/dp/B0D5D3WBN5",
-      "immagine": "https://m.media-amazon.com/images/I/81FBkgIpBfL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 99.99,
-      "prezzo_abituale": 147.37,
-      "minimo_storico": 99.96,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Praticamente al minimo storico (99,96 €; -58% sul listino di 239,99 €, media 147,37 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T02:56:32+01:00"
     }
   ]
