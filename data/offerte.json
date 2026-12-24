@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-24T19:36:54+01:00",
+  "aggiornato": "2026-12-24T21:10:03+01:00",
   "offerte": [
+    {
+      "id": "B0GJ64QZCM",
+      "titolo": "Cecotec Affettatrice Pieghevole Rock'nCut Shuriken ProBlades 150W, disco 170 mm, lama Solingen",
+      "url": "https://www.amazon.it/dp/B0GJ64QZCM",
+      "immagine": "https://m.media-amazon.com/images/I/71R26CBBSqL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 37.53,
+      "prezzo_abituale": 59.76,
+      "minimo_storico": 37.53,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo il canale Telegram scontiamolo (20:55). 37,53 € venduto e spedito da Amazon, contro i 59,76 € del prezzo più basso degli ultimi 30 giorni indicato da Amazon (-37%). Prezzo di listino 62,90 € (-40%). Poche recensioni (6).",
+      "trovata_il": "2026-12-24T21:10:03+01:00"
+    },
     {
       "id": "B0GV674LSF",
       "titolo": "Amazon Kindle Paperwhite Signature Edition (ultimo modello), 32 GB, Grafite",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico: 899 € dal 22/11/2026 secondo Prezzaffari (ora 899,49 €); -17% sulla media di 90 giorni (1.082,63 €) e -31% sul prezzo consigliato (1.299 €). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T04:30:50+01:00"
-    },
-    {
-      "id": "B0F3LYNQK4",
-      "titolo": "Amazon Echo Dot (5ª gen.), Edizione Limitata Roma",
-      "url": "https://www.amazon.it/dp/B0F3LYNQK4",
-      "immagine": "https://m.media-amazon.com/images/I/81UMmXTVoWL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.99,
-      "prezzo_abituale": 98.73,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo precedente di 84,99 € (Prezzaffari, 23/11/2026) e sotto il prezzo più basso degli ultimi 30 giorni (84,99 €). -19% sulla media di 90 giorni (98,73 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-18T04:06:52+01:00"
     }
   ]
 }
