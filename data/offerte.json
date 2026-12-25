@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T07:36:11+01:00",
+  "aggiornato": "2026-12-25T08:02:08+01:00",
   "offerte": [
+    {
+      "id": "B0DQ2BZCBJ",
+      "titolo": "Black+Decker Frullatore a Immersione BXHBA601E 600W, 20 velocità",
+      "url": "https://www.amazon.it/dp/B0DQ2BZCBJ",
+      "immagine": "https://m.media-amazon.com/images/I/61Hxqwrhs1L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 30.99,
+      "prezzo_abituale": 42.99,
+      "minimo_storico": 30.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); a novembre era 42,99 €, media 90 giorni 40,80 €.",
+      "trovata_il": "2026-12-25T08:02:08+01:00"
+    },
     {
       "id": "B0F5FDCJ4H",
       "titolo": "Amazon Alexa Tablet 11 (novità), 8 GB di RAM, 64 GB, Verde Matcha",
@@ -2872,36 +2887,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico: su CamelCamelCamel il minimo Amazon è 34,99 € (ago 2024), la media 46,51 €. -36% sul listino di 55,90 €. Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-18T08:10:43+01:00"
-    },
-    {
-      "id": "B0FXBG3TPG",
-      "titolo": "MySims: Bundle Relax PS5 | Videogiochi | Italiano",
-      "url": "https://www.amazon.it/dp/B0FXBG3TPG",
-      "immagine": "https://m.media-amazon.com/images/I/81ePRFJuraL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 9.99,
-      "prezzo_abituale": 19.9,
-      "minimo_storico": 9.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: su CamelCamelCamel il minimo Amazon precedente era 15,60 €, la media 24,07 €, l'ultimo prezzo 19,90 € (12/12). Sconto del 50% sul prezzo recente (-75% sul listino di 39,99 €). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-18T07:55:11+01:00"
-    },
-    {
-      "id": "B015E7RVFA",
-      "titolo": "Bionaire BU7500 Umidificatore digitale a ultrasuoni, serbatoio 2,7 l, display digitale, silenzioso, autonomia fino a 8 h",
-      "url": "https://www.amazon.it/dp/B015E7RVFA",
-      "immagine": "https://m.media-amazon.com/images/I/81BJu-3oklL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.99,
-      "prezzo_abituale": 53.38,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo (già richiesta al 90%): -63% sul prezzo più basso degli ultimi 30 giorni mostrato da Amazon (53,38 €). Minimo Amazon su CamelCamelCamel 52,54 € (dati fermi al 2020). Venduto e spedito da Amazon. Può finire a breve.",
-      "trovata_il": "2026-12-18T07:36:58+01:00"
     }
   ]
 }
