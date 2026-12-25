@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T14:40:05+01:00",
+  "aggiornato": "2026-12-25T14:55:44+01:00",
   "offerte": [
+    {
+      "id": "B0GZLFC5ZL",
+      "titolo": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026",
+      "url": "https://www.amazon.it/dp/B0GZLFC5ZL",
+      "immagine": "https://m.media-amazon.com/images/I/71GYAd66ZdL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 427.97,
+      "prezzo_abituale": 699,
+      "minimo_storico": 427.97,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 450,49); -14% sul minimo dei 30 giorni (499).",
+      "trovata_il": "2026-12-25T14:55:44+01:00"
+    },
     {
       "id": "B0DF7HSRV6",
       "titolo": "OtterBox Cover Symmetry Series MagSafe per iPhone 16",
@@ -1821,21 +1836,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo: era 17,72 € il 16/12, media su CamelCamelCamel 46,66 €.",
-      "trovata_il": "2026-12-22T16:23:30+01:00"
-    },
-    {
-      "id": "B0GZLFC5ZL",
-      "titolo": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K 2026",
-      "url": "https://www.amazon.it/dp/B0GZLFC5ZL",
-      "immagine": "https://m.media-amazon.com/images/I/71GYAd66ZdL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 450.49,
-      "prezzo_abituale": 649,
-      "minimo_storico": 450.49,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: il prezzo più basso degli ultimi 30 giorni era 499 €, a luglio costava 649 €.",
       "trovata_il": "2026-12-22T16:23:30+01:00"
     },
     {
