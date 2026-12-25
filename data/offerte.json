@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-25T18:48:49+01:00",
+  "aggiornato": "2026-12-25T19:47:42+01:00",
   "offerte": [
+    {
+      "id": "B0FT3V53WV",
+      "titolo": "CODE VEIN II - PS5",
+      "url": "https://www.amazon.it/dp/B0FT3V53WV",
+      "immagine": "https://m.media-amazon.com/images/I/81w7LjEEjxL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 26.26,
+      "prezzo_abituale": 37.99,
+      "minimo_storico": 26.26,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto i 28,47 € di dicembre; -62% sul listino di 69,99 €.",
+      "trovata_il": "2026-12-25T19:47:42+01:00"
+    },
+    {
+      "id": "B0DFYHN2PF",
+      "titolo": "LEGO Harry Potter Collection - PS5",
+      "url": "https://www.amazon.it/dp/B0DFYHN2PF",
+      "immagine": "https://m.media-amazon.com/images/I/81beWYi8AzL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 17.99,
+      "prezzo_abituale": 21.7,
+      "minimo_storico": 14.9,
+      "sconto_percentuale": 55,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo degli ultimi 12 mesi (17,99 €); minimo storico 14,90 € (ott. 2025). -55% sul listino di 39,99 €.",
+      "trovata_il": "2026-12-25T19:47:42+01:00"
+    },
     {
       "id": "B0HKL6HNJ9",
       "titolo": "NHL 27 Deluxe - Xbox Series X|S (codice download)",
@@ -2422,51 +2452,6 @@
       "venditore": "Baseus Brand Store (spedito da Amazon)",
       "nota": "Prezzo più basso mai registrato (Prezzaffari), media 90 giorni 59,87 €; listino 89,99 €.",
       "trovata_il": "2026-12-18T19:52:31+01:00"
-    },
-    {
-      "id": "B09WNDX7KD",
-      "titolo": "Sniper Elite 5 - PlayStation 5 - Deluxe Edition",
-      "url": "https://www.amazon.it/dp/B09WNDX7KD",
-      "immagine": "https://m.media-amazon.com/images/I/81J-jD3Aa6L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 20.25,
-      "prezzo_abituale": 66.43,
-      "minimo_storico": 20.25,
-      "sconto_percentuale": 70,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Amazon (prima 32,80 €, CamelCamelCamel), media 66 €; minimo 30 giorni 31,16 €.",
-      "trovata_il": "2026-12-18T19:18:46+01:00"
-    },
-    {
-      "id": "B0H62MZ69L",
-      "titolo": "Google Pixel 11 256GB Viola glicine, smartphone Android sbloccato",
-      "url": "https://www.amazon.it/dp/B0H62MZ69L",
-      "immagine": "https://m.media-amazon.com/images/I/71JJ6Ykk4bL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 625,
-      "prezzo_abituale": 999,
-      "minimo_storico": 625,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (stesso prezzo della variante Verde pistacchio); prezzo di lancio 999 €.",
-      "trovata_il": "2026-12-18T19:18:46+01:00"
-    },
-    {
-      "id": "B0HJBHN5DD",
-      "titolo": "Apple Watch SE 3 GPS 44 mm",
-      "url": "https://www.amazon.it/dp/B0HJBHN5DD",
-      "immagine": "https://m.media-amazon.com/images/I/71POH1gJ+yL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 249,
-      "prezzo_abituale": 272.55,
-      "minimo_storico": 249,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Torna al minimo storico di 249 € (ottobre 2026, Prezzaffari); listino 309 €.",
-      "trovata_il": "2026-12-18T19:18:46+01:00"
     }
   ]
 }
