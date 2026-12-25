@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T18:18:01+01:00",
+  "aggiornato": "2026-12-25T18:48:49+01:00",
   "offerte": [
+    {
+      "id": "B0HKL6HNJ9",
+      "titolo": "NHL 27 Deluxe - Xbox Series X|S (codice download)",
+      "url": "https://www.amazon.it/dp/B0HKL6HNJ9",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 43.99,
+      "prezzo_abituale": 54.99,
+      "minimo_storico": 43.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU S.à.r.l.",
+      "nota": "Nuovo minimo: sotto il minimo dei 30 giorni (54,99 €, -20%); -60% sul prezzo di listino 110 €.",
+      "trovata_il": "2026-12-25T18:48:49+01:00"
+    },
     {
       "id": "B0DD3P1GKT",
       "titolo": "INIU Power Bank 10000mAh 45W ricarica rapida, piccolo",
@@ -2452,21 +2467,6 @@
       "venditore": "Amazon",
       "nota": "Torna al minimo storico di 249 € (ottobre 2026, Prezzaffari); listino 309 €.",
       "trovata_il": "2026-12-18T19:18:46+01:00"
-    },
-    {
-      "id": "B0776YHCJM",
-      "titolo": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition per PC, volante force feedback brushless 40W",
-      "url": "https://www.amazon.it/dp/B0776YHCJM",
-      "immagine": "https://m.media-amazon.com/images/I/81WKnMvIYZL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 218.68,
-      "prezzo_abituale": 435.51,
-      "minimo_storico": 218.68,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo, nuovo minimo storico Amazon (prima 356,98 €, CamelCamelCamel); -28% sul minimo dei 30 giorni (301,99 €).",
-      "trovata_il": "2026-12-18T18:38:21+01:00"
     }
   ]
 }
