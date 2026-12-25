@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T19:47:42+01:00",
+  "aggiornato": "2026-12-25T21:03:47+01:00",
   "offerte": [
+    {
+      "id": "B096G2761H",
+      "titolo": "JBL Quantum 350 cuffie gaming wireless over-ear, nero",
+      "url": "https://www.amazon.it/dp/B096G2761H",
+      "immagine": "https://m.media-amazon.com/images/I/61NxjA+oVXL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.99,
+      "prezzo_abituale": 78.05,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); fino al 14/12 costava 79,99 €. -58% sul listino di 119 €.",
+      "trovata_il": "2026-12-25T21:03:47+01:00"
+    },
     {
       "id": "B0FT3V53WV",
       "titolo": "CODE VEIN II - PS5",
@@ -2407,51 +2422,6 @@
       "venditore": "Amazon",
       "nota": "Smart TV Amazon 32\" a 159,99€ invece di 279,99€ (-43%), venduto da Amazon.",
       "trovata_il": "2026-12-18T21:18:32+01:00"
-    },
-    {
-      "id": "B0F9KDG3GG",
-      "titolo": "Panasonic RB-F10DE-C cuffie wireless open-ear, Beige",
-      "url": "https://www.amazon.it/dp/B0F9KDG3GG",
-      "immagine": "https://m.media-amazon.com/images/I/61qw34HUChL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49,
-      "prezzo_abituale": 89.97,
-      "minimo_storico": 49,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sotto il minimo dei 30 giorni (55 €) mostrato da Amazon; a fine ottobre costava 89,97 € (CamelCamelCamel).",
-      "trovata_il": "2026-12-18T20:49:43+01:00"
-    },
-    {
-      "id": "B0H5B8WRRV",
-      "titolo": "EZVIZ C8c 3MP telecamera Wi-Fi da esterno, confezione da 2",
-      "url": "https://www.amazon.it/dp/B0H5B8WRRV",
-      "immagine": "https://m.media-amazon.com/images/I/51F4U3wxVEL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.99,
-      "prezzo_abituale": 86.99,
-      "minimo_storico": 79.99,
-      "sconto_percentuale": 8,
-      "tipo": "offerta",
-      "venditore": "Ezviz Direct (spedito da Amazon)",
-      "nota": "Prezzo più basso mai registrato (Prezzaffari), media 90 giorni 86,99 €; listino 99,99 €.",
-      "trovata_il": "2026-12-18T20:01:15+01:00"
-    },
-    {
-      "id": "B0GY821XYL",
-      "titolo": "Baseus MC2 Cuffie Open-Ear, auricolari a clip",
-      "url": "https://www.amazon.it/dp/B0GY821XYL",
-      "immagine": "https://m.media-amazon.com/images/I/51DNK4Bp7aL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 49.99,
-      "prezzo_abituale": 59.87,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Baseus Brand Store (spedito da Amazon)",
-      "nota": "Prezzo più basso mai registrato (Prezzaffari), media 90 giorni 59,87 €; listino 89,99 €.",
-      "trovata_il": "2026-12-18T19:52:31+01:00"
     }
   ]
 }
