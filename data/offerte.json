@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T13:08:05+01:00",
+  "aggiornato": "2026-12-25T13:30:48+01:00",
   "offerte": [
+    {
+      "id": "B0D3J7X4QV",
+      "titolo": "Apple Smart Folio per iPad Air 13\" (M2) - Denim",
+      "url": "https://www.amazon.it/dp/B0D3J7X4QV",
+      "immagine": "https://m.media-amazon.com/images/I/51Rb1-X5X9L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 76.99,
+      "prezzo_abituale": 119,
+      "minimo_storico": 76.99,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato; -35% sul prezzo Apple di 119 €.",
+      "trovata_il": "2026-12-25T13:30:48+01:00"
+    },
     {
       "id": "B0913KJB6N",
       "titolo": "Cecotec Ventilatore da soffitto EnergySilence Aero 480, 65 W, 106 cm, con luce",
@@ -2632,21 +2647,6 @@
       "venditore": "Amazon",
       "nota": "13,90 € contro un prezzo mediano di 27,61 € (-50%). Nuovo minimo: su CamelCamelCamel il minimo Amazon era 21,36 € e la media 36,41 €.",
       "trovata_il": "2026-12-18T13:41:24+01:00"
-    },
-    {
-      "id": "B0CVLH4T52",
-      "titolo": "BenQ PD3225U Monitor 32\" 4K UHD IPS Black per Mac, Thunderbolt 3, Display P3, KVM",
-      "url": "https://www.amazon.it/dp/B0CVLH4T52",
-      "immagine": "https://m.media-amazon.com/images/I/41uBg5CjWmL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 699,
-      "prezzo_abituale": 964.72,
-      "minimo_storico": 699,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 699 € contro un minimo Amazon precedente di 889 € e un prezzo medio di 964,72 € su CamelCamelCamel (-28%). Listino 1199 €.",
-      "trovata_il": "2026-12-18T13:20:16+01:00"
     }
   ]
 }
