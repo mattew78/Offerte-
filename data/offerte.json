@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T11:36:13+01:00",
+  "aggiornato": "2026-12-25T11:48:58+01:00",
   "offerte": [
+    {
+      "id": "B0GX6PMM5N",
+      "titolo": "Baseus EnerGeek MiFi powerbank 67W 20000mAh con hotspot 4G/LTE",
+      "url": "https://www.amazon.it/dp/B0GX6PMM5N",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.99,
+      "prezzo_abituale": 71.09,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 58,
+      "tipo": "errore_prezzo",
+      "venditore": "Baseus Brand Store (spedito da Amazon)",
+      "nota": "Probabile errore di prezzo: era 71,09 €, altrove ~66 € (idealo). Potrebbe sparire presto.",
+      "trovata_il": "2026-12-25T11:48:58+01:00"
+    },
     {
       "id": "B0DWY38F57",
       "titolo": "Elden Ring Nightreign PS5",
