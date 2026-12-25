@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T12:49:44+01:00",
+  "aggiornato": "2026-12-25T13:08:05+01:00",
   "offerte": [
+    {
+      "id": "B0913KJB6N",
+      "titolo": "Cecotec Ventilatore da soffitto EnergySilence Aero 480, 65 W, 106 cm, con luce",
+      "url": "https://www.amazon.it/dp/B0913KJB6N",
+      "immagine": "https://m.media-amazon.com/images/I/41Etnft1EcL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 75.99,
+      "prezzo_abituale": 80.66,
+      "minimo_storico": 75.99,
+      "sconto_percentuale": 6,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato; sotto il minimo dei 30 giorni (80,66). Listino 119,90 non realistico.",
+      "trovata_il": "2026-12-25T13:08:05+01:00"
+    },
     {
       "id": "B0CCYJ79HR",
       "titolo": "Electrolux Serie 600 Forno da Incasso Ventilato SteamCrisp 72 L, LOC5H40X2",
@@ -2632,21 +2647,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 699 € contro un minimo Amazon precedente di 889 € e un prezzo medio di 964,72 € su CamelCamelCamel (-28%). Listino 1199 €.",
       "trovata_il": "2026-12-18T13:20:16+01:00"
-    },
-    {
-      "id": "B076NHXL1M",
-      "titolo": "Fellowes Professional Series 8043701 braccio doppio per monitor con base",
-      "url": "https://www.amazon.it/dp/B076NHXL1M",
-      "immagine": "https://m.media-amazon.com/images/I/61vFejHC5zL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 17.5,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 17.5,
-      "sconto_percentuale": 75,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: 17,50 € contro un prezzo mediano di 69,99 € (-75%) e la metà dei 35 € già segnalati il 5/12. Ne restano solo 2, può sparire presto.",
-      "trovata_il": "2026-12-18T12:52:41+01:00"
     }
   ]
 }
