@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T14:24:54+01:00",
+  "aggiornato": "2026-12-25T14:40:05+01:00",
   "offerte": [
+    {
+      "id": "B0DF7HSRV6",
+      "titolo": "OtterBox Cover Symmetry Series MagSafe per iPhone 16",
+      "url": "https://www.amazon.it/dp/B0DF7HSRV6",
+      "immagine": "https://m.media-amazon.com/images/I/61hRqsub4PL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 23.99,
+      "prezzo_abituale": 39.99,
+      "minimo_storico": 23.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato; -40% sul prezzo abituale.",
+      "trovata_il": "2026-12-25T14:40:05+01:00"
+    },
     {
       "id": "B0G7K2VGSJ",
       "titolo": "Philips Sonicare Serie 3100 - Spazzolino elettrico sonico con sensore di pressione",
