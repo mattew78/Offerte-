@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T12:01:36+01:00",
+  "aggiornato": "2026-12-25T12:49:44+01:00",
   "offerte": [
+    {
+      "id": "B0CCYJ79HR",
+      "titolo": "Electrolux Serie 600 Forno da Incasso Ventilato SteamCrisp 72 L, LOC5H40X2",
+      "url": "https://www.amazon.it/dp/B0CCYJ79HR",
+      "immagine": "https://m.media-amazon.com/images/I/71abic3Ao7L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 284.05,
+      "prezzo_abituale": 326.8,
+      "minimo_storico": 284.05,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 299,90). Offerta a tempo; -13% sul minimo dei 30 giorni (326,80), listino 839,99 non realistico.",
+      "trovata_il": "2026-12-25T12:49:44+01:00"
+    },
     {
       "id": "B0GWJYLKPK",
       "titolo": "MOVA Z70 Ultra Roller Complete robot aspirapolvere e lavapavimenti, 36.000 Pa",
@@ -2632,36 +2647,6 @@
       "venditore": "Amazon",
       "nota": "Probabile errore di prezzo: 17,50 € contro un prezzo mediano di 69,99 € (-75%) e la metà dei 35 € già segnalati il 5/12. Ne restano solo 2, può sparire presto.",
       "trovata_il": "2026-12-18T12:52:41+01:00"
-    },
-    {
-      "id": "B0BW4H5VZR",
-      "titolo": "Electrolux Serie 700 Scopa Elettrica senza Fili con Mocio, EP71B14WET",
-      "url": "https://www.amazon.it/dp/B0BW4H5VZR",
-      "immagine": "https://m.media-amazon.com/images/I/71sZwrefbUL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 202.3,
-      "prezzo_abituale": 341.92,
-      "minimo_storico": 202.3,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "202,30 €: nuovo minimo, sotto i 219,99 € già segnalati a novembre. Prezzo medio Amazon su CamelCamelCamel 341,92 € (-41%), minimo lì registrato 299,99 €. Listino 429,99 €.",
-      "trovata_il": "2026-12-18T12:36:09+01:00"
-    },
-    {
-      "id": "B0F9PRSRVS",
-      "titolo": "PELONIS Mini termoventilatore in ceramica 2000 W, 3 livelli + ventola, protezione surriscaldamento e ribaltamento",
-      "url": "https://www.amazon.it/dp/B0F9PRSRVS",
-      "immagine": null,
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 21.99,
-      "prezzo_abituale": 50.54,
-      "minimo_storico": 21.99,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo: 21,99 € contro un prezzo mediano di 50,54 € (-56%) e -15% sotto il minimo degli ultimi 30 giorni (25,99 €). Nuovo prezzo più basso.",
-      "trovata_il": "2026-12-18T12:22:36+01:00"
     }
   ]
 }
