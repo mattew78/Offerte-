@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-25T13:30:48+01:00",
+  "aggiornato": "2026-12-25T14:24:54+01:00",
   "offerte": [
+    {
+      "id": "B0G7K2VGSJ",
+      "titolo": "Philips Sonicare Serie 3100 - Spazzolino elettrico sonico con sensore di pressione",
+      "url": "https://www.amazon.it/dp/B0G7K2VGSJ",
+      "immagine": "https://m.media-amazon.com/images/I/71G7R9kd3uL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 37.98,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 37.98,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato; sotto il minimo dei 30 giorni (39,99).",
+      "trovata_il": "2026-12-25T14:24:54+01:00"
+    },
     {
       "id": "B0D3J7X4QV",
       "titolo": "Apple Smart Folio per iPad Air 13\" (M2) - Denim",
@@ -2617,36 +2632,6 @@
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon: 625 € contro 999 € di listino. È il prezzo più basso visto per il Pixel 11 da 256GB (il nero era a 679 €).",
       "trovata_il": "2026-12-18T15:19:30+01:00"
-    },
-    {
-      "id": "B09RQ6RZRR",
-      "titolo": "GRID Legends: Standard | Xbox One/Series X|S - Codice download",
-      "url": "https://www.amazon.it/dp/B09RQ6RZRR",
-      "immagine": "https://m.media-amazon.com/images/I/41meHwbUYML._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 14.07,
-      "prezzo_abituale": 69.99,
-      "minimo_storico": 14.07,
-      "sconto_percentuale": 80,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Codice digitale a 14,07 € contro 69,99 € di listino (-80%), ma -33% rispetto al minimo degli ultimi 30 giorni (20,99 €). Gioco del 2022: prezzo basso, non un vero errore.",
-      "trovata_il": "2026-12-18T14:09:08+01:00"
-    },
-    {
-      "id": "B076X3HXWQ",
-      "titolo": "Cooler Master Devastator 3 (cl-clm-k-devast3) kit tastiera e mouse gaming",
-      "url": "https://www.amazon.it/dp/B076X3HXWQ",
-      "immagine": "https://m.media-amazon.com/images/I/61HyD-KEsFL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.9,
-      "prezzo_abituale": 27.61,
-      "minimo_storico": 13.9,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "13,90 € contro un prezzo mediano di 27,61 € (-50%). Nuovo minimo: su CamelCamelCamel il minimo Amazon era 21,36 € e la media 36,41 €.",
-      "trovata_il": "2026-12-18T13:41:24+01:00"
     }
   ]
 }
