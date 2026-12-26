@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T18:56:04+01:00",
+  "aggiornato": "2026-12-26T19:35:08+01:00",
   "offerte": [
+    {
+      "id": "B0FLDK4CS2",
+      "titolo": "Amazon Kindle Colorsoft 16 GB + Custodia in fibra vegetale verde giada + Caricatore da 9 W",
+      "url": "https://www.amazon.it/dp/B0FLDK4CS2",
+      "immagine": "https://m.media-amazon.com/images/I/61rJGTM1HnL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.78,
+      "prezzo_abituale": 361.97,
+      "minimo_storico": 196.18,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Bundle Kindle Colorsoft con custodia e caricatore a 199,78€, vicino al minimo dei bundle Colorsoft (196,18€). Sconto calcolato sul prezzo dei singoli articoli.",
+      "trovata_il": "2026-12-26T19:35:08+01:00"
+    },
     {
       "id": "B0HRBQ4XCT",
       "titolo": "MERCUSYS MB525-5G Router 5G con SIM, Wi-Fi 6 AX3000 Dual Band",
