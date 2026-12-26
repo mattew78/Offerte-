@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T19:35:08+01:00",
+  "aggiornato": "2026-12-26T20:19:35+01:00",
   "offerte": [
+    {
+      "id": "B0G95GWKVY",
+      "titolo": "HyperX Origins 2 65 Tastiera Gaming RGB Hot-Swap 5 pin, 8000 Hz, Nero",
+      "url": "https://www.amazon.it/dp/B0G95GWKVY",
+      "immagine": "https://m.media-amazon.com/images/I/61D-9ZltPuL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 52.49,
+      "prezzo_abituale": 61.9,
+      "minimo_storico": 52.49,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari: 52,49€ contro una media di 61,90€ negli ultimi 90 giorni (listino 99,99€).",
+      "trovata_il": "2026-12-26T20:19:35+01:00"
+    },
     {
       "id": "B0FLDK4CS2",
       "titolo": "Amazon Kindle Colorsoft 16 GB + Custodia in fibra vegetale verde giada + Caricatore da 9 W",
