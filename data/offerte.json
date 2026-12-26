@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T21:31:34+01:00",
+  "aggiornato": "2026-12-26T23:55:00+01:00",
   "offerte": [
+    {
+      "id": "B0DP3GS119",
+      "titolo": "OtterBox React cover per Samsung Galaxy S25, Stardust",
+      "url": "https://www.amazon.it/dp/B0DP3GS119",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.39,
+      "prezzo_abituale": 22.11,
+      "minimo_storico": 12.39,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "12,39€ contro 22,11€ del minimo degli ultimi 30 giorni indicato da Amazon (-44%); listino 27,99€ (-56%). Minimo storico.",
+      "trovata_il": "2026-12-26T23:55:00+01:00"
+    },
     {
       "id": "B0FH5XGKR9",
       "titolo": "OtterBox Cover Slim & Sturdy MagSafe per iPhone 16 Pro, Solstice",
