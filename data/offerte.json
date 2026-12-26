@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T15:09:04+01:00",
+  "aggiornato": "2026-12-26T15:21:55+01:00",
   "offerte": [
+    {
+      "id": "B0DSWMK53G",
+      "titolo": "Ring Intercom + Kit Ring Alarm - S",
+      "url": "https://www.amazon.it/dp/B0DSWMK53G",
+      "immagine": "https://m.media-amazon.com/images/I/615bEbjzXuL._SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 189.98,
+      "prezzo_abituale": 329.98,
+      "minimo_storico": 189.98,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Ritorno al minimo storico (189,98€ del 22/11); prezzo abituale 329,98€ secondo Prezzaffari. Venduto da Amazon.",
+      "trovata_il": "2026-12-26T15:21:55+01:00"
+    },
     {
       "id": "B0CG6LMQHH",
       "titolo": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Orchid",
