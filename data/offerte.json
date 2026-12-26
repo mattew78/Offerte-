@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T20:19:35+01:00",
+  "aggiornato": "2026-12-26T20:48:28+01:00",
   "offerte": [
+    {
+      "id": "B0F29Y67ZR",
+      "titolo": "HUAWEI WATCH FIT 4 Smartwatch AMOLED, GPS, 100 modalità di allenamento",
+      "url": "https://www.amazon.it/dp/B0F29Y67ZR",
+      "immagine": "https://m.media-amazon.com/images/I/71YljPppx2L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109,
+      "prezzo_abituale": 119.41,
+      "minimo_storico": 103.55,
+      "sconto_percentuale": 9,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (103,55€ su CamelCamelCamel, media 119,41€, listino 169€).",
+      "trovata_il": "2026-12-26T20:48:28+01:00"
+    },
     {
       "id": "B0G95GWKVY",
       "titolo": "HyperX Origins 2 65 Tastiera Gaming RGB Hot-Swap 5 pin, 8000 Hz, Nero",
