@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T14:54:22+01:00",
+  "aggiornato": "2026-12-26T15:09:04+01:00",
   "offerte": [
+    {
+      "id": "B0CG6LMQHH",
+      "titolo": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Orchid",
+      "url": "https://www.amazon.it/dp/B0CG6LMQHH",
+      "immagine": "https://m.media-amazon.com/images/I/413JlPp3QjL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.99,
+      "prezzo_abituale": 201.12,
+      "minimo_storico": 145.38,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (145,38€), -25% sulla media degli ultimi 90 giorni (Prezzaffari). Venduto da Amazon.",
+      "trovata_il": "2026-12-26T15:09:04+01:00"
+    },
     {
       "id": "B0FL9RWKPH",
       "titolo": "Amazon Alexa Tablet 8 (novità), 4 GB di RAM, 64 GB, Turchese",
