@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T18:36:18+01:00",
+  "aggiornato": "2026-12-26T18:56:04+01:00",
   "offerte": [
+    {
+      "id": "B0HRBQ4XCT",
+      "titolo": "MERCUSYS MB525-5G Router 5G con SIM, Wi-Fi 6 AX3000 Dual Band",
+      "url": "https://www.amazon.it/dp/B0HRBQ4XCT",
+      "immagine": "https://m.media-amazon.com/images/I/41eK4Jaf8GL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.98,
+      "prezzo_abituale": 299.99,
+      "minimo_storico": 199.98,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "TP-Link IT (marchio), spedito da Amazon",
+      "nota": "Minimo storico: 199,98€ contro 299,99€ del minimo degli ultimi 30 giorni indicato da Amazon (media 90gg ~285€ su Prezzaffari).",
+      "trovata_il": "2026-12-26T18:56:04+01:00"
+    },
     {
       "id": "B07HPBPHVH",
       "titolo": "SuperHandy Il Cibo affettatrice elettrica 17 cm portatile e pieghevole, 120 W, lama Solingen",
