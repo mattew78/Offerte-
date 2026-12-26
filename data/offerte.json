@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T09:10:31+01:00",
+  "aggiornato": "2026-12-26T09:20:39+01:00",
   "offerte": [
+    {
+      "id": "B0DZ31WDCN",
+      "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti, Nero, Powered by Dreame",
+      "url": "https://www.amazon.it/dp/B0DZ31WDCN",
+      "immagine": "https://m.media-amazon.com/images/I/617VJBw54NL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 473.71,
+      "prezzo_abituale": 999,
+      "minimo_storico": 473.71,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo ribasso: segnalato a 499 € il 29/11. Listino 999 €.",
+      "trovata_il": "2026-12-26T09:20:39+01:00"
+    },
     {
       "id": "B0GPNT35B4",
       "titolo": "ASUS ROG STRIX OLED XG32UQDMS, Monitor Gaming 31,5\" 4K QD-OLED",
