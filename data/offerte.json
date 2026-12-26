@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-26T11:07:48+01:00",
+  "aggiornato": "2026-12-26T11:24:56+01:00",
   "offerte": [
+    {
+      "categoria": "Elettronica e informatica",
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T11:24:56+01:00",
+      "id": "B0F318SNF7",
+      "titolo": "OtterBox Statement Studio cover per iPad Air 11 Pollici (M2), Blu",
+      "url": "https://www.amazon.it/dp/B0F318SNF7",
+      "immagine": "https://m.media-amazon.com/images/I/515oAHv2bzL._AC_SL1500_.jpg",
+      "prezzo": 33.04,
+      "prezzo_abituale": 109.35,
+      "minimo_storico": null,
+      "sconto_percentuale": 70,
+      "nota": "La stessa cover in grigio costa 109,35€ (consigliato 119,99€). Venduto e spedito da Amazon; storico non disponibile."
+    },
+    {
+      "categoria": "Elettronica e informatica",
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T11:24:56+01:00",
+      "id": "B0FM8MJF8W",
+      "titolo": "OtterBox Statement Studio cover per iPad Air 13 Pollici (M4/M3/M2), Grigio",
+      "url": "https://www.amazon.it/dp/B0FM8MJF8W",
+      "immagine": "https://m.media-amazon.com/images/I/51YC0G7mGEL._AC_SL1500_.jpg",
+      "prezzo": 35.17,
+      "prezzo_abituale": 112.25,
+      "minimo_storico": null,
+      "sconto_percentuale": 69,
+      "nota": "La variante blu costa 112,25€ (consigliato 129,99€). Venduto e spedito da Amazon; storico non disponibile."
+    },
     {
       "id": "B0DV4X1ZSL",
       "titolo": "Blink Videocamera con faretto Outdoor (ultimo modello) con Sync Module Core",
@@ -2212,21 +2242,6 @@
       "venditore": "Amazon",
       "nota": "Offerta a tempo -42% sul listino di 309€: pari al minimo storico di CamelCamelCamel (179,99€), con media 216,69€.",
       "trovata_il": "2026-12-19T11:40:27+01:00"
-    },
-    {
-      "id": "B08KKPH9FS",
-      "titolo": "Dying Light 2 Stay Human - PlayStation 4",
-      "url": "https://www.amazon.it/dp/B08KKPH9FS",
-      "immagine": "https://m.media-amazon.com/images/I/61dlM71-wsS._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 10.92,
-      "prezzo_abituale": 19.45,
-      "minimo_storico": 10.92,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo, nuovo minimo storico: il precedente su CamelCamelCamel era 11,60€; prezzo mediano 19,45€.",
-      "trovata_il": "2026-12-19T11:17:34+01:00"
     }
   ]
 }
