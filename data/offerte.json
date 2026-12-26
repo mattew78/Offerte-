@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-26T12:03:17+01:00",
+  "aggiornato": "2026-12-26T12:23:16+01:00",
   "offerte": [
+    {
+      "categoria": "Elettronica e informatica",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T12:23:16+01:00",
+      "tipo": "errore_prezzo",
+      "id": "B005JGSWUK",
+      "titolo": "Epson C13S050627 Toner Cartuccia, Giallo (AcuLaser C2900/CX29)",
+      "url": "https://www.amazon.it/dp/B005JGSWUK",
+      "immagine": "https://m.media-amazon.com/images/I/815+rTfmJSL._AC_SL1500_.jpg",
+      "prezzo": 19.55,
+      "prezzo_abituale": 70.01,
+      "minimo_storico": 19.55,
+      "sconto_percentuale": 72,
+      "nota": "Probabile errore di prezzo: altrove il prezzo minimo è 70€ (Klarna: 70-169€), consigliato 116,76€. Venduto e spedito da Amazon."
+    },
+    {
+      "categoria": "Elettronica e informatica",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T12:23:16+01:00",
+      "tipo": "offerta",
+      "id": "B0FH5G78S6",
+      "titolo": "OtterBox Cover per iPhone 16 Pro Max React, Stardust",
+      "url": "https://www.amazon.it/dp/B0FH5G78S6",
+      "immagine": "https://m.media-amazon.com/images/I/71U926cjfuL._AC_SL1500_.jpg",
+      "prezzo": 13.59,
+      "prezzo_abituale": 24.27,
+      "minimo_storico": 13.59,
+      "sconto_percentuale": 44,
+      "nota": "-44% rispetto al prezzo più basso degli ultimi 30 giorni (24,27€). Venduto e spedito da Amazon."
+    },
     {
       "categoria": "Elettronica e informatica",
       "tipo": "offerta",
@@ -2227,36 +2257,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 759,04 €, media 934,28 €.",
       "trovata_il": "2026-12-19T13:24:07+01:00"
-    },
-    {
-      "id": "B0D3MSDRX7",
-      "titolo": "Funko Fusion - PlayStation 5",
-      "url": "https://www.amazon.it/dp/B0D3MSDRX7",
-      "immagine": "https://m.media-amazon.com/images/I/81njK+nn9LL._AC_SX679_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 10.66,
-      "prezzo_abituale": 37.18,
-      "minimo_storico": 10.66,
-      "sconto_percentuale": 71,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Probabile minimo storico: -71% sulla media a 90 giorni (37,18 €), -35% sul minimo a 30 giorni (16,40 €). Al lancio costava 61 €.",
-      "trovata_il": "2026-12-19T12:21:49+01:00"
-    },
-    {
-      "id": "B0GQVGK8XZ",
-      "titolo": "Lenovo Duet Chromebook 11\" Touch IPS, 128GB, 8GB RAM, Folio Stand e Tastiera inclusi",
-      "url": "https://www.amazon.it/dp/B0GQVGK8XZ",
-      "immagine": "https://m.media-amazon.com/images/I/61Bg0BLpalL._AC_SX679_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 299.0,
-      "prezzo_abituale": 379.0,
-      "minimo_storico": 299.0,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: 299 € contro minimo 30 giorni di 319 € e 359 € tracciati su CamelCamelCamel.",
-      "trovata_il": "2026-12-19T12:06:09+01:00"
     }
   ]
 }
