@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-26T20:48:28+01:00",
+  "aggiornato": "2026-12-26T21:31:34+01:00",
   "offerte": [
+    {
+      "id": "B0FH5XGKR9",
+      "titolo": "OtterBox Cover Slim & Sturdy MagSafe per iPhone 16 Pro, Solstice",
+      "url": "https://www.amazon.it/dp/B0FH5XGKR9",
+      "immagine": "https://m.media-amazon.com/images/I/613lg1uVBJL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.39,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 11.39,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "11,39€ contro 29,99€ del minimo degli ultimi 30 giorni indicato da Amazon (-62%); listino 39,99€. Minimo storico.",
+      "trovata_il": "2026-12-26T21:31:34+01:00"
+    },
+    {
+      "id": "B0GWMTYLTG",
+      "titolo": "LG QNED evo AI MiniLED 100 pollici QNED87B 2026 Smart TV 4K - 100QNED87B6",
+      "url": "https://www.amazon.it/dp/B0GWMTYLTG",
+      "immagine": "https://m.media-amazon.com/images/I/81bnZAUrbPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1794.64,
+      "prezzo_abituale": 2350.55,
+      "minimo_storico": 1794.64,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 1.794,64€ (precedente 1.813,51€ il 5/12); prezzo medio ~2.350€.",
+      "trovata_il": "2026-12-26T21:31:34+01:00"
+    },
     {
       "id": "B0F29Y67ZR",
       "titolo": "HUAWEI WATCH FIT 4 Smartwatch AMOLED, GPS, 100 modalità di allenamento",
