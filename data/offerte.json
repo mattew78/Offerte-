@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T09:55:14+01:00",
+  "aggiornato": "2026-12-26T11:07:48+01:00",
   "offerte": [
+    {
+      "id": "B0DV4X1ZSL",
+      "titolo": "Blink Videocamera con faretto Outdoor (ultimo modello) con Sync Module Core",
+      "url": "https://www.amazon.it/dp/B0DV4X1ZSL",
+      "immagine": "https://m.media-amazon.com/images/I/61tN+mpnxEL._SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 37.99,
+      "prezzo_abituale": 94.99,
+      "minimo_storico": 37.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (37,99€, stabile dalla metà di novembre); prezzo consigliato 94,99€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-26T11:07:48+01:00"
+    },
     {
       "id": "B0FH5XM616",
       "titolo": "OtterBox Cover Clear Case MagSafe per iPhone 16, Mallard",
@@ -2212,36 +2227,6 @@
       "venditore": "Amazon",
       "nota": "Offerta a tempo, nuovo minimo storico: il precedente su CamelCamelCamel era 11,60€; prezzo mediano 19,45€.",
       "trovata_il": "2026-12-19T11:17:34+01:00"
-    },
-    {
-      "id": "B0DHZXX7C5",
-      "titolo": "Monster Hunter Wilds - Xbox Series X",
-      "url": "https://www.amazon.it/dp/B0DHZXX7C5",
-      "immagine": "https://m.media-amazon.com/images/I/81+358+yyHL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 15.4,
-      "prezzo_abituale": 29.89,
-      "minimo_storico": 15.4,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo, nuovo minimo storico: il precedente su CamelCamelCamel era 24,94€ e il prezzo mediano è 29,89€.",
-      "trovata_il": "2026-12-19T11:05:39+01:00"
-    },
-    {
-      "id": "B0GTQWMVJF",
-      "titolo": "HUAWEI WATCH FIT 5 Smartwatch, schermo AMOLED HD 1,82\", NFC, 5 ATM, Verde",
-      "url": "https://www.amazon.it/dp/B0GTQWMVJF",
-      "immagine": "https://m.media-amazon.com/images/I/616ivKzxc7L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 90.9,
-      "prezzo_abituale": 179,
-      "minimo_storico": 90.9,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo -54% sul listino di 199€. Le offerte precedenti erano a 179€ (Telefonino), quindi è circa il 49% in meno: probabile minimo storico.",
-      "trovata_il": "2026-12-19T10:55:15+01:00"
     }
   ]
 }
