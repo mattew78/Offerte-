@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T15:21:55+01:00",
+  "aggiornato": "2026-12-26T18:36:18+01:00",
   "offerte": [
+    {
+      "id": "B07HPBPHVH",
+      "titolo": "SuperHandy Il Cibo affettatrice elettrica 17 cm portatile e pieghevole, 120 W, lama Solingen",
+      "url": "https://www.amazon.it/dp/B07HPBPHVH",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 49.99,
+      "prezzo_abituale": 119.99,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "SuperHandyUK (negozio del marchio), spedito da Amazon",
+      "nota": "Offerta a tempo: 49,99€ contro un minimo degli ultimi 30 giorni di 119,99€ indicato da Amazon (-58%). Venduto dal negozio del marchio, spedito da Amazon.",
+      "trovata_il": "2026-12-26T18:36:18+01:00"
+    },
     {
       "id": "B0DSWMK53G",
       "titolo": "Ring Intercom + Kit Ring Alarm - S",
