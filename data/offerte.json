@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T12:38:36+01:00",
+  "aggiornato": "2026-12-26T12:46:59+01:00",
   "offerte": [
+    {
+      "id": "B0FLF38B99",
+      "titolo": "OtterBox React MagSafe cover per iPhone Air, Trasparente/Nero",
+      "url": "https://www.amazon.it/dp/B0FLF38B99",
+      "immagine": "https://m.media-amazon.com/images/I/61M3SB9TN9L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 15.69,
+      "prezzo_abituale": 24.75,
+      "minimo_storico": 15.69,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari): -37% sulla media degli ultimi 90 giorni (24,75€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-26T12:46:59+01:00"
+    },
     {
       "id": "B0B3QWGC1B",
       "titolo": "NZXT F120 RGB Triple Pack - 3x Ventole RGB PWM 120mm + Hub - Nero",
