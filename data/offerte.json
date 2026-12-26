@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T12:23:16+01:00",
+  "aggiornato": "2026-12-26T12:38:36+01:00",
   "offerte": [
+    {
+      "id": "B0B3QWGC1B",
+      "titolo": "NZXT F120 RGB Triple Pack - 3x Ventole RGB PWM 120mm + Hub - Nero",
+      "url": "https://www.amazon.it/dp/B0B3QWGC1B",
+      "immagine": "https://m.media-amazon.com/images/I/71GhYAlWBgL._SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39.99,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 60,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: prezzo abituale 99,99€ (LDLC lo vende a 119,95€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-26T12:38:36+01:00"
+    },
     {
       "categoria": "Elettronica e informatica",
       "venditore": "Amazon",
