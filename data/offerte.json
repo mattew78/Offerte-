@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-26T11:24:56+01:00",
+  "aggiornato": "2026-12-26T12:03:17+01:00",
   "offerte": [
+    {
+      "categoria": "Elettronica e informatica",
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T12:03:17+01:00",
+      "id": "B09S3YNVF8",
+      "titolo": "OtterBox Cover Defender per Samsung Galaxy Tab A8, Nero",
+      "url": "https://www.amazon.it/dp/B09S3YNVF8",
+      "immagine": "https://m.media-amazon.com/images/I/61dN8fdr7IL._AC_SL1500_.jpg",
+      "prezzo": 20.79,
+      "prezzo_abituale": 70.99,
+      "minimo_storico": 20.79,
+      "sconto_percentuale": 71,
+      "nota": "-71% rispetto al prezzo più basso degli ultimi 30 giorni (70,99€). Venduto e spedito da Amazon."
+    },
+    {
+      "categoria": "Elettronica e informatica",
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T12:03:17+01:00",
+      "id": "B0FJS9HZB6",
+      "titolo": "Samsung Frame Cover con bumper e cavalletto per Galaxy Tab S11, Blue",
+      "url": "https://www.amazon.it/dp/B0FJS9HZB6",
+      "immagine": "https://m.media-amazon.com/images/I/61ddCZ0LV0L._AC_SL1500_.jpg",
+      "prezzo": 12.57,
+      "prezzo_abituale": 27.33,
+      "minimo_storico": null,
+      "sconto_percentuale": 54,
+      "nota": "Cover ufficiale Samsung (prezzo consigliato 79,90€); la variante Navy costa 27,33€. Venduto e spedito da Amazon, storico non disponibile."
+    },
+    {
+      "categoria": "Elettronica e informatica",
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "trovata_il": "2026-12-26T12:03:17+01:00",
+      "id": "B0FJS8V5MD",
+      "titolo": "Samsung Frame Cover per Galaxy Tab S12 Ultra / Tab S11 Ultra, Blue",
+      "url": "https://www.amazon.it/dp/B0FJS8V5MD",
+      "immagine": "https://m.media-amazon.com/images/I/61zB5LO3-UL._AC_SL1500_.jpg",
+      "prezzo": 26.12,
+      "prezzo_abituale": 99.9,
+      "minimo_storico": null,
+      "sconto_percentuale": 74,
+      "nota": "Cover ufficiale Samsung, prezzo consigliato 99,90€ (la variante Navy costa 37,38€). Venduto e spedito da Amazon, storico non disponibile."
+    },
     {
       "categoria": "Elettronica e informatica",
       "tipo": "offerta",
@@ -2212,36 +2257,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: 299 € contro minimo 30 giorni di 319 € e 359 € tracciati su CamelCamelCamel.",
       "trovata_il": "2026-12-19T12:06:09+01:00"
-    },
-    {
-      "id": "B0F6VH6R37",
-      "titolo": "LG UHD AI 55\" Serie UA75 2025, Smart TV 4K (55UA75006LA)",
-      "url": "https://www.amazon.it/dp/B0F6VH6R37",
-      "immagine": "https://m.media-amazon.com/images/I/81UHSDDCEjL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 200,
-      "prezzo_abituale": 368.74,
-      "minimo_storico": 296,
-      "sconto_percentuale": 46,
-      "tipo": "offerta",
-      "venditore": "Amazon.it (venditore da verificare)",
-      "nota": "200€ contro un minimo storico di 296€ e una media di 368,74€ (CamelCamelCamel); listino 399€. Pochi pezzi disponibili, potrebbe sparire presto.",
-      "trovata_il": "2026-12-19T11:40:27+01:00"
-    },
-    {
-      "id": "B0CCYNPK3L",
-      "titolo": "ghd platinum+, piastra per capelli intelligente 26 mm",
-      "url": "https://www.amazon.it/dp/B0CCYNPK3L",
-      "immagine": "https://m.media-amazon.com/images/I/71Az7isyYhL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 179.99,
-      "prezzo_abituale": 216.69,
-      "minimo_storico": 179.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo -42% sul listino di 309€: pari al minimo storico di CamelCamelCamel (179,99€), con media 216,69€.",
-      "trovata_il": "2026-12-19T11:40:27+01:00"
     }
   ]
 }
