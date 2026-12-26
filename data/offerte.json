@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-26T06:54:34+01:00",
+  "aggiornato": "2026-12-26T07:56:11+01:00",
   "offerte": [
+    {
+      "id": "B0B6PZH1BP",
+      "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Mauve",
+      "url": "https://www.amazon.it/dp/B0B6PZH1BP",
+      "immagine": "https://m.media-amazon.com/images/I/517BYtVH5eL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 6.79,
+      "prezzo_abituale": 14.69,
+      "minimo_storico": 6.79,
+      "sconto_percentuale": 54,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato; -54% sul prezzo più basso degli ultimi 30 giorni (14,69 €), listino 19,99 €.",
+      "trovata_il": "2026-12-26T07:56:11+01:00"
+    },
+    {
+      "id": "B07PJVCWC2",
+      "titolo": "Moulinex DD4521 Easychef - Frullatore ad immersione 2 in 1 con bicchiere 800 ml",
+      "url": "https://www.amazon.it/dp/B07PJVCWC2",
+      "immagine": "https://m.media-amazon.com/images/I/41RJxATAQZL._AC_SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 26.3,
+      "prezzo_abituale": 51.99,
+      "minimo_storico": 26.3,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Ulteriore ribasso: era stato segnalato a 27,80 € il 18/12. Listino 51,99 €.",
+      "trovata_il": "2026-12-26T07:56:11+01:00"
+    },
     {
       "id": "B0HP13MS1Q",
       "titolo": "TP-Link Archer TX10U Nano Adattatore USB Wi-Fi 6 AX900Mbps Dual-Band",
@@ -2257,51 +2287,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico Amazon (CamelCamelCamel, media 342,04€), sotto il minimo 30 giorni di 329€.",
       "trovata_il": "2026-12-19T08:06:01+01:00"
-    },
-    {
-      "id": "B0H4SGCYVG",
-      "titolo": "RayNeo iO Occhiali Smart con display, assistente IA, teleprompter, 33g",
-      "url": "https://www.amazon.it/dp/B0H4SGCYVG",
-      "immagine": "https://m.media-amazon.com/images/I/61ws0hjDHqL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 466.64,
-      "prezzo_abituale": 599,
-      "minimo_storico": 466.64,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "RayNeo Direct (spedito da Amazon)",
-      "nota": "Minimo storico segnalato: 466,64€ invece di 599€ (prezzo più basso degli ultimi 30 giorni 466,65€).",
-      "trovata_il": "2026-12-19T07:37:49+01:00"
-    },
-    {
-      "id": "B0DKW75VC5",
-      "titolo": "Soundcore di Anker Q30, Cuffie Bluetooth Over Ear con Cancellazione Rumore",
-      "url": "https://www.amazon.it/dp/B0DKW75VC5",
-      "immagine": "https://m.media-amazon.com/images/I/31no0Up3P0L._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 50.99,
-      "prezzo_abituale": 55.46,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Vicino al minimo storico CamelCamelCamel (49,99€); -36% sul listino 79,99€.",
-      "trovata_il": "2026-12-19T07:37:49+01:00"
-    },
-    {
-      "id": "B0F6LTFTW9",
-      "titolo": "Edifier W820NB Plus Gen 2 Cuffie Wireless Over-Ear ANC, Grigio Scuro",
-      "url": "https://www.amazon.it/dp/B0F6LTFTW9",
-      "immagine": "https://m.media-amazon.com/images/I/31cV+2WaqnL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 56.98,
-      "prezzo_abituale": 77.72,
-      "minimo_storico": 56.98,
-      "sconto_percentuale": 27,
-      "tipo": "offerta",
-      "venditore": "EdifierDirect IT (spedito da Amazon)",
-      "nota": "Al minimo storico: sotto il precedente minimo CamelCamelCamel (59,99€), media 77,72€; -37% sul listino 89,99€.",
-      "trovata_il": "2026-12-19T07:24:55+01:00"
     }
   ]
 }
