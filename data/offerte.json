@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T05:18:10+01:00",
+  "aggiornato": "2026-12-26T06:54:34+01:00",
   "offerte": [
+    {
+      "id": "B0HP13MS1Q",
+      "titolo": "TP-Link Archer TX10U Nano Adattatore USB Wi-Fi 6 AX900Mbps Dual-Band",
+      "url": "https://www.amazon.it/dp/B0HP13MS1Q",
+      "immagine": "https://m.media-amazon.com/images/I/61-zyDYm8+L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 10.99,
+      "prezzo_abituale": 14.99,
+      "minimo_storico": 10.99,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato; prezzo più basso degli ultimi 30 giorni su Amazon 14,99 €. Adattatore Wi-Fi 6 USB nano.",
+      "trovata_il": "2026-12-26T06:54:34+01:00"
+    },
     {
       "id": "B0DHY29PSM",
       "titolo": "ASUS ROG PELTA, Cuffie da Gaming Senza Fili (Nero)",
@@ -2287,51 +2302,6 @@
       "venditore": "EdifierDirect IT (spedito da Amazon)",
       "nota": "Al minimo storico: sotto il precedente minimo CamelCamelCamel (59,99€), media 77,72€; -37% sul listino 89,99€.",
       "trovata_il": "2026-12-19T07:24:55+01:00"
-    },
-    {
-      "id": "B0H1LYVVMX",
-      "titolo": "Insta360 Luna Ultra Pack Endurance - Videocamera per vlog 8K con due obiettivi Leica, zoom 12x, sensore 1\"",
-      "url": "https://www.amazon.it/dp/B0H1LYVVMX",
-      "immagine": "https://m.media-amazon.com/images/I/31LOvI62qnL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 704,
-      "prezzo_abituale": 829,
-      "minimo_storico": 704,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Insta360 Official Store EU (spedito da Amazon)",
-      "nota": "Al minimo storico (segnalato su Telegram): 704€ invece di 829€. Amazon indica 704€ anche come prezzo più basso degli ultimi 30 giorni.",
-      "trovata_il": "2026-12-19T06:05:09+01:00"
-    },
-    {
-      "id": "B0CGVSLM1C",
-      "titolo": "Google Pixel 8 Pro 512GB Obsidian Black, smartphone Android sbloccato",
-      "url": "https://www.amazon.it/dp/B0CGVSLM1C",
-      "immagine": "https://m.media-amazon.com/images/I/71HBgGfmUsL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 495.31,
-      "prezzo_abituale": 762.02,
-      "minimo_storico": 495.31,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo, nuovo minimo storico: il precedente minimo Amazon su CamelCamelCamel era 762,02€ (anche minimo 30 giorni). Pochi pezzi.",
-      "trovata_il": "2026-12-19T05:23:19+01:00"
-    },
-    {
-      "id": "B0DX75F4X9",
-      "titolo": "Girmi FG80 Friggitrice ad Aria 8 Litri, 2200 W, display digitale",
-      "url": "https://www.amazon.it/dp/B0DX75F4X9",
-      "immagine": "https://m.media-amazon.com/images/I/61SuFVIWOHL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 64,
-      "prezzo_abituale": 74.98,
-      "minimo_storico": 64,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico su Prezzaffari (media 90 giorni 70,29€); -47% sul listino 119,90€.",
-      "trovata_il": "2026-12-19T05:23:19+01:00"
     }
   ]
 }
