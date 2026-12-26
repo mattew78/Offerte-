@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T02:06:52+01:00",
+  "aggiornato": "2026-12-26T05:18:10+01:00",
   "offerte": [
+    {
+      "id": "B0DHY29PSM",
+      "titolo": "ASUS ROG PELTA, Cuffie da Gaming Senza Fili (Nero)",
+      "url": "https://www.amazon.it/dp/B0DHY29PSM",
+      "immagine": "https://m.media-amazon.com/images/I/71noSdO0XjL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 79.99,
+      "prezzo_abituale": 110.31,
+      "minimo_storico": 79.99,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media 90 giorni 110,31 €, listino 149,90 €. Wireless 2.4 GHz + Bluetooth, PS5/PC.",
+      "trovata_il": "2026-12-26T05:18:10+01:00"
+    },
     {
       "id": "B0DGLT855Y",
       "titolo": "Sony custodia per LinkBuds Fit con anello clip-on, Ash Green",
@@ -2317,36 +2332,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico su Prezzaffari (media 90 giorni 70,29€); -47% sul listino 119,90€.",
       "trovata_il": "2026-12-19T05:23:19+01:00"
-    },
-    {
-      "id": "B0FQTKPKYK",
-      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa",
-      "url": "https://www.amazon.it/dp/B0FQTKPKYK",
-      "immagine": "https://m.media-amazon.com/images/I/61hb9AC8uaL._AC_SL1481_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 279.99,
-      "prezzo_abituale": 399.95,
-      "minimo_storico": 279.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics",
-      "nota": "Offerta a tempo, probabile nuovo minimo storico (Black Friday 299,99€, inizio dicembre 399,95€). Il -72% sul listino 999,99€ è gonfiato.",
-      "trovata_il": "2026-12-19T03:22:26+01:00"
-    },
-    {
-      "id": "B0FNWJ4FV3",
-      "titolo": "Soundcore di Anker P31i Cuffie Bluetooth con Cancellazione Adattiva Rumore",
-      "url": "https://www.amazon.it/dp/B0FNWJ4FV3",
-      "immagine": "https://m.media-amazon.com/images/I/51WSpyxlyJL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 23.99,
-      "prezzo_abituale": 39.58,
-      "minimo_storico": 23.99,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: prec. 27,49€ su CamelCamelCamel, media 39,58€; listino 69,99€ (-66%).",
-      "trovata_il": "2026-12-19T02:17:41+01:00"
     }
   ]
 }
