@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T07:56:11+01:00",
+  "aggiornato": "2026-12-26T08:11:08+01:00",
   "offerte": [
+    {
+      "id": "B0G25YBJ8W",
+      "titolo": "Electrolux Serie 600 Lavatrice 9 kg Classe A 1400 giri EW6FZAM29",
+      "url": "https://www.amazon.it/dp/B0G25YBJ8W",
+      "immagine": "https://m.media-amazon.com/images/I/81QBpQ85gfL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 382.41,
+      "prezzo_abituale": 729.99,
+      "minimo_storico": 382.41,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo AmDiscount; -48% sul listino 729,99 €. Pochi pezzi disponibili.",
+      "trovata_il": "2026-12-26T08:11:08+01:00"
+    },
     {
       "id": "B0B6PZH1BP",
       "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Mauve",
@@ -2257,36 +2272,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico: il precedente minimo Amazon su CamelCamelCamel era 44,99€ (media 54,36€).",
       "trovata_il": "2026-12-19T08:22:49+01:00"
-    },
-    {
-      "id": "B0DGHJL1R1",
-      "titolo": "Apple Custodia MagSafe in silicone per iPhone 16 Pro Max - Prugna",
-      "url": "https://www.amazon.it/dp/B0DGHJL1R1",
-      "immagine": "https://m.media-amazon.com/images/I/61NUcPZAp2L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39,
-      "prezzo_abituale": 59,
-      "minimo_storico": 39,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Prezzaffari 12 mesi 39€; minimo Amazon CamelCamelCamel 44,99€, media 54,16€).",
-      "trovata_il": "2026-12-19T08:06:01+01:00"
-    },
-    {
-      "id": "B0FQG2FSN7",
-      "titolo": "Apple Watch SE 3 GPS + Cellular, cassa 44 mm alluminio galassia, cinturino Sport M/L",
-      "url": "https://www.amazon.it/dp/B0FQG2FSN7",
-      "immagine": "https://m.media-amazon.com/images/I/31G+PumShGL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 312,
-      "prezzo_abituale": 342.04,
-      "minimo_storico": 312,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico Amazon (CamelCamelCamel, media 342,04€), sotto il minimo 30 giorni di 329€.",
-      "trovata_il": "2026-12-19T08:06:01+01:00"
     }
   ]
 }
