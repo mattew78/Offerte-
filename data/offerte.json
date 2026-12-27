@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T15:48:39+01:00",
+  "aggiornato": "2026-12-27T16:03:34+01:00",
   "offerte": [
+    {
+      "id": "B08BZDLVNN",
+      "titolo": "Razer Huntsman Mini (Interruttore Viola Clicky) - Tastiera da gioco compatta 60%",
+      "url": "https://www.amazon.it/dp/B08BZDLVNN",
+      "immagine": "https://m.media-amazon.com/images/I/61PwMWg2e1L.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 75.99,
+      "prezzo_abituale": 100.52,
+      "minimo_storico": 75.99,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico; media 90 giorni 100,52 €, a inizio novembre costava circa 124 €.",
+      "trovata_il": "2026-12-27T16:03:34+01:00"
+    },
     {
       "id": "B0FZD5VTSY",
       "titolo": "Amazon Kindle (ultimo modello), 32 GB, Verde acqua in alluminio",
