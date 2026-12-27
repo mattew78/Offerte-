@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T17:52:30+01:00",
+  "aggiornato": "2026-12-27T21:36:33+01:00",
   "offerte": [
+    {
+      "id": "B0BQ1J7TCS",
+      "titolo": "Cecotec Forno Friggitrice ad Aria 30L - Air Fryer Bake&Fry 3000 Touch Steel Connected",
+      "url": "https://www.amazon.it/dp/B0BQ1J7TCS",
+      "immagine": "https://m.media-amazon.com/images/I/71D5s+XK9gL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 182.62,
+      "prezzo_abituale": 229,
+      "minimo_storico": 182.62,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); minimo 30 giorni 229 €, media 90 giorni 261 € (-30%).",
+      "trovata_il": "2026-12-27T21:36:33+01:00"
+    },
     {
       "id": "B093QG1Y8C",
       "titolo": "Canon PIXMA G650 Stampante fotografica MegaTank ricaricabile, Wi-Fi, AirPrint",
