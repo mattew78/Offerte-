@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-26T23:55:00+01:00",
+  "aggiornato": "2026-12-27T02:07:21+01:00",
   "offerte": [
+    {
+      "id": "B0DZ31WDCN",
+      "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti, Nero, Powered by Dreame",
+      "url": "https://www.amazon.it/dp/B0DZ31WDCN",
+      "immagine": "https://m.media-amazon.com/images/I/617VJBw54NL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 433.77,
+      "prezzo_abituale": 999,
+      "minimo_storico": 433.77,
+      "sconto_percentuale": 57,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: era 473,71 € il 26/12 e 499 € il 29/11. Listino 999 €.",
+      "trovata_il": "2026-12-27T02:07:21+01:00"
+    },
     {
       "id": "B0DP3GS119",
       "titolo": "OtterBox React cover per Samsung Galaxy S25, Stardust",
@@ -345,21 +360,6 @@
       "venditore": "Amazon",
       "nota": "Offerta a tempo: -66% rispetto al prezzo più basso degli ultimi 30 giorni (41,24€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-26T09:55:14+01:00"
-    },
-    {
-      "id": "B0DZ31WDCN",
-      "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti, Nero, Powered by Dreame",
-      "url": "https://www.amazon.it/dp/B0DZ31WDCN",
-      "immagine": "https://m.media-amazon.com/images/I/617VJBw54NL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 473.71,
-      "prezzo_abituale": 999,
-      "minimo_storico": 473.71,
-      "sconto_percentuale": 53,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo ribasso: segnalato a 499 € il 29/11. Listino 999 €.",
-      "trovata_il": "2026-12-26T09:20:39+01:00"
     },
     {
       "id": "B0GPNT35B4",
