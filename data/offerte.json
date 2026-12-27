@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T12:55:47+01:00",
+  "aggiornato": "2026-12-27T13:22:02+01:00",
   "offerte": [
+    {
+      "id": "B0DLHXKRHP",
+      "titolo": "Moulinex Easy Fry Silence EZ5528, Friggitrice ad Aria Silenziosa 5L, 1670W, Nera",
+      "url": "https://www.amazon.it/dp/B0DLHXKRHP",
+      "immagine": "https://m.media-amazon.com/images/I/71DMdHSHwdL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79.99,
+      "prezzo_abituale": 98.65,
+      "minimo_storico": 79.98,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (79,98 €, Prezzaffari); prima stabile a 96,99 €. -19% sulla media dei 90 giorni (98,65 €).",
+      "trovata_il": "2026-12-27T13:22:02+01:00"
+    },
     {
       "id": "B0H7JPQ1LM",
       "titolo": "Just Dance 2027: Decades of Hits (Code in Box - Switch, aggiornamento gratuito a Switch 2)",
