@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T04:50:05+01:00",
+  "aggiornato": "2026-12-27T06:36:30+01:00",
   "offerte": [
+    {
+      "id": "B0G58PKQMX",
+      "titolo": "Samsung Slim Magnet Case per Galaxy S26+, Light Blue (EF-SS947)",
+      "url": "https://www.amazon.it/dp/B0G58PKQMX",
+      "immagine": "https://m.media-amazon.com/images/I/51f5j6Dxv5L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 4.91,
+      "prezzo_abituale": 79.9,
+      "minimo_storico": 4.91,
+      "sconto_percentuale": 94,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Cover ufficiale Samsung venduta e spedita da Amazon a 4,91 € invece di 79,90 € (-94%). La stessa cover per S26 Ultra costa circa 35 €. Probabile errore: può sparire presto.",
+      "trovata_il": "2026-12-27T06:36:30+01:00"
+    },
     {
       "id": "B0F95TFMSY",
       "titolo": "Blink Outdoor 2K+ (ultimo modello) videocamera di sicurezza wireless con Sync Module Core",
