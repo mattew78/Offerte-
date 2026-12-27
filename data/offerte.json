@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T08:53:05+01:00",
+  "aggiornato": "2026-12-27T09:05:07+01:00",
   "offerte": [
+    {
+      "id": "B0B6PZH1BP",
+      "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Mauve",
+      "url": "https://www.amazon.it/dp/B0B6PZH1BP",
+      "immagine": "https://m.media-amazon.com/images/I/517BYtVH5eL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 6.79,
+      "prezzo_abituale": 14.69,
+      "minimo_storico": 6.79,
+      "sconto_percentuale": 54,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto e spedito da Amazon a 6,79 €: -54% sul minimo degli ultimi 30 giorni (14,69 €), listino 19,99 €.",
+      "trovata_il": "2026-12-27T09:05:07+01:00"
+    },
     {
       "id": "B09QXF77JH",
       "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Blu/Grigio",
@@ -525,21 +540,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo AmDiscount; -48% sul listino 729,99 €. Pochi pezzi disponibili.",
       "trovata_il": "2026-12-26T08:11:08+01:00"
-    },
-    {
-      "id": "B0B6PZH1BP",
-      "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Mauve",
-      "url": "https://www.amazon.it/dp/B0B6PZH1BP",
-      "immagine": "https://m.media-amazon.com/images/I/517BYtVH5eL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.79,
-      "prezzo_abituale": 14.69,
-      "minimo_storico": 6.79,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato; -54% sul prezzo più basso degli ultimi 30 giorni (14,69 €), listino 19,99 €.",
-      "trovata_il": "2026-12-26T07:56:11+01:00"
     },
     {
       "id": "B07PJVCWC2",
