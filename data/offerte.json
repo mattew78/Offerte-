@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T13:55:37+01:00",
+  "aggiornato": "2026-12-27T14:38:22+01:00",
   "offerte": [
+    {
+      "id": "B0H42CMT89",
+      "titolo": "Ace Combat 8: Wings of Theve PS5",
+      "url": "https://www.amazon.it/dp/B0H42CMT89",
+      "immagine": "https://m.media-amazon.com/images/I/81g+XmLvO-L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 49.99,
+      "prezzo_abituale": 67.88,
+      "minimo_storico": 49.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (prezzo più basso mai registrato su Prezzaffari). -26% sulla media dei 90 giorni (67,88 €), listino 79,99 €.",
+      "trovata_il": "2026-12-27T14:38:22+01:00"
+    },
     {
       "id": "B0GZL9TNZV",
       "titolo": "Samsung Smart TV 55\" UE55U8090HUXZT Crystal UHD 4K, 2026",
