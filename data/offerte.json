@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-27T12:10:31+01:00",
+  "aggiornato": "2026-12-27T12:55:47+01:00",
   "offerte": [
+    {
+      "id": "B0H7JPQ1LM",
+      "titolo": "Just Dance 2027: Decades of Hits (Code in Box - Switch, aggiornamento gratuito a Switch 2)",
+      "url": "https://www.amazon.it/dp/B0H7JPQ1LM",
+      "immagine": "",
+      "categoria": "Videogiochi e console",
+      "prezzo": 20.71,
+      "prezzo_abituale": 32.73,
+      "minimo_storico": 20.71,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 20,71 € (il precedente era 21,46 € l'11/12, Prezzaffari). -37% sulla media dei 90 giorni (32,73 €).",
+      "trovata_il": "2026-12-27T12:55:47+01:00"
+    },
+    {
+      "id": "B0GVQMQY3W",
+      "titolo": "Acer Scheda di memoria Micro SDXC MSC100 64 GB, UHS-I U3/V30, fino a 100 MB/s",
+      "url": "https://www.amazon.it/dp/B0GVQMQY3W",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.24,
+      "prezzo_abituale": 22.04,
+      "minimo_storico": 14.24,
+      "sconto_percentuale": 35,
+      "tipo": "offerta",
+      "venditore": "BIWIN Tech (produttore ufficiale Acer), spedito da Amazon",
+      "nota": "Nuovo minimo storico (prima 14,99 €, Prezzaffari). -35% sulla media dei 90 giorni (22,04 €).",
+      "trovata_il": "2026-12-27T12:55:47+01:00"
+    },
     {
       "id": "B0H2B6Q4QN",
       "titolo": "Bose SoundLink Flex (2ª Gen) Altoparlante Portatile Bluetooth",
