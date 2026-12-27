@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T16:32:36+01:00",
+  "aggiornato": "2026-12-27T17:04:03+01:00",
   "offerte": [
+    {
+      "id": "B0GZM1LLLT",
+      "titolo": "Blink Mini Pan-Tilt 2K+ (ultimo modello), videocamera orientabile per esterni",
+      "url": "https://www.amazon.it/dp/B0GZM1LLLT",
+      "immagine": "https://m.media-amazon.com/images/I/51MuqSSVYHL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 26.99,
+      "prezzo_abituale": 54.99,
+      "minimo_storico": 26.99,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Metà del prezzo consigliato da Amazon (54,99 €); la versione da interni era scesa a 24,99 € a novembre.",
+      "trovata_il": "2026-12-27T17:04:03+01:00"
+    },
     {
       "id": "B0HSSBJFYY",
       "titolo": "NESCAFÉ Dolce Gusto De'Longhi NEO CAFFÈ Bundle + 2 confezioni di capsule",
