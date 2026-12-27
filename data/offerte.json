@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-27T11:53:04+01:00",
+  "aggiornato": "2026-12-27T12:10:31+01:00",
   "offerte": [
+    {
+      "id": "B0H2B6Q4QN",
+      "titolo": "Bose SoundLink Flex (2ª Gen) Altoparlante Portatile Bluetooth",
+      "url": "https://www.amazon.it/dp/B0H2B6Q4QN",
+      "immagine": "https://m.media-amazon.com/images/I/61Jn0yz3d7L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.95,
+      "prezzo_abituale": 138.27,
+      "minimo_storico": 99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "A un passo dal minimo storico (99 €, 12/11), -28% sulla media dei 90 giorni (138,27 €, Prezzaffari). Listino 179,95 €.",
+      "trovata_il": "2026-12-27T12:10:31+01:00"
+    },
+    {
+      "id": "B0CX93RKQX",
+      "titolo": "JBL Clip 5, Speaker Bluetooth Portatile, Blu",
+      "url": "https://www.amazon.it/dp/B0CX93RKQX",
+      "immagine": "https://m.media-amazon.com/images/I/61fgxCyZ2rL._AC_SL1280_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 44.99,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 44.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo degli ultimi 12 mesi (44,99 €) secondo Prezzaffari; prima stabile a 59,99 €. Listino 69,99 €.",
+      "trovata_il": "2026-12-27T12:10:31+01:00"
+    },
     {
       "id": "B0DD2K349D",
       "titolo": "Amazon Ember serie QLED 65\" con Fire TV (ultimo modello), Smart TV 4K",
