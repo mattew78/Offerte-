@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T02:07:21+01:00",
+  "aggiornato": "2026-12-27T04:50:05+01:00",
   "offerte": [
+    {
+      "id": "B0F95TFMSY",
+      "titolo": "Blink Outdoor 2K+ (ultimo modello) videocamera di sicurezza wireless con Sync Module Core",
+      "url": "https://www.amazon.it/dp/B0F95TFMSY",
+      "immagine": "https://m.media-amazon.com/images/I/41DUMElmd1L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.99,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-42% sul minimo dei 30 giorni (59,99 €), -65% sul listino di 99,99 €. Torna al minimo storico già visto al Prime Day.",
+      "trovata_il": "2026-12-27T04:50:05+01:00"
+    },
     {
       "id": "B0DZ31WDCN",
       "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti, Nero, Powered by Dreame",
