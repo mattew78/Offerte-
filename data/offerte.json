@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T16:03:34+01:00",
+  "aggiornato": "2026-12-27T16:32:36+01:00",
   "offerte": [
+    {
+      "id": "B0HSSBJFYY",
+      "titolo": "NESCAFÉ Dolce Gusto De'Longhi NEO CAFFÈ Bundle + 2 confezioni di capsule",
+      "url": "https://www.amazon.it/dp/B0HSSBJFYY",
+      "immagine": "https://m.media-amazon.com/images/I/61WqaMXprYL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 60,
+      "prezzo_abituale": 99,
+      "minimo_storico": 60,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso degli ultimi 30 giorni (prima 99 €), prodotto nuovo senza storico più lungo.",
+      "trovata_il": "2026-12-27T16:32:36+01:00"
+    },
     {
       "id": "B08BZDLVNN",
       "titolo": "Razer Huntsman Mini (Interruttore Viola Clicky) - Tastiera da gioco compatta 60%",
