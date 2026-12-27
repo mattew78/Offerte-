@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T14:38:22+01:00",
+  "aggiornato": "2026-12-27T15:19:13+01:00",
   "offerte": [
+    {
+      "id": "B093QG1Y8C",
+      "titolo": "Canon PIXMA G650 Stampante fotografica MegaTank ricaricabile, Wi-Fi, AirPrint",
+      "url": "https://www.amazon.it/dp/B093QG1Y8C",
+      "immagine": "https://m.media-amazon.com/images/I/41dOVg2ldOL._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 206.15,
+      "prezzo_abituale": 229,
+      "minimo_storico": 195.9,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo degli ultimi 12 mesi, vicino al minimo storico (195,90 €, 2023) secondo Prezzaffari; prima stabile a 229 €.",
+      "trovata_il": "2026-12-27T15:19:13+01:00"
+    },
     {
       "id": "B0H42CMT89",
       "titolo": "Ace Combat 8: Wings of Theve PS5",
