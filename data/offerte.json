@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-27T15:37:44+01:00",
+  "aggiornato": "2026-12-27T15:48:39+01:00",
   "offerte": [
+    {
+      "id": "B0FZD5VTSY",
+      "titolo": "Amazon Kindle (ultimo modello), 32 GB, Verde acqua in alluminio",
+      "url": "https://www.amazon.it/dp/B0FZD5VTSY",
+      "immagine": "https://m.media-amazon.com/images/I/61LHVVb3ZvL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 154,
+      "prezzo_abituale": 182.15,
+      "minimo_storico": 154,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 154,99 €), media 90 giorni 182 €.",
+      "trovata_il": "2026-12-27T15:48:39+01:00"
+    },
+    {
+      "id": "B0H33PFMJC",
+      "titolo": "Amazon Echo Spot, Nero (Confezione da 2)",
+      "url": "https://www.amazon.it/dp/B0H33PFMJC",
+      "immagine": "https://m.media-amazon.com/images/I/71sBRUTGWXL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79.98,
+      "prezzo_abituale": 99.98,
+      "minimo_storico": 79.98,
+      "sconto_percentuale": 20,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico per la confezione da 2 (39,99 € l'uno); media 90 giorni 116,84 €.",
+      "trovata_il": "2026-12-27T15:48:39+01:00"
+    },
     {
       "id": "B0HJB281DM",
       "titolo": "Apple Watch Ultra 4 GPS + Cellular 49 mm (Borgogna)",
