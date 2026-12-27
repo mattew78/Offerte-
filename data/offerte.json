@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T13:22:02+01:00",
+  "aggiornato": "2026-12-27T13:55:37+01:00",
   "offerte": [
+    {
+      "id": "B0GZL9TNZV",
+      "titolo": "Samsung Smart TV 55\" UE55U8090HUXZT Crystal UHD 4K, 2026",
+      "url": "https://www.amazon.it/dp/B0GZL9TNZV",
+      "immagine": "https://m.media-amazon.com/images/I/71keWaQRErL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 350,
+      "prezzo_abituale": 405.9,
+      "minimo_storico": 350,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 350 € (il precedente era 370 €, Prezzaffari). -14% sulla media dei 90 giorni (405,90 €).",
+      "trovata_il": "2026-12-27T13:55:37+01:00"
+    },
     {
       "id": "B0DLHXKRHP",
       "titolo": "Moulinex Easy Fry Silence EZ5528, Friggitrice ad Aria Silenziosa 5L, 1670W, Nera",
