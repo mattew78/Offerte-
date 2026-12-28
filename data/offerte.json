@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T09:50:56+01:00",
+  "aggiornato": "2026-12-28T10:25:20+01:00",
   "offerte": [
+    {
+      "id": "B0CQRRCRXY",
+      "titolo": "Braun Silk-épil 9 Epilatore Elettrico Donna con Testina Flessibile",
+      "url": "https://www.amazon.it/dp/B0CQRRCRXY",
+      "immagine": "https://m.media-amazon.com/images/I/41riUWz2KgL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 101.6,
+      "prezzo_abituale": 163.98,
+      "minimo_storico": 101.6,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima era 122,99 € (CamelCamelCamel). Min 30 gg 149,46 €.",
+      "trovata_il": "2026-12-28T10:25:20+01:00"
+    },
     {
       "id": "B00V4BGDKU",
       "titolo": "TP-Link UE300 Adattatore USB Ethernet Gigabit RJ45 USB 3.0",
