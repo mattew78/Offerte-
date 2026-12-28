@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T11:23:25+01:00",
+  "aggiornato": "2026-12-28T11:38:18+01:00",
   "offerte": [
+    {
+      "id": "B07W4DGC27",
+      "titolo": "Logitech Lift Mouse Ergonomico Verticale",
+      "url": "https://www.amazon.it/dp/B07W4DGC27",
+      "immagine": "https://m.media-amazon.com/images/I/61xwBqZA2vL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.99,
+      "prezzo_abituale": 44.69,
+      "minimo_storico": 34.99,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima era 38,49 € (Prezzaffari); media 90 gg 44,69 €.",
+      "trovata_il": "2026-12-28T11:38:18+01:00"
+    },
     {
       "id": "B0953XKD13",
       "titolo": "Garmin Forerunner 55, 42mm, Smartwatch GPS per la Corsa, Whitestone",
@@ -2977,21 +2992,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Nuovo minimo storico: su Prezzaffari l'ultimo prezzo era 499,99 €, media degli ultimi 90 giorni 593,12 €.",
       "trovata_il": "2026-12-22T17:10:58+01:00"
-    },
-    {
-      "id": "B0FJY1CCQW",
-      "titolo": "Battlefield 6 Standard Edition Xbox Series X",
-      "url": "https://www.amazon.it/dp/B0FJY1CCQW",
-      "immagine": "https://m.media-amazon.com/images/I/81MnZ7Rg9HL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.99,
-      "prezzo_abituale": 46.66,
-      "minimo_storico": 16.99,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: era 17,72 € il 16/12, media su CamelCamelCamel 46,66 €.",
-      "trovata_il": "2026-12-22T16:23:30+01:00"
     }
   ]
 }
