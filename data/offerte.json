@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-27T23:06:12+01:00",
+  "aggiornato": "2026-12-28T02:11:09+01:00",
   "offerte": [
+    {
+      "id": "B08FH5YZ9B",
+      "titolo": "ASUS TUF GAMING K1, Tastiera da Gaming Cablata USB, Nera",
+      "url": "https://www.amazon.it/dp/B08FH5YZ9B",
+      "immagine": "https://m.media-amazon.com/images/I/71swp8xoaAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 34.99,
+      "prezzo_abituale": 52.8,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo degli ultimi 12 mesi (media 90 gg 52,80€, min storico 29,99€ nel 2021); listino 59,90€",
+      "trovata_il": "2026-12-28T02:11:09+01:00"
+    },
     {
       "id": "B0FCDNWDGK",
       "titolo": "ANNO 117 Pax Romana PS5",
