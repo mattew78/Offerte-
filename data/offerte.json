@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T12:04:18+01:00",
+  "aggiornato": "2026-12-28T12:39:59+01:00",
   "offerte": [
+    {
+      "id": "B0FQNQJ8NX",
+      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa",
+      "url": "https://www.amazon.it/dp/B0FQNQJ8NX",
+      "immagine": "https://m.media-amazon.com/images/I/713CHg6AXXL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 279.99,
+      "prezzo_abituale": 299.99,
+      "minimo_storico": 279.99,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Sotto il prezzo del Black Friday (299,99 €), probabile nuovo minimo; il -72% sul min 30 gg (999,99 €) è gonfiato.",
+      "trovata_il": "2026-12-28T12:39:59+01:00"
+    },
     {
       "id": "B0HC6S298J",
       "titolo": "Lefant M280 Robot Aspirapolvere Lavapavimenti 20.000 Pa",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: era 18,99 € il 15/12, media 45,28 € su CamelCamelCamel.",
-      "trovata_il": "2026-12-22T17:37:06+01:00"
-    },
-    {
-      "id": "B0H7X9JMGT",
-      "titolo": "Dune: Awakening Day One Edition PS5",
-      "url": "https://www.amazon.it/dp/B0H7X9JMGT",
-      "immagine": "https://m.media-amazon.com/images/I/81LL8VnDZGL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 40.99,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: media degli ultimi 90 giorni 40,99 € su Prezzaffari, prima era 29,99 €.",
       "trovata_il": "2026-12-22T17:37:06+01:00"
     }
   ]
