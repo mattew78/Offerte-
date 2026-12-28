@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T10:50:22+01:00",
+  "aggiornato": "2026-12-28T11:23:25+01:00",
   "offerte": [
+    {
+      "id": "B0953XKD13",
+      "titolo": "Garmin Forerunner 55, 42mm, Smartwatch GPS per la Corsa, Whitestone",
+      "url": "https://www.amazon.it/dp/B0953XKD13",
+      "immagine": "https://m.media-amazon.com/images/I/61zIe+LogJL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 109.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 109.99,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto il minimo degli ultimi 12 mesi su Prezzaffari (119 €); variante bianca.",
+      "trovata_il": "2026-12-28T11:23:25+01:00"
+    },
     {
       "id": "B0HJB5DWPB",
       "titolo": "Apple iPhone 18 Pro Silicone Case con MagSafe - Oliva",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: era 17,72 € il 16/12, media su CamelCamelCamel 46,66 €.",
       "trovata_il": "2026-12-22T16:23:30+01:00"
-    },
-    {
-      "id": "B0H4LD74PC",
-      "titolo": "Lefant M210 Pro Omni Robot Lavapavimenti con Rullo 20.000Pa Nero",
-      "url": "https://www.amazon.it/dp/B0H4LD74PC",
-      "immagine": "https://m.media-amazon.com/images/I/71vBTQcC1-L._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 219.99,
-      "prezzo_abituale": 553.62,
-      "minimo_storico": 219.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Minimo storico: media degli ultimi 90 giorni 553,62 € su Prezzaffari, listino 499,99 €.",
-      "trovata_il": "2026-12-22T16:04:29+01:00"
     }
   ]
 }
