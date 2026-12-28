@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T07:18:54+01:00",
+  "aggiornato": "2026-12-28T08:04:35+01:00",
   "offerte": [
+    {
+      "id": "B0H1X7DPRD",
+      "titolo": "Cuisinart ClearView Friggitrice ad Aria 3,8L con Cestello in Vetro, 5-in-1, Senza PFAS, 1600W",
+      "url": "https://www.amazon.it/dp/B0H1X7DPRD",
+      "immagine": "https://m.media-amazon.com/images/I/71fCx-uMuYL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 76.9,
+      "prezzo_abituale": 109.9,
+      "minimo_storico": 76.9,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo scontiamolo/Offerte iSpazio (28/12 07:58); -30% sul prezzo consigliato, prodotto nuovo con poco storico.",
+      "trovata_il": "2026-12-28T08:04:35+01:00"
+    },
     {
       "id": "B0B94N7GPJ",
       "titolo": "Electrolux Aspirapolvere con Sacco 750 W EB61C3WBL Marrone Noce",
