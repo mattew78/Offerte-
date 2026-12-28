@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-28T08:41:02+01:00",
+  "aggiornato": "2026-12-28T09:09:47+01:00",
   "offerte": [
+    {
+      "id": "B09NWDQBSL",
+      "titolo": "GRID Legends: Deluxe Edition | Codice Origin per PC",
+      "url": "https://www.amazon.it/dp/B09NWDQBSL",
+      "immagine": "https://m.media-amazon.com/images/I/81A9v-KVIeL._AC_SX679_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 16.8,
+      "prezzo_abituale": 23.99,
+      "minimo_storico": 16.8,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon Media EU S.à.r.l.",
+      "nota": "-30% sul minimo degli ultimi 30 giorni (23,99€), -79% sul prezzo consigliato di 80€; codice digitale PC.",
+      "trovata_il": "2026-12-28T09:09:47+01:00"
+    },
+    {
+      "id": "B0HCBKNGZB",
+      "titolo": "Cecotec Lavatappeti Smacchiatore Conga Carpet&Spot Clean 7500 Pro",
+      "url": "https://www.amazon.it/dp/B0HCBKNGZB",
+      "immagine": "https://m.media-amazon.com/images/I/71s-OzItU3L._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 75.9,
+      "prezzo_abituale": 119,
+      "minimo_storico": 75.9,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo il canale minimostorico (28/12 09:01); minimo 30 giorni 79,90€.",
+      "trovata_il": "2026-12-28T09:09:47+01:00"
+    },
     {
       "id": "B0FJ9SM388",
       "titolo": "Bialetti Moka Express Stranger Things 3 Tazze, Pomolo Musicale con ricarica USB-C",
