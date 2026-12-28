@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T12:39:59+01:00",
+  "aggiornato": "2026-12-28T12:50:03+01:00",
   "offerte": [
+    {
+      "id": "B0FLYDJHB4",
+      "titolo": "RAY-BAN Meta Wayfarer Gen 2 - Occhiali Smart Unisex - Nero opaco, lenti trasparenti",
+      "url": "https://www.amazon.it/dp/B0FLYDJHB4",
+      "immagine": "https://m.media-amazon.com/images/I/51YGHoZOjfL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 209.5,
+      "prezzo_abituale": 419,
+      "minimo_storico": 209.5,
+      "sconto_percentuale": 50,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore di prezzo: Gen 2 a metà prezzo, sotto i Ray-Ban Meta Gen 1 (~261 €). Venduto da Amazon, può sparire presto.",
+      "trovata_il": "2026-12-28T12:50:03+01:00"
+    },
     {
       "id": "B0FQNQJ8NX",
       "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Media 369,99 € su CamelCamelCamel. Il minimo storico (89,98 €, giugno) resta più basso.",
-      "trovata_il": "2026-12-22T17:37:06+01:00"
-    },
-    {
-      "id": "B0FJY461CJ",
-      "titolo": "Battlefield 6 Standard Edition PS5",
-      "url": "https://www.amazon.it/dp/B0FJY461CJ",
-      "immagine": "https://m.media-amazon.com/images/I/81EAW8m3ktL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.99,
-      "prezzo_abituale": 45.28,
-      "minimo_storico": 16.99,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: era 18,99 € il 15/12, media 45,28 € su CamelCamelCamel.",
       "trovata_il": "2026-12-22T17:37:06+01:00"
     }
   ]
