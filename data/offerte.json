@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T02:47:59+01:00",
+  "aggiornato": "2026-12-28T07:18:54+01:00",
   "offerte": [
+    {
+      "id": "B0B94N7GPJ",
+      "titolo": "Electrolux Aspirapolvere con Sacco 750 W EB61C3WBL Marrone Noce",
+      "url": "https://www.amazon.it/dp/B0B94N7GPJ",
+      "immagine": "https://m.media-amazon.com/images/I/710v1p5LetL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 89.2,
+      "prezzo_abituale": 149.99,
+      "minimo_storico": 89.2,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso visto su Amazon (prima 149,99€, il 26/12 95,50€); altrove da 133€. Segnalato come probabile errore sui canali Telegram.",
+      "trovata_il": "2026-12-28T07:18:54+01:00"
+    },
     {
       "id": "B0DVZJWFQF",
       "titolo": "Cuisinart Friggitrice ad Aria Compact Max, 7,6 L, 8 porzioni, senza PFAS",
