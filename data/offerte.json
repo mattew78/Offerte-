@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T11:38:18+01:00",
+  "aggiornato": "2026-12-28T12:04:18+01:00",
   "offerte": [
+    {
+      "id": "B0HC6S298J",
+      "titolo": "Lefant M280 Robot Aspirapolvere Lavapavimenti 20.000 Pa",
+      "url": "https://www.amazon.it/dp/B0HC6S298J",
+      "immagine": "https://m.media-amazon.com/images/I/71ZBw61lEOL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 299.99,
+      "prezzo_abituale": 591.91,
+      "minimo_storico": 299.99,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Lefant (marketplace Amazon)",
+      "nota": "Offerta a tempo: -57% sul minimo dei 30 giorni (699,99 €), minimo storico per Prezzaffari (media 90 gg 591,91 €).",
+      "trovata_il": "2026-12-28T12:04:18+01:00"
+    },
     {
       "id": "B07W4DGC27",
       "titolo": "Logitech Lift Mouse Ergonomico Verticale",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: media degli ultimi 90 giorni 40,99 € su Prezzaffari, prima era 29,99 €.",
       "trovata_il": "2026-12-22T17:37:06+01:00"
-    },
-    {
-      "id": "B0HMHLTBWH",
-      "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
-      "url": "https://www.amazon.it/dp/B0HMHLTBWH",
-      "immagine": "https://m.media-amazon.com/images/I/71vXZXbx-eL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199.99,
-      "prezzo_abituale": 593.12,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Nuovo minimo storico: su Prezzaffari l'ultimo prezzo era 499,99 €, media degli ultimi 90 giorni 593,12 €.",
-      "trovata_il": "2026-12-22T17:10:58+01:00"
     }
   ]
 }
