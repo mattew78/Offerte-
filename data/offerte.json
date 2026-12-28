@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-28T09:09:47+01:00",
+  "aggiornato": "2026-12-28T09:50:56+01:00",
   "offerte": [
+    {
+      "id": "B00V4BGDKU",
+      "titolo": "TP-Link UE300 Adattatore USB Ethernet Gigabit RJ45 USB 3.0",
+      "url": "https://www.amazon.it/dp/B00V4BGDKU",
+      "immagine": "https://m.media-amazon.com/images/I/31RrOQZESpL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.99,
+      "prezzo_abituale": 13.83,
+      "minimo_storico": 9.99,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (CamelCamelCamel); media 13,83 €, min 30 gg 10,90 €.",
+      "trovata_il": "2026-12-28T09:50:56+01:00"
+    },
+    {
+      "id": "B0FKN316WP",
+      "titolo": "Anker Nano Power Bank MagSafe 5000mAh Qi2 15W",
+      "url": "https://www.amazon.it/dp/B0FKN316WP",
+      "immagine": "https://m.media-amazon.com/images/I/31hwgxq511L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 39.99,
+      "prezzo_abituale": 46.49,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "AnkerDirect IT (spedito da Amazon)",
+      "nota": "Pari al minimo storico (CamelCamelCamel); min 30 gg 42,99 €.",
+      "trovata_il": "2026-12-28T09:50:56+01:00"
+    },
     {
       "id": "B09NWDQBSL",
       "titolo": "GRID Legends: Deluxe Edition | Codice Origin per PC",
