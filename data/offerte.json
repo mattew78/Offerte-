@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T14:09:15+01:00",
+  "aggiornato": "2026-12-28T17:40:23+01:00",
   "offerte": [
+    {
+      "id": "B0BQ1QSJZB",
+      "titolo": "Cecotec Ventilatore da Soffitto EnergySilence Aero 3600 Vision Full White con luce, 50 W, 92 cm",
+      "url": "https://www.amazon.it/dp/B0BQ1QSJZB",
+      "immagine": "https://m.media-amazon.com/images/I/21vQ9Ca0GVL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 39.99,
+      "prezzo_abituale": 52.13,
+      "minimo_storico": 39.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Da verificare (consegna rapida Amazon)",
+      "nota": "Minimo storico segnalato: sotto il minimo dei 30 giorni (42,99 €); listino 69,90 €.",
+      "trovata_il": "2026-12-28T17:40:23+01:00"
+    },
     {
       "id": "B0FLF6D1WL",
       "titolo": "MSI MAG 272F X24 Monitor Gaming 27\" FHD, Rapid IPS, 240 Hz",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico degli ultimi 12 mesi (Prezzaffari); listino 129,99 €.",
-      "trovata_il": "2026-12-22T18:53:17+01:00"
-    },
-    {
-      "id": "B0GFYDJ6R7",
-      "titolo": "Amazon Echo Time (novità), Bianco ghiaccio | Sveglia intelligente",
-      "url": "https://www.amazon.it/dp/B0GFYDJ6R7",
-      "immagine": "https://m.media-amazon.com/images/I/61UmBEIw7bL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 104,
-      "prezzo_abituale": 151.02,
-      "minimo_storico": 104,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 104,99 €); media 90 giorni 151,02 €.",
       "trovata_il": "2026-12-22T18:53:17+01:00"
     }
   ]
