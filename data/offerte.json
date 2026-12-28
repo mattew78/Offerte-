@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-28T10:33:51+01:00",
+  "aggiornato": "2026-12-28T10:50:22+01:00",
   "offerte": [
+    {
+      "id": "B0HJB5DWPB",
+      "titolo": "Apple iPhone 18 Pro Silicone Case con MagSafe - Oliva",
+      "url": "https://www.amazon.it/dp/B0HJB5DWPB",
+      "immagine": "https://m.media-amazon.com/images/I/61vnRjYwOmL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.2,
+      "prezzo_abituale": 52.34,
+      "minimo_storico": 36.2,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); listino Apple 59 €, media 90 gg 52,34 €.",
+      "trovata_il": "2026-12-28T10:50:22+01:00"
+    },
+    {
+      "id": "B0719SPW71",
+      "titolo": "Tescoma Frusta Mini Presto, Metallo, Bianco",
+      "url": "https://www.amazon.it/dp/B0719SPW71",
+      "immagine": "https://m.media-amazon.com/images/I/21J6+8P+a2L.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 1.99,
+      "prezzo_abituale": 9.89,
+      "minimo_storico": 1.99,
+      "sconto_percentuale": 80,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-80% sul listino mostrato da Amazon (segnalato da erroridiprezzo); storico non verificato.",
+      "trovata_il": "2026-12-28T10:50:22+01:00"
+    },
     {
       "id": "B0H2YWDJ1V",
       "titolo": "HP OmniBook X Flip 14-Kb0000slx, Convertibile 14\" Touch OLED, Windows 11",
@@ -2962,36 +2992,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Minimo storico: media degli ultimi 90 giorni 553,62 € su Prezzaffari, listino 499,99 €.",
       "trovata_il": "2026-12-22T16:04:29+01:00"
-    },
-    {
-      "id": "B0G4NBBZLG",
-      "titolo": "roborock Saros 20 Robot Aspirapolvere Lavapavimenti 36.000Pa",
-      "url": "https://www.amazon.it/dp/B0G4NBBZLG",
-      "immagine": "https://m.media-amazon.com/images/I/61575fRbYFL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 799,
-      "prezzo_abituale": 1257.23,
-      "minimo_storico": 799,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Roborock Official EU (spedito da Amazon)",
-      "nota": "Minimo storico: media 90 giorni 1.257 €, prima il minimo era 999 € (CamelCamelCamel).",
-      "trovata_il": "2026-12-22T16:04:29+01:00"
-    },
-    {
-      "id": "B0BZ8KNYFY",
-      "titolo": "ARZOPA Cornice Digitale WiFi 15,6 Pollici 1920x1080 32GB",
-      "url": "https://www.amazon.it/dp/B0BZ8KNYFY",
-      "immagine": "https://m.media-amazon.com/images/I/714B8HM7raL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 139.99,
-      "prezzo_abituale": 219.99,
-      "minimo_storico": 139.99,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "ARZOPA Global Official Store (spedito da Amazon)",
-      "nota": "Minimo storico: su Prezzaffari era 219,99 € fino a inizio dicembre, media 90 giorni 201,54 €.",
-      "trovata_il": "2026-12-22T15:49:31+01:00"
     }
   ]
 }
