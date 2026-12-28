@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-28T08:04:35+01:00",
+  "aggiornato": "2026-12-28T08:41:02+01:00",
   "offerte": [
+    {
+      "id": "B0FJ9SM388",
+      "titolo": "Bialetti Moka Express Stranger Things 3 Tazze, Pomolo Musicale con ricarica USB-C",
+      "url": "https://www.amazon.it/dp/B0FJ9SM388",
+      "immagine": "https://m.media-amazon.com/images/I/71t98A3IzvL._AC_SX679_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 29.3,
+      "prezzo_abituale": 59.9,
+      "minimo_storico": 29.3,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo il canale minimostorico (28/12 08:31); -51% sul prezzo consigliato.",
+      "trovata_il": "2026-12-28T08:41:02+01:00"
+    },
     {
       "id": "B0H1X7DPRD",
       "titolo": "Cuisinart ClearView Friggitrice ad Aria 3,8L con Cestello in Vetro, 5-in-1, Senza PFAS, 1600W",
