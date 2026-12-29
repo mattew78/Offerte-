@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T15:35:20+01:00",
+  "aggiornato": "2026-12-29T18:40:30+01:00",
   "offerte": [
+    {
+      "id": "B0FW9Y4TBS",
+      "titolo": "Lefant M2 Pro Robot Aspirapolvere Lavapavimenti con Mappatura 6000Pa 140min (Grigio Tempesta)",
+      "url": "https://www.amazon.it/dp/B0FW9Y4TBS",
+      "immagine": "https://m.media-amazon.com/images/I/71U5UFxZS1L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 179.99,
+      "prezzo_abituale": 599.99,
+      "minimo_storico": 179.99,
+      "sconto_percentuale": 70,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Minimo storico su Prezzaffari (prima stabile a 599,99€, listino probabilmente gonfiato). Con stazione di svuotamento automatico.",
+      "trovata_il": "2026-12-29T18:40:30+01:00"
+    },
     {
       "id": "B0D4VLGWNF",
       "titolo": "Braun QuickStyle 5 GS5031BL - Piastra a vapore Dual FreeGlide, nero/blu",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo AmDiscount; -48% sul listino 729,99 €. Pochi pezzi disponibili.",
       "trovata_il": "2026-12-26T08:11:08+01:00"
-    },
-    {
-      "id": "B07PJVCWC2",
-      "titolo": "Moulinex DD4521 Easychef - Frullatore ad immersione 2 in 1 con bicchiere 800 ml",
-      "url": "https://www.amazon.it/dp/B07PJVCWC2",
-      "immagine": "https://m.media-amazon.com/images/I/41RJxATAQZL._AC_SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 26.3,
-      "prezzo_abituale": 51.99,
-      "minimo_storico": 26.3,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ulteriore ribasso: era stato segnalato a 27,80 € il 18/12. Listino 51,99 €.",
-      "trovata_il": "2026-12-26T07:56:11+01:00"
     }
   ]
 }
