@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-29T20:23:47+01:00",
+  "aggiornato": "2026-12-29T21:07:45+01:00",
   "offerte": [
+    {
+      "id": "B0B1QJW8BR",
+      "titolo": "Corsair HS55 STEREO Cuffie da Gioco Cablate con Microfono, Bianco",
+      "url": "https://www.amazon.it/dp/B0B1QJW8BR",
+      "immagine": "https://m.media-amazon.com/images/I/61QvUOJ9PPL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 41.2,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 41.2,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (tecnofferte); venduto da Amazon.",
+      "trovata_il": "2026-12-29T21:07:45+01:00"
+    },
+    {
+      "id": "B0FPWDXZDD",
+      "titolo": "Trust Ferro Mouse Wireless Bluetooth + 2.4GHz con rotellina ultra rapida",
+      "url": "https://www.amazon.it/dp/B0FPWDXZDD",
+      "immagine": "https://m.media-amazon.com/images/I/61n8YTAb04L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 16.76,
+      "prezzo_abituale": 29.99,
+      "minimo_storico": 16.76,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (tecnofferte); venduto da Amazon.",
+      "trovata_il": "2026-12-29T21:07:45+01:00"
+    },
     {
       "id": "B0HC4C94B1",
       "titolo": "OtterBox Cover Lumen Clear MagSafe per iPhone 18 Pro/17 Pro, Stardust",
@@ -25,7 +55,7 @@
       "prezzo": 227,
       "prezzo_abituale": 247.94,
       "minimo_storico": 225.61,
-      "sconto_percentuale": 24,
+      "sconto_percentuale": 8,
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (225,61€); listino 299€, prezzo medio recente circa 248€.",
@@ -40,7 +70,7 @@
       "prezzo": 227,
       "prezzo_abituale": 272.68,
       "minimo_storico": 227,
-      "sconto_percentuale": 24,
+      "sconto_percentuale": 17,
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico; listino 299€, prezzo medio recente circa 273€.",
@@ -2970,36 +3000,6 @@
       "minimo_storico": null,
       "sconto_percentuale": 69,
       "nota": "La variante blu costa 112,25€ (consigliato 129,99€). Venduto e spedito da Amazon; storico non disponibile."
-    },
-    {
-      "id": "B0DV4X1ZSL",
-      "titolo": "Blink Videocamera con faretto Outdoor (ultimo modello) con Sync Module Core",
-      "url": "https://www.amazon.it/dp/B0DV4X1ZSL",
-      "immagine": "https://m.media-amazon.com/images/I/61tN+mpnxEL._SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 37.99,
-      "prezzo_abituale": 94.99,
-      "minimo_storico": 37.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (37,99€, stabile dalla metà di novembre); prezzo consigliato 94,99€. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-26T11:07:48+01:00"
-    },
-    {
-      "id": "B0FH5XM616",
-      "titolo": "OtterBox Cover Clear Case MagSafe per iPhone 16, Mallard",
-      "url": "https://www.amazon.it/dp/B0FH5XM616",
-      "immagine": "https://m.media-amazon.com/images/I/51LwBjgiz5L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.99,
-      "prezzo_abituale": 41.24,
-      "minimo_storico": 13.99,
-      "sconto_percentuale": 66,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Offerta a tempo: -66% rispetto al prezzo più basso degli ultimi 30 giorni (41,24€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-26T09:55:14+01:00"
     }
   ]
 }
