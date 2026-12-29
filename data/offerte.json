@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-29T10:20:53+01:00",
+  "aggiornato": "2026-12-29T10:37:31+01:00",
   "offerte": [
+    {
+      "id": "B0HJ8LFQY2",
+      "titolo": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana",
+      "url": "https://www.amazon.it/dp/B0HJ8LFQY2",
+      "immagine": "https://m.media-amazon.com/images/I/81cf6GQdPAL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 54.99,
+      "prezzo_abituale": 66.49,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico; precedente minimo 59,90 € su Prezzaffari e CamelCamelCamel. -17% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T10:37:31+01:00"
+    },
+    {
+      "id": "B0GWDYT97X",
+      "titolo": "Samsung 55\" QE55LS03HWUXZT The FramePro Neo QLED 4K 2026",
+      "url": "https://www.amazon.it/dp/B0GWDYT97X",
+      "immagine": "https://m.media-amazon.com/images/I/71eVw3MYHrL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 800,
+      "prezzo_abituale": 931.15,
+      "minimo_storico": 800,
+      "sconto_percentuale": 14,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico su Prezzaffari (precedente minimo 849 €); -14% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T10:37:31+01:00"
+    },
     {
       "id": "B0B9HQ1VBP",
       "titolo": "Gothic 1 Remake - Xbox Series X",
@@ -2962,36 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: il prezzo più basso di Amazon era 79 € e la media 96,76 € (CamelCamelCamel). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-23T02:51:10+01:00"
-    },
-    {
-      "id": "B0HLG75WWV",
-      "titolo": "Tapo RV30 Max Turbo Robot Aspirapolvere Lavapavimenti con Mappatura 25000Pa",
-      "url": "https://www.amazon.it/dp/B0HLG75WWV",
-      "immagine": "https://m.media-amazon.com/images/I/61d7cizv7bL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 199.99,
-      "prezzo_abituale": 394.92,
-      "minimo_storico": 360.01,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima il prezzo più basso era 360,01 € (media 90 giorni 394,92 €, Prezzaffari). Prezzo più basso degli ultimi 30 giorni su Amazon: 399,99 €. Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-23T02:07:20+01:00"
-    },
-    {
-      "id": "B07W6G822T",
-      "titolo": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie",
-      "url": "https://www.amazon.it/dp/B07W6G822T",
-      "immagine": "https://m.media-amazon.com/images/I/6167BQLAieL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 26.2,
-      "prezzo_abituale": 35,
-      "minimo_storico": 24.63,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo degli ultimi 12 mesi, vicino al minimo storico (24,63 €, ott 2025); media Amazon 35 € (CamelCamelCamel). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-23T01:49:53+01:00"
     }
   ]
 }
