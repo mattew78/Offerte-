@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T09:59:28+01:00",
+  "aggiornato": "2026-12-29T10:07:26+01:00",
   "offerte": [
+    {
+      "id": "B0H39KWGCT",
+      "titolo": "Candy Forno a Microonde con Grill 20 Litri, 700W, Bianco",
+      "url": "https://www.amazon.it/dp/B0H39KWGCT",
+      "immagine": "https://m.media-amazon.com/images/I/71O16OxCeFL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 79,
+      "prezzo_abituale": 103.47,
+      "minimo_storico": 79,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico su Prezzaffari: -24% sulla media degli ultimi 90 giorni. Prima segnalato a 89,00 €.",
+      "trovata_il": "2026-12-29T10:07:26+01:00"
+    },
     {
       "id": "B0F4KVCDCW",
       "titolo": "Sony BRAVIA 3 Smart TV 4K Google TV 85 pollici (K-85S3)",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (42,54 €, gen 2025, CamelCamelCamel); media Amazon 51,12 €, listino 74,90 €.",
       "trovata_il": "2026-12-22T22:01:02+01:00"
-    },
-    {
-      "id": "B0GJSLTZK3",
-      "titolo": "roborock F25 GT Gen2 Set Aspirapolvere e Lavapavimenti Senza Fili",
-      "url": "https://www.amazon.it/dp/B0GJSLTZK3",
-      "immagine": "https://m.media-amazon.com/images/I/61AVz1Oy8NL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 159,
-      "prezzo_abituale": 270.52,
-      "minimo_storico": 159,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari): -41% sulla media a 90 giorni di 270,52 €; prezzo più basso degli ultimi 30 giorni indicato da Amazon: 309 €.",
-      "trovata_il": "2026-12-22T21:49:43+01:00"
     }
   ]
 }
