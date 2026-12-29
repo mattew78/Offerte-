@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T21:51:05+01:00",
+  "aggiornato": "2026-12-29T22:16:00+01:00",
   "offerte": [
+    {
+      "id": "B0GXV9QQZ9",
+      "titolo": "Cudy 5 Porte 2,5G Switch Easy Smart Managed, Alimentazione USB-C, HS105U",
+      "url": "https://www.amazon.it/dp/B0GXV9QQZ9",
+      "immagine": "https://m.media-amazon.com/images/I/51CawST7xXL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 36.68,
+      "prezzo_abituale": 49.9,
+      "minimo_storico": 36.68,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Cudy Official (spedito da Amazon)",
+      "nota": "Minimo storico segnalato (scontiamolo); prezzo confermato su Amazon.",
+      "trovata_il": "2026-12-29T22:16:00+01:00"
+    },
     {
       "id": "B0GKHGCPCJ",
       "titolo": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
@@ -2985,21 +3000,6 @@
       "minimo_storico": null,
       "sconto_percentuale": 74,
       "nota": "Cover ufficiale Samsung, prezzo consigliato 99,90€ (la variante Navy costa 37,38€). Venduto e spedito da Amazon, storico non disponibile."
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T11:24:56+01:00",
-      "id": "B0F318SNF7",
-      "titolo": "OtterBox Statement Studio cover per iPad Air 11 Pollici (M2), Blu",
-      "url": "https://www.amazon.it/dp/B0F318SNF7",
-      "immagine": "https://m.media-amazon.com/images/I/515oAHv2bzL._AC_SL1500_.jpg",
-      "prezzo": 33.04,
-      "prezzo_abituale": 109.35,
-      "minimo_storico": null,
-      "sconto_percentuale": 70,
-      "nota": "La stessa cover in grigio costa 109,35€ (consigliato 119,99€). Venduto e spedito da Amazon; storico non disponibile."
     }
   ]
 }
