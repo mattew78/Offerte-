@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T06:53:50+01:00",
+  "aggiornato": "2026-12-29T07:04:51+01:00",
   "offerte": [
+    {
+      "id": "B0GWN8TMSL",
+      "titolo": "Samsung 55\" QE55S95HFTXZT OLED 4K Real Black&Color Smart TV Vision AI 2026",
+      "url": "https://www.amazon.it/dp/B0GWN8TMSL",
+      "immagine": "https://m.media-amazon.com/images/I/71LYJ7FWzKL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1269.49,
+      "prezzo_abituale": 1689.32,
+      "minimo_storico": 1447,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: ben sotto il minimo precedente di 1447 € (CamelCamelCamel), listino 1999 €.",
+      "trovata_il": "2026-12-29T07:04:51+01:00"
+    },
     {
       "id": "B0GSW46DDD",
       "titolo": "Garmin Instinct 2X Solar Tactical Edition, smartwatch GPS rugged, nero, 50mm",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (Prezzaffari); prima stabile a 174,97 €.",
-      "trovata_il": "2026-12-22T19:48:27+01:00"
-    },
-    {
-      "id": "B0FB5977CH",
-      "titolo": "Leggende Pokémon: Z-A Nintendo Switch 2 Edition - Versione su scheda",
-      "url": "https://www.amazon.it/dp/B0FB5977CH",
-      "immagine": "https://m.media-amazon.com/images/I/81tIU-7DVNL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 45.49,
-      "prezzo_abituale": 57.6,
-      "minimo_storico": 42.99,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico di 42,99 € (CamelCamelCamel), media 57,60 €.",
       "trovata_il": "2026-12-22T19:48:27+01:00"
     }
   ]
