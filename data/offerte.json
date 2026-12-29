@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T18:40:30+01:00",
+  "aggiornato": "2026-12-29T19:24:45+01:00",
   "offerte": [
+    {
+      "id": "B0HDDCG5WN",
+      "titolo": "Bose Subwoofer Lifestyle Ultra, subwoofer wireless per home cinema, Nero",
+      "url": "https://www.amazon.it/dp/B0HDDCG5WN",
+      "immagine": "https://m.media-amazon.com/images/I/51xyITCqsHL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 617.31,
+      "prezzo_abituale": 899.95,
+      "minimo_storico": 617.31,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico segnalato (canale minimostorico); venduto da Amazon, prezzo abituale 899,95€.",
+      "trovata_il": "2026-12-29T19:24:45+01:00"
+    },
     {
       "id": "B0FW9Y4TBS",
       "titolo": "Lefant M2 Pro Robot Aspirapolvere Lavapavimenti con Mappatura 6000Pa 140min (Grigio Tempesta)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo ribasso: segnalata a 119,99 € il 9/12. Listino 199,99 €.",
       "trovata_il": "2026-12-26T08:51:14+01:00"
-    },
-    {
-      "id": "B0G25YBJ8W",
-      "titolo": "Electrolux Serie 600 Lavatrice 9 kg Classe A 1400 giri EW6FZAM29",
-      "url": "https://www.amazon.it/dp/B0G25YBJ8W",
-      "immagine": "https://m.media-amazon.com/images/I/81QBpQ85gfL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 382.41,
-      "prezzo_abituale": 729.99,
-      "minimo_storico": 382.41,
-      "sconto_percentuale": 48,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo AmDiscount; -48% sul listino 729,99 €. Pochi pezzi disponibili.",
-      "trovata_il": "2026-12-26T08:11:08+01:00"
     }
   ]
 }
