@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-29T08:07:17+01:00",
+  "aggiornato": "2026-12-29T08:36:12+01:00",
   "offerte": [
+    {
+      "id": "B07W6HCFYX",
+      "titolo": "Logitech M240 Silent Bluetooth Mouse, wireless, compatto",
+      "url": "https://www.amazon.it/dp/B07W6HCFYX",
+      "immagine": "https://m.media-amazon.com/images/I/51MV3ECR-RL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.99,
+      "prezzo_abituale": 17.12,
+      "minimo_storico": 11.99,
+      "sconto_percentuale": 30,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (CamelCamelCamel, media 17,12 €), sotto i 13,99 € già segnalati.",
+      "trovata_il": "2026-12-29T08:36:12+01:00"
+    },
+    {
+      "id": "B0GYDN3N2V",
+      "titolo": "Xiaomi Robot Aspirapolvere 6, 30.000 Pa, rullo lavapavimenti",
+      "url": "https://www.amazon.it/dp/B0GYDN3N2V",
+      "immagine": "https://m.media-amazon.com/images/I/61ktQGkyGVL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 396.16,
+      "prezzo_abituale": 649.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo calo: sotto i 449,99 € a cui era già stato segnalato; storico Camel non disponibile.",
+      "trovata_il": "2026-12-29T08:36:12+01:00"
+    },
     {
       "id": "B0H49GX54W",
       "titolo": "Bose Diffusore Lifestyle Ultra, diffusore home wireless con audio TrueSpatial",
@@ -2962,36 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 132,99 €, Prezzaffari); media 90 giorni 168,32 €.",
       "trovata_il": "2026-12-22T21:24:37+01:00"
-    },
-    {
-      "id": "B0DH59QTR6",
-      "titolo": "AOC Gaming Monitor AG346UCDAM 34\" curvo QD-OLED 3440x1440 175Hz",
-      "url": "https://www.amazon.it/dp/B0DH59QTR6",
-      "immagine": "https://m.media-amazon.com/images/I/71268JXMQeL._SL500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 519.76,
-      "prezzo_abituale": 638.07,
-      "minimo_storico": 519.76,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (Prezzaffari); media CamelCamelCamel 638,07 €, listino 649 €.",
-      "trovata_il": "2026-12-22T21:08:38+01:00"
-    },
-    {
-      "id": "B09XPT4MRV",
-      "titolo": "Custodia in tessuto per Amazon Kindle Scribe, con copertina pieghevole e aggancio magnetico",
-      "url": "https://www.amazon.it/dp/B09XPT4MRV",
-      "immagine": "https://m.media-amazon.com/images/I/71Dttx1Y1jL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 30.99,
-      "prezzo_abituale": 54.49,
-      "minimo_storico": 30.99,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima 40,99 € su CamelCamelCamel, media 54,49 €.",
-      "trovata_il": "2026-12-22T20:53:54+01:00"
     }
   ]
 }
