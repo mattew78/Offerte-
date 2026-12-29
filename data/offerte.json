@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T09:19:06+01:00",
+  "aggiornato": "2026-12-29T09:59:28+01:00",
   "offerte": [
+    {
+      "id": "B0F4KVCDCW",
+      "titolo": "Sony BRAVIA 3 Smart TV 4K Google TV 85 pollici (K-85S3)",
+      "url": "https://www.amazon.it/dp/B0F4KVCDCW",
+      "immagine": "https://m.media-amazon.com/images/I/71YuKsY+ACL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 860.44,
+      "prezzo_abituale": 1377.14,
+      "minimo_storico": 1299.0,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 1.299,00 € (CamelCamelCamel); -38% sulla media degli ultimi 90 giorni (Prezzaffari).",
+      "trovata_il": "2026-12-29T09:59:28+01:00"
+    },
     {
       "id": "B0GHM34LVQ",
       "titolo": "XIAOMI H50 Robot aspirapolvere con lavaggio e panno sollevabile, 10000 Pa",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari): -41% sulla media a 90 giorni di 270,52 €; prezzo più basso degli ultimi 30 giorni indicato da Amazon: 309 €.",
-      "trovata_il": "2026-12-22T21:49:43+01:00"
-    },
-    {
-      "id": "B0H7RB3KW3",
-      "titolo": "EA SPORTS FC 27 Edizione Standard Xbox Series X (disco)",
-      "url": "https://www.amazon.it/dp/B0H7RB3KW3",
-      "immagine": "https://m.media-amazon.com/images/I/81g3hVQ3KOL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.9,
-      "prezzo_abituale": 65.13,
-      "minimo_storico": 39.9,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 39,99 €); media 90 giorni 65,13 € (Prezzaffari).",
       "trovata_il": "2026-12-22T21:49:43+01:00"
     }
   ]
