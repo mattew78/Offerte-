@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T02:53:08+01:00",
+  "aggiornato": "2026-12-29T04:02:03+01:00",
   "offerte": [
+    {
+      "id": "B0H83KCKKY",
+      "titolo": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
+      "url": "https://www.amazon.it/dp/B0H83KCKKY",
+      "immagine": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 2803.44,
+      "prezzo_abituale": 5499,
+      "minimo_storico": 2803.44,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "TV OLED Wallpaper 77\" venduta da Amazon al prezzo più basso visto finora (prima 2950,99 €).",
+      "trovata_il": "2026-12-29T04:02:03+01:00"
+    },
     {
       "id": "B0H2DC3B8L",
       "titolo": "Samsung Trail Band per Galaxy Watch Ultra2 / Watch Ultra, Black",
@@ -2976,21 +2991,6 @@
       "tipo": "offerta",
       "venditore": "Roborock Official EU (spedito da Amazon)",
       "nota": "Nuovo minimo storico (Prezzaffari); media 90 giorni 616,83 €, minimo 30 giorni 399,99 €.",
-      "trovata_il": "2026-12-22T19:20:35+01:00"
-    },
-    {
-      "id": "B0H89ZH6ZN",
-      "titolo": "EA SPORTS FC 27 Ultimate Edition | Xbox Series X|S e Xbox One - Codice download",
-      "url": "https://www.amazon.it/dp/B0H89ZH6ZN",
-      "immagine": "https://m.media-amazon.com/images/I/61Q1WpGEm4L._AC_SL1254_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 43.99,
-      "prezzo_abituale": 110,
-      "minimo_storico": 43.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU",
-      "nota": "Codice digitale venduto da Amazon a -60% sul prezzo di lancio di 110 €.",
       "trovata_il": "2026-12-22T19:20:35+01:00"
     }
   ]
