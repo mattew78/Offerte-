@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-29T09:04:25+01:00",
+  "aggiornato": "2026-12-29T09:19:06+01:00",
   "offerte": [
+    {
+      "id": "B0GHM34LVQ",
+      "titolo": "XIAOMI H50 Robot aspirapolvere con lavaggio e panno sollevabile, 10000 Pa",
+      "url": "https://www.amazon.it/dp/B0GHM34LVQ",
+      "immagine": "https://m.media-amazon.com/images/I/61-3PBxOu9L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 239.18,
+      "prezzo_abituale": 364.59,
+      "minimo_storico": 306.8,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: ben sotto il precedente minimo di 306,80 € (CamelCamelCamel).",
+      "trovata_il": "2026-12-29T09:19:06+01:00"
+    },
+    {
+      "id": "B0GWC5Z8SY",
+      "titolo": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti, rullo, 20.000 Pa",
+      "url": "https://www.amazon.it/dp/B0GWC5Z8SY",
+      "immagine": "https://m.media-amazon.com/images/I/71ji-V6iuuL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 219.99,
+      "prezzo_abituale": 499.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 56,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "-56% rispetto al prezzo più basso degli ultimi 30 giorni indicato da Amazon (499,99 €).",
+      "trovata_il": "2026-12-29T09:19:06+01:00"
+    },
     {
       "id": "B0D35KMK82",
       "titolo": "OtterBox Watch Bumper per Apple Watch Series 9/8/7 45mm, Stardust",
@@ -2962,36 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 39,99 €); media 90 giorni 65,13 € (Prezzaffari).",
       "trovata_il": "2026-12-22T21:49:43+01:00"
-    },
-    {
-      "id": "B0BL87267W",
-      "titolo": "Philips Air Performer 7000 2 in 1 Purificatore e ventilatore AMF765/10, 70 m²",
-      "url": "https://www.amazon.it/dp/B0BL87267W",
-      "immagine": "https://m.media-amazon.com/images/I/31BifBWTq5L._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 298.6,
-      "prezzo_abituale": 396.73,
-      "minimo_storico": 279.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (279,99 € nov 2024, CamelCamelCamel); media Amazon 396,73 €, listino 529,99 €.",
-      "trovata_il": "2026-12-22T21:48:14+01:00"
-    },
-    {
-      "id": "B0FPX9YMYV",
-      "titolo": "Nuki Smart Lock Go con Keypad, serratura elettronica, Matter e Wi-Fi",
-      "url": "https://www.amazon.it/dp/B0FPX9YMYV",
-      "immagine": "https://m.media-amazon.com/images/I/61p6ie883jL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 149,
-      "prezzo_abituale": 189.08,
-      "minimo_storico": 149,
-      "sconto_percentuale": 21,
-      "tipo": "offerta",
-      "venditore": "Nuki Home Solutions (spedito da Amazon)",
-      "nota": "Al minimo storico (Prezzaffari); media 90 giorni 189,08 €, listino 209 €.",
-      "trovata_il": "2026-12-22T21:38:11+01:00"
     }
   ]
 }
