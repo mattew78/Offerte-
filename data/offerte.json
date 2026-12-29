@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T22:16:00+01:00",
+  "aggiornato": "2026-12-29T22:39:43+01:00",
   "offerte": [
+    {
+      "id": "B0GDWYQM8J",
+      "titolo": "UGREEN Nexode Air 100W Caricatore USB C con Cavo USB C 1M",
+      "url": "https://www.amazon.it/dp/B0GDWYQM8J",
+      "immagine": "https://m.media-amazon.com/images/I/51w7DmGIqHL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.44,
+      "prezzo_abituale": 37.49,
+      "minimo_storico": 29.44,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "UGREEN (spedito da Amazon)",
+      "nota": "Minimo storico segnalato (scontiamolo); prezzo confermato su Amazon.",
+      "trovata_il": "2026-12-29T22:39:43+01:00"
+    },
     {
       "id": "B0GXV9QQZ9",
       "titolo": "Cudy 5 Porte 2,5G Switch Easy Smart Managed, Alimentazione USB-C, HS105U",
@@ -2985,21 +3000,6 @@
       "minimo_storico": null,
       "sconto_percentuale": 54,
       "nota": "Cover ufficiale Samsung (prezzo consigliato 79,90€); la variante Navy costa 27,33€. Venduto e spedito da Amazon, storico non disponibile."
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T12:03:17+01:00",
-      "id": "B0FJS8V5MD",
-      "titolo": "Samsung Frame Cover per Galaxy Tab S12 Ultra / Tab S11 Ultra, Blue",
-      "url": "https://www.amazon.it/dp/B0FJS8V5MD",
-      "immagine": "https://m.media-amazon.com/images/I/61zB5LO3-UL._AC_SL1500_.jpg",
-      "prezzo": 26.12,
-      "prezzo_abituale": 99.9,
-      "minimo_storico": null,
-      "sconto_percentuale": 74,
-      "nota": "Cover ufficiale Samsung, prezzo consigliato 99,90€ (la variante Navy costa 37,38€). Venduto e spedito da Amazon, storico non disponibile."
     }
   ]
 }
