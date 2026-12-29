@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-29T11:43:30+01:00",
+  "aggiornato": "2026-12-29T11:55:30+01:00",
   "offerte": [
+    {
+      "id": "B08XZQ1B81",
+      "titolo": "Garmin Approach S12, 44mm, Smartwatch GPS per il Golf, White",
+      "url": "https://www.amazon.it/dp/B08XZQ1B81",
+      "immagine": "https://m.media-amazon.com/images/I/511UMOPhbVL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 118.99,
+      "prezzo_abituale": 160.53,
+      "minimo_storico": 118.99,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico su Prezzaffari; -26% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T11:55:30+01:00"
+    },
+    {
+      "id": "B086ZT15LJ",
+      "titolo": "ASUS TUF GAMING B760M-PLUS WIFI II, Scheda Madre Intel mATX, Slot DDR5",
+      "url": "https://www.amazon.it/dp/B086ZT15LJ",
+      "immagine": "https://m.media-amazon.com/images/I/81rOhQi-iQL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 139.0,
+      "prezzo_abituale": 180.78,
+      "minimo_storico": 139.0,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico su Prezzaffari; -23% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T11:55:30+01:00"
+    },
+    {
+      "id": "B0BSH7R1ZP",
+      "titolo": "ASUS B760M-AYW WIFI II, Scheda Madre Intel mATX, Slot DDR5, Nera",
+      "url": "https://www.amazon.it/dp/B0BSH7R1ZP",
+      "immagine": "https://m.media-amazon.com/images/I/81HZj+E7HcL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 77.88,
+      "prezzo_abituale": 106.87,
+      "minimo_storico": 77.88,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: precedente minimo Prezzaffari 81,77 €; -27% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T11:55:30+01:00"
+    },
     {
       "id": "B0F2GL5LQN",
       "titolo": "BenQ PD2730S 27\" 5K Monitor Creator per Mac, ideale per professionisti",
@@ -2947,51 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 59,90 €, media 66,73 € su CamelCamelCamel). Venduto da Amazon.",
       "trovata_il": "2026-12-23T15:25:40+01:00"
-    },
-    {
-      "id": "B0GLYRYKXJ",
-      "titolo": "Cecotec Friggitrice ad Aria 10L Cecofry DuoLevel 10000 DuoSize Window, 2000W",
-      "url": "https://www.amazon.it/dp/B0GLYRYKXJ",
-      "immagine": "",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 80.99,
-      "prezzo_abituale": 95.77,
-      "minimo_storico": 80.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 85,00 €, media 90 gg 95,77 € su Prezzaffari). Venduto da Amazon.",
-      "trovata_il": "2026-12-23T15:10:03+01:00"
-    },
-    {
-      "id": "B085D7MF2Z",
-      "titolo": "BaByliss Perfect Finish 1000W Spazzola Asciugacapelli",
-      "url": "https://www.amazon.it/dp/B085D7MF2Z",
-      "immagine": "https://m.media-amazon.com/images/I/71oTv-wq1gL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.89,
-      "prezzo_abituale": 39.9,
-      "minimo_storico": 29.89,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prima 29,90 €, media 34,42 € su CamelCamelCamel; minimo 30 gg Amazon 39,90 €). Venduto da Amazon.",
-      "trovata_il": "2026-12-23T14:51:34+01:00"
-    },
-    {
-      "id": "B06XXGZRHF",
-      "titolo": "Rowenta Brush Activ Premium Care, spazzola ad aria calda, CF9540",
-      "url": "https://www.amazon.it/dp/B06XXGZRHF",
-      "immagine": "https://m.media-amazon.com/images/I/61JLOanpTuL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.99,
-      "prezzo_abituale": 66.9,
-      "minimo_storico": 31.84,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-40% sul prezzo delle ultime 2 settimane (66,90 €), vicino al minimo recente (38,94 € il 07/12; minimo storico 31,84 € nel 2022). Venduto da Amazon.",
-      "trovata_il": "2026-12-23T14:08:45+01:00"
     }
   ]
 }
