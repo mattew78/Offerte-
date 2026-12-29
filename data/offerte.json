@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T08:36:12+01:00",
+  "aggiornato": "2026-12-29T09:04:25+01:00",
   "offerte": [
+    {
+      "id": "B0D35KMK82",
+      "titolo": "OtterBox Watch Bumper per Apple Watch Series 9/8/7 45mm, Stardust",
+      "url": "https://www.amazon.it/dp/B0D35KMK82",
+      "immagine": "https://m.media-amazon.com/images/I/61E7iZ+WAOL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 9.53,
+      "prezzo_abituale": 16.39,
+      "minimo_storico": 9.19,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (9,19 €), -42% sul prezzo medio Amazon.",
+      "trovata_il": "2026-12-29T09:04:25+01:00"
+    },
     {
       "id": "B07W6HCFYX",
       "titolo": "Logitech M240 Silent Bluetooth Mouse, wireless, compatto",
@@ -2977,21 +2992,6 @@
       "venditore": "Nuki Home Solutions (spedito da Amazon)",
       "nota": "Al minimo storico (Prezzaffari); media 90 giorni 189,08 €, listino 209 €.",
       "trovata_il": "2026-12-22T21:38:11+01:00"
-    },
-    {
-      "id": "B0DBB38QK1",
-      "titolo": "Turtle Beach Stealth 700 PlayStation Cuffie da Gioco Wireless, Nero",
-      "url": "https://www.amazon.it/dp/B0DBB38QK1",
-      "immagine": "https://m.media-amazon.com/images/I/81hEnMemEYL._SL500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 129.99,
-      "prezzo_abituale": 168.32,
-      "minimo_storico": 129.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 132,99 €, Prezzaffari); media 90 giorni 168,32 €.",
-      "trovata_il": "2026-12-22T21:24:37+01:00"
     }
   ]
 }
