@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T07:55:12+01:00",
+  "aggiornato": "2026-12-29T08:07:17+01:00",
   "offerte": [
+    {
+      "id": "B0H49GX54W",
+      "titolo": "Bose Diffusore Lifestyle Ultra, diffusore home wireless con audio TrueSpatial",
+      "url": "https://www.amazon.it/dp/B0H49GX54W",
+      "immagine": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 230.14,
+      "prezzo_abituale": 349.9,
+      "minimo_storico": 230.14,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: -34% sul prezzo più basso degli ultimi 30 giorni (349,90 €), prima segnalato a 299 €.",
+      "trovata_il": "2026-12-29T08:07:17+01:00"
+    },
     {
       "id": "B011KP1HNM",
       "titolo": "Eglo lampada a sospensione Newtown, vintage in acciaio nero, E27, Ø 27,5 cm",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima 40,99 € su CamelCamelCamel, media 54,49 €.",
       "trovata_il": "2026-12-22T20:53:54+01:00"
-    },
-    {
-      "id": "B0G6CZ9MFT",
-      "titolo": "UGREEN Nexode Mini Caricatore USB C 45W PPS GaN",
-      "url": "https://www.amazon.it/dp/B0G6CZ9MFT",
-      "immagine": "https://m.media-amazon.com/images/I/51FU7cRHe4L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 15.98,
-      "prezzo_abituale": 22.99,
-      "minimo_storico": 15.98,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "UGREEN (spedito da Amazon)",
-      "nota": "Nuovo minimo storico (prima 15,99 €, Prezzaffari); minimo 30 giorni 22,99 €.",
-      "trovata_il": "2026-12-22T20:39:59+01:00"
     }
   ]
 }
