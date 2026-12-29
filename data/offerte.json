@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T10:07:26+01:00",
+  "aggiornato": "2026-12-29T10:08:27+01:00",
   "offerte": [
+    {
+      "id": "B0GFF8KY1Z",
+      "titolo": "SCUF VALOR PRO Controller Wireless Xbox Performance – Grigio Chiaro",
+      "url": "https://www.amazon.it/dp/B0GFF8KY1Z",
+      "immagine": "https://m.media-amazon.com/images/I/61Tgs-NLlJL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 147.99,
+      "prezzo_abituale": 177.99,
+      "minimo_storico": 150.09,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo di 150,09 € su Prezzaffari; -17% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T10:08:27+01:00"
+    },
     {
       "id": "B0H39KWGCT",
       "titolo": "Candy Forno a Microonde con Grill 20 Litri, 700W, Bianco",
@@ -2977,21 +2992,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (22,49 €, Prezzaffari); media 90 giorni 30,28 €, listino 39,99 €.",
       "trovata_il": "2026-12-22T22:19:34+01:00"
-    },
-    {
-      "id": "B0CV81MCRL",
-      "titolo": "Kenwood Duo Prep CHP80.000SI, Tritatutto e Macinino 2-in-1",
-      "url": "https://www.amazon.it/dp/B0CV81MCRL",
-      "immagine": "https://m.media-amazon.com/images/I/41HOO6NMxrL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 44.6,
-      "prezzo_abituale": 51.12,
-      "minimo_storico": 42.54,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (42,54 €, gen 2025, CamelCamelCamel); media Amazon 51,12 €, listino 74,90 €.",
-      "trovata_il": "2026-12-22T22:01:02+01:00"
     }
   ]
 }
