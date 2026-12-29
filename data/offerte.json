@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T21:07:45+01:00",
+  "aggiornato": "2026-12-29T21:51:05+01:00",
   "offerte": [
+    {
+      "id": "B0GKHGCPCJ",
+      "titolo": "Polaroid – Now Generazione 3 – Fotocamera Istantanea – Rosa (9197)",
+      "url": "https://www.amazon.it/dp/B0GKHGCPCJ",
+      "immagine": "https://m.media-amazon.com/images/I/71qfuZtibiL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 99.99,
+      "prezzo_abituale": 129.99,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: sotto il precedente minimo Amazon di 109€ (CamelCamelCamel); venduto da Amazon.",
+      "trovata_il": "2026-12-29T21:51:05+01:00"
+    },
     {
       "id": "B0B1QJW8BR",
       "titolo": "Corsair HS55 STEREO Cuffie da Gioco Cablate con Microfono, Bianco",
@@ -2985,21 +3000,6 @@
       "minimo_storico": null,
       "sconto_percentuale": 70,
       "nota": "La stessa cover in grigio costa 109,35€ (consigliato 119,99€). Venduto e spedito da Amazon; storico non disponibile."
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T11:24:56+01:00",
-      "id": "B0FM8MJF8W",
-      "titolo": "OtterBox Statement Studio cover per iPad Air 13 Pollici (M4/M3/M2), Grigio",
-      "url": "https://www.amazon.it/dp/B0FM8MJF8W",
-      "immagine": "https://m.media-amazon.com/images/I/51YC0G7mGEL._AC_SL1500_.jpg",
-      "prezzo": 35.17,
-      "prezzo_abituale": 112.25,
-      "minimo_storico": null,
-      "sconto_percentuale": 69,
-      "nota": "La variante blu costa 112,25€ (consigliato 129,99€). Venduto e spedito da Amazon; storico non disponibile."
     }
   ]
 }
