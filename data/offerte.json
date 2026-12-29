@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-29T14:13:20+01:00",
+  "aggiornato": "2026-12-29T14:20:49+01:00",
   "offerte": [
+    {
+      "id": "B0GM7HYHKQ",
+      "titolo": "Final Fantasy VII Rebirth NSW2",
+      "url": "https://www.amazon.it/dp/B0GM7HYHKQ",
+      "immagine": "https://m.media-amazon.com/images/I/81wx3rlZ39L._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 29.99,
+      "prezzo_abituale": 42.42,
+      "minimo_storico": 29.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico su Prezzaffari; -29% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T14:20:49+01:00"
+    },
+    {
+      "id": "B0DFC581ZB",
+      "titolo": "Tenda AX1500 Router WiFi 6 Dual Band (RX2L Pro)",
+      "url": "https://www.amazon.it/dp/B0DFC581ZB",
+      "immagine": "https://m.media-amazon.com/images/I/61KiUpLE0dL._AC_SL1498_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 43.26,
+      "prezzo_abituale": 87.47,
+      "minimo_storico": 41.56,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-51% sulla media degli ultimi 90 giorni; minimo storico Prezzaffari 41,56€. Solo 2 pezzi disponibili.",
+      "trovata_il": "2026-12-29T14:20:49+01:00"
+    },
+    {
+      "id": "B0HDQD2KRJ",
+      "titolo": "Mercusys MB521-5G Router 5G con SIM, Wi-Fi 6 Dual Band AX3000Mbps",
+      "url": "https://www.amazon.it/dp/B0HDQD2KRJ",
+      "immagine": "https://m.media-amazon.com/images/I/41ukHO26p8L._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 199.99,
+      "prezzo_abituale": 248.42,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 19,
+      "tipo": "offerta",
+      "venditore": "TP-Link IT (spedito da Amazon)",
+      "nota": "Minimo storico su Prezzaffari; -19% sulla media degli ultimi 90 giorni.",
+      "trovata_il": "2026-12-29T14:20:49+01:00"
+    },
     {
       "id": "B0HCW8ZZGZ",
       "titolo": "MONSGA Aspirapolvere Senza Fili 50kPa, 50 Min, Autoportante con LED",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Probabile errore di prezzo segnalato da più canali: 8,90 € invece di 29,90 €, venduto da Amazon. Può sparire presto.",
       "trovata_il": "2026-12-25T08:51:19+01:00"
-    },
-    {
-      "id": "B0DQ2BZCBJ",
-      "titolo": "Black+Decker Frullatore a Immersione BXHBA601E 600W, 20 velocità",
-      "url": "https://www.amazon.it/dp/B0DQ2BZCBJ",
-      "immagine": "https://m.media-amazon.com/images/I/61Hxqwrhs1L.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 30.99,
-      "prezzo_abituale": 42.99,
-      "minimo_storico": 30.99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); a novembre era 42,99 €, media 90 giorni 40,80 €.",
-      "trovata_il": "2026-12-25T08:02:08+01:00"
-    },
-    {
-      "id": "B0F5FDCJ4H",
-      "titolo": "Amazon Alexa Tablet 11 (novità), 8 GB di RAM, 64 GB, Verde Matcha",
-      "url": "https://www.amazon.it/dp/B0F5FDCJ4H",
-      "immagine": "https://m.media-amazon.com/images/I/61Yy1dWVJeL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199,
-      "prezzo_abituale": 329.99,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 199,99 €), -40% sul prezzo abituale; variante Verde Matcha.",
-      "trovata_il": "2026-12-25T07:36:11+01:00"
-    },
-    {
-      "id": "B0GY9Z9XTJ",
-      "titolo": "Scott Pilgrim EX - PS5",
-      "url": "https://www.amazon.it/dp/B0GY9Z9XTJ",
-      "immagine": "",
-      "categoria": "Videogiochi e console",
-      "prezzo": 29.99,
-      "prezzo_abituale": 33.67,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico; minimo 30 giorni 33,67 €, listino 39,99 € (-25%).",
-      "trovata_il": "2026-12-24T23:52:07+01:00"
     }
   ]
 }
