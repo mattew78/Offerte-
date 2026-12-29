@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T07:04:51+01:00",
+  "aggiornato": "2026-12-29T07:55:12+01:00",
   "offerte": [
+    {
+      "id": "B011KP1HNM",
+      "titolo": "Eglo lampada a sospensione Newtown, vintage in acciaio nero, E27, Ø 27,5 cm",
+      "url": "https://www.amazon.it/dp/B011KP1HNM",
+      "immagine": "https://m.media-amazon.com/images/I/61pNe71rzrL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 19.99,
+      "prezzo_abituale": 41.57,
+      "minimo_storico": null,
+      "sconto_percentuale": 52,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduta da Amazon a meno della metà dell'ultimo prezzo rilevato (41,57 € su CamelCamelCamel, listino 69,90 €).",
+      "trovata_il": "2026-12-29T07:55:12+01:00"
+    },
     {
       "id": "B0GWN8TMSL",
       "titolo": "Samsung 55\" QE55S95HFTXZT OLED 4K Real Black&Color Smart TV Vision AI 2026",
@@ -2977,21 +2992,6 @@
       "venditore": "UGREEN (spedito da Amazon)",
       "nota": "Nuovo minimo storico (prima 15,99 €, Prezzaffari); minimo 30 giorni 22,99 €.",
       "trovata_il": "2026-12-22T20:39:59+01:00"
-    },
-    {
-      "id": "B0CG6NBJ61",
-      "titolo": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Ivory",
-      "url": "https://www.amazon.it/dp/B0CG6NBJ61",
-      "immagine": "https://m.media-amazon.com/images/I/610Jl4dUB7L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.99,
-      "prezzo_abituale": 196.94,
-      "minimo_storico": 149.99,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (Prezzaffari); prima stabile a 174,97 €.",
-      "trovata_il": "2026-12-22T19:48:27+01:00"
     }
   ]
 }
