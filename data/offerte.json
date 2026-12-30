@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T09:56:04+01:00",
+  "aggiornato": "2026-12-30T10:15:59+01:00",
   "offerte": [
+    {
+      "id": "B0BS43PVXB",
+      "titolo": "BenQ PD2705UA da 27\" 4K Monitor con braccio ergonomico e 99% sRGB",
+      "url": "https://www.amazon.it/dp/B0BS43PVXB",
+      "immagine": "https://m.media-amazon.com/images/I/51WQlc3HOvL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 366.7,
+      "prezzo_abituale": 501.85,
+      "minimo_storico": 366.7,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prec. 389€); media 501,85€, min 30gg 417,75€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-30T10:15:59+01:00"
+    },
     {
       "id": "B08GCM548C",
       "titolo": "Severin Aspirapolvere Portatile 4 in 1 Senza Filo, Solidi e Liquidi",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (145,38€), -25% sulla media degli ultimi 90 giorni (Prezzaffari). Venduto da Amazon.",
       "trovata_il": "2026-12-26T15:09:04+01:00"
-    },
-    {
-      "id": "B0FL9RWKPH",
-      "titolo": "Amazon Alexa Tablet 8 (novità), 4 GB di RAM, 64 GB, Turchese",
-      "url": "https://www.amazon.it/dp/B0FL9RWKPH",
-      "immagine": "https://m.media-amazon.com/images/I/61sx9uzdCcL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 114,
-      "prezzo_abituale": 229.99,
-      "minimo_storico": 114,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari), metà del prezzo abituale di 229,99€. Stesso prezzo anche per la versione Grafite. Venduto da Amazon.",
-      "trovata_il": "2026-12-26T14:54:22+01:00"
     }
   ]
 }
