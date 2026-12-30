@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T17:52:22+01:00",
+  "aggiornato": "2026-12-30T18:21:45+01:00",
   "offerte": [
+    {
+      "id": "B0FSHDBMG7",
+      "titolo": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Blu",
+      "url": "https://www.amazon.it/dp/B0FSHDBMG7",
+      "immagine": "https://m.media-amazon.com/images/I/61e2Wq0-E8L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 49.9,
+      "prezzo_abituale": 59.99,
+      "minimo_storico": 48.63,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (48,63€ a nov 2025; minimo 12 mesi 51,99€). Di solito 59,99€ (Prezzaffari).",
+      "trovata_il": "2026-12-30T18:21:45+01:00"
+    },
     {
       "id": "B0G95S197G",
       "titolo": "OtterBox Cover Symmetry Folio per iPad Air 11\" (M2), Grigio",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "-42% sul minimo dei 30 giorni (59,99 €), -65% sul listino di 99,99 €. Torna al minimo storico già visto al Prime Day.",
       "trovata_il": "2026-12-27T04:50:05+01:00"
-    },
-    {
-      "id": "B0DZ31WDCN",
-      "titolo": "MOVA V50 Ultra Complete Robot Aspirapolvere e Lavapavimenti, Nero, Powered by Dreame",
-      "url": "https://www.amazon.it/dp/B0DZ31WDCN",
-      "immagine": "https://m.media-amazon.com/images/I/617VJBw54NL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 433.77,
-      "prezzo_abituale": 999,
-      "minimo_storico": 433.77,
-      "sconto_percentuale": 57,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo: era 473,71 € il 26/12 e 499 € il 29/11. Listino 999 €.",
-      "trovata_il": "2026-12-27T02:07:21+01:00"
     }
   ]
 }
