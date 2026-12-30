@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-30T15:13:08+01:00",
+  "aggiornato": "2026-12-30T15:25:59+01:00",
   "offerte": [
+    {
+      "id": "B0C3838D3H",
+      "titolo": "Beats Studio Buds+ auricolari true wireless con cancellazione del rumore - Trasparente",
+      "url": "https://www.amazon.it/dp/B0C3838D3H",
+      "immagine": "https://m.media-amazon.com/images/I/41-Tmt6c8iL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 79,
+      "prezzo_abituale": 104.21,
+      "minimo_storico": 79,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Prezzaffari), prima 89€ per settimane; media 90gg 104€.",
+      "trovata_il": "2026-12-30T15:25:59+01:00"
+    },
+    {
+      "id": "B0GPVQW1F5",
+      "titolo": "moto buds 2 plus auricolari wireless Sound by Bose, ANC - Pantone Cool White",
+      "url": "https://www.amazon.it/dp/B0GPVQW1F5",
+      "immagine": "https://m.media-amazon.com/images/I/61o8guLCX7L.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 58.31,
+      "prezzo_abituale": 77.1,
+      "minimo_storico": 58.31,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 59,90€); media 90gg 77€.",
+      "trovata_il": "2026-12-30T15:25:59+01:00"
+    },
     {
       "id": "B0FJFWMVSG",
       "titolo": "Google Pixel Watch 4 (45 mm) Wi-Fi - Smartwatch Android con fitness tracker e Gemini, Nero Opaco/Obsidian",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 1.794,64€ (precedente 1.813,51€ il 5/12); prezzo medio ~2.350€.",
       "trovata_il": "2026-12-26T21:31:34+01:00"
-    },
-    {
-      "id": "B0G95GWKVY",
-      "titolo": "HyperX Origins 2 65 Tastiera Gaming RGB Hot-Swap 5 pin, 8000 Hz, Nero",
-      "url": "https://www.amazon.it/dp/B0G95GWKVY",
-      "immagine": "https://m.media-amazon.com/images/I/61D-9ZltPuL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 52.49,
-      "prezzo_abituale": 61.9,
-      "minimo_storico": 52.49,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo Prezzaffari: 52,49€ contro una media di 61,90€ negli ultimi 90 giorni (listino 99,99€).",
-      "trovata_il": "2026-12-26T20:19:35+01:00"
-    },
-    {
-      "id": "B0FLDK4CS2",
-      "titolo": "Amazon Kindle Colorsoft 16 GB + Custodia in fibra vegetale verde giada + Caricatore da 9 W",
-      "url": "https://www.amazon.it/dp/B0FLDK4CS2",
-      "immagine": "https://m.media-amazon.com/images/I/61rJGTM1HnL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.78,
-      "prezzo_abituale": 361.97,
-      "minimo_storico": 196.18,
-      "sconto_percentuale": 45,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Bundle Kindle Colorsoft con custodia e caricatore a 199,78€, vicino al minimo dei bundle Colorsoft (196,18€). Sconto calcolato sul prezzo dei singoli articoli.",
-      "trovata_il": "2026-12-26T19:35:08+01:00"
     }
   ]
 }
