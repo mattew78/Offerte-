@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T22:36:26+01:00",
+  "aggiornato": "2026-12-31T00:01:04+01:00",
   "offerte": [
+    {
+      "id": "B0H7RCJKW9",
+      "titolo": "EA SPORTS FC 27 Edizione Standard PlayStation 4 (disco, ITA)",
+      "url": "https://www.amazon.it/dp/B0H7RCJKW9",
+      "immagine": "https://m.media-amazon.com/images/I/51Q-uf+egsL._AC_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 37.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 37.99,
+      "sconto_percentuale": 53,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon. Prezzo sceso da 45,99€ (già segnalato il 2/12) a 37,99€: il più basso visto finora.",
+      "trovata_il": "2026-12-31T00:01:04+01:00"
+    },
     {
       "id": "B015FXXBW0",
       "titolo": "G.Skill Ripjaws V DDR4 16GB (2x8GB) 3200MHz - Kit RAM",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Venduto da Amazon a 18,85 €: -30% sul minimo degli ultimi 30 giorni (26,99 €), segnalato come minimo storico.",
       "trovata_il": "2026-12-27T08:04:42+01:00"
-    },
-    {
-      "id": "B0G58DF1JS",
-      "titolo": "Samsung Slim Magnet Case per Galaxy S26+, Gray",
-      "url": "https://www.amazon.it/dp/B0G58DF1JS",
-      "immagine": "https://m.media-amazon.com/images/I/61GDrPs5bdL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.16,
-      "prezzo_abituale": 79.9,
-      "minimo_storico": 6.16,
-      "sconto_percentuale": 92,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Cover ufficiale Samsung venduta e spedita da Amazon a 6,16 € invece di 79,90 € (-92%), come la Light Blue segnalata prima. Probabile errore: può sparire presto.",
-      "trovata_il": "2026-12-27T06:48:14+01:00"
     }
   ]
 }
