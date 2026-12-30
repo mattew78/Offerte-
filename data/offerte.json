@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T06:52:44+01:00",
+  "aggiornato": "2026-12-30T07:17:07+01:00",
   "offerte": [
+    {
+      "id": "B0B3JBQY2L",
+      "titolo": "Braun Serie 7 Rasoio Elettrico Barba 71-S7200cc Stazione Smartcare, Argento",
+      "url": "https://www.amazon.it/dp/B0B3JBQY2L",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 169.99,
+      "prezzo_abituale": 248.6,
+      "minimo_storico": 159.95,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (159,95€, mag 2025); media CamelCamelCamel 248,60€, minimo 30gg 197,49€.",
+      "trovata_il": "2026-12-30T07:17:07+01:00"
+    },
     {
       "id": "B0DJSZPFWC",
       "titolo": "NEW'C Pellicola Vetro per iPhone 16 Pro + Protezione Fotocamera",
@@ -2985,21 +3000,6 @@
       "minimo_storico": 13.59,
       "sconto_percentuale": 44,
       "nota": "-44% rispetto al prezzo più basso degli ultimi 30 giorni (24,27€). Venduto e spedito da Amazon."
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T12:03:17+01:00",
-      "id": "B09S3YNVF8",
-      "titolo": "OtterBox Cover Defender per Samsung Galaxy Tab A8, Nero",
-      "url": "https://www.amazon.it/dp/B09S3YNVF8",
-      "immagine": "https://m.media-amazon.com/images/I/61dN8fdr7IL._AC_SL1500_.jpg",
-      "prezzo": 20.79,
-      "prezzo_abituale": 70.99,
-      "minimo_storico": 20.79,
-      "sconto_percentuale": 71,
-      "nota": "-71% rispetto al prezzo più basso degli ultimi 30 giorni (70,99€). Venduto e spedito da Amazon."
     }
   ]
 }
