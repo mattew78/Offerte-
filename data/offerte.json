@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T15:25:59+01:00",
+  "aggiornato": "2026-12-30T15:38:09+01:00",
   "offerte": [
+    {
+      "id": "B09W1B5S5W",
+      "titolo": "SteelSeries Aerox 5 Wireless - Mouse gaming wireless ultraleggero 74 g, 9 pulsanti, 18K CPI, IP54",
+      "url": "https://www.amazon.it/dp/B09W1B5S5W",
+      "immagine": "https://m.media-amazon.com/images/I/61po1Z8pmvL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 54.99,
+      "prezzo_abituale": 79.99,
+      "minimo_storico": 54.99,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 63,83€ a ottobre); a dicembre 79,99€ (Prezzaffari).",
+      "trovata_il": "2026-12-30T15:38:09+01:00"
+    },
     {
       "id": "B0C3838D3H",
       "titolo": "Beats Studio Buds+ auricolari true wireless con cancellazione del rumore - Trasparente",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "11,39€ contro 29,99€ del minimo degli ultimi 30 giorni indicato da Amazon (-62%); listino 39,99€. Minimo storico.",
-      "trovata_il": "2026-12-26T21:31:34+01:00"
-    },
-    {
-      "id": "B0GWMTYLTG",
-      "titolo": "LG QNED evo AI MiniLED 100 pollici QNED87B 2026 Smart TV 4K - 100QNED87B6",
-      "url": "https://www.amazon.it/dp/B0GWMTYLTG",
-      "immagine": "https://m.media-amazon.com/images/I/81bnZAUrbPL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1794.64,
-      "prezzo_abituale": 2350.55,
-      "minimo_storico": 1794.64,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 1.794,64€ (precedente 1.813,51€ il 5/12); prezzo medio ~2.350€.",
       "trovata_il": "2026-12-26T21:31:34+01:00"
     }
   ]
