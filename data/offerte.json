@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T20:33:40+01:00",
+  "aggiornato": "2026-12-30T21:51:29+01:00",
   "offerte": [
+    {
+      "id": "B0H6JXT5PF",
+      "titolo": "HyperX Origins 2 65 - Tastiera meccanica gaming 65% (layout IT)",
+      "url": "https://www.amazon.it/dp/B0H6JXT5PF",
+      "immagine": "https://m.media-amazon.com/images/I/51pOVReRqfL._AC_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 52.49,
+      "prezzo_abituale": 99.99,
+      "minimo_storico": 52.49,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduta da Amazon a 52,49€: prezzo consigliato 99,99€, Euronics 89,90€; prezzo più basso tra i negozi (idealo).",
+      "trovata_il": "2026-12-30T21:51:29+01:00"
+    },
     {
       "id": "B0DCJVWF84",
       "titolo": "Kenwood Go KZM35.000RD Impastatrice Planetaria salvaspazio, ciotola 4 L, 800 W, Rossa",
@@ -2984,21 +2999,6 @@
       "tipo": "errore_prezzo",
       "venditore": "Amazon",
       "nota": "Cover ufficiale Samsung venduta e spedita da Amazon a 9,62 € invece di 79,90 € (-88%). Probabile errore: può sparire presto.",
-      "trovata_il": "2026-12-27T06:48:14+01:00"
-    },
-    {
-      "id": "B0G58PWJMX",
-      "titolo": "Samsung Silicone Magnet Case per Galaxy S26+, Coral Red",
-      "url": "https://www.amazon.it/dp/B0G58PWJMX",
-      "immagine": "https://m.media-amazon.com/images/I/61JjZ3HE-kL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 7.11,
-      "prezzo_abituale": 19.9,
-      "minimo_storico": 7.11,
-      "sconto_percentuale": 64,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cover ufficiale Samsung venduta da Amazon a 7,11 €: gli altri colori della stessa cover costano 13-29 € (circa 20 €).",
       "trovata_il": "2026-12-27T06:48:14+01:00"
     }
   ]
