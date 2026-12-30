@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-30T18:21:45+01:00",
+  "aggiornato": "2026-12-30T19:41:09+01:00",
   "offerte": [
+    {
+      "id": "B006T2YLOE",
+      "titolo": "Ribimex Cenerill Aspiracenere Elettrico 18 L, 1000 W, filtro HEPA lavabile",
+      "url": "https://www.amazon.it/dp/B006T2YLOE",
+      "immagine": "https://m.media-amazon.com/images/I/71pV49SkioL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 17.99,
+      "prezzo_abituale": 36.9,
+      "minimo_storico": 23.9,
+      "sconto_percentuale": 51,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prec. 23,90€ nel 2020). Prezzo mediano Amazon 36,90€, da settimane a 29,52€ (Prezzaffari).",
+      "trovata_il": "2026-12-30T19:41:09+01:00"
+    },
+    {
+      "id": "B0FLD8N1D2",
+      "titolo": "OtterBox Defender Pro MagSafe cover per iPhone Air, Nero",
+      "url": "https://www.amazon.it/dp/B0FLD8N1D2",
+      "immagine": "https://m.media-amazon.com/images/I/71aDEadC2OL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 22.07,
+      "prezzo_abituale": 39.63,
+      "minimo_storico": 22.07,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo: -44% sul prezzo più basso degli ultimi 30 giorni (39,63€). Lanciata a 59,99€.",
+      "trovata_il": "2026-12-30T19:41:09+01:00"
+    },
     {
       "id": "B0FSHDBMG7",
       "titolo": "JBL Tune 730 BT, Cuffie Over-ear Wireless con Bluetooth, Blu",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Cover trasparente ufficiale Samsung venduta da Amazon a 6,04 € invece di 14,95 € (-60%); quella per S26 costa 12,14 €.",
       "trovata_il": "2026-12-27T06:48:14+01:00"
-    },
-    {
-      "id": "B0G58PKQMX",
-      "titolo": "Samsung Slim Magnet Case per Galaxy S26+, Light Blue (EF-SS947)",
-      "url": "https://www.amazon.it/dp/B0G58PKQMX",
-      "immagine": "https://m.media-amazon.com/images/I/51f5j6Dxv5L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 4.91,
-      "prezzo_abituale": 79.9,
-      "minimo_storico": 4.91,
-      "sconto_percentuale": 94,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Cover ufficiale Samsung venduta e spedita da Amazon a 4,91 € invece di 79,90 € (-94%). La stessa cover per S26 Ultra costa circa 35 €. Probabile errore: può sparire presto.",
-      "trovata_il": "2026-12-27T06:36:30+01:00"
-    },
-    {
-      "id": "B0F95TFMSY",
-      "titolo": "Blink Outdoor 2K+ (ultimo modello) videocamera di sicurezza wireless con Sync Module Core",
-      "url": "https://www.amazon.it/dp/B0F95TFMSY",
-      "immagine": "https://m.media-amazon.com/images/I/41DUMElmd1L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-42% sul minimo dei 30 giorni (59,99 €), -65% sul listino di 99,99 €. Torna al minimo storico già visto al Prime Day.",
-      "trovata_il": "2026-12-27T04:50:05+01:00"
     }
   ]
 }
