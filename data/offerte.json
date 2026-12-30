@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-30T09:10:15+01:00",
+  "aggiornato": "2026-12-30T09:56:04+01:00",
   "offerte": [
+    {
+      "id": "B08GCM548C",
+      "titolo": "Severin Aspirapolvere Portatile 4 in 1 Senza Filo, Solidi e Liquidi",
+      "url": "https://www.amazon.it/dp/B08GCM548C",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 51.83,
+      "prezzo_abituale": 66.14,
+      "minimo_storico": 51.83,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prec. 51,99€); media 66,14€, ieri 57,59€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-30T09:56:04+01:00"
+    },
+    {
+      "id": "B0GBY5L7JH",
+      "titolo": "Sony LinkBuds Clip Auricolari Open Ear",
+      "url": "https://www.amazon.it/dp/B0GBY5L7JH",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 124.99,
+      "prezzo_abituale": 159.0,
+      "minimo_storico": 124.99,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (prec. 129€); media 159€, listino 199€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-30T09:56:04+01:00"
+    },
     {
       "id": "B0F29Y67ZR",
       "titolo": "HUAWEI WATCH FIT 4 Smartwatch, 100 Modalità di Allenamento, Ultra-sottile",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari), metà del prezzo abituale di 229,99€. Stesso prezzo anche per la versione Grafite. Venduto da Amazon.",
       "trovata_il": "2026-12-26T14:54:22+01:00"
-    },
-    {
-      "id": "B0H2SD33YY",
-      "titolo": "Braun Serie 9 Sport Rasoio Elettrico Barba, Custodia, 9110si Nero",
-      "url": "https://www.amazon.it/dp/B0H2SD33YY",
-      "immagine": "https://m.media-amazon.com/images/I/81VHdpf+1mL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 218.69,
-      "prezzo_abituale": 358.27,
-      "minimo_storico": 218.69,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il minimo precedente di 237,71€ (23/12), media CamelCamelCamel 358,27€. Venduto da Amazon.",
-      "trovata_il": "2026-12-26T13:34:24+01:00"
-    },
-    {
-      "id": "B0FLF38B99",
-      "titolo": "OtterBox React MagSafe cover per iPhone Air, Trasparente/Nero",
-      "url": "https://www.amazon.it/dp/B0FLF38B99",
-      "immagine": "https://m.media-amazon.com/images/I/61M3SB9TN9L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 15.69,
-      "prezzo_abituale": 24.75,
-      "minimo_storico": 15.69,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari): -37% sulla media degli ultimi 90 giorni (24,75€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-26T12:46:59+01:00"
     }
   ]
 }
