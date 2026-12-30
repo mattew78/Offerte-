@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T15:38:09+01:00",
+  "aggiornato": "2026-12-30T17:38:26+01:00",
   "offerte": [
+    {
+      "id": "B0DHSXJS6J",
+      "titolo": "OtterBox Cover per MacBook Air M2/2022 & M3/2024 13\", Viola",
+      "url": "https://www.amazon.it/dp/B0DHSXJS6J",
+      "immagine": "https://m.media-amazon.com/images/I/61KZcDnO6ML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 24.39,
+      "prezzo_abituale": 71.81,
+      "minimo_storico": 24.39,
+      "sconto_percentuale": 66,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: minimo 30 giorni 71,81€ (Amazon), prima mai sotto 54,50€ (CamelCamelCamel). Listino 119,99€.",
+      "trovata_il": "2026-12-30T17:38:26+01:00"
+    },
     {
       "id": "B09W1B5S5W",
       "titolo": "SteelSeries Aerox 5 Wireless - Mouse gaming wireless ultraleggero 74 g, 9 pulsanti, 18K CPI, IP54",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "12,39€ contro 22,11€ del minimo degli ultimi 30 giorni indicato da Amazon (-44%); listino 27,99€ (-56%). Minimo storico.",
       "trovata_il": "2026-12-26T23:55:00+01:00"
-    },
-    {
-      "id": "B0FH5XGKR9",
-      "titolo": "OtterBox Cover Slim & Sturdy MagSafe per iPhone 16 Pro, Solstice",
-      "url": "https://www.amazon.it/dp/B0FH5XGKR9",
-      "immagine": "https://m.media-amazon.com/images/I/613lg1uVBJL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 11.39,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 11.39,
-      "sconto_percentuale": 62,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "11,39€ contro 29,99€ del minimo degli ultimi 30 giorni indicato da Amazon (-62%); listino 39,99€. Minimo storico.",
-      "trovata_il": "2026-12-26T21:31:34+01:00"
     }
   ]
 }
