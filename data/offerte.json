@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T10:15:59+01:00",
+  "aggiornato": "2026-12-30T11:08:44+01:00",
   "offerte": [
+    {
+      "id": "B0C66CD5WZ",
+      "titolo": "Samsung EcoFlex AI RL38C776ASR/EF Frigorifero Combinato, WiFi, SpaceMax, Motore Digital In",
+      "url": "https://www.amazon.it/dp/B0C66CD5WZ",
+      "immagine": "https://m.media-amazon.com/images/I/21b6jcyd6uL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 999.0,
+      "prezzo_abituale": 1279.47,
+      "minimo_storico": 999.0,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (999€); media 1.279,47€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-30T11:08:44+01:00"
+    },
     {
       "id": "B0BS43PVXB",
       "titolo": "BenQ PD2705UA da 27\" 4K Monitor con braccio ergonomico e 99% sRGB",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Ritorno al minimo storico (189,98€ del 22/11); prezzo abituale 329,98€ secondo Prezzaffari. Venduto da Amazon.",
       "trovata_il": "2026-12-26T15:21:55+01:00"
-    },
-    {
-      "id": "B0CG6LMQHH",
-      "titolo": "Garmin vívoactive 5, 42mm, Smartwatch GPS, Orchid",
-      "url": "https://www.amazon.it/dp/B0CG6LMQHH",
-      "immagine": "https://m.media-amazon.com/images/I/413JlPp3QjL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 149.99,
-      "prezzo_abituale": 201.12,
-      "minimo_storico": 145.38,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (145,38€), -25% sulla media degli ultimi 90 giorni (Prezzaffari). Venduto da Amazon.",
-      "trovata_il": "2026-12-26T15:09:04+01:00"
     }
   ]
 }
