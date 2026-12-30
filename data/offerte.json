@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-29T22:39:43+01:00",
+  "aggiornato": "2026-12-30T06:52:44+01:00",
   "offerte": [
+    {
+      "id": "B0DJSZPFWC",
+      "titolo": "NEW'C Pellicola Vetro per iPhone 16 Pro + Protezione Fotocamera",
+      "url": "https://www.amazon.it/dp/B0DJSZPFWC",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 6.76,
+      "prezzo_abituale": 8.89,
+      "minimo_storico": 6.76,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "NetStone (spedito da Amazon)",
+      "nota": "Minimo storico segnalato (erroreofferte); prezzo confermato su Amazon, sotto il minimo 30gg di 7,12€.",
+      "trovata_il": "2026-12-30T06:52:44+01:00"
+    },
     {
       "id": "B0GDWYQM8J",
       "titolo": "UGREEN Nexode Air 100W Caricatore USB C con Cavo USB C 1M",
@@ -2985,21 +3000,6 @@
       "minimo_storico": 20.79,
       "sconto_percentuale": 71,
       "nota": "-71% rispetto al prezzo più basso degli ultimi 30 giorni (70,99€). Venduto e spedito da Amazon."
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T12:03:17+01:00",
-      "id": "B0FJS9HZB6",
-      "titolo": "Samsung Frame Cover con bumper e cavalletto per Galaxy Tab S11, Blue",
-      "url": "https://www.amazon.it/dp/B0FJS9HZB6",
-      "immagine": "https://m.media-amazon.com/images/I/61ddCZ0LV0L._AC_SL1500_.jpg",
-      "prezzo": 12.57,
-      "prezzo_abituale": 27.33,
-      "minimo_storico": null,
-      "sconto_percentuale": 54,
-      "nota": "Cover ufficiale Samsung (prezzo consigliato 79,90€); la variante Navy costa 27,33€. Venduto e spedito da Amazon, storico non disponibile."
     }
   ]
 }
