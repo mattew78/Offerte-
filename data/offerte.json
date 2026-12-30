@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-30T07:47:13+01:00",
+  "aggiornato": "2026-12-30T08:35:14+01:00",
   "offerte": [
+    {
+      "id": "B0D5Y57JBJ",
+      "titolo": "Hoover HF2 Aspirapolvere senza fili Ultraleggero, Spazzola Anti Groviglio, Luci LED (HF2Z10H)",
+      "url": "https://www.amazon.it/dp/B0D5Y57JBJ",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 84.87,
+      "prezzo_abituale": 134.99,
+      "minimo_storico": 84.87,
+      "sconto_percentuale": 37,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: precedente minimo Amazon 132,98€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-30T08:35:14+01:00"
+    },
+    {
+      "id": "B0H87WKFDQ",
+      "titolo": "Electrolux Serie 600 Asciugatrice Pompa di Calore 8 kg EW6HZ1C8",
+      "url": "https://www.amazon.it/dp/B0H87WKFDQ",
+      "immagine": "",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 474.0,
+      "prezzo_abituale": 849.99,
+      "minimo_storico": 474.0,
+      "sconto_percentuale": 5,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto il minimo dei 30 giorni (499€): prezzo più basso visto finora; listino 849,99€ poco realistico.",
+      "trovata_il": "2026-12-30T08:35:14+01:00"
+    },
     {
       "id": "B0GR1L1CK4",
       "titolo": "Apple Studio Display (2026) - Vetro standard - Sostegno a inclinazione e altezza regolabili",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari): -37% sulla media degli ultimi 90 giorni (24,75€). Venduto e spedito da Amazon.",
       "trovata_il": "2026-12-26T12:46:59+01:00"
-    },
-    {
-      "id": "B0B3QWGC1B",
-      "titolo": "NZXT F120 RGB Triple Pack - 3x Ventole RGB PWM 120mm + Hub - Nero",
-      "url": "https://www.amazon.it/dp/B0B3QWGC1B",
-      "immagine": "https://m.media-amazon.com/images/I/71GhYAlWBgL._SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 99.99,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: prezzo abituale 99,99€ (LDLC lo vende a 119,95€). Venduto e spedito da Amazon.",
-      "trovata_il": "2026-12-26T12:38:36+01:00"
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T12:23:16+01:00",
-      "tipo": "errore_prezzo",
-      "id": "B005JGSWUK",
-      "titolo": "Epson C13S050627 Toner Cartuccia, Giallo (AcuLaser C2900/CX29)",
-      "url": "https://www.amazon.it/dp/B005JGSWUK",
-      "immagine": "https://m.media-amazon.com/images/I/815+rTfmJSL._AC_SL1500_.jpg",
-      "prezzo": 19.55,
-      "prezzo_abituale": 70.01,
-      "minimo_storico": 19.55,
-      "sconto_percentuale": 72,
-      "nota": "Probabile errore di prezzo: altrove il prezzo minimo è 70€ (Klarna: 70-169€), consigliato 116,76€. Venduto e spedito da Amazon."
     }
   ]
 }
