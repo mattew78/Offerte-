@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T11:08:44+01:00",
+  "aggiornato": "2026-12-30T12:09:21+01:00",
   "offerte": [
+    {
+      "id": "B0H1RDSW4S",
+      "titolo": "CAPTAIN TSUBASA 2: WORLD FIGHTERS PS5",
+      "url": "https://www.amazon.it/dp/B0H1RDSW4S",
+      "immagine": "https://m.media-amazon.com/images/I/81ay7M-2arL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 38.49,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 38.49,
+      "sconto_percentuale": 45,
+      "tipo": "offerta",
+      "venditore": "Prezzo Bomba",
+      "nota": "Nuovo minimo (prec. 39,99€ a metà dicembre, CamelCamelCamel); listino 69,99€.",
+      "trovata_il": "2026-12-30T12:09:21+01:00"
+    },
     {
       "id": "B0C66CD5WZ",
       "titolo": "Samsung EcoFlex AI RL38C776ASR/EF Frigorifero Combinato, WiFi, SpaceMax, Motore Digital In",
@@ -2985,21 +3000,6 @@
       "venditore": "SuperHandyUK (negozio del marchio), spedito da Amazon",
       "nota": "Offerta a tempo: 49,99€ contro un minimo degli ultimi 30 giorni di 119,99€ indicato da Amazon (-58%). Venduto dal negozio del marchio, spedito da Amazon.",
       "trovata_il": "2026-12-26T18:36:18+01:00"
-    },
-    {
-      "id": "B0DSWMK53G",
-      "titolo": "Ring Intercom + Kit Ring Alarm - S",
-      "url": "https://www.amazon.it/dp/B0DSWMK53G",
-      "immagine": "https://m.media-amazon.com/images/I/615bEbjzXuL._SL1000_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 189.98,
-      "prezzo_abituale": 329.98,
-      "minimo_storico": 189.98,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Ritorno al minimo storico (189,98€ del 22/11); prezzo abituale 329,98€ secondo Prezzaffari. Venduto da Amazon.",
-      "trovata_il": "2026-12-26T15:21:55+01:00"
     }
   ]
 }
