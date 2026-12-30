@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T07:17:07+01:00",
+  "aggiornato": "2026-12-30T07:47:13+01:00",
   "offerte": [
+    {
+      "id": "B0GR1L1CK4",
+      "titolo": "Apple Studio Display (2026) - Vetro standard - Sostegno a inclinazione e altezza regolabili",
+      "url": "https://www.amazon.it/dp/B0GR1L1CK4",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1816.0,
+      "prezzo_abituale": 2099.0,
+      "minimo_storico": 1816.0,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: precedente minimo Amazon 1.961€ (CamelCamelCamel, set 2026).",
+      "trovata_il": "2026-12-30T07:47:13+01:00"
+    },
     {
       "id": "B0B3JBQY2L",
       "titolo": "Braun Serie 7 Rasoio Elettrico Barba 71-S7200cc Stazione Smartcare, Argento",
@@ -2985,21 +3000,6 @@
       "minimo_storico": 19.55,
       "sconto_percentuale": 72,
       "nota": "Probabile errore di prezzo: altrove il prezzo minimo è 70€ (Klarna: 70-169€), consigliato 116,76€. Venduto e spedito da Amazon."
-    },
-    {
-      "categoria": "Elettronica e informatica",
-      "venditore": "Amazon",
-      "trovata_il": "2026-12-26T12:23:16+01:00",
-      "tipo": "offerta",
-      "id": "B0FH5G78S6",
-      "titolo": "OtterBox Cover per iPhone 16 Pro Max React, Stardust",
-      "url": "https://www.amazon.it/dp/B0FH5G78S6",
-      "immagine": "https://m.media-amazon.com/images/I/71U926cjfuL._AC_SL1500_.jpg",
-      "prezzo": 13.59,
-      "prezzo_abituale": 24.27,
-      "minimo_storico": 13.59,
-      "sconto_percentuale": 44,
-      "nota": "-44% rispetto al prezzo più basso degli ultimi 30 giorni (24,27€). Venduto e spedito da Amazon."
     }
   ]
 }
