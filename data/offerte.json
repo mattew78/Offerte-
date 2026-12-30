@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T21:51:29+01:00",
+  "aggiornato": "2026-12-30T22:36:26+01:00",
   "offerte": [
+    {
+      "id": "B015FXXBW0",
+      "titolo": "G.Skill Ripjaws V DDR4 16GB (2x8GB) 3200MHz - Kit RAM",
+      "url": "https://www.amazon.it/dp/B015FXXBW0",
+      "immagine": "https://m.media-amazon.com/images/I/41WzknHS4tL._AC_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 52.07,
+      "prezzo_abituale": 161.6,
+      "minimo_storico": 52.07,
+      "sconto_percentuale": 68,
+      "tipo": "errore_prezzo",
+      "venditore": "Amazon",
+      "nota": "Probabile errore o affare: a 52,07€ venduto da Amazon, contro 134-161€ delle ultime settimane (Amazon indica 177,93€). È il minimo storico. Potrebbe sparire presto.",
+      "trovata_il": "2026-12-30T22:36:26+01:00"
+    },
     {
       "id": "B0H6JXT5PF",
       "titolo": "HyperX Origins 2 65 - Tastiera meccanica gaming 65% (layout IT)",
@@ -2984,21 +2999,6 @@
       "tipo": "errore_prezzo",
       "venditore": "Amazon",
       "nota": "Cover ufficiale Samsung venduta e spedita da Amazon a 6,16 € invece di 79,90 € (-92%), come la Light Blue segnalata prima. Probabile errore: può sparire presto.",
-      "trovata_il": "2026-12-27T06:48:14+01:00"
-    },
-    {
-      "id": "B0G58MFLRF",
-      "titolo": "Samsung Slim Magnet Case per Galaxy S26+, Light Violet",
-      "url": "https://www.amazon.it/dp/B0G58MFLRF",
-      "immagine": "https://m.media-amazon.com/images/I/61yO6mU050L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.62,
-      "prezzo_abituale": 79.9,
-      "minimo_storico": 9.62,
-      "sconto_percentuale": 88,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Cover ufficiale Samsung venduta e spedita da Amazon a 9,62 € invece di 79,90 € (-88%). Probabile errore: può sparire presto.",
       "trovata_il": "2026-12-27T06:48:14+01:00"
     }
   ]
