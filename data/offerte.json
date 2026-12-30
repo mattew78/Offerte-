@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T17:38:26+01:00",
+  "aggiornato": "2026-12-30T17:52:22+01:00",
   "offerte": [
+    {
+      "id": "B0G95S197G",
+      "titolo": "OtterBox Cover Symmetry Folio per iPad Air 11\" (M2), Grigio",
+      "url": "https://www.amazon.it/dp/B0G95S197G",
+      "immagine": "https://m.media-amazon.com/images/I/51p+MwTXRbL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 27.39,
+      "prezzo_abituale": 52.49,
+      "minimo_storico": 27.39,
+      "sconto_percentuale": 48,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-48% rispetto al prezzo più basso degli ultimi 30 giorni mostrato da Amazon (52,49€). Listino 69,99€.",
+      "trovata_il": "2026-12-30T17:52:22+01:00"
+    },
     {
       "id": "B0DHSXJS6J",
       "titolo": "OtterBox Cover per MacBook Air M2/2022 & M3/2024 13\", Viola",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo: era 473,71 € il 26/12 e 499 € il 29/11. Listino 999 €.",
       "trovata_il": "2026-12-27T02:07:21+01:00"
-    },
-    {
-      "id": "B0DP3GS119",
-      "titolo": "OtterBox React cover per Samsung Galaxy S25, Stardust",
-      "url": "https://www.amazon.it/dp/B0DP3GS119",
-      "immagine": "",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 12.39,
-      "prezzo_abituale": 22.11,
-      "minimo_storico": 12.39,
-      "sconto_percentuale": 44,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "12,39€ contro 22,11€ del minimo degli ultimi 30 giorni indicato da Amazon (-44%); listino 27,99€ (-56%). Minimo storico.",
-      "trovata_il": "2026-12-26T23:55:00+01:00"
     }
   ]
 }
