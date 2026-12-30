@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T08:35:14+01:00",
+  "aggiornato": "2026-12-30T09:10:15+01:00",
   "offerte": [
+    {
+      "id": "B0F29Y67ZR",
+      "titolo": "HUAWEI WATCH FIT 4 Smartwatch, 100 Modalità di Allenamento, Ultra-sottile",
+      "url": "https://www.amazon.it/dp/B0F29Y67ZR",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 107.0,
+      "prezzo_abituale": 119.41,
+      "minimo_storico": 103.55,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico Amazon (103,55€); media 119,41€ (CamelCamelCamel). Sceso da 109€.",
+      "trovata_il": "2026-12-30T09:10:15+01:00"
+    },
     {
       "id": "B0D5Y57JBJ",
       "titolo": "Hoover HF2 Aspirapolvere senza fili Ultraleggero, Spazzola Anti Groviglio, Luci LED (HF2Z10H)",
@@ -2850,21 +2865,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 1.794,64€ (precedente 1.813,51€ il 5/12); prezzo medio ~2.350€.",
       "trovata_il": "2026-12-26T21:31:34+01:00"
-    },
-    {
-      "id": "B0F29Y67ZR",
-      "titolo": "HUAWEI WATCH FIT 4 Smartwatch AMOLED, GPS, 100 modalità di allenamento",
-      "url": "https://www.amazon.it/dp/B0F29Y67ZR",
-      "immagine": "https://m.media-amazon.com/images/I/71YljPppx2L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109,
-      "prezzo_abituale": 119.41,
-      "minimo_storico": 103.55,
-      "sconto_percentuale": 9,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (103,55€ su CamelCamelCamel, media 119,41€, listino 169€).",
-      "trovata_il": "2026-12-26T20:48:28+01:00"
     },
     {
       "id": "B0G95GWKVY",
