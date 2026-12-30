@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T19:41:09+01:00",
+  "aggiornato": "2026-12-30T20:33:40+01:00",
   "offerte": [
+    {
+      "id": "B0DCJVWF84",
+      "titolo": "Kenwood Go KZM35.000RD Impastatrice Planetaria salvaspazio, ciotola 4 L, 800 W, Rossa",
+      "url": "https://www.amazon.it/dp/B0DCJVWF84",
+      "immagine": "https://m.media-amazon.com/images/I/71+c4+m-PbL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 179.99,
+      "prezzo_abituale": 241.79,
+      "minimo_storico": 199,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: prima il prezzo più basso era 199€ (ott 2026), media 241,79€ (CamelCamelCamel).",
+      "trovata_il": "2026-12-30T20:33:40+01:00"
+    },
     {
       "id": "B006T2YLOE",
       "titolo": "Ribimex Cenerill Aspiracenere Elettrico 18 L, 1000 W, filtro HEPA lavabile",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Cover ufficiale Samsung venduta da Amazon a 7,11 €: gli altri colori della stessa cover costano 13-29 € (circa 20 €).",
-      "trovata_il": "2026-12-27T06:48:14+01:00"
-    },
-    {
-      "id": "B0G58RF6XL",
-      "titolo": "Samsung Clear Case Galaxy S26+",
-      "url": "https://www.amazon.it/dp/B0G58RF6XL",
-      "immagine": "https://m.media-amazon.com/images/I/61aEWaAcQCL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.04,
-      "prezzo_abituale": 14.95,
-      "minimo_storico": 6.04,
-      "sconto_percentuale": 60,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cover trasparente ufficiale Samsung venduta da Amazon a 6,04 € invece di 14,95 € (-60%); quella per S26 costa 12,14 €.",
       "trovata_il": "2026-12-27T06:48:14+01:00"
     }
   ]
