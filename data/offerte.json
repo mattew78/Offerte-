@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T12:09:21+01:00",
+  "aggiornato": "2026-12-30T14:07:24+01:00",
   "offerte": [
+    {
+      "id": "B0BJQQ78BY",
+      "titolo": "Cecotec Robot da Cucina Multifunzione Mambo 11090 1600 W, 37 funzioni, App, bilancia integrata",
+      "url": "https://www.amazon.it/dp/B0BJQQ78BY",
+      "immagine": "https://m.media-amazon.com/images/I/51sB4hpk8OL._AC_SL1000_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 168.99,
+      "prezzo_abituale": 218.08,
+      "minimo_storico": 161.9,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Offerta a tempo: minimo degli ultimi 12 mesi (prec. 177,99€), vicino al minimo storico 161,90€ (apr 2024). Media 90gg 218€.",
+      "trovata_il": "2026-12-30T14:07:24+01:00"
+    },
     {
       "id": "B0H1RDSW4S",
       "titolo": "CAPTAIN TSUBASA 2: WORLD FIGHTERS PS5",
@@ -2985,21 +3000,6 @@
       "venditore": "TP-Link IT (marchio), spedito da Amazon",
       "nota": "Minimo storico: 199,98€ contro 299,99€ del minimo degli ultimi 30 giorni indicato da Amazon (media 90gg ~285€ su Prezzaffari).",
       "trovata_il": "2026-12-26T18:56:04+01:00"
-    },
-    {
-      "id": "B07HPBPHVH",
-      "titolo": "SuperHandy Il Cibo affettatrice elettrica 17 cm portatile e pieghevole, 120 W, lama Solingen",
-      "url": "https://www.amazon.it/dp/B07HPBPHVH",
-      "immagine": "",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 49.99,
-      "prezzo_abituale": 119.99,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 58,
-      "tipo": "offerta",
-      "venditore": "SuperHandyUK (negozio del marchio), spedito da Amazon",
-      "nota": "Offerta a tempo: 49,99€ contro un minimo degli ultimi 30 giorni di 119,99€ indicato da Amazon (-58%). Venduto dal negozio del marchio, spedito da Amazon.",
-      "trovata_il": "2026-12-26T18:36:18+01:00"
     }
   ]
 }
