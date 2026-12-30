@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-30T14:07:24+01:00",
+  "aggiornato": "2026-12-30T15:13:08+01:00",
   "offerte": [
+    {
+      "id": "B0FJFWMVSG",
+      "titolo": "Google Pixel Watch 4 (45 mm) Wi-Fi - Smartwatch Android con fitness tracker e Gemini, Nero Opaco/Obsidian",
+      "url": "https://www.amazon.it/dp/B0FJFWMVSG",
+      "immagine": "https://m.media-amazon.com/images/I/71nEPbu6rTL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 313,
+      "prezzo_abituale": 413.45,
+      "minimo_storico": 310.61,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Torna vicino al minimo storico (310,61€ a fine nov); a dicembre stabile a 413,45€ (Prezzaffari).",
+      "trovata_il": "2026-12-30T15:13:08+01:00"
+    },
     {
       "id": "B0BJQQ78BY",
       "titolo": "Cecotec Robot da Cucina Multifunzione Mambo 11090 1600 W, 37 funzioni, App, bilancia integrata",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Bundle Kindle Colorsoft con custodia e caricatore a 199,78€, vicino al minimo dei bundle Colorsoft (196,18€). Sconto calcolato sul prezzo dei singoli articoli.",
       "trovata_il": "2026-12-26T19:35:08+01:00"
-    },
-    {
-      "id": "B0HRBQ4XCT",
-      "titolo": "MERCUSYS MB525-5G Router 5G con SIM, Wi-Fi 6 AX3000 Dual Band",
-      "url": "https://www.amazon.it/dp/B0HRBQ4XCT",
-      "immagine": "https://m.media-amazon.com/images/I/41eK4Jaf8GL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.98,
-      "prezzo_abituale": 299.99,
-      "minimo_storico": 199.98,
-      "sconto_percentuale": 33,
-      "tipo": "offerta",
-      "venditore": "TP-Link IT (marchio), spedito da Amazon",
-      "nota": "Minimo storico: 199,98€ contro 299,99€ del minimo degli ultimi 30 giorni indicato da Amazon (media 90gg ~285€ su Prezzaffari).",
-      "trovata_il": "2026-12-26T18:56:04+01:00"
     }
   ]
 }
