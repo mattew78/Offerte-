@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-31T18:58:55+01:00",
+  "aggiornato": "2026-12-31T18:59:58+01:00",
   "offerte": [
+    {
+      "id": "B0CCZ26B5V",
+      "titolo": "Bose QuietComfort Headphones, cuffie wireless con cancellazione del rumore, Nero",
+      "url": "https://www.amazon.it/dp/B0CCZ26B5V",
+      "immagine": "https://m.media-amazon.com/images/I/61windvlNZL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 183.99,
+      "prezzo_abituale": 204.78,
+      "minimo_storico": 183.99,
+      "sconto_percentuale": 10,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico secondo TracciaPrezzo e Prezzaffari (precedente minimo 187€); media 90 giorni 204,78€.",
+      "trovata_il": "2026-12-31T18:59:58+01:00"
+    },
+    {
+      "id": "B0DZ64GW9Z",
+      "titolo": "ECOVACS T80 OMNI Robot Aspirapolvere Lavapavimenti 18000 Pa OZMO ROLLER",
+      "url": "https://www.amazon.it/dp/B0DZ64GW9Z",
+      "immagine": "https://m.media-amazon.com/images/I/61DTY2iTgGL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 348.99,
+      "prezzo_abituale": 490,
+      "minimo_storico": 348.99,
+      "sconto_percentuale": 29,
+      "tipo": "offerta",
+      "venditore": "ECOVACS ROBOTICS ITALY",
+      "nota": "Al minimo storico (Camel min precedente 349€); spedito da Amazon. Prezzo abituale secondo TracciaPrezzo 490€.",
+      "trovata_il": "2026-12-31T18:59:58+01:00"
+    },
+    {
+      "id": "B0DP3B2H3F",
+      "titolo": "Candy ProWash 700 Lavatrice 9 Kg, Classe A-30%, 1400 giri, Bianca - BS 49B9-S",
+      "url": "https://www.amazon.it/dp/B0DP3B2H3F",
+      "immagine": "https://m.media-amazon.com/images/I/613xwYtENML._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 379,
+      "prezzo_abituale": 499.99,
+      "minimo_storico": 379,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo TracciaPrezzo; prezzo di solito 499,99€, minimo Amazon degli ultimi 30 giorni 399€.",
+      "trovata_il": "2026-12-31T18:59:58+01:00"
+    },
     {
       "id": "B09LLVKLYR",
       "titolo": "Eurotronic Comet Wifi 2021 termostato Wi-Fi per radiatori, confezione da 3",
@@ -2954,51 +2999,6 @@
       "venditore": "Amazon Media EU S.à.r.l.",
       "nota": "-30% sul minimo degli ultimi 30 giorni (23,99€), -79% sul prezzo consigliato di 80€; codice digitale PC.",
       "trovata_il": "2026-12-28T09:09:47+01:00"
-    },
-    {
-      "id": "B0HCBKNGZB",
-      "titolo": "Cecotec Lavatappeti Smacchiatore Conga Carpet&Spot Clean 7500 Pro",
-      "url": "https://www.amazon.it/dp/B0HCBKNGZB",
-      "immagine": "https://m.media-amazon.com/images/I/71s-OzItU3L._AC_SX679_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 75.9,
-      "prezzo_abituale": 119,
-      "minimo_storico": 75.9,
-      "sconto_percentuale": 36,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo il canale minimostorico (28/12 09:01); minimo 30 giorni 79,90€.",
-      "trovata_il": "2026-12-28T09:09:47+01:00"
-    },
-    {
-      "id": "B0FJ9SM388",
-      "titolo": "Bialetti Moka Express Stranger Things 3 Tazze, Pomolo Musicale con ricarica USB-C",
-      "url": "https://www.amazon.it/dp/B0FJ9SM388",
-      "immagine": "https://m.media-amazon.com/images/I/71t98A3IzvL._AC_SX679_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.3,
-      "prezzo_abituale": 59.9,
-      "minimo_storico": 29.3,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo il canale minimostorico (28/12 08:31); -51% sul prezzo consigliato.",
-      "trovata_il": "2026-12-28T08:41:02+01:00"
-    },
-    {
-      "id": "B0H1X7DPRD",
-      "titolo": "Cuisinart ClearView Friggitrice ad Aria 3,8L con Cestello in Vetro, 5-in-1, Senza PFAS, 1600W",
-      "url": "https://www.amazon.it/dp/B0H1X7DPRD",
-      "immagine": "https://m.media-amazon.com/images/I/71fCx-uMuYL._AC_SX679_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 76.9,
-      "prezzo_abituale": 109.9,
-      "minimo_storico": 76.9,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico secondo scontiamolo/Offerte iSpazio (28/12 07:58); -30% sul prezzo consigliato, prodotto nuovo con poco storico.",
-      "trovata_il": "2026-12-28T08:04:35+01:00"
     }
   ]
 }
