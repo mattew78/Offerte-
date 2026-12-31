@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T10:30:49+01:00",
+  "aggiornato": "2026-12-31T10:49:15+01:00",
   "offerte": [
+    {
+      "id": "B0HQ6V7H47",
+      "titolo": "BEPER C101ACA001 Cassetto porta capsule caffè in bambù e vetro temperato",
+      "url": "https://www.amazon.it/dp/B0HQ6V7H47",
+      "immagine": "https://m.media-amazon.com/images/I/61iC6IKyN7L._AC_SL1254_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 15.88,
+      "prezzo_abituale": 18.22,
+      "minimo_storico": 15.88,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media 90 gg 18,22€.",
+      "trovata_il": "2026-12-31T10:49:15+01:00"
+    },
     {
       "id": "B0D73SMCVZ",
       "titolo": "THUN Set 2 Mug in porcellana, linea Elegance, con piattini",
@@ -2985,21 +3000,6 @@
       "venditore": "BIWIN Tech (produttore ufficiale Acer), spedito da Amazon",
       "nota": "Nuovo minimo storico (prima 14,99 €, Prezzaffari). -35% sulla media dei 90 giorni (22,04 €).",
       "trovata_il": "2026-12-27T12:55:47+01:00"
-    },
-    {
-      "id": "B0H2B6Q4QN",
-      "titolo": "Bose SoundLink Flex (2ª Gen) Altoparlante Portatile Bluetooth",
-      "url": "https://www.amazon.it/dp/B0H2B6Q4QN",
-      "immagine": "https://m.media-amazon.com/images/I/61Jn0yz3d7L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 99.95,
-      "prezzo_abituale": 138.27,
-      "minimo_storico": 99,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "A un passo dal minimo storico (99 €, 12/11), -28% sulla media dei 90 giorni (138,27 €, Prezzaffari). Listino 179,95 €.",
-      "trovata_il": "2026-12-27T12:10:31+01:00"
     }
   ]
 }
