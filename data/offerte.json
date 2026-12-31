@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T22:53:16+01:00",
+  "aggiornato": "2026-12-31T23:21:17+01:00",
   "offerte": [
+    {
+      "id": "B0FH5FJF11",
+      "titolo": "OtterBox Cover per iPhone 16 Pro React, Trasparente/Viola",
+      "url": "https://www.amazon.it/dp/B0FH5FJF11",
+      "immagine": "https://m.media-amazon.com/images/I/61MTsKDkj9L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.89,
+      "prezzo_abituale": 30.54,
+      "minimo_storico": null,
+      "sconto_percentuale": 58,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-58% rispetto al prezzo più basso degli ultimi 30 giorni mostrato da Amazon (30,54€). Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-31T23:21:17+01:00"
+    },
     {
       "id": "B0GHM34LVQ",
       "titolo": "XIAOMI H50 Robot aspirapolvere con lavaggio e panno sollevabile, 10000 Pa",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: prima era 38,49 € (Prezzaffari); media 90 gg 44,69 €.",
       "trovata_il": "2026-12-28T11:38:18+01:00"
-    },
-    {
-      "id": "B0953XKD13",
-      "titolo": "Garmin Forerunner 55, 42mm, Smartwatch GPS per la Corsa, Whitestone",
-      "url": "https://www.amazon.it/dp/B0953XKD13",
-      "immagine": "https://m.media-amazon.com/images/I/61zIe+LogJL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 109.99,
-      "prezzo_abituale": 129.99,
-      "minimo_storico": 109.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Sotto il minimo degli ultimi 12 mesi su Prezzaffari (119 €); variante bianca.",
-      "trovata_il": "2026-12-28T11:23:25+01:00"
     }
   ]
 }
