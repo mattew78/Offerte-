@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-31T03:55:16+01:00",
+  "aggiornato": "2026-12-31T04:04:02+01:00",
   "offerte": [
+    {
+      "categoria": "Elettronica e informatica",
+      "prezzo_abituale": 43.68,
+      "minimo_storico": null,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "immagine": "",
+      "id": "B0H2DD8259",
+      "titolo": "Samsung Silicone Magnet Case per Galaxy Z Fold8 Ultra (Techno Violet)",
+      "url": "https://www.amazon.it/dp/B0H2DD8259",
+      "prezzo": 18.1,
+      "sconto_percentuale": 59,
+      "nota": "Cover originale Samsung venduta da Amazon a 18,10€ (listino 89,90€, altrove ~43,68€). Disponibile anche grafite a 18,96€.",
+      "trovata_il": "2026-12-31T04:04:02+01:00"
+    },
+    {
+      "categoria": "Elettronica e informatica",
+      "prezzo_abituale": 43.68,
+      "minimo_storico": null,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "immagine": "",
+      "id": "B0H2DH6R5V",
+      "titolo": "Samsung Silicone Magnet Case per Galaxy Z Fold8 Ultra (Grafite)",
+      "url": "https://www.amazon.it/dp/B0H2DH6R5V",
+      "prezzo": 18.96,
+      "sconto_percentuale": 57,
+      "nota": "Cover originale Samsung venduta da Amazon a 18,96€ (listino 89,90€, altrove ~43,68€).",
+      "trovata_il": "2026-12-31T04:04:02+01:00"
+    },
     {
       "id": "B0H2D64667",
       "titolo": "Samsung Carbon Magnet Case per Galaxy Z Fold8 (Nero)",
@@ -2970,36 +3000,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "109,98 € vicino al minimo storico (104,49 €, 11/11) e -63% sulla media dei 90 giorni (298,54 €, Prezzaffari). Venduto dal marchio, spedito da Amazon.",
       "trovata_il": "2026-12-27T10:35:13+01:00"
-    },
-    {
-      "id": "B0B6PZH1BP",
-      "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Mauve",
-      "url": "https://www.amazon.it/dp/B0B6PZH1BP",
-      "immagine": "https://m.media-amazon.com/images/I/517BYtVH5eL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 6.79,
-      "prezzo_abituale": 14.69,
-      "minimo_storico": 6.79,
-      "sconto_percentuale": 54,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon a 6,79 €: -54% sul minimo degli ultimi 30 giorni (14,69 €), listino 19,99 €.",
-      "trovata_il": "2026-12-27T09:05:07+01:00"
-    },
-    {
-      "id": "B09QXF77JH",
-      "titolo": "OtterBox Bumper All Day per Apple Watch Series 9/8/7 41mm, Blu/Grigio",
-      "url": "https://www.amazon.it/dp/B09QXF77JH",
-      "immagine": "https://m.media-amazon.com/images/I/51fPJY4rpSL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 8.03,
-      "prezzo_abituale": 15.99,
-      "minimo_storico": 8.03,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto e spedito da Amazon a 8,03 €: -50% sul minimo degli ultimi 30 giorni (15,99 €), listino 19,99 €.",
-      "trovata_il": "2026-12-27T08:53:05+01:00"
     }
   ]
 }
