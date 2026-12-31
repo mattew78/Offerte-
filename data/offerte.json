@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2026-12-31T17:28:51+01:00",
+  "aggiornato": "2026-12-31T17:37:11+01:00",
   "offerte": [
+    {
+      "id": "B0G58RQ872",
+      "titolo": "Samsung Clear Magnet Case per Galaxy S26 Ultra",
+      "url": "https://www.amazon.it/dp/B0G58RQ872",
+      "immagine": "https://m.media-amazon.com/images/I/61WJofuLGNL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.57,
+      "prezzo_abituale": 18.99,
+      "minimo_storico": 11.57,
+      "sconto_percentuale": 39,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover ufficiale Samsung, nuovo minimo storico (Camel min 14,28€, media 18,99€).",
+      "trovata_il": "2026-12-31T17:37:11+01:00"
+    },
+    {
+      "id": "B0G58QR6CY",
+      "titolo": "Samsung Clear Case custodia trasparente Galaxy S26 Ultra",
+      "url": "https://www.amazon.it/dp/B0G58QR6CY",
+      "immagine": "https://m.media-amazon.com/images/I/61tIOLOpZ7L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 5.4,
+      "prezzo_abituale": 7.06,
+      "minimo_storico": 5.4,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover ufficiale Samsung, nuovo minimo storico (Camel min 5,93€, media 7,06€).",
+      "trovata_il": "2026-12-31T17:37:11+01:00"
+    },
+    {
+      "id": "B0G58PKQMX",
+      "titolo": "Samsung Slim Magnet Case per Galaxy S26+, Light Blue",
+      "url": "https://www.amazon.it/dp/B0G58PKQMX",
+      "immagine": "https://m.media-amazon.com/images/I/51f5j6Dxv5L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 4.42,
+      "prezzo_abituale": 4.99,
+      "minimo_storico": 4.42,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover ufficiale Samsung (listino 79,90€), sceso ancora: nuovo minimo storico dopo 4,91€ del 27/12.",
+      "trovata_il": "2026-12-31T17:37:11+01:00"
+    },
     {
       "id": "B0G58MKGNQ",
       "titolo": "Samsung Slim Magnet Case per Galaxy S26 Ultra, Gray",
@@ -2955,51 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Metà del prezzo consigliato da Amazon (54,99 €); la versione da interni era scesa a 24,99 € a novembre.",
       "trovata_il": "2026-12-27T17:04:03+01:00"
-    },
-    {
-      "id": "B0HSSBJFYY",
-      "titolo": "NESCAFÉ Dolce Gusto De'Longhi NEO CAFFÈ Bundle + 2 confezioni di capsule",
-      "url": "https://www.amazon.it/dp/B0HSSBJFYY",
-      "immagine": "https://m.media-amazon.com/images/I/61WqaMXprYL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 60,
-      "prezzo_abituale": 99,
-      "minimo_storico": 60,
-      "sconto_percentuale": 39,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso degli ultimi 30 giorni (prima 99 €), prodotto nuovo senza storico più lungo.",
-      "trovata_il": "2026-12-27T16:32:36+01:00"
-    },
-    {
-      "id": "B08BZDLVNN",
-      "titolo": "Razer Huntsman Mini (Interruttore Viola Clicky) - Tastiera da gioco compatta 60%",
-      "url": "https://www.amazon.it/dp/B08BZDLVNN",
-      "immagine": "https://m.media-amazon.com/images/I/61PwMWg2e1L.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 75.99,
-      "prezzo_abituale": 100.52,
-      "minimo_storico": 75.99,
-      "sconto_percentuale": 24,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico; media 90 giorni 100,52 €, a inizio novembre costava circa 124 €.",
-      "trovata_il": "2026-12-27T16:03:34+01:00"
-    },
-    {
-      "id": "B0FZD5VTSY",
-      "titolo": "Amazon Kindle (ultimo modello), 32 GB, Verde acqua in alluminio",
-      "url": "https://www.amazon.it/dp/B0FZD5VTSY",
-      "immagine": "https://m.media-amazon.com/images/I/61LHVVb3ZvL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 154,
-      "prezzo_abituale": 182.15,
-      "minimo_storico": 154,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 154,99 €), media 90 giorni 182 €.",
-      "trovata_il": "2026-12-27T15:48:39+01:00"
     }
   ]
 }
