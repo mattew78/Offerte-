@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-31T14:51:39+01:00",
+  "aggiornato": "2026-12-31T17:28:51+01:00",
   "offerte": [
+    {
+      "id": "B0G58MKGNQ",
+      "titolo": "Samsung Slim Magnet Case per Galaxy S26 Ultra, Gray",
+      "url": "https://www.amazon.it/dp/B0G58MKGNQ",
+      "immagine": "https://m.media-amazon.com/images/I/61pqPWguoML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 16.8,
+      "prezzo_abituale": 27.22,
+      "minimo_storico": 16.8,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover ufficiale Samsung, nuovo minimo storico (Camel min 17,99€, media 27,22€).",
+      "trovata_il": "2026-12-31T17:28:51+01:00"
+    },
+    {
+      "id": "B0G58N445P",
+      "titolo": "Samsung Slim Magnet Case per Galaxy S26 Ultra, Light Violet",
+      "url": "https://www.amazon.it/dp/B0G58N445P",
+      "immagine": "https://m.media-amazon.com/images/I/61QbNKp7iBL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 14.61,
+      "prezzo_abituale": 27.22,
+      "minimo_storico": 14.61,
+      "sconto_percentuale": 46,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover ufficiale Samsung al prezzo più basso visto (Camel 18,10€); media variante Gray 27,22€.",
+      "trovata_il": "2026-12-31T17:28:51+01:00"
+    },
     {
       "id": "B0DSVWX1VL",
       "titolo": "BIWIN M100 SSD SATA III 2,5\" 1 TB fino a 550 MB/s",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 154,99 €), media 90 giorni 182 €.",
       "trovata_il": "2026-12-27T15:48:39+01:00"
-    },
-    {
-      "id": "B0H33PFMJC",
-      "titolo": "Amazon Echo Spot, Nero (Confezione da 2)",
-      "url": "https://www.amazon.it/dp/B0H33PFMJC",
-      "immagine": "https://m.media-amazon.com/images/I/71sBRUTGWXL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 79.98,
-      "prezzo_abituale": 99.98,
-      "minimo_storico": 79.98,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico per la confezione da 2 (39,99 € l'uno); media 90 giorni 116,84 €.",
-      "trovata_il": "2026-12-27T15:48:39+01:00"
-    },
-    {
-      "id": "B0HJB281DM",
-      "titolo": "Apple Watch Ultra 4 GPS + Cellular 49 mm (Borgogna)",
-      "url": "https://www.amazon.it/dp/B0HJB281DM",
-      "immagine": "https://m.media-amazon.com/images/I/8119y7GztZL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 799,
-      "prezzo_abituale": 909,
-      "minimo_storico": 799,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prezzo più basso mai registrato su Prezzaffari). -8% sulla media dei 90 giorni (866,62 €), listino 909 €.",
-      "trovata_il": "2026-12-27T15:37:44+01:00"
     }
   ]
 }
