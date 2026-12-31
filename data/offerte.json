@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T04:04:02+01:00",
+  "aggiornato": "2026-12-31T06:02:57+01:00",
   "offerte": [
+    {
+      "id": "B0F5BPT48G",
+      "titolo": "Cuisinart FreezeWand macchina per gelato, sorbetti e granite (5 programmi, 3 vaschette)",
+      "url": "https://www.amazon.it/dp/B0F5BPT48G",
+      "immagine": "https://m.media-amazon.com/images/I/41YsZuE5QML.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 59.9,
+      "prezzo_abituale": 93.46,
+      "minimo_storico": 56.9,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (56,90€ a novembre); media Amazon 93,46€, listino 129,90€.",
+      "trovata_il": "2026-12-31T06:02:57+01:00"
+    },
     {
       "categoria": "Elettronica e informatica",
       "prezzo_abituale": 43.68,
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Venduta e spedita da Amazon a 559 €, minimo storico segnalato (Scontiamolo); minimo 30 giorni su Amazon 589,98 €.",
       "trovata_il": "2026-12-27T11:22:27+01:00"
-    },
-    {
-      "id": "B0GWCVH86K",
-      "titolo": "Lefant V1 Aspirapolvere Senza Fili 40000Pa, Scopa Elettrica",
-      "url": "https://www.amazon.it/dp/B0GWCVH86K",
-      "immagine": "https://m.media-amazon.com/images/I/61+jJ5FwvIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 109.98,
-      "prezzo_abituale": 298.54,
-      "minimo_storico": 104.49,
-      "sconto_percentuale": 63,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "109,98 € vicino al minimo storico (104,49 €, 11/11) e -63% sulla media dei 90 giorni (298,54 €, Prezzaffari). Venduto dal marchio, spedito da Amazon.",
-      "trovata_il": "2026-12-27T10:35:13+01:00"
     }
   ]
 }
