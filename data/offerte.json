@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T11:20:42+01:00",
+  "aggiornato": "2026-12-31T11:49:51+01:00",
   "offerte": [
+    {
+      "id": "B0HMY9S178",
+      "titolo": "PETTI Artigiani Italiani Trapunta invernale 260x270 cm double face, salvia",
+      "url": "https://www.amazon.it/dp/B0HMY9S178",
+      "immagine": "https://m.media-amazon.com/images/I/61kbA54KUsL._AC_SL1254_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 44.9,
+      "prezzo_abituale": 56.49,
+      "minimo_storico": 44.9,
+      "sconto_percentuale": 21,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media 90 gg 56,49€.",
+      "trovata_il": "2026-12-31T11:49:51+01:00"
+    },
     {
       "id": "B0H2D9RPLG",
       "titolo": "Samsung Fabric Band (M/L) per Galaxy Watch9 / Watch8, Blue",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (79,98 €, Prezzaffari); prima stabile a 96,99 €. -19% sulla media dei 90 giorni (98,65 €).",
       "trovata_il": "2026-12-27T13:22:02+01:00"
-    },
-    {
-      "id": "B0H7JPQ1LM",
-      "titolo": "Just Dance 2027: Decades of Hits (Code in Box - Switch, aggiornamento gratuito a Switch 2)",
-      "url": "https://www.amazon.it/dp/B0H7JPQ1LM",
-      "immagine": "https://m.media-amazon.com/images/I/81ZOyMMdqZL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 20.71,
-      "prezzo_abituale": 32.73,
-      "minimo_storico": 20.71,
-      "sconto_percentuale": 37,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 20,71 € (il precedente era 21,46 € l'11/12, Prezzaffari). -37% sulla media dei 90 giorni (32,73 €).",
-      "trovata_il": "2026-12-27T12:55:47+01:00"
     }
   ]
 }
