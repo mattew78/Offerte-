@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T10:21:33+01:00",
+  "aggiornato": "2026-12-31T10:30:49+01:00",
   "offerte": [
+    {
+      "id": "B0D73SMCVZ",
+      "titolo": "THUN Set 2 Mug in porcellana, linea Elegance, con piattini",
+      "url": "https://www.amazon.it/dp/B0D73SMCVZ",
+      "immagine": null,
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 17.99,
+      "prezzo_abituale": 27.12,
+      "minimo_storico": 17.99,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Prezzaffari); media 90 gg 27,12€.",
+      "trovata_il": "2026-12-31T10:30:49+01:00"
+    },
     {
       "id": "B009TZC0Y6",
       "titolo": "D-Link GO-SW-8G/E Switch di rete Gigabit 8 porte",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "A un passo dal minimo storico (99 €, 12/11), -28% sulla media dei 90 giorni (138,27 €, Prezzaffari). Listino 179,95 €.",
-      "trovata_il": "2026-12-27T12:10:31+01:00"
-    },
-    {
-      "id": "B0CX93RKQX",
-      "titolo": "JBL Clip 5, Speaker Bluetooth Portatile, Blu",
-      "url": "https://www.amazon.it/dp/B0CX93RKQX",
-      "immagine": "https://m.media-amazon.com/images/I/61fgxCyZ2rL._AC_SL1280_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 59.99,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo degli ultimi 12 mesi (44,99 €) secondo Prezzaffari; prima stabile a 59,99 €. Listino 69,99 €.",
       "trovata_il": "2026-12-27T12:10:31+01:00"
     }
   ]
