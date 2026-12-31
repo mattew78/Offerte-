@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T09:51:20+01:00",
+  "aggiornato": "2026-12-31T10:21:33+01:00",
   "offerte": [
+    {
+      "id": "B009TZC0Y6",
+      "titolo": "D-Link GO-SW-8G/E Switch di rete Gigabit 8 porte",
+      "url": "https://www.amazon.it/dp/B009TZC0Y6",
+      "immagine": null,
+      "categoria": "Elettronica e informatica",
+      "prezzo": 16.03,
+      "prezzo_abituale": 24.33,
+      "minimo_storico": 7.5,
+      "sconto_percentuale": 34,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo degli ultimi 12 mesi (prima 19,47€); media 90 gg 24,33€.",
+      "trovata_il": "2026-12-31T10:21:33+01:00"
+    },
     {
       "id": "B0DT16FYM2",
       "titolo": "YISH 25W Caricatore USB-C PD 3.0 con cavo Type-C 60W",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo degli ultimi 12 mesi (44,99 €) secondo Prezzaffari; prima stabile a 59,99 €. Listino 69,99 €.",
       "trovata_il": "2026-12-27T12:10:31+01:00"
-    },
-    {
-      "id": "B0DD2K349D",
-      "titolo": "Amazon Ember serie QLED 65\" con Fire TV (ultimo modello), Smart TV 4K",
-      "url": "https://www.amazon.it/dp/B0DD2K349D",
-      "immagine": "https://m.media-amazon.com/images/I/71ajwhlc3ML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 709.99,
-      "prezzo_abituale": 815.23,
-      "minimo_storico": 709.99,
-      "sconto_percentuale": 13,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (709,99 €, già toccato a novembre), media 90 giorni 815,23 € (Prezzaffari); listino 1.149,99 €.",
-      "trovata_il": "2026-12-27T11:53:04+01:00"
     }
   ]
 }
