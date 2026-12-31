@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T18:57:54+01:00",
+  "aggiornato": "2026-12-31T18:58:55+01:00",
   "offerte": [
+    {
+      "id": "B09LLVKLYR",
+      "titolo": "Eurotronic Comet Wifi 2021 termostato Wi-Fi per radiatori, confezione da 3",
+      "url": "https://www.amazon.it/dp/B09LLVKLYR",
+      "immagine": "https://m.media-amazon.com/images/I/61etAIBd75L._SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 51.25,
+      "prezzo_abituale": 92.19,
+      "minimo_storico": 51.25,
+      "sconto_percentuale": 44,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari; media degli ultimi 90 giorni 92,19€.",
+      "trovata_il": "2026-12-31T18:58:55+01:00"
+    },
     {
       "id": "B0CTJCQL66",
       "titolo": "Belkin BoostCharge Pro Power bank wireless 10.000 mAh Qi2 con supporto, Bianco",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico secondo scontiamolo/Offerte iSpazio (28/12 07:58); -30% sul prezzo consigliato, prodotto nuovo con poco storico.",
       "trovata_il": "2026-12-28T08:04:35+01:00"
-    },
-    {
-      "id": "B0B94N7GPJ",
-      "titolo": "Electrolux Aspirapolvere con Sacco 750 W EB61C3WBL Marrone Noce",
-      "url": "https://www.amazon.it/dp/B0B94N7GPJ",
-      "immagine": "https://m.media-amazon.com/images/I/710v1p5LetL._AC_SX679_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 89.2,
-      "prezzo_abituale": 149.99,
-      "minimo_storico": 89.2,
-      "sconto_percentuale": 41,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prezzo più basso visto su Amazon (prima 149,99€, il 26/12 95,50€); altrove da 133€. Segnalato come probabile errore sui canali Telegram.",
-      "trovata_il": "2026-12-28T07:18:54+01:00"
     }
   ]
 }
