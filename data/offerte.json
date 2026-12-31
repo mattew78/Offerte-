@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T20:25:01+01:00",
+  "aggiornato": "2026-12-31T21:40:54+01:00",
   "offerte": [
+    {
+      "id": "B0DZ81TM6Y",
+      "titolo": "CMF by Nothing Buds 2 Auricolari Wireless ANC Ibrido 48 dB, 55 ore, IP55 – Grigio Scuro",
+      "url": "https://www.amazon.it/dp/B0DZ81TM6Y",
+      "immagine": "https://m.media-amazon.com/images/I/418rRjnH5UL._AC_SL1080_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.95,
+      "prezzo_abituale": 43.16,
+      "minimo_storico": 29.95,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Pari al minimo storico Amazon (29,95€, giugno 2026); media Camel 43,16€, consigliato 49,95€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-31T21:40:54+01:00"
+    },
     {
       "id": "B0FCPB2R41",
       "titolo": "OtterBox Cover Clear Case MagSafe, iPhone 16 Pro Max, Year of the Snake",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari); media 90 gg 1.058,41 €, min 30 gg 999,99 €.",
       "trovata_il": "2026-12-28T10:33:51+01:00"
-    },
-    {
-      "id": "B0CQRRCRXY",
-      "titolo": "Braun Silk-épil 9 Epilatore Elettrico Donna con Testina Flessibile",
-      "url": "https://www.amazon.it/dp/B0CQRRCRXY",
-      "immagine": "https://m.media-amazon.com/images/I/41riUWz2KgL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 101.6,
-      "prezzo_abituale": 163.98,
-      "minimo_storico": 101.6,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima era 122,99 € (CamelCamelCamel). Min 30 gg 149,46 €.",
-      "trovata_il": "2026-12-28T10:25:20+01:00"
     }
   ]
 }
