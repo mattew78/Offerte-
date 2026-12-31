@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-31T18:19:36+01:00",
+  "aggiornato": "2026-12-31T18:36:51+01:00",
   "offerte": [
+    {
+      "id": "B0CWVV9V7X",
+      "titolo": "OtterBox Symmetry Cactus Leather Band per Apple Watch 40/41/42mm, Viola",
+      "url": "https://www.amazon.it/dp/B0CWVV9V7X",
+      "immagine": "https://m.media-amazon.com/images/I/41JmgUaLtBL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.04,
+      "prezzo_abituale": 22.19,
+      "minimo_storico": 11.04,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel min Amazon 15,64€, media 22,19€).",
+      "trovata_il": "2026-12-31T18:36:51+01:00"
+    },
+    {
+      "id": "B0DD4BLB6P",
+      "titolo": "OtterBox Symmetry Cactus Leather Band per Apple Watch 44/45/46mm, Rosa",
+      "url": "https://www.amazon.it/dp/B0DD4BLB6P",
+      "immagine": "https://m.media-amazon.com/images/I/71Qdqy7n4FL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.59,
+      "prezzo_abituale": 22.96,
+      "minimo_storico": 11.59,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel min Amazon 12,93€, media 22,96€).",
+      "trovata_il": "2026-12-31T18:36:51+01:00"
+    },
     {
       "id": "B0CT8CNCV1",
       "titolo": "ECOVACS DEEBOT X2 COMBO robot aspirapolvere lavapavimenti con aspirapolvere portatile senza fili",
@@ -2970,36 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 24,77 €); -50% sul listino 39,99 €, -34% sulla media 90 giorni (Prezzaffari).",
       "trovata_il": "2026-12-27T23:06:12+01:00"
-    },
-    {
-      "id": "B0BQ1J7TCS",
-      "titolo": "Cecotec Forno Friggitrice ad Aria 30L - Air Fryer Bake&Fry 3000 Touch Steel Connected",
-      "url": "https://www.amazon.it/dp/B0BQ1J7TCS",
-      "immagine": "https://m.media-amazon.com/images/I/71D5s+XK9gL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 182.62,
-      "prezzo_abituale": 229,
-      "minimo_storico": 182.62,
-      "sconto_percentuale": 20,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); minimo 30 giorni 229 €, media 90 giorni 261 € (-30%).",
-      "trovata_il": "2026-12-27T21:36:33+01:00"
-    },
-    {
-      "id": "B093QG1Y8C",
-      "titolo": "Canon PIXMA G650 Stampante fotografica MegaTank ricaricabile, Wi-Fi, AirPrint",
-      "url": "https://www.amazon.it/dp/B093QG1Y8C",
-      "immagine": "https://m.media-amazon.com/images/I/41dOVg2ldOL._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 195.7,
-      "prezzo_abituale": 229,
-      "minimo_storico": 195.7,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 195,90 € a luglio 2023); minimo 30 giorni 229 €. Ribassata da 206,15 €.",
-      "trovata_il": "2026-12-27T17:52:30+01:00"
     }
   ]
 }
