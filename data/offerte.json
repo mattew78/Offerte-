@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T13:51:28+01:00",
+  "aggiornato": "2026-12-31T14:51:39+01:00",
   "offerte": [
+    {
+      "id": "B0DSVWX1VL",
+      "titolo": "BIWIN M100 SSD SATA III 2,5\" 1 TB fino a 550 MB/s",
+      "url": "https://www.amazon.it/dp/B0DSVWX1VL",
+      "immagine": "https://m.media-amazon.com/images/I/61FfnEWFijL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 107.34,
+      "prezzo_abituale": 125.96,
+      "minimo_storico": 107.34,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "BIWIN Tech (spedito da Amazon)",
+      "nota": "Minimo storico (Prezzaffari), offerta lampo; media 90 gg 125,96€.",
+      "trovata_il": "2026-12-31T14:51:39+01:00"
+    },
     {
       "id": "B0HGGBHF72",
       "titolo": "Apple Mac mini con chip Apple M6 (512GB) - Argento",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (prezzo più basso mai registrato su Prezzaffari). -8% sulla media dei 90 giorni (866,62 €), listino 909 €.",
       "trovata_il": "2026-12-27T15:37:44+01:00"
-    },
-    {
-      "id": "B0H42CMT89",
-      "titolo": "Ace Combat 8: Wings of Theve PS5",
-      "url": "https://www.amazon.it/dp/B0H42CMT89",
-      "immagine": "https://m.media-amazon.com/images/I/81g+XmLvO-L._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 49.99,
-      "prezzo_abituale": 67.88,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 26,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (prezzo più basso mai registrato su Prezzaffari). -26% sulla media dei 90 giorni (67,88 €), listino 79,99 €.",
-      "trovata_il": "2026-12-27T14:38:22+01:00"
     }
   ]
 }
