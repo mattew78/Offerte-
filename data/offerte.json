@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T10:49:15+01:00",
+  "aggiornato": "2026-12-31T11:20:42+01:00",
   "offerte": [
+    {
+      "id": "B0H2D9RPLG",
+      "titolo": "Samsung Fabric Band (M/L) per Galaxy Watch9 / Watch8, Blue",
+      "url": "https://www.amazon.it/dp/B0H2D9RPLG",
+      "immagine": "https://m.media-amazon.com/images/I/71f5iK6zmCL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.63,
+      "prezzo_abituale": 25.11,
+      "minimo_storico": null,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Dimezzato rispetto all'ultimo prezzo Amazon noto (25,11€, Camel); listino 54,90€.",
+      "trovata_il": "2026-12-31T11:20:42+01:00"
+    },
     {
       "id": "B0HQ6V7H47",
       "titolo": "BEPER C101ACA001 Cassetto porta capsule caffè in bambù e vetro temperato",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 20,71 € (il precedente era 21,46 € l'11/12, Prezzaffari). -37% sulla media dei 90 giorni (32,73 €).",
-      "trovata_il": "2026-12-27T12:55:47+01:00"
-    },
-    {
-      "id": "B0GVQMQY3W",
-      "titolo": "Acer Scheda di memoria Micro SDXC MSC100 64 GB, UHS-I U3/V30, fino a 100 MB/s",
-      "url": "https://www.amazon.it/dp/B0GVQMQY3W",
-      "immagine": "https://m.media-amazon.com/images/I/519CVrq0LML._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 14.24,
-      "prezzo_abituale": 22.04,
-      "minimo_storico": 14.24,
-      "sconto_percentuale": 35,
-      "tipo": "offerta",
-      "venditore": "BIWIN Tech (produttore ufficiale Acer), spedito da Amazon",
-      "nota": "Nuovo minimo storico (prima 14,99 €, Prezzaffari). -35% sulla media dei 90 giorni (22,04 €).",
       "trovata_il": "2026-12-27T12:55:47+01:00"
     }
   ]
