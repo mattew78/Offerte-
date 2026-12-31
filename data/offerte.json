@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T18:57:19+01:00",
+  "aggiornato": "2026-12-31T18:57:54+01:00",
   "offerte": [
+    {
+      "id": "B0CTJCQL66",
+      "titolo": "Belkin BoostCharge Pro Power bank wireless 10.000 mAh Qi2 con supporto, Bianco",
+      "url": "https://www.amazon.it/dp/B0CTJCQL66",
+      "immagine": "https://m.media-amazon.com/images/I/51wVjgBAMjL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 46.19,
+      "prezzo_abituale": 72.12,
+      "minimo_storico": 46.19,
+      "sconto_percentuale": 36,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (Camel min Amazon precedente 49,98€, media 72,12€).",
+      "trovata_il": "2026-12-31T18:57:54+01:00"
+    },
     {
       "id": "B0CQRCX3KW",
       "titolo": "OtterBox Cover React Necklace per Samsung Galaxy S24, Nero",
@@ -2984,21 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Prezzo più basso visto su Amazon (prima 149,99€, il 26/12 95,50€); altrove da 133€. Segnalato come probabile errore sui canali Telegram.",
       "trovata_il": "2026-12-28T07:18:54+01:00"
-    },
-    {
-      "id": "B0DVZJWFQF",
-      "titolo": "Cuisinart Friggitrice ad Aria Compact Max, 7,6 L, 8 porzioni, senza PFAS",
-      "url": "https://www.amazon.it/dp/B0DVZJWFQF",
-      "immagine": "https://m.media-amazon.com/images/I/515sg2+pIwL._AC_SL1200_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 69.9,
-      "prezzo_abituale": 96.61,
-      "minimo_storico": 69.9,
-      "sconto_percentuale": 28,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (69,90€); prezzo delle ultime settimane 96,61€, media 90 gg 95€",
-      "trovata_il": "2026-12-28T02:47:59+01:00"
     }
   ]
 }
