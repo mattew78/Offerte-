@@ -1,6 +1,35 @@
 {
-  "aggiornato": "2026-12-31T18:36:51+01:00",
+  "aggiornato": "2026-12-31T18:57:19+01:00",
   "offerte": [
+    {
+      "id": "B0CQRCX3KW",
+      "titolo": "OtterBox Cover React Necklace per Samsung Galaxy S24, Nero",
+      "url": "https://www.amazon.it/dp/B0CQRCX3KW",
+      "immagine": "https://m.media-amazon.com/images/I/61g2ENd5cnL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.8,
+      "prezzo_abituale": 28.37,
+      "minimo_storico": 8.8,
+      "sconto_percentuale": 69,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico (Camel min 8,80€, media 30,88€); prezzo più basso degli ultimi 30 giorni su Amazon 28,37€.",
+      "trovata_il": "2026-12-31T18:57:19+01:00"
+    },
+    {
+      "id": "B0CWVVTTHQ",
+      "titolo": "OtterBox Symmetry Cactus Leather Band per Apple Watch 40/41/42mm, Marrone",
+      "url": "https://www.amazon.it/dp/B0CWVVTTHQ",
+      "immagine": "https://m.media-amazon.com/images/I/51xGixvYo0L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.69,
+      "prezzo_abituale": 29.99,
+      "sconto_percentuale": 61,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso degli ultimi 30 giorni su Amazon 29,99€; rimasti solo 3 pezzi.",
+      "trovata_il": "2026-12-31T18:57:19+01:00"
+    },
     {
       "id": "B0CWVV9V7X",
       "titolo": "OtterBox Symmetry Cactus Leather Band per Apple Watch 40/41/42mm, Viola",
@@ -2970,36 +2999,6 @@
       "venditore": "Amazon",
       "nota": "Al minimo storico (69,90€); prezzo delle ultime settimane 96,61€, media 90 gg 95€",
       "trovata_il": "2026-12-28T02:47:59+01:00"
-    },
-    {
-      "id": "B08FH5YZ9B",
-      "titolo": "ASUS TUF GAMING K1, Tastiera da Gaming Cablata USB, Nera",
-      "url": "https://www.amazon.it/dp/B08FH5YZ9B",
-      "immagine": "https://m.media-amazon.com/images/I/71swp8xoaAL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 52.8,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo degli ultimi 12 mesi (media 90 gg 52,80€, min storico 29,99€ nel 2021); listino 59,90€",
-      "trovata_il": "2026-12-28T02:11:09+01:00"
-    },
-    {
-      "id": "B0FCDNWDGK",
-      "titolo": "ANNO 117 Pax Romana PS5",
-      "url": "https://www.amazon.it/dp/B0FCDNWDGK",
-      "immagine": "https://m.media-amazon.com/images/I/8183WD3pssL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 19.99,
-      "prezzo_abituale": 30.16,
-      "minimo_storico": 19.99,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico (prima 24,77 €); -50% sul listino 39,99 €, -34% sulla media 90 giorni (Prezzaffari).",
-      "trovata_il": "2026-12-27T23:06:12+01:00"
     }
   ]
 }
