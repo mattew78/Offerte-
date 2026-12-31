@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T17:37:11+01:00",
+  "aggiornato": "2026-12-31T18:19:36+01:00",
   "offerte": [
+    {
+      "id": "B0CT8CNCV1",
+      "titolo": "ECOVACS DEEBOT X2 COMBO robot aspirapolvere lavapavimenti con aspirapolvere portatile senza fili",
+      "url": "https://www.amazon.it/dp/B0CT8CNCV1",
+      "immagine": "https://m.media-amazon.com/images/I/61BMEuX1MjL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 406.91,
+      "prezzo_abituale": 605.58,
+      "minimo_storico": 406.91,
+      "sconto_percentuale": 33,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Prezzo più basso visto: -33% sul prezzo abituale Amazon (605,58€), sotto il miglior prezzo idealo (494,90€); al lancio costava 1.599€.",
+      "trovata_il": "2026-12-31T18:19:36+01:00"
+    },
     {
       "id": "B0G58RQ872",
       "titolo": "Samsung Clear Magnet Case per Galaxy S26 Ultra",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico (prima 195,90 € a luglio 2023); minimo 30 giorni 229 €. Ribassata da 206,15 €.",
       "trovata_il": "2026-12-27T17:52:30+01:00"
-    },
-    {
-      "id": "B0GZM1LLLT",
-      "titolo": "Blink Mini Pan-Tilt 2K+ (ultimo modello), videocamera orientabile per esterni",
-      "url": "https://www.amazon.it/dp/B0GZM1LLLT",
-      "immagine": "https://m.media-amazon.com/images/I/51MuqSSVYHL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 26.99,
-      "prezzo_abituale": 54.99,
-      "minimo_storico": 26.99,
-      "sconto_percentuale": 51,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Metà del prezzo consigliato da Amazon (54,99 €); la versione da interni era scesa a 24,99 € a novembre.",
-      "trovata_il": "2026-12-27T17:04:03+01:00"
     }
   ]
 }
