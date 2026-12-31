@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T06:02:57+01:00",
+  "aggiornato": "2026-12-31T06:37:12+01:00",
   "offerte": [
+    {
+      "id": "B0G14M8JMD",
+      "titolo": "Cuisinart Bollitore elettrico in vetro 1,7 L con temperatura regolabile",
+      "url": "https://www.amazon.it/dp/B0G14M8JMD",
+      "immagine": "https://m.media-amazon.com/images/I/413M1PhX0WL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 32.9,
+      "prezzo_abituale": 55.88,
+      "minimo_storico": null,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Esclusiva Amazon: -41% rispetto al prezzo mediano Amazon di 55,88€.",
+      "trovata_il": "2026-12-31T06:37:12+01:00"
+    },
     {
       "id": "B0F5BPT48G",
       "titolo": "Cuisinart FreezeWand macchina per gelato, sorbetti e granite (5 programmi, 3 vaschette)",
@@ -2984,21 +2999,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 39,49 € (precedente 39,65 € l'8/12), media 90 giorni 51,86 € (Prezzaffari). Listino 59 €.",
-      "trovata_il": "2026-12-27T11:22:27+01:00"
-    },
-    {
-      "id": "B0FWKNJKRM",
-      "titolo": "Haier X Serie 9 Lavatrice 11 Kg, 1400 giri, Classe A-40%, Wi-Fi – HW110-B14387UIT",
-      "url": "https://www.amazon.it/dp/B0FWKNJKRM",
-      "immagine": "https://m.media-amazon.com/images/I/61iBY9SW4YL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 559,
-      "prezzo_abituale": 589.98,
-      "minimo_storico": 559,
-      "sconto_percentuale": 5,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduta e spedita da Amazon a 559 €, minimo storico segnalato (Scontiamolo); minimo 30 giorni su Amazon 589,98 €.",
       "trovata_il": "2026-12-27T11:22:27+01:00"
     }
   ]
