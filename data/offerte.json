@@ -1,6 +1,35 @@
 {
-  "aggiornato": "2026-12-31T18:59:58+01:00",
+  "aggiornato": "2026-12-31T19:15:06+01:00",
   "offerte": [
+    {
+      "id": "B083QG2Z9T",
+      "titolo": "OtterBox Watch Bumper per Apple Watch Series 3-38mm, Nero",
+      "url": "https://www.amazon.it/dp/B083QG2Z9T",
+      "immagine": "https://m.media-amazon.com/images/I/61cWsaWwkAL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 5.59,
+      "prezzo_abituale": 14.54,
+      "sconto_percentuale": 62,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-62% rispetto al prezzo più basso degli ultimi 30 giorni su Amazon (14,54€). Venduto e spedito da Amazon, disponibile subito.",
+      "trovata_il": "2026-12-31T19:15:06+01:00"
+    },
+    {
+      "id": "B0CCP2S4LC",
+      "titolo": "Ardes Friggisana Infinity ARFRYA05L - Friggitrice ad aria 8 litri",
+      "url": "https://www.amazon.it/dp/B0CCP2S4LC",
+      "immagine": "https://m.media-amazon.com/images/I/613z+Svw+CL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 44.9,
+      "prezzo_abituale": 52.84,
+      "minimo_storico": 44.9,
+      "sconto_percentuale": 15,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari e TracciaPrezzo; media 90 giorni 52,84€. Spedizione ritardata: consegna indicata dal 19 gennaio al 3 febbraio.",
+      "trovata_il": "2026-12-31T19:15:06+01:00"
+    },
     {
       "id": "B0CCZ26B5V",
       "titolo": "Bose QuietComfort Headphones, cuffie wireless con cancellazione del rumore, Nero",
@@ -2969,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Pari al minimo storico Amazon (CamelCamelCamel); media 13,83 €, min 30 gg 10,90 €.",
       "trovata_il": "2026-12-28T09:50:56+01:00"
-    },
-    {
-      "id": "B0FKN316WP",
-      "titolo": "Anker Nano Power Bank MagSafe 5000mAh Qi2 15W",
-      "url": "https://www.amazon.it/dp/B0FKN316WP",
-      "immagine": "https://m.media-amazon.com/images/I/31hwgxq511L.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 39.99,
-      "prezzo_abituale": 46.49,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "AnkerDirect IT (spedito da Amazon)",
-      "nota": "Pari al minimo storico (CamelCamelCamel); min 30 gg 42,99 €.",
-      "trovata_il": "2026-12-28T09:50:56+01:00"
-    },
-    {
-      "id": "B09NWDQBSL",
-      "titolo": "GRID Legends: Deluxe Edition | Codice Origin per PC",
-      "url": "https://www.amazon.it/dp/B09NWDQBSL",
-      "immagine": "https://m.media-amazon.com/images/I/81A9v-KVIeL._AC_SX679_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 16.8,
-      "prezzo_abituale": 23.99,
-      "minimo_storico": 16.8,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon Media EU S.à.r.l.",
-      "nota": "-30% sul minimo degli ultimi 30 giorni (23,99€), -79% sul prezzo consigliato di 80€; codice digitale PC.",
-      "trovata_il": "2026-12-28T09:09:47+01:00"
     }
   ]
 }
