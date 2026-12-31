@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-31T21:40:54+01:00",
+  "aggiornato": "2026-12-31T22:32:30+01:00",
   "offerte": [
+    {
+      "id": "B0C9DKPYY9",
+      "titolo": "Sonic Superstars",
+      "url": "https://www.amazon.it/dp/B0C9DKPYY9",
+      "immagine": "https://m.media-amazon.com/images/I/81WFViTRsDL.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 19.99,
+      "prezzo_abituale": 33.56,
+      "minimo_storico": 19.99,
+      "sconto_percentuale": 40,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico Amazon (19,99€); media Camel 33,56€. Venduto e spedito da Amazon.",
+      "trovata_il": "2026-12-31T22:32:30+01:00"
+    },
+    {
+      "id": "B0GX1644CX",
+      "titolo": "Samsung Monitor Gaming Odyssey G4 25'' FHD IPS 300Hz (S25HG402EU)",
+      "url": "https://www.amazon.it/dp/B0GX1644CX",
+      "immagine": "https://m.media-amazon.com/images/I/71LgKFLZvKL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 140.48,
+      "prezzo_abituale": 185.95,
+      "minimo_storico": null,
+      "sconto_percentuale": 24,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto ogni altro prezzo trovato (LDLC 185,95€, miglior prezzo UE 151,90€; listino Amazon 249€). Nessuno storico Amazon. Venduto da Amazon.",
+      "trovata_il": "2026-12-31T22:32:30+01:00"
+    },
     {
       "id": "B0DZ81TM6Y",
       "titolo": "CMF by Nothing Buds 2 Auricolari Wireless ANC Ibrido 48 dB, 55 ore, IP55 – Grigio Scuro",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (Prezzaffari); listino Apple 59 €, media 90 gg 52,34 €.",
       "trovata_il": "2026-12-28T10:50:22+01:00"
-    },
-    {
-      "id": "B0719SPW71",
-      "titolo": "Tescoma Frusta Mini Presto, Metallo, Bianco",
-      "url": "https://www.amazon.it/dp/B0719SPW71",
-      "immagine": "https://m.media-amazon.com/images/I/21J6+8P+a2L.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 1.99,
-      "prezzo_abituale": 9.89,
-      "minimo_storico": 1.99,
-      "sconto_percentuale": 80,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "-80% sul listino mostrato da Amazon (segnalato da erroridiprezzo); storico non verificato.",
-      "trovata_il": "2026-12-28T10:50:22+01:00"
-    },
-    {
-      "id": "B0H2YWDJ1V",
-      "titolo": "HP OmniBook X Flip 14-Kb0000slx, Convertibile 14\" Touch OLED, Windows 11",
-      "url": "https://www.amazon.it/dp/B0H2YWDJ1V",
-      "immagine": "https://m.media-amazon.com/images/I/71z0gcZ4+zL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 899.99,
-      "prezzo_abituale": 1058.41,
-      "minimo_storico": 899.99,
-      "sconto_percentuale": 15,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico (Prezzaffari); media 90 gg 1.058,41 €, min 30 gg 999,99 €.",
-      "trovata_il": "2026-12-28T10:33:51+01:00"
     }
   ]
 }
