@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T00:01:04+01:00",
+  "aggiornato": "2026-12-31T03:55:16+01:00",
   "offerte": [
+    {
+      "id": "B0H2D64667",
+      "titolo": "Samsung Carbon Magnet Case per Galaxy Z Fold8 (Nero)",
+      "url": "https://www.amazon.it/dp/B0H2D64667",
+      "immagine": "https://m.media-amazon.com/images/I/711MYgqDcwL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 35.99,
+      "prezzo_abituale": 43.39,
+      "minimo_storico": 35.99,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Cover originale Samsung in aramide al minimo storico (media 90 giorni 43,39€, listino 109,90€).",
+      "trovata_il": "2026-12-31T03:55:16+01:00"
+    },
     {
       "id": "B0H7RCJKW9",
       "titolo": "EA SPORTS FC 27 Edizione Standard PlayStation 4 (disco, ITA)",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Venduto e spedito da Amazon a 8,03 €: -50% sul minimo degli ultimi 30 giorni (15,99 €), listino 19,99 €.",
       "trovata_il": "2026-12-27T08:53:05+01:00"
-    },
-    {
-      "id": "B0DP2LPL7H",
-      "titolo": "INIU Power Bank 45W 10000mAh, ricarica rapida, compatto",
-      "url": "https://www.amazon.it/dp/B0DP2LPL7H",
-      "immagine": "https://m.media-amazon.com/images/I/614XUsg3nDL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 18.85,
-      "prezzo_abituale": 32.99,
-      "minimo_storico": 18.85,
-      "sconto_percentuale": 43,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduto da Amazon a 18,85 €: -30% sul minimo degli ultimi 30 giorni (26,99 €), segnalato come minimo storico.",
-      "trovata_il": "2026-12-27T08:04:42+01:00"
     }
   ]
 }
