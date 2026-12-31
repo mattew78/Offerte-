@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T12:52:08+01:00",
+  "aggiornato": "2026-12-31T13:51:28+01:00",
   "offerte": [
+    {
+      "id": "B0HGGBHF72",
+      "titolo": "Apple Mac mini con chip Apple M6 (512GB) - Argento",
+      "url": "https://www.amazon.it/dp/B0HGGBHF72",
+      "immagine": "https://m.media-amazon.com/images/I/51NBurcRq2L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1149,
+      "prezzo_abituale": 1182.15,
+      "minimo_storico": 1129,
+      "sconto_percentuale": 3,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (1.129€ il 26/11, Prezzaffari); listino 1.299€.",
+      "trovata_il": "2026-12-31T13:51:28+01:00"
+    },
     {
       "id": "B07KQ1TM1H",
       "titolo": "OHO Sport Open-Ear Smart Glasses, occhiali da sole Bluetooth con audio e chiamate",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico (prezzo più basso mai registrato su Prezzaffari). -26% sulla media dei 90 giorni (67,88 €), listino 79,99 €.",
       "trovata_il": "2026-12-27T14:38:22+01:00"
-    },
-    {
-      "id": "B0GZL9TNZV",
-      "titolo": "Samsung Smart TV 55\" UE55U8090HUXZT Crystal UHD 4K, 2026",
-      "url": "https://www.amazon.it/dp/B0GZL9TNZV",
-      "immagine": "https://m.media-amazon.com/images/I/71keWaQRErL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 350,
-      "prezzo_abituale": 405.9,
-      "minimo_storico": 350,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: 350 € (il precedente era 370 €, Prezzaffari). -14% sulla media dei 90 giorni (405,90 €).",
-      "trovata_il": "2026-12-27T13:55:37+01:00"
     }
   ]
 }
