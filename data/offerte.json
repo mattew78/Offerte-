@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T11:49:51+01:00",
+  "aggiornato": "2026-12-31T12:52:08+01:00",
   "offerte": [
+    {
+      "id": "B07KQ1TM1H",
+      "titolo": "OHO Sport Open-Ear Smart Glasses, occhiali da sole Bluetooth con audio e chiamate",
+      "url": "https://www.amazon.it/dp/B07KQ1TM1H",
+      "immagine": "https://m.media-amazon.com/images/I/51RhpWVtjsL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.14,
+      "prezzo_abituale": 33.78,
+      "minimo_storico": 8.14,
+      "sconto_percentuale": 76,
+      "tipo": "offerta",
+      "venditore": "OhOsunshine (spedito da Amazon)",
+      "nota": "Offerta lampo a 8,14€ vs minimo 30 gg 33,78€: segnalata come errore di prezzo, può esaurirsi presto.",
+      "trovata_il": "2026-12-31T12:52:08+01:00"
+    },
     {
       "id": "B0HMY9S178",
       "titolo": "PETTI Artigiani Italiani Trapunta invernale 260x270 cm double face, salvia",
@@ -2985,21 +3000,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: 350 € (il precedente era 370 €, Prezzaffari). -14% sulla media dei 90 giorni (405,90 €).",
       "trovata_il": "2026-12-27T13:55:37+01:00"
-    },
-    {
-      "id": "B0DLHXKRHP",
-      "titolo": "Moulinex Easy Fry Silence EZ5528, Friggitrice ad Aria Silenziosa 5L, 1670W, Nera",
-      "url": "https://www.amazon.it/dp/B0DLHXKRHP",
-      "immagine": "https://m.media-amazon.com/images/I/71DMdHSHwdL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 79.99,
-      "prezzo_abituale": 98.65,
-      "minimo_storico": 79.98,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Al minimo storico (79,98 €, Prezzaffari); prima stabile a 96,99 €. -19% sulla media dei 90 giorni (98,65 €).",
-      "trovata_il": "2026-12-27T13:22:02+01:00"
     }
   ]
 }
