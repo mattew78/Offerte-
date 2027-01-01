@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T01:25:23+01:00",
+  "aggiornato": "2027-01-01T06:55:39+01:00",
   "offerte": [
+    {
+      "id": "B0G7VHWNTW",
+      "titolo": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa, base autopulente",
+      "url": "https://www.amazon.it/dp/B0G7VHWNTW",
+      "immagine": "https://m.media-amazon.com/images/I/41aU+v9C4OL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 199.99,
+      "prezzo_abituale": 599.99,
+      "minimo_storico": 199.99,
+      "sconto_percentuale": 67,
+      "tipo": "offerta",
+      "venditore": "Lefant Robotics (spedito da Amazon)",
+      "nota": "Offerta a tempo: -67% sul prezzo più basso degli ultimi 30 giorni (599,99€); Prezzaffari: minimo storico, media 90 gg 625,54€. 10.800+ recensioni.",
+      "trovata_il": "2027-01-01T06:55:39+01:00"
+    },
     {
       "id": "B0H36Z27CV",
       "titolo": "Bosch KSN36VLDG Serie 4 Frigorifero Monoporta 186 x 60 cm Classe D",
@@ -2983,21 +2998,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "Sotto il prezzo del Black Friday (299,99 €), probabile nuovo minimo; il -72% sul min 30 gg (999,99 €) è gonfiato.",
       "trovata_il": "2026-12-28T12:39:59+01:00"
-    },
-    {
-      "id": "B0HC6S298J",
-      "titolo": "Lefant M280 Robot Aspirapolvere Lavapavimenti 20.000 Pa",
-      "url": "https://www.amazon.it/dp/B0HC6S298J",
-      "immagine": "https://m.media-amazon.com/images/I/71ZBw61lEOL.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 299.99,
-      "prezzo_abituale": 591.91,
-      "minimo_storico": 299.99,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Lefant (marketplace Amazon)",
-      "nota": "Offerta a tempo: -57% sul minimo dei 30 giorni (699,99 €), minimo storico per Prezzaffari (media 90 gg 591,91 €).",
-      "trovata_il": "2026-12-28T12:04:18+01:00"
     }
   ]
 }
