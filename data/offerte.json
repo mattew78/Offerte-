@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T09:32:24+01:00",
+  "aggiornato": "2027-01-01T10:18:37+01:00",
   "offerte": [
+    {
+      "id": "B0DZ76PMVJ",
+      "titolo": "Sony ULT FIELD 5 Speaker Bluetooth portatile wireless",
+      "url": "https://www.amazon.it/dp/B0DZ76PMVJ",
+      "immagine": "https://m.media-amazon.com/images/I/41-DEEekcaL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 149.99,
+      "prezzo_abituale": 200.79,
+      "minimo_storico": 149.99,
+      "sconto_percentuale": 25,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (Camel, media 200,79 €; prima 159 €). Listino 299 €.",
+      "trovata_il": "2027-01-01T10:18:37+01:00"
+    },
     {
       "id": "B0G1TDF3ZG",
       "titolo": "Candy ProWash 500 Lavatrice 7 Kg, 1400 Giri, Classe A-20%",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "TV OLED Wallpaper 77\" venduta da Amazon al prezzo più basso visto finora (prima 2950,99 €).",
       "trovata_il": "2026-12-29T04:02:03+01:00"
-    },
-    {
-      "id": "B0H2DC3B8L",
-      "titolo": "Samsung Trail Band per Galaxy Watch Ultra2 / Watch Ultra, Black",
-      "url": "https://www.amazon.it/dp/B0H2DC3B8L",
-      "immagine": "https://m.media-amazon.com/images/I/71zZxwblpRL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 89.9,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 50,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Cinturino ufficiale Samsung a metà prezzo, segnalato come minimo storico.",
-      "trovata_il": "2026-12-29T02:53:08+01:00"
     }
   ]
 }
