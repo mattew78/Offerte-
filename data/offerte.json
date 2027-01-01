@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T12:08:53+01:00",
+  "aggiornato": "2027-01-01T12:24:11+01:00",
   "offerte": [
+    {
+      "id": "B0BJQVQ49Q",
+      "titolo": "Tapo S200D Dimmer Smart Remoto per Luci (Hub Tapo richiesto)",
+      "url": "https://www.amazon.it/dp/B0BJQVQ49Q",
+      "immagine": "https://m.media-amazon.com/images/I/31XfjuJMtcL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 12.99,
+      "prezzo_abituale": 21.11,
+      "minimo_storico": 12.99,
+      "sconto_percentuale": 38,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (Camel, media 21,11 €; min 30 giorni 13,99 €).",
+      "trovata_il": "2027-01-01T12:24:11+01:00"
+    },
     {
       "id": "B0DY1P7DMT",
       "titolo": "Lenovo ThinkVision T24-40 Monitor 23,8\" FHD IPS 120Hz, USB-C 15W, hub USB, supporto ergonomico",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Venduta da Amazon a meno della metà dell'ultimo prezzo rilevato (41,57 € su CamelCamelCamel, listino 69,90 €).",
       "trovata_il": "2026-12-29T07:55:12+01:00"
-    },
-    {
-      "id": "B0GWN8TMSL",
-      "titolo": "Samsung 55\" QE55S95HFTXZT OLED 4K Real Black&Color Smart TV Vision AI 2026",
-      "url": "https://www.amazon.it/dp/B0GWN8TMSL",
-      "immagine": "https://m.media-amazon.com/images/I/71LYJ7FWzKL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 1269.49,
-      "prezzo_abituale": 1689.32,
-      "minimo_storico": 1447,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: ben sotto il minimo precedente di 1447 € (CamelCamelCamel), listino 1999 €.",
-      "trovata_il": "2026-12-29T07:04:51+01:00"
     }
   ]
 }
