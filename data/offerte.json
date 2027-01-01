@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T10:18:37+01:00",
+  "aggiornato": "2027-01-01T10:32:41+01:00",
   "offerte": [
+    {
+      "id": "B086W37XZ5",
+      "titolo": "Princess Macchina per Caffè Espresso 249412, 1,5 L, 20 bar, Capsule e Macinato",
+      "url": "https://www.amazon.it/dp/B086W37XZ5",
+      "immagine": "https://m.media-amazon.com/images/I/41S3wRe7S5L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 77.5,
+      "prezzo_abituale": 94.53,
+      "minimo_storico": 77.5,
+      "sconto_percentuale": 18,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico Amazon (Camel: prima 84,99 €, media 94,53 €). Listino barrato 131,39 €.",
+      "trovata_il": "2027-01-01T10:32:41+01:00"
+    },
     {
       "id": "B0DZ76PMVJ",
       "titolo": "Sony ULT FIELD 5 Speaker Bluetooth portatile wireless",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente minimo di 298,97 € (CamelCamelCamel) e sotto il minimo dei 30 giorni.",
       "trovata_il": "2026-12-29T06:53:50+01:00"
-    },
-    {
-      "id": "B0H83KCKKY",
-      "titolo": "LG Wallpaper W6 OLED evo AI TV 77 pollici Smart TV 4K 2026 - OLED77W69LA",
-      "url": "https://www.amazon.it/dp/B0H83KCKKY",
-      "immagine": "https://m.media-amazon.com/images/I/81zawtEZBtL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 2803.44,
-      "prezzo_abituale": 5499,
-      "minimo_storico": 2803.44,
-      "sconto_percentuale": 49,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "TV OLED Wallpaper 77\" venduta da Amazon al prezzo più basso visto finora (prima 2950,99 €).",
-      "trovata_il": "2026-12-29T04:02:03+01:00"
     }
   ]
 }
