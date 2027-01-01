@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2027-01-01T08:52:47+01:00",
+  "aggiornato": "2027-01-01T09:03:20+01:00",
   "offerte": [
+    {
+      "id": "B0F5BN2K5V",
+      "titolo": "Beurer BF 990 Bilancia digitale con sensori manuali, app WiFi/Bluetooth",
+      "url": "https://www.amazon.it/dp/B0F5BN2K5V",
+      "immagine": "https://m.media-amazon.com/images/I/71V3F8Z8boL.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 65.41,
+      "prezzo_abituale": 90.77,
+      "minimo_storico": 65.41,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (prima 69,90 €; media Camel 90,77 €).",
+      "trovata_il": "2027-01-01T09:03:20+01:00"
+    },
+    {
+      "id": "B0FPR1BJ38",
+      "titolo": "Rowenta Classic 2.0, Bilancia con Schermo Invisibile LED, 180 kg",
+      "url": "https://www.amazon.it/dp/B0FPR1BJ38",
+      "immagine": "https://m.media-amazon.com/images/I/314cX3K2b+L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 12.34,
+      "prezzo_abituale": 16.8,
+      "minimo_storico": 12.34,
+      "sconto_percentuale": 27,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Al minimo storico (Camel, media 16,80 €).",
+      "trovata_il": "2027-01-01T09:03:20+01:00"
+    },
+    {
+      "id": "B08F4TRGXS",
+      "titolo": "Amazfit Smart Scale, Bilancia Pesapersone Impedenziometrica",
+      "url": "https://www.amazon.it/dp/B08F4TRGXS",
+      "immagine": "https://m.media-amazon.com/images/I/31fk17gvIuL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 31.11,
+      "prezzo_abituale": 44.98,
+      "minimo_storico": 28.4,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (28,40 € a giugno 2026), media Camel 44,98 €.",
+      "trovata_il": "2027-01-01T09:03:20+01:00"
+    },
     {
       "id": "B0BL87267W",
       "titolo": "Philips Air Performer 7000 2 in 1 Purificatore e ventilatore, 70m², bianco",
@@ -2953,51 +2998,6 @@
       "venditore": "Da verificare (consegna Amazon)",
       "nota": "Offerta lampo, minimo storico: sotto il minimo dei 30 giorni (15,30 €), listino ufficiale 29,99 €.",
       "trovata_il": "2026-12-28T18:32:30+01:00"
-    },
-    {
-      "id": "B0BQ1QSJZB",
-      "titolo": "Cecotec Ventilatore da Soffitto EnergySilence Aero 3600 Vision Full White con luce, 50 W, 92 cm",
-      "url": "https://www.amazon.it/dp/B0BQ1QSJZB",
-      "immagine": "https://m.media-amazon.com/images/I/21vQ9Ca0GVL._SL500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 39.99,
-      "prezzo_abituale": 52.13,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Da verificare (consegna rapida Amazon)",
-      "nota": "Minimo storico segnalato: sotto il minimo dei 30 giorni (42,99 €); listino 69,90 €.",
-      "trovata_il": "2026-12-28T17:40:23+01:00"
-    },
-    {
-      "id": "B0FLF6D1WL",
-      "titolo": "MSI MAG 272F X24 Monitor Gaming 27\" FHD, Rapid IPS, 240 Hz",
-      "url": "https://www.amazon.it/dp/B0FLF6D1WL",
-      "immagine": "https://m.media-amazon.com/images/I/81NZetuqkpL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 108.4,
-      "prezzo_abituale": 129,
-      "minimo_storico": 108.4,
-      "sconto_percentuale": 16,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: sotto il minimo dei 30 giorni (119 €), mediana 129 €.",
-      "trovata_il": "2026-12-28T14:09:15+01:00"
-    },
-    {
-      "id": "B07W6HKCX4",
-      "titolo": "Logitech MX Anywhere 3S Mouse Wireless Compatto (Pale Grey)",
-      "url": "https://www.amazon.it/dp/B07W6HKCX4",
-      "immagine": "https://m.media-amazon.com/images/I/61wfNJwq+GL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 44.99,
-      "prezzo_abituale": 75.5,
-      "minimo_storico": 44.99,
-      "sconto_percentuale": 40,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico segnalato: -40% sul prezzo abituale (~75 €), -50% sul consigliato 89,99 €.",
-      "trovata_il": "2026-12-28T13:06:03+01:00"
     }
   ]
 }
