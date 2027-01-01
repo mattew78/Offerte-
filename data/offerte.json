@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T12:24:11+01:00",
+  "aggiornato": "2027-01-01T12:51:50+01:00",
   "offerte": [
+    {
+      "id": "B0CKJ8QKY3",
+      "titolo": "Lenovo Legion R27fc-30 Monitor Gaming Curvo 27\" FHD VA 240Hz",
+      "url": "https://www.amazon.it/dp/B0CKJ8QKY3",
+      "immagine": "",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 179,
+      "prezzo_abituale": 247.44,
+      "minimo_storico": 179,
+      "sconto_percentuale": 28,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Min 30 giorni Amazon 247,44 €; miglior prezzo idealo 259 €. Sotto i 190 € del 'prezzo shock' di dic 2025 (Tom's Hardware).",
+      "trovata_il": "2027-01-01T12:51:50+01:00"
+    },
     {
       "id": "B0BJQVQ49Q",
       "titolo": "Tapo S200D Dimmer Smart Remoto per Luci (Hub Tapo richiesto)",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico: -34% sul prezzo più basso degli ultimi 30 giorni (349,90 €), prima segnalato a 299 €.",
       "trovata_il": "2026-12-29T08:07:17+01:00"
-    },
-    {
-      "id": "B011KP1HNM",
-      "titolo": "Eglo lampada a sospensione Newtown, vintage in acciaio nero, E27, Ø 27,5 cm",
-      "url": "https://www.amazon.it/dp/B011KP1HNM",
-      "immagine": "https://m.media-amazon.com/images/I/61pNe71rzrL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 19.99,
-      "prezzo_abituale": 41.57,
-      "minimo_storico": null,
-      "sconto_percentuale": 52,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Venduta da Amazon a meno della metà dell'ultimo prezzo rilevato (41,57 € su CamelCamelCamel, listino 69,90 €).",
-      "trovata_il": "2026-12-29T07:55:12+01:00"
     }
   ]
 }
