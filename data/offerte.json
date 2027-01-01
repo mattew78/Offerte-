@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T15:53:24+01:00",
+  "aggiornato": "2027-01-01T17:23:12+01:00",
   "offerte": [
+    {
+      "id": "B0DKTL79J5",
+      "titolo": "Lenovo Legion Y34wz-30 Monitor Gaming Curvo 34\" WQHD Mini LED, VA, 165Hz (OC 180Hz), HDMI 2.1 + DP + USB-C",
+      "url": "https://www.amazon.it/dp/B0DKTL79J5",
+      "immagine": "https://m.media-amazon.com/images/I/71K6hOaIPwL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 349,
+      "prezzo_abituale": 448.45,
+      "minimo_storico": 413.6,
+      "sconto_percentuale": 22,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: -16% sul minimo Amazon dei 30 giorni (413,60€); minimo precedente noto 551,83€ (feb 2026), altrove di solito 600-700€.",
+      "trovata_il": "2027-01-01T17:23:12+01:00"
+    },
     {
       "id": "B0GT4W1WCZ",
       "titolo": "ECHOES OF AINCRAD (Sword Art Online) - PS5",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 1.299,00 € (CamelCamelCamel); -38% sulla media degli ultimi 90 giorni (Prezzaffari).",
       "trovata_il": "2026-12-29T09:59:28+01:00"
-    },
-    {
-      "id": "B0GWC5Z8SY",
-      "titolo": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti, rullo, 20.000 Pa",
-      "url": "https://www.amazon.it/dp/B0GWC5Z8SY",
-      "immagine": "https://m.media-amazon.com/images/I/71ji-V6iuuL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 219.99,
-      "prezzo_abituale": 499.99,
-      "minimo_storico": null,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "-56% rispetto al prezzo più basso degli ultimi 30 giorni indicato da Amazon (499,99 €).",
-      "trovata_il": "2026-12-29T09:19:06+01:00"
     }
   ]
 }
