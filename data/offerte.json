@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T14:11:49+01:00",
+  "aggiornato": "2027-01-01T14:36:06+01:00",
   "offerte": [
+    {
+      "id": "B0GWN6L3JG",
+      "titolo": "LG Mini RGB 50 pollici Serie MRGB87 2026 Smart TV 4K - 50MRGB87B6B",
+      "url": "https://www.amazon.it/dp/B0GWN6L3JG",
+      "immagine": "https://m.media-amazon.com/images/I/81HLGaRyYEL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 599,
+      "prezzo_abituale": 1199,
+      "minimo_storico": 599,
+      "sconto_percentuale": 50,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo: sotto i 649 € già segnalati a dicembre. Miglior prezzo su idealo a dicembre 2026: 657,99 €. Listino 1199 €.",
+      "trovata_il": "2027-01-01T14:36:06+01:00"
+    },
     {
       "id": "B01KMJ9OXW",
       "titolo": "BEPER 90.590Y Macchina per Popcorn ad aria calda, 1200 W",
@@ -2983,21 +2998,6 @@
       "venditore": "Lefant Robotics (spedito da Amazon)",
       "nota": "-56% rispetto al prezzo più basso degli ultimi 30 giorni indicato da Amazon (499,99 €).",
       "trovata_il": "2026-12-29T09:19:06+01:00"
-    },
-    {
-      "id": "B0D35KMK82",
-      "titolo": "OtterBox Watch Bumper per Apple Watch Series 9/8/7 45mm, Stardust",
-      "url": "https://www.amazon.it/dp/B0D35KMK82",
-      "immagine": "https://m.media-amazon.com/images/I/61E7iZ+WAOL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 9.53,
-      "prezzo_abituale": 16.39,
-      "minimo_storico": 9.19,
-      "sconto_percentuale": 42,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Vicino al minimo storico (9,19 €), -42% sul prezzo medio Amazon.",
-      "trovata_il": "2026-12-29T09:04:25+01:00"
     }
   ]
 }
