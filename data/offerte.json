@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2027-01-01T07:48:08+01:00",
+  "aggiornato": "2027-01-01T08:52:47+01:00",
   "offerte": [
+    {
+      "id": "B0BL87267W",
+      "titolo": "Philips Air Performer 7000 2 in 1 Purificatore e ventilatore, 70m², bianco",
+      "url": "https://www.amazon.it/dp/B0BL87267W",
+      "immagine": "https://m.media-amazon.com/images/I/31BifBWTq5L._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 269.99,
+      "prezzo_abituale": 394.51,
+      "minimo_storico": 269.99,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico Amazon (Camel, media 394,51 €); sotto i 298,60 € già segnalati. Listino 529,99 €.",
+      "trovata_il": "2027-01-01T08:52:47+01:00"
+    },
+    {
+      "id": "B0GX1JTQZM",
+      "titolo": "Samsung Smart TV 55\" UE55M80HAUXZT Mini LED 4K, 144Hz",
+      "url": "https://www.amazon.it/dp/B0GX1JTQZM",
+      "immagine": "https://m.media-amazon.com/images/I/41Kh3PNJoUL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 450.35,
+      "prezzo_abituale": 503.45,
+      "minimo_storico": 424,
+      "sconto_percentuale": 11,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo Amazon su Camel (media 503 €), vicino al minimo storico di 424 € (agosto 2026).",
+      "trovata_il": "2027-01-01T08:52:47+01:00"
+    },
     {
       "id": "B0GYDN3N2V",
       "titolo": "Xiaomi Robot Aspirapolvere 6, 30.000 Pa, rullo lavapavimenti",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico segnalato: -40% sul prezzo abituale (~75 €), -50% sul consigliato 89,99 €.",
       "trovata_il": "2026-12-28T13:06:03+01:00"
-    },
-    {
-      "id": "B0FLYDJHB4",
-      "titolo": "RAY-BAN Meta Wayfarer Gen 2 - Occhiali Smart Unisex - Nero opaco, lenti trasparenti",
-      "url": "https://www.amazon.it/dp/B0FLYDJHB4",
-      "immagine": "https://m.media-amazon.com/images/I/51YGHoZOjfL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 209.5,
-      "prezzo_abituale": 419,
-      "minimo_storico": 209.5,
-      "sconto_percentuale": 50,
-      "tipo": "errore_prezzo",
-      "venditore": "Amazon",
-      "nota": "Probabile errore di prezzo: Gen 2 a metà prezzo, sotto i Ray-Ban Meta Gen 1 (~261 €). Venduto da Amazon, può sparire presto.",
-      "trovata_il": "2026-12-28T12:50:03+01:00"
-    },
-    {
-      "id": "B0FQNQJ8NX",
-      "titolo": "Lefant M5 Pro Robot Aspirapolvere Lavapavimenti con Rullo 23.000Pa",
-      "url": "https://www.amazon.it/dp/B0FQNQJ8NX",
-      "immagine": "https://m.media-amazon.com/images/I/713CHg6AXXL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 279.99,
-      "prezzo_abituale": 299.99,
-      "minimo_storico": 279.99,
-      "sconto_percentuale": 7,
-      "tipo": "offerta",
-      "venditore": "Lefant Robotics (spedito da Amazon)",
-      "nota": "Sotto il prezzo del Black Friday (299,99 €), probabile nuovo minimo; il -72% sul min 30 gg (999,99 €) è gonfiato.",
-      "trovata_il": "2026-12-28T12:39:59+01:00"
     }
   ]
 }
