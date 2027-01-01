@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T12:51:50+01:00",
+  "aggiornato": "2027-01-01T13:39:02+01:00",
   "offerte": [
+    {
+      "id": "B0FZBXMLV1",
+      "titolo": "VENTION Hub USB C PD 100W 6 in 1 Docking Station, HDMI 4K",
+      "url": "https://www.amazon.it/dp/B0FZBXMLV1",
+      "immagine": "https://m.media-amazon.com/images/I/61sV3nCmEDL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 11.69,
+      "prezzo_abituale": 19.99,
+      "minimo_storico": 11.69,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "VENTION GROUP LIMITED UK (spedito da Amazon)",
+      "nota": "Sotto il minimo dei 30 giorni mostrato da Amazon (12,31 €) e sotto i 12,31 € già segnalati a dicembre; venditore ufficiale del marchio.",
+      "trovata_il": "2027-01-01T13:39:02+01:00"
+    },
     {
       "id": "B0CKJ8QKY3",
       "titolo": "Lenovo Legion R27fc-30 Monitor Gaming Curvo 27\" FHD VA 240Hz",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico Amazon (CamelCamelCamel, media 17,12 €), sotto i 13,99 € già segnalati.",
       "trovata_il": "2026-12-29T08:36:12+01:00"
-    },
-    {
-      "id": "B0H49GX54W",
-      "titolo": "Bose Diffusore Lifestyle Ultra, diffusore home wireless con audio TrueSpatial",
-      "url": "https://www.amazon.it/dp/B0H49GX54W",
-      "immagine": "https://m.media-amazon.com/images/I/81DYUJWBUoL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 230.14,
-      "prezzo_abituale": 349.9,
-      "minimo_storico": 230.14,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico: -34% sul prezzo più basso degli ultimi 30 giorni (349,90 €), prima segnalato a 299 €.",
-      "trovata_il": "2026-12-29T08:07:17+01:00"
     }
   ]
 }
