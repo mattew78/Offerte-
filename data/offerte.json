@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T09:03:20+01:00",
+  "aggiornato": "2027-01-01T09:32:24+01:00",
   "offerte": [
+    {
+      "id": "B0G1TDF3ZG",
+      "titolo": "Candy ProWash 500 Lavatrice 7 Kg, 1400 Giri, Classe A-20%",
+      "url": "https://www.amazon.it/dp/B0G1TDF3ZG",
+      "immagine": "https://m.media-amazon.com/images/I/41iDnzdnsVL._SL500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 319,
+      "prezzo_abituale": 339,
+      "minimo_storico": 319,
+      "sconto_percentuale": 6,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico: sotto il minimo dei 30 giorni (339 €) e i 340 € di agosto registrati da Camel.",
+      "trovata_il": "2027-01-01T09:32:24+01:00"
+    },
     {
       "id": "B0F5BN2K5V",
       "titolo": "Beurer BF 990 Bilancia digitale con sensori manuali, app WiFi/Bluetooth",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Cinturino ufficiale Samsung a metà prezzo, segnalato come minimo storico.",
       "trovata_il": "2026-12-29T02:53:08+01:00"
-    },
-    {
-      "id": "B0FCXZMH24",
-      "titolo": "Lenovo Custodia a Libro per Idea Tab (Moon Grey) con supporto e porta penna",
-      "url": "https://www.amazon.it/dp/B0FCXZMH24",
-      "immagine": "https://m.media-amazon.com/images/I/5165YgTWXzL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 13.1,
-      "prezzo_abituale": 29.99,
-      "minimo_storico": 13.1,
-      "sconto_percentuale": 56,
-      "tipo": "offerta",
-      "venditore": "Da verificare (consegna Amazon)",
-      "nota": "Offerta lampo, minimo storico: sotto il minimo dei 30 giorni (15,30 €), listino ufficiale 29,99 €.",
-      "trovata_il": "2026-12-28T18:32:30+01:00"
     }
   ]
 }
