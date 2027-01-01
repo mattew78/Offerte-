@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2026-12-31T23:21:17+01:00",
+  "aggiornato": "2027-01-01T01:25:23+01:00",
   "offerte": [
+    {
+      "id": "B0H36Z27CV",
+      "titolo": "Bosch KSN36VLDG Serie 4 Frigorifero Monoporta 186 x 60 cm Classe D",
+      "url": "https://www.amazon.it/dp/B0H36Z27CV",
+      "immagine": "https://m.media-amazon.com/images/I/611dH4prn-L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 696.13,
+      "prezzo_abituale": 749.99,
+      "minimo_storico": null,
+      "sconto_percentuale": 7,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Sotto il miglior prezzo online trovato (idealo da 749,99€, già -25% sulla media 90 giorni); listino 1249€. Nessuno storico Amazon. Venduto da Amazon.",
+      "trovata_il": "2027-01-01T01:25:23+01:00"
+    },
     {
       "id": "B0FH5FJF11",
       "titolo": "OtterBox Cover per iPhone 16 Pro React, Trasparente/Viola",
@@ -2983,21 +2998,6 @@
       "venditore": "Lefant (marketplace Amazon)",
       "nota": "Offerta a tempo: -57% sul minimo dei 30 giorni (699,99 €), minimo storico per Prezzaffari (media 90 gg 591,91 €).",
       "trovata_il": "2026-12-28T12:04:18+01:00"
-    },
-    {
-      "id": "B07W4DGC27",
-      "titolo": "Logitech Lift Mouse Ergonomico Verticale",
-      "url": "https://www.amazon.it/dp/B07W4DGC27",
-      "immagine": "https://m.media-amazon.com/images/I/61xwBqZA2vL.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 34.99,
-      "prezzo_abituale": 44.69,
-      "minimo_storico": 34.99,
-      "sconto_percentuale": 22,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: prima era 38,49 € (Prezzaffari); media 90 gg 44,69 €.",
-      "trovata_il": "2026-12-28T11:38:18+01:00"
     }
   ]
 }
