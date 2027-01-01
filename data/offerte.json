@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T17:23:12+01:00",
+  "aggiornato": "2027-01-01T19:26:10+01:00",
   "offerte": [
+    {
+      "id": "B0GQVG9X34",
+      "titolo": "Apple Custodia MagSafe in silicone per iPhone 17 Pro",
+      "url": "https://www.amazon.it/dp/B0GQVG9X34",
+      "immagine": "https://m.media-amazon.com/images/I/61Zg4YkM6ML._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 29.9,
+      "prezzo_abituale": 59,
+      "minimo_storico": 29.9,
+      "sconto_percentuale": 49,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Custodia Apple originale a metà del prezzo Apple (59€), al minimo storico o vicino (segnalata sotto i 30€ come minimo).",
+      "trovata_il": "2027-01-01T19:26:10+01:00"
+    },
     {
       "id": "B0DKTL79J5",
       "titolo": "Lenovo Legion Y34wz-30 Monitor Gaming Curvo 34\" WQHD Mini LED, VA, 165Hz (OC 180Hz), HDMI 2.1 + DP + USB-C",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Minimo storico su Prezzaffari: -24% sulla media degli ultimi 90 giorni. Prima segnalato a 89,00 €.",
       "trovata_il": "2026-12-29T10:07:26+01:00"
-    },
-    {
-      "id": "B0F4KVCDCW",
-      "titolo": "Sony BRAVIA 3 Smart TV 4K Google TV 85 pollici (K-85S3)",
-      "url": "https://www.amazon.it/dp/B0F4KVCDCW",
-      "immagine": "https://m.media-amazon.com/images/I/71YuKsY+ACL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 860.44,
-      "prezzo_abituale": 1377.14,
-      "minimo_storico": 1299.0,
-      "sconto_percentuale": 38,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo Amazon di 1.299,00 € (CamelCamelCamel); -38% sulla media degli ultimi 90 giorni (Prezzaffari).",
-      "trovata_il": "2026-12-29T09:59:28+01:00"
     }
   ]
 }
