@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T13:39:02+01:00",
+  "aggiornato": "2027-01-01T14:11:49+01:00",
   "offerte": [
+    {
+      "id": "B01KMJ9OXW",
+      "titolo": "BEPER 90.590Y Macchina per Popcorn ad aria calda, 1200 W",
+      "url": "https://www.amazon.it/dp/B01KMJ9OXW",
+      "immagine": "https://m.media-amazon.com/images/I/71YUWOp3pWL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 16.9,
+      "prezzo_abituale": 29.9,
+      "minimo_storico": 16.9,
+      "sconto_percentuale": 43,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Venduto da Amazon. Miglior prezzo su idealo a novembre 2026: 29,90 €. Segnalato come minimo storico.",
+      "trovata_il": "2027-01-01T14:11:49+01:00"
+    },
     {
       "id": "B0FZBXMLV1",
       "titolo": "VENTION Hub USB C PD 100W 6 in 1 Docking Station, HDMI 4K",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico (9,19 €), -42% sul prezzo medio Amazon.",
       "trovata_il": "2026-12-29T09:04:25+01:00"
-    },
-    {
-      "id": "B07W6HCFYX",
-      "titolo": "Logitech M240 Silent Bluetooth Mouse, wireless, compatto",
-      "url": "https://www.amazon.it/dp/B07W6HCFYX",
-      "immagine": "https://m.media-amazon.com/images/I/51MV3ECR-RL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 11.99,
-      "prezzo_abituale": 17.12,
-      "minimo_storico": 11.99,
-      "sconto_percentuale": 30,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico Amazon (CamelCamelCamel, media 17,12 €), sotto i 13,99 € già segnalati.",
-      "trovata_il": "2026-12-29T08:36:12+01:00"
     }
   ]
 }
