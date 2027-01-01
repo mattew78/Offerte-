@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T10:32:41+01:00",
+  "aggiornato": "2027-01-01T12:08:53+01:00",
   "offerte": [
+    {
+      "id": "B0DY1P7DMT",
+      "titolo": "Lenovo ThinkVision T24-40 Monitor 23,8\" FHD IPS 120Hz, USB-C 15W, hub USB, supporto ergonomico",
+      "url": "https://www.amazon.it/dp/B0DY1P7DMT",
+      "immagine": "https://m.media-amazon.com/images/I/71Rzt+-DKFL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 110.33,
+      "prezzo_abituale": 131.41,
+      "minimo_storico": 110.33,
+      "sconto_percentuale": 16,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Probabile minimo storico: il 30/12 era 122,59 € su Amazon, miglior prezzo idealo 131,41 €. Listino 219 €.",
+      "trovata_il": "2027-01-01T12:08:53+01:00"
+    },
     {
       "id": "B086W37XZ5",
       "titolo": "Princess Macchina per Caffè Espresso 249412, 1,5 L, 20 bar, Capsule e Macinato",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico: ben sotto il minimo precedente di 1447 € (CamelCamelCamel), listino 1999 €.",
       "trovata_il": "2026-12-29T07:04:51+01:00"
-    },
-    {
-      "id": "B0GSW46DDD",
-      "titolo": "Garmin Instinct 2X Solar Tactical Edition, smartwatch GPS rugged, nero, 50mm",
-      "url": "https://www.amazon.it/dp/B0GSW46DDD",
-      "immagine": "https://m.media-amazon.com/images/I/71Jvy+6F4+L._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 271.01,
-      "prezzo_abituale": 313.97,
-      "minimo_storico": 298.97,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo di 298,97 € (CamelCamelCamel) e sotto il minimo dei 30 giorni.",
-      "trovata_il": "2026-12-29T06:53:50+01:00"
     }
   ]
 }
