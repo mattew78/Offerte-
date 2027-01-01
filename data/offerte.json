@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T14:36:06+01:00",
+  "aggiornato": "2027-01-01T15:53:24+01:00",
   "offerte": [
+    {
+      "id": "B0GT4W1WCZ",
+      "titolo": "ECHOES OF AINCRAD (Sword Art Online) - PS5",
+      "url": "https://www.amazon.it/dp/B0GT4W1WCZ",
+      "immagine": "https://m.media-amazon.com/images/I/81bhcbq53aL._AC_SL1500_.jpg",
+      "categoria": "Videogiochi e console",
+      "prezzo": 48.34,
+      "prezzo_abituale": 69.99,
+      "minimo_storico": 48.34,
+      "sconto_percentuale": 31,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico (segnalato da scontiamolo): sotto i 53,71 € già segnalati il 29/12.",
+      "trovata_il": "2027-01-01T15:53:24+01:00"
+    },
     {
       "id": "B0GWN6L3JG",
       "titolo": "LG Mini RGB 50 pollici Serie MRGB87 2026 Smart TV 4K - 50MRGB87B6B",
@@ -1407,21 +1422,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Al minimo storico di 47,77€ su Prezzaffari; -23% sulla media degli ultimi 90 giorni. Disponibilità immediata.",
-      "trovata_il": "2026-12-29T15:35:20+01:00"
-    },
-    {
-      "id": "B0GT4W1WCZ",
-      "titolo": "ECHOES OF AINCRAD (Sword Art Online) - PS5",
-      "url": "https://www.amazon.it/dp/B0GT4W1WCZ",
-      "immagine": "https://m.media-amazon.com/images/I/81bhcbq53aL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 53.71,
-      "prezzo_abituale": 70.04,
-      "minimo_storico": 53.3,
-      "sconto_percentuale": 23,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Prodotto nuovo, vicino al minimo storico di 53,30€ su Prezzaffari; -23% sulla media degli ultimi 90 giorni. Disponibilità immediata.",
       "trovata_il": "2026-12-29T15:35:20+01:00"
     },
     {
