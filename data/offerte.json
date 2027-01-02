@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-02T09:17:11+01:00",
+  "aggiornato": "2027-01-02T11:08:54+01:00",
   "offerte": [
+    {
+      "id": "B06WD7Z8GD",
+      "titolo": "De'Longhi Dedica EC685.R Macchina Caffè Espresso Manuale, Caffè Polvere o Cialde E.S.E.",
+      "url": "https://www.amazon.it/dp/B06WD7Z8GD",
+      "immagine": "https://m.media-amazon.com/images/I/61xNtL4+62L._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 128.91,
+      "prezzo_abituale": 148.86,
+      "minimo_storico": 126.64,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico: 128,91€ venduto da Amazon, contro una media di 148,86€ e un minimo di 126,64€ (ott 2025, CamelCamelCamel).",
+      "trovata_il": "2027-01-02T11:08:54+01:00"
+    },
     {
       "id": "B0GNTC9VM9",
       "titolo": "Hisense 85E7DS Smart TV 85\" QLED Ultra HD 4K HDR Dolby Vision IQ",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Vicino al minimo storico di 20,82 € su Prezzaffari; -17% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:20:53+01:00"
-    },
-    {
-      "id": "B0H3VXSTK5",
-      "titolo": "CONTROL Resonant - Xbox",
-      "url": "https://www.amazon.it/dp/B0H3VXSTK5",
-      "immagine": "https://m.media-amazon.com/images/I/81XdHayFEOL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 49.99,
-      "prezzo_abituale": 57.13,
-      "minimo_storico": 49.99,
-      "sconto_percentuale": 12,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Prezzaffari; -12% sulla media degli ultimi 90 giorni.",
       "trovata_il": "2026-12-29T10:20:53+01:00"
     }
   ]
