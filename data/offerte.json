@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-02T17:21:03+01:00",
+  "aggiornato": "2027-01-02T18:53:06+01:00",
   "offerte": [
+    {
+      "id": "B0FK52LZ6X",
+      "titolo": "Samsung Book Cover Keyboard Slim per Galaxy Tab S12 Ultra | S11 Ultra, Nero",
+      "url": "https://www.amazon.it/dp/B0FK52LZ6X",
+      "immagine": "https://m.media-amazon.com/images/I/616huJ4FxvL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 106,
+      "prezzo_abituale": 234.9,
+      "minimo_storico": null,
+      "sconto_percentuale": 55,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Tastiera ufficiale Samsung a 106€ venduta e spedita da Amazon, contro un prezzo consigliato di 234,90€ (-55%); storico non verificabile.",
+      "trovata_il": "2027-01-02T18:53:06+01:00"
+    },
     {
       "id": "B0C95J98LV",
       "titolo": "Beats Studio Pro Cuffie over-ear - 40 ore di autonomia, ANC - Nero",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico; precedente minimo 59,90 € su Prezzaffari e CamelCamelCamel. -17% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:37:31+01:00"
-    },
-    {
-      "id": "B0GWDYT97X",
-      "titolo": "Samsung 55\" QE55LS03HWUXZT The FramePro Neo QLED 4K 2026",
-      "url": "https://www.amazon.it/dp/B0GWDYT97X",
-      "immagine": "https://m.media-amazon.com/images/I/71eVw3MYHrL._AC_SL1500_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 800,
-      "prezzo_abituale": 931.15,
-      "minimo_storico": 800,
-      "sconto_percentuale": 14,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico su Prezzaffari (precedente minimo 849 €); -14% sulla media degli ultimi 90 giorni.",
       "trovata_il": "2026-12-29T10:37:31+01:00"
     }
   ]
