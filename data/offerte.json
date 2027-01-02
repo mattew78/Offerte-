@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-01T22:01:43+01:00",
+  "aggiornato": "2027-01-02T08:16:03+01:00",
   "offerte": [
+    {
+      "id": "B0034CL3MA",
+      "titolo": "TP-Link TL-SF1008D Switch Fast Ethernet 8 Porte 10/100Mbps, Senza Ventola",
+      "url": "https://www.amazon.it/dp/B0034CL3MA",
+      "immagine": "https://m.media-amazon.com/images/I/51Ci9G1pkJL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 8.99,
+      "prezzo_abituale": 13.28,
+      "minimo_storico": 8.8,
+      "sconto_percentuale": 32,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Switch TP-Link 8 porte a 8,99€ venduto da Amazon: vicino al minimo storico (8,80€ nel 2017), sotto il minimo dei 30 giorni (10,50€).",
+      "trovata_il": "2027-01-02T08:16:03+01:00"
+    },
     {
       "id": "B0DKTJLNSR",
       "titolo": "Lenovo Legion R27i-30 Monitor Gaming 27\" FHD IPS 165Hz (OC 180Hz), 0.5ms, FreeSync Premium, HDMI 2.1 + DP",
@@ -2983,21 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico su CamelCamelCamel (precedente minimo Amazon 319 €); -9% sulla media Camel. Consegna prevista il 20 gennaio.",
       "trovata_il": "2026-12-29T10:20:53+01:00"
-    },
-    {
-      "id": "B0GFF8KY1Z",
-      "titolo": "SCUF VALOR PRO Controller Wireless Xbox Performance – Grigio Chiaro",
-      "url": "https://www.amazon.it/dp/B0GFF8KY1Z",
-      "immagine": "https://m.media-amazon.com/images/I/61Tgs-NLlJL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 147.99,
-      "prezzo_abituale": 177.99,
-      "minimo_storico": 150.09,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico: sotto il precedente minimo di 150,09 € su Prezzaffari; -17% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:08:27+01:00"
     }
   ]
 }
