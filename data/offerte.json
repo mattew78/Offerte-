@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2027-01-02T18:53:06+01:00",
+  "aggiornato": "2027-01-02T19:05:09+01:00",
   "offerte": [
+    {
+      "id": "B0CCYFP62W",
+      "titolo": "Sony SRS-XB100 Speaker Bluetooth portatile wireless",
+      "url": "https://www.amazon.it/dp/B0CCYFP62W",
+      "immagine": "https://m.media-amazon.com/images/I/71k9bPqRH5L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 28.99,
+      "prezzo_abituale": null,
+      "minimo_storico": 28.99,
+      "sconto_percentuale": null,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "28,99€ venduto da Amazon: è il prezzo minimo già segnalato da Tom's Hardware per questo speaker.",
+      "trovata_il": "2027-01-02T19:05:09+01:00"
+    },
+    {
+      "id": "B0D6W8GSL3",
+      "titolo": "Bose SoundLink Flex (2ª Gen) Altoparlante Portatile Bluetooth",
+      "url": "https://www.amazon.it/dp/B0D6W8GSL3",
+      "immagine": "https://m.media-amazon.com/images/I/71Go8gFtXXL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 105.99,
+      "prezzo_abituale": 179.95,
+      "minimo_storico": 99.99,
+      "sconto_percentuale": 41,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "105,99€ venduto da Amazon (-41% sul prezzo consigliato di 179,95€), vicino al minimo di 99,99€ segnalato da HDblog.",
+      "trovata_il": "2027-01-02T19:05:09+01:00"
+    },
     {
       "id": "B0FK52LZ6X",
       "titolo": "Samsung Book Cover Keyboard Slim per Galaxy Tab S12 Ultra | S11 Ultra, Nero",
@@ -2968,36 +2998,6 @@
       "venditore": "Amazon",
       "nota": "Nuovo minimo storico Prezzaffari (precedente 65,99 €); -26% sulla media degli ultimi 90 giorni.",
       "trovata_il": "2026-12-29T10:50:32+01:00"
-    },
-    {
-      "id": "B0FKT6BGTY",
-      "titolo": "Cecotec Modellatore per Capelli 14 Testine AirGlisse 14in1 Flex Champagne",
-      "url": "https://www.amazon.it/dp/B0FKT6BGTY",
-      "immagine": "https://m.media-amazon.com/images/I/817iijKrEIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 101.99,
-      "prezzo_abituale": 115.19,
-      "minimo_storico": 101.99,
-      "sconto_percentuale": 11,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico Prezzaffari (precedente 107,99 €); -11% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:50:32+01:00"
-    },
-    {
-      "id": "B0HJ8LFQY2",
-      "titolo": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana",
-      "url": "https://www.amazon.it/dp/B0HJ8LFQY2",
-      "immagine": "https://m.media-amazon.com/images/I/81cf6GQdPAL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 54.99,
-      "prezzo_abituale": 66.49,
-      "minimo_storico": 54.99,
-      "sconto_percentuale": 17,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico; precedente minimo 59,90 € su Prezzaffari e CamelCamelCamel. -17% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:37:31+01:00"
     }
   ]
 }
