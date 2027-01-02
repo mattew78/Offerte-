@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-02T12:18:14+01:00",
+  "aggiornato": "2027-01-02T12:35:03+01:00",
   "offerte": [
+    {
+      "id": "B0D22PQWJX",
+      "titolo": "Apple Alimentatore USB-C da 140W (Ultimo Modello)",
+      "url": "https://www.amazon.it/dp/B0D22PQWJX",
+      "immagine": "https://m.media-amazon.com/images/I/51cMs1PLF+L._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 76.38,
+      "prezzo_abituale": 103.43,
+      "minimo_storico": 76.38,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico: 76,38€ venduto da Amazon, contro una media a 90 giorni di 103,43€ e il precedente minimo di 84,87€ (Prezzaffari); listino 119€.",
+      "trovata_il": "2027-01-02T12:35:03+01:00"
+    },
     {
       "id": "B0FHK3BYQK",
       "titolo": "HUAWEI FreeBuds SE 4 ANC, Auricolari Bluetooth, 50 Ore di Autonomia",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico su Prezzaffari, confermato come nuovo minimo rispetto a CamelCamelCamel; -22% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:20:53+01:00"
-    },
-    {
-      "id": "B0DQ5XX1FP",
-      "titolo": "Split Fiction - Xbox Series X",
-      "url": "https://www.amazon.it/dp/B0DQ5XX1FP",
-      "immagine": "https://m.media-amazon.com/images/I/81UKJOQwShL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 26.58,
-      "prezzo_abituale": 35.5,
-      "minimo_storico": 26.58,
-      "sconto_percentuale": 25,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Prezzaffari; -25% sulla media degli ultimi 90 giorni. Consegna prevista il 21 gennaio.",
       "trovata_il": "2026-12-29T10:20:53+01:00"
     }
   ]
