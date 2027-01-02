@@ -1,6 +1,21 @@
 {
-  "aggiornato": "2027-01-02T08:16:03+01:00",
+  "aggiornato": "2027-01-02T09:17:11+01:00",
   "offerte": [
+    {
+      "id": "B0GNTC9VM9",
+      "titolo": "Hisense 85E7DS Smart TV 85\" QLED Ultra HD 4K HDR Dolby Vision IQ",
+      "url": "https://www.amazon.it/dp/B0GNTC9VM9",
+      "immagine": "https://m.media-amazon.com/images/I/4147C0qrlnL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 780,
+      "prezzo_abituale": 899,
+      "minimo_storico": 780,
+      "sconto_percentuale": 13,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Nuovo minimo storico per il TV Hisense 85\" QLED venduto da Amazon: 780€ contro 899€ di ieri e il precedente minimo di 814€ (CamelCamelCamel).",
+      "trovata_il": "2027-01-02T09:17:11+01:00"
+    },
     {
       "id": "B0034CL3MA",
       "titolo": "TP-Link TL-SF1008D Switch Fast Ethernet 8 Porte 10/100Mbps, Senza Ventola",
@@ -2982,21 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico su Prezzaffari; -12% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T10:20:53+01:00"
-    },
-    {
-      "id": "B0H99J3MPH",
-      "titolo": "Whirlpool WSB 726 K IT Lavatrice 7 kg 1200 giri/min, Classe A",
-      "url": "https://www.amazon.it/dp/B0H99J3MPH",
-      "immagine": "https://m.media-amazon.com/images/I/715eTwwDubL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 303.05,
-      "prezzo_abituale": 331.45,
-      "minimo_storico": 303.05,
-      "sconto_percentuale": 9,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Nuovo minimo storico su CamelCamelCamel (precedente minimo Amazon 319 €); -9% sulla media Camel. Consegna prevista il 20 gennaio.",
       "trovata_il": "2026-12-29T10:20:53+01:00"
     }
   ]
