@@ -1,6 +1,51 @@
 {
-  "aggiornato": "2027-01-02T20:25:20+01:00",
+  "aggiornato": "2027-01-02T20:36:33+01:00",
   "offerte": [
+    {
+      "id": "B0HDQD2KRJ",
+      "titolo": "Mercusys MB521-5G Router 5G con SIM, WiFi 6 Dual-Band AX3000",
+      "url": "https://www.amazon.it/dp/B0HDQD2KRJ",
+      "immagine": "https://m.media-amazon.com/images/I/41ukHO26p8L._AC_SL1000_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 189.99,
+      "prezzo_abituale": 245.49,
+      "minimo_storico": 189.99,
+      "sconto_percentuale": 23,
+      "tipo": "offerta",
+      "venditore": "TP-Link IT (spedito da Amazon)",
+      "nota": "Nuovo minimo storico: sotto il precedente minimo di 199,99€ (Prezzaffari) e sotto il minimo Amazon degli ultimi 30 giorni. Venduto da TP-Link IT, spedito da Amazon.",
+      "trovata_il": "2027-01-02T20:36:33+01:00"
+    },
+    {
+      "id": "B0F1YXM379",
+      "titolo": "Swiffer Dry Ricariche Microfibra Catturapolvere, 216 panni (Giga Pack)",
+      "url": "https://www.amazon.it/dp/B0F1YXM379",
+      "immagine": "https://m.media-amazon.com/images/I/81NsidWpHyL._AC_SL1500_.jpg",
+      "categoria": "Casa ed elettrodomestici",
+      "prezzo": 29.67,
+      "prezzo_abituale": 51.43,
+      "minimo_storico": 25.99,
+      "sconto_percentuale": 42,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "-42% rispetto alla media a 90 giorni Prezzaffari (51,43€) e -31% sulla media a 30 giorni; minimo storico 25,99€.",
+      "trovata_il": "2027-01-02T20:36:33+01:00"
+    },
+    {
+      "id": "B0FV3VX75R",
+      "titolo": "JBL Tune 680NC Cuffie on-ear wireless con cancellazione del rumore - Beige",
+      "url": "https://www.amazon.it/dp/B0FV3VX75R",
+      "immagine": "https://m.media-amazon.com/images/I/61wuPFetlIL._AC_SL1500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 61.98,
+      "prezzo_abituale": 75.01,
+      "minimo_storico": 59.98,
+      "sconto_percentuale": 17,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico (59,98€, Prezzaffari); -17% sulla media a 90 giorni.",
+      "trovata_il": "2027-01-02T20:36:33+01:00"
+    },
     {
       "id": "B0H62MVFND",
       "titolo": "Google Pixel 11 Smartphone 256GB - Rosa ibisco",
@@ -1995,21 +2040,6 @@
       "trovata_il": "2026-12-29T14:20:49+01:00"
     },
     {
-      "id": "B0HDQD2KRJ",
-      "titolo": "Mercusys MB521-5G Router 5G con SIM, Wi-Fi 6 Dual Band AX3000Mbps",
-      "url": "https://www.amazon.it/dp/B0HDQD2KRJ",
-      "immagine": "https://m.media-amazon.com/images/I/41ukHO26p8L._AC_SL1000_.jpg",
-      "categoria": "Elettronica e informatica",
-      "prezzo": 199.99,
-      "prezzo_abituale": 248.42,
-      "minimo_storico": 199.99,
-      "sconto_percentuale": 19,
-      "tipo": "offerta",
-      "venditore": "TP-Link IT (spedito da Amazon)",
-      "nota": "Minimo storico su Prezzaffari; -19% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T14:20:49+01:00"
-    },
-    {
       "id": "B0HCW8ZZGZ",
       "titolo": "MONSGA Aspirapolvere Senza Fili 50kPa, 50 Min, Autoportante con LED",
       "url": "https://www.amazon.it/dp/B0HCW8ZZGZ",
@@ -2967,36 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico su Prezzaffari; -31% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T11:09:42+01:00"
-    },
-    {
-      "id": "B0G16Q26WY",
-      "titolo": "Braun Asciugacapelli HD2.35 – Phon Capelli Con Diffusore, Pettine e Ugello",
-      "url": "https://www.amazon.it/dp/B0G16Q26WY",
-      "immagine": "https://m.media-amazon.com/images/I/71DhEmLUOIL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 34.9,
-      "prezzo_abituale": 53.1,
-      "minimo_storico": 34.9,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Prezzaffari; -34% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T11:09:42+01:00"
-    },
-    {
-      "id": "B0H4R3NFBY",
-      "titolo": "The Cat in the Hat: Rainy Day Mayhem - PS4",
-      "url": "https://www.amazon.it/dp/B0H4R3NFBY",
-      "immagine": "https://m.media-amazon.com/images/I/81crngrqbwL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 24.99,
-      "prezzo_abituale": 37.61,
-      "minimo_storico": 24.99,
-      "sconto_percentuale": 34,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Prezzaffari; -34% sulla media degli ultimi 90 giorni.",
       "trovata_il": "2026-12-29T11:09:42+01:00"
     }
   ]
