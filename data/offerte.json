@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2027-01-02T20:36:33+01:00",
+  "aggiornato": "2027-01-02T20:38:30+01:00",
   "offerte": [
+    {
+      "id": "B0HHRCVCB2",
+      "titolo": "Amazfit T-Rex Dual Solar Smartwatch, 51mm, AMOLED, Mappe Offline",
+      "url": "https://www.amazon.it/dp/B0HHRCVCB2",
+      "immagine": "https://m.media-amazon.com/images/I/71+XvU0ShUL._SL500_.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 469.04,
+      "prezzo_abituale": 631.28,
+      "minimo_storico": 469.04,
+      "sconto_percentuale": 26,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Minimo storico secondo Prezzaffari, -26% rispetto alla media degli ultimi 90 giorni.",
+      "trovata_il": "2027-01-02T20:38:30+01:00"
+    },
+    {
+      "id": "B0HJBHM5LB",
+      "titolo": "Apple iPhone 18 Pro Max 256 GB - Borgogna",
+      "url": "https://www.amazon.it/dp/B0HJBHM5LB",
+      "immagine": "https://m.media-amazon.com/images/I/81cEgv9e-RL.jpg",
+      "categoria": "Elettronica e informatica",
+      "prezzo": 1499.49,
+      "prezzo_abituale": 1583.91,
+      "minimo_storico": 1499,
+      "sconto_percentuale": 5,
+      "tipo": "offerta",
+      "venditore": "Amazon",
+      "nota": "Vicino al minimo storico di 1.499€ registrato da Prezzaffari.",
+      "trovata_il": "2027-01-02T20:38:30+01:00"
+    },
     {
       "id": "B0HDQD2KRJ",
       "titolo": "Mercusys MB521-5G Router 5G con SIM, WiFi 6 Dual-Band AX3000",
@@ -2967,36 +2997,6 @@
       "tipo": "offerta",
       "venditore": "Amazon",
       "nota": "Minimo storico su Prezzaffari; -12% sulla media degli ultimi 90 giorni.",
-      "trovata_il": "2026-12-29T11:09:42+01:00"
-    },
-    {
-      "id": "B0GNKV7PWX",
-      "titolo": "Silent Hill Townfall - Day One Edition - PS5",
-      "url": "https://www.amazon.it/dp/B0GNKV7PWX",
-      "immagine": "https://m.media-amazon.com/images/I/814ekxwZVoL._AC_SL1500_.jpg",
-      "categoria": "Videogiochi e console",
-      "prezzo": 39.99,
-      "prezzo_abituale": 48.66,
-      "minimo_storico": 39.99,
-      "sconto_percentuale": 18,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Prezzaffari; -18% sulla media degli ultimi 90 giorni. Prezzo del prodotto nuovo.",
-      "trovata_il": "2026-12-29T11:09:42+01:00"
-    },
-    {
-      "id": "B0HLL5P7XY",
-      "titolo": "Rowenta Effective+, Ferro da Stiro a Vapore, Stiratura Perfetta, DW1742",
-      "url": "https://www.amazon.it/dp/B0HLL5P7XY",
-      "immagine": "https://m.media-amazon.com/images/I/61OOawa+HwL._AC_SL1500_.jpg",
-      "categoria": "Casa ed elettrodomestici",
-      "prezzo": 29.99,
-      "prezzo_abituale": 43.36,
-      "minimo_storico": 29.99,
-      "sconto_percentuale": 31,
-      "tipo": "offerta",
-      "venditore": "Amazon",
-      "nota": "Minimo storico su Prezzaffari; -31% sulla media degli ultimi 90 giorni.",
       "trovata_il": "2026-12-29T11:09:42+01:00"
     }
   ]
